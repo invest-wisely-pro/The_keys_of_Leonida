@@ -1,0 +1,17 @@
+{
+  "name": "Taccuino di Leonida",
+  "short_name": "Leonida",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1d1830",
+  "theme_color": "#1d1830",
+  "lang": "it",
+  "description": "Auto nascoste, covi e casseforti di GTA VI senza spoiler, con aiuti a gradi in base al capitolo.",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

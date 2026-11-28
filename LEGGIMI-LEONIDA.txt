@@ -1,0 +1,16 @@
+TACCUINO DI LEONIDA - come metterlo online e creare l'APK
+
+1. Carica nel repository GitHub della Videoteca (lo stesso degli Atlanti) queste cose, mantenendo le cartelle:
+   - la cartella  leonida/          (l'app)
+   - la cartella  android-leonida/  (il contenitore Android)
+   - il file      .github/workflows/crea-apk-leonida.yml
+   Le cartelle che iniziano col punto a volte il browser non le trascina: se manca il file,
+   entra in .github/workflows su GitHub e caricalo con Add file -> Upload files.
+
+2. Dopo un paio di minuti l'app è online a:  https://NOME.github.io/REPOSITORY/leonida/
+
+3. Actions -> "Crea l'APK Leonida" -> Run workflow. Dopo qualche minuto l'APK è in:
+   https://github.com/NOME/REPOSITORY/releases/download/leonida-apk/Taccuino-di-Leonida.apk
+
+4. Telefono: apri quel link e installa. Televisore: app Downloader, scrivi lo stesso indirizzo.
+   Le nuove versioni si installano sopra la vecchia: capitolo, aiuti e "trovati" restano.

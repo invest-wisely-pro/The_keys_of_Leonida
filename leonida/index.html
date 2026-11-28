@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1d1830">
+<title>Taccuino di Leonida</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: complice e discreto, un amico che sussurra l'indizio senza rovinarti la sorpresa
+   IDEA: taccuino da viaggio sopra la cartina turistica di Leonida, con biglietti "gratta e scopri"
+   PICTURE: la mappa vera di Leonida con aree e spilli, accanto alle schede
+   COLOUR and TYPE: tramonto degli artwork (viola crepuscolo, corallo, turchese, oro); Archivo Black + Archivo
+   LAYOUT: testata con artwork, barra capitolo e aiuto, mappa a sinistra fissa, schede a destra; su telefono impilato */
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf3ea,#1d1830);--panel:light-dark(#ffffff,#2a2342);--ink:light-dark(#221a33,#f6ecf4);
+--mute:light-dark(#6d6378,#b9adc8);--line:light-dark(#eadbcc,#3c3358);--soft:light-dark(#f3e6d8,#342b4f);
+--coral:#ff6f61;--teal:#2fb3a8;--gold:#f2b632;--ok:light-dark(#178a5e,#62d6a4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+body.tv{font-size:19px}
+h1,h2,h3{font-family:"Archivo Black",Archivo,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,50px)}h3{font-size:18px}
+button{font-family:inherit}
+button:focus-visible,input:focus-visible,a:focus-visible,.pin:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hero{position:relative;background:#1d1830;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0 0 0 auto;height:100%;width:min(62%,760px);object-fit:cover;object-position:60% 30%;
+ -webkit-mask-image:linear-gradient(90deg,transparent,#000 38%);mask-image:linear-gradient(90deg,transparent,#000 38%)}
+.hero .in{position:relative;padding:clamp(22px,4vw,48px) max(4vw,16px);max-width:1400px;margin:0 auto}
+.hero p{max-width:46ch;color:#e9dcf0;margin:10px 0 0}
+.ctrl{display:grid;gap:12px;margin-top:20px;max-width:640px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row>b{min-width:9.5em;font-size:15px}
+.seg button{min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:2px solid #ffffff55;background:#1d1830aa;color:#fff;font-weight:700;font-size:15px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--coral);border-color:var(--coral)}
+.help{font-size:14px;color:#d9cce4;margin:0}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:16px max(4vw,16px) 0;max-width:1400px;margin:0 auto}
+.tab{position:relative;height:84px;border-radius:14px;overflow:hidden;border:3px solid transparent;cursor:pointer;padding:0;background:#000;color:#fff;text-align:start}
+.tab img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.7}
+.tab span{position:absolute;left:12px;bottom:8px;right:8px;font:400 clamp(15px,2.2vw,20px) "Archivo Black",sans-serif;text-shadow:0 2px 8px #000}
+.tab small{display:block;font:700 13px Archivo,sans-serif}
+.tab[aria-pressed=true]{border-color:var(--c)}
+.tab[aria-pressed=true] img{opacity:.95}
+main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;padding:16px max(4vw,16px) 40px;max-width:1400px;margin:0 auto;align-items:start}
+.mapcol{position:sticky;top:12px}
+.mapbox{position:relative;height:calc(100vh - 110px);min-height:420px;overflow:auto;border-radius:16px;border:1px solid var(--line);background:#3ab3cf;overscroll-behavior:contain}
+.mapin{position:relative;width:100%}
+.mapin>img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.area{position:absolute;border-radius:50%;transform:translate(-50%,-50%);background:color-mix(in srgb,var(--c) 30%,transparent);border:2px dashed var(--c);pointer-events:none}
+.pin{position:absolute;transform:translate(-50%,-100%);width:30px;height:38px;border:0;padding:0;background:none;cursor:pointer}
+.pin::before{content:"";position:absolute;left:3px;top:0;width:24px;height:24px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--c);border:3px solid #fff;box-shadow:0 2px 6px #0007}
+.pin.done::before{background:#5b5b66}
+.pin.sel::before{background:#fff;border-color:var(--c);width:28px;height:28px;left:1px;top:-4px}
+.pin.area-only{transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%}
+.pin.area-only::before{display:none}
+.mapbar{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--mute)}
+.mapbar button{min-width:44px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-weight:700;font-size:18px;cursor:pointer}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--c);vertical-align:-1px;margin-inline-end:4px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.stat b{display:block;font:400 26px "Archivo Black",sans-serif}
+.stat small{color:var(--mute);font-size:13px}
+.bar{height:5px;background:var(--soft);border-radius:5px;margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--c)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tools input[type=search]{flex:1 1 200px;min-height:44px;font-size:16px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.tools label{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;cursor:pointer}
+.tools input[type=checkbox]{width:20px;height:20px;accent-color:var(--coral)}
+.list{display:grid;gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-inline-start:5px solid var(--c);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:9px;scroll-margin:12px}
+.card.sel{box-shadow:0 0 0 3px var(--c)}
+.card.done{opacity:.6}
+.head{display:flex;gap:10px;justify-content:space-between;align-items:flex-start}
+.where{color:var(--mute);font-size:15px;margin:2px 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--soft);white-space:nowrap}
+.tag.warn{background:#ff6f6122;color:var(--coral)}
+.chk{width:44px;height:44px;flex:none;border-radius:12px;border:2px solid var(--line);background:transparent;color:var(--ok);font-size:20px;font-weight:700;cursor:pointer}
+.card.done .chk{background:var(--ok);color:var(--panel);border-color:var(--ok)}
+.rv{border-top:1px dashed var(--line);padding-top:9px;display:grid;gap:9px}
+.rv button.g{width:100%;min-height:44px;border-radius:10px;border:0;cursor:pointer;font-weight:700;font-size:15px;color:var(--ink);
+ background:repeating-linear-gradient(-45deg,var(--soft) 0 10px,var(--line) 10px 20px)}
+.rv button.g.s{background:repeating-linear-gradient(-45deg,#ff6f6126 0 10px,#ff6f6150 10px 20px)}
+.rv p{margin:0;font-size:15.5px}
+.lbl{display:block;font-size:13px;color:var(--mute);font-weight:700}
+.code{font:400 26px "Archivo Black",sans-serif;letter-spacing:.06em;color:var(--coral)}
+.confirm{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:14px}
+.confirm button{flex:1;min-height:44px;border-radius:10px;border:0;font-weight:700;cursor:pointer;background:var(--coral);color:#fff}
+.confirm button+button{background:var(--soft);color:var(--ink)}
+.foot{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+.src{font-size:13px;color:var(--mute)}
+.onmap{min-height:36px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font-weight:700;font-size:14px;padding:0 12px;cursor:pointer}
+.locked,.empty{padding:16px;border-radius:14px;border:2px dashed var(--line);color:var(--mute);text-align:center}
+footer{max-width:1400px;margin:0 auto;padding:0 max(4vw,16px) 40px;color:var(--mute);font-size:14px}
+footer a{color:inherit}
+@keyframes pulse{0%{box-shadow:0 0 0 0 var(--c)}100%{box-shadow:0 0 0 22px transparent}}
+.pin.flash{animation:pulse 1s 2;border-radius:50%}
+@media(max-width:960px){main{grid-template-columns:minmax(0,1fr)}.mapcol{position:static}.mapbox{height:58vh;min-height:320px}}
+@media(max-width:600px){.hero img{width:100%;opacity:.35;-webkit-mask-image:none;mask-image:none}.row>b{min-width:100%}.tab{height:70px}.stats{gap:6px}.stat b{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.pin.flash{animation:none}*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="img/art_beach.jpg" alt="">
+  <div class="in">
+    <h1>Taccuino di Leonida</h1>
+    <p>Auto nascoste, covi e casseforti di GTA VI senza spoiler della storia. Scegli il capitolo a cui sei e quanto aiuto vuoi.</p>
+    <div class="ctrl">
+      <div class="row seg" role="group" aria-label="Capitolo"><b>Sono al capitolo</b><span id="chap" class="row"></span></div>
+      <div class="row seg" role="group" aria-label="Grado di aiuto"><b>Grado di aiuto</b><span id="lvl" class="row"></span></div>
+      <p class="help" id="lvlhelp"></p>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="Categoria"></nav>
+
+<main>
+  <section class="mapcol" aria-label="Mappa di Leonida">
+    <div class="mapbox" id="mapbox"><div class="mapin" id="mapin"><img src="img/map.jpg" alt="Mappa di Leonida" id="mapimg"><div id="marks"></div></div></div>
+    <div class="mapbar">
+      <button id="zin" aria-label="Ingrandisci">+</button><button id="zout" aria-label="Riduci">−</button>
+      <span class="legend" id="legend"></span>
+    </div>
+  </section>
+  <section aria-label="Schede">
+    <div class="stats" id="stats"></div>
+    <div class="tools">
+      <input type="search" id="q" placeholder="Cerca un nome o un quartiere" aria-label="Cerca">
+      <label><input type="checkbox" id="hide"> Nascondi già trovati</label>
+    </div>
+    <div class="list" id="list"></div>
+    <div id="locked" style="margin-top:12px"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Guida non ufficiale dei fan, per uso personale. Mappa e artwork sono di Rockstar Games. Posizioni e codici vengono dalle guide della community della prima settimana dopo l'uscita (19 novembre 2026): possono cambiare con le patch, verificali in gioco. Sono escluse di proposito le casseforti e le auto delle missioni della storia e i rifugi della trama. I luoghi dei capitoli successivi al tuo restano coperti, senza nomi né zone.</p>
+  <p>Fonti: <a href="https://space4games.com/en/games-en/gta-6-safe-codes-combinations-locations/">Space4Games</a> · <a href="https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/">Dexerto</a> · <a href="https://gameta.gg/gta6/guides/safe-and-door-codes/">Gameta</a> · <a href="https://tracker.gg/gta6/map/safes">Tracker.gg</a> · <a href="https://thebestmods.com/gta-6/hidden-cars/">TheBestMods</a> · <a href="https://everythingedinburgh.com/games/gaming/gta-6-hidden-stashes/">Everything Edinburgh</a> · <a href="https://gtascoop.com/guides/gta-6-rare-car-locations/">GTA Scoop</a> · <a href="https://alcasthq.com/gta-6-standout-vehicles/">AlcastHQ</a> · <a href="https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn">GTABase</a> · <a href="https://gta6pat.com/secrets/hidden-cars/">GTA6Pat</a></p>
+</footer>
+
+<script>
+{
+// Coordinate sulla mappa (base 1650 x 2270). null = non sulla mappa.
+const MW=1650,MH=2270;
+const CAT={c:{n:'Auto nascoste',one:'auto',c:'#ff6f61',img:'img/art_dimez.jpg'},h:{n:'Covi',one:'covi',c:'#2fb3a8',img:'img/art_cal.jpg'},s:{n:'Casseforti',one:'casseforti',c:'#f2b632',img:'img/art_raul.jpg'}};
+const LV=[{n:'Esploratore',d:'Vedi solo la zona: sulla mappa un\'area larga, indizio e soluzione li scopri tu se vuoi.'},
+ {n:'Guidato',d:'Indizi già visibili; la soluzione e lo spillo preciso solo se li chiedi.'},
+ {n:'Completo',d:'Tutto visibile: posizione precisa, codici e requisiti.'}];
+// t: c auto, h covo, s cassaforte · ch: capitolo minimo (null = non confermato) · p: punto sulla mappa
+const D=[
+{t:'c',n:'Toros nero e oro',a:'La Perle',p:[1115,1055],ch:null,tags:['Senza tracker'],hint:'Cerca vicino alla caserma dei pompieri del quartiere: si entra dal retro.',sol:'Nel vialetto di una casa accanto alla caserma; scavalca la recinzione rossa sul retro del cortile dei pompieri.',src:'TheBestMods, GTA6-Help'},
+{t:'c',n:'Lustrous Toros (oro)',a:'Casanova Island',p:[1315,1075],ch:3,tags:[],hint:'Una villa sull\'isola dei ricchi nasconde un SUV tutto d\'oro.',sol:'Dentro una villa su Casanova Island; ci sarebbero anche un paio di carte collezionabili.',src:'Everything Edinburgh'},
+{t:'c',n:'Firebug Dominator',a:'Port Gellhorn',p:[470,775],ch:2,tags:['Senza tracker','Sorvegliata'],hint:'Parcheggiata davanti a un motel controllato da una gang.',sol:'Fuori dal La Cascara Motel: entra nel covo, forza la portiera e collegala.',src:'TheBestMods, The GTA6 Files'},
+{t:'c',n:'Devil\'s Rope Gauntlet',a:'Hamlet',p:[965,1535],ch:null,tags:['Sorvegliata'],hint:'Chiusa in un garage tra i rottami, sorvegliata da motociclisti. Guarda in alto.',sol:'Nel garage del Nova Auto Junkyard; entra dal lucernario.',src:'TheBestMods'},
+{t:'c',n:'Penumbra FF',a:'Vespucci Island',p:[1280,1100],ch:null,tags:['Senza tracker'],hint:'Omaggio a un celebre film d\'auto, nel garage di una villa privata.',sol:'Garage di una villa su Vespucci Island, zona Neptune Circle.',src:'TheBestMods, Everything Edinburgh'},
+{t:'c',n:'Emerus "Royal Ruby"',a:'Vespucci Island',p:[1290,1092],ch:null,tags:['Senza tracker','Molto sorvegliata','Nitro'],hint:'Una siepe nasconde un posto auto coperto dietro una villa.',sol:'Sotto un garage-patio dietro una siepe su Vespucci Island.',src:'GTA Scoop, TheBestMods'},
+{t:'c',n:'Emerus "Purple Drank"',a:'Waxman Island',p:[1268,1207],ch:3,tags:['Senza tracker','Sorvegliata','Nitro'],hint:'Il premio di un deposito di container con una cassaforte in ufficio.',sol:'Dentro Chatfield Storage & Logistics. Registrarla costa circa 29.000 $.',src:'Everything Edinburgh, GTA Scoop'},
+{t:'c',n:'Gold Rush Tempesta',a:'Ocean Beach',p:[1415,1172],ch:3,tags:['Serve un attrezzo'],hint:'Parcheggiata davanti a un ristorante del lungomare.',sol:'Fuori dal Cirque de Cuisine, Shore Drive. Serve la Clone Key.',src:'Everything Edinburgh'},
+{t:'c',n:'Tsunami Zorrusso',a:'Peacock Estates',p:[1095,1495],ch:null,tags:[],hint:'Una delle supercar più vistose, nel garage di una villa.',sol:'Garage di una villa a Peacock Estates.',src:'Everything Edinburgh'},
+{t:'c',n:'Pegassi Vitello (oro)',a:'Washington Island',p:[1385,985],ch:null,tags:['Posizione discussa'],hint:'Sotto un balcone, in un condominio sulla spiaggia.',sol:'Sotto un balcone dei Crimsonpalms Condominiums, vicino a Washington Island. Un\'altra fonte la mette in una villa su Flamingo Parkway (Waning Sands), con Clone Key.',src:'GTA Scoop, GTA6Pat'},
+{t:'c',n:'Grotti Itali RSX',a:'Rialto Islands',p:[1265,1060],ch:null,tags:[],hint:'Chiusa in un garage su un\'isola residenziale.',sol:'In un garage delle Rialto Islands; esiste anche una versione bianca e nera.',src:'GTA Scoop, GTABase'},
+{t:'c',n:'Grotti Infernus',a:'Rockridge',p:[1080,1125],ch:null,tags:['Sorvegliata','Da verificare'],hint:'Il posto più improbabile: dove lavora la polizia.',sol:'Alla stazione di polizia su NE 9th St, a est del Rockridge Hospital.',src:'GTA6Pat'},
+{t:'c',n:'Speedy Boomazoom',a:'Little Cuba',p:[1085,1198],ch:null,tags:['Da verificare'],hint:'Un garage separato, dietro una casa rossa a un incrocio.',sol:'Garage della casa rossa all\'angolo tra NW 3rd Ave e NW 3rd St.',src:'Timesaver'},
+{t:'c',n:'Truffade Thrax',a:'Hamlet',p:[905,1580],ch:null,tags:['Con tracker'],hint:'Un\'hypercar in mostra dove si corre.',sol:'Su un rimorchio al Boone Speedway. Si può rubare, ma ha il tracker.',src:'GTA Scoop'},
+{t:'c',n:'BF Blood Moon Bandito',a:'Hamlet',p:[915,1590],ch:null,tags:[],hint:'Stesso circuito della hypercar.',sol:'Al Boone Speedway.',src:'AlcastHQ'},
+{t:'c',n:'BF Muckspreader Bandito',a:'Hamlet',p:[975,1545],ch:null,tags:[],hint:'Dentro un container di uno sfasciacarrozze.',sol:'In un container dello sfasciacarrozze di Hamlet.',src:'AlcastHQ'},
+{t:'c',n:'Vapid Peppermint Stanier',a:'La Perle',p:[1128,1063],ch:null,tags:[],hint:'Davanti a un negozio del quartiere.',sol:'Fuori da un negozio a La Perle.',src:'AlcastHQ'},
+{t:'c',n:'Buckingham Bourbon Windsor',a:'Vice City',p:[1115,1170],ch:null,tags:['Punto indicativo'],hint:'Dove si registra musica.',sol:'Allo studio di registrazione Sound4Sound.',src:'AlcastHQ'},
+{t:'c',n:'Buckingham Diamond Jubilee',a:'Leaf Links',p:[1280,945],ch:null,tags:[],hint:'Vicino a una megavilla sul campo da golf.',sol:'Accanto a una megavilla a Leaf Links.',src:'AlcastHQ'},
+{t:'c',n:'Brimstone Golfer',a:'Penmarch Isle',p:[1320,1000],ch:null,tags:['Nessuna guardia'],hint:'Garage di una villa su un\'isola tranquilla.',sol:'Garage di una villa su Penmarch Isle, senza guardie.',src:'TheBestMods'},
+{t:'c',n:'Drifter Elegy',a:'Gellhorn Raceway',p:[495,990],ch:null,tags:['Può avere tracker'],hint:'Un\'auto da drift, dove si corre nella contea di Kelly.',sol:'Garage sul retro del Gellhorn Raceway.',src:'TheBestMods, Everything Edinburgh'},
+{t:'c',n:'Pfister Gentrifier Comet',a:'Salton',p:[1140,1220],ch:null,tags:['Posizione discussa'],hint:'Davanti a un motel.',sol:'Fuori da un motel a Salton (una fonte indica Gloriana Key).',src:'AlcastHQ'},
+{t:'c',n:'Copperheads Gauntlet',a:'Ambrosia',p:[915,830],ch:null,tags:['Allarme'],hint:'Chiusa in un garage del paese.',sol:'In un garage ad Ambrosia, con allarme standard.',src:'TheBestMods'},
+{t:'c',n:'BF Sludge Wraith Injection',a:'Kelly County',p:[790,705],ch:null,tags:[],hint:'Dove ci si diverte nel fango.',sol:'Al Thrillbilly Mud Club.',src:'AlcastHQ'},
+{t:'c',n:'Bloodless Jugular',a:'Leonard County',p:[1160,830],ch:3,tags:['Serve un attrezzo','Punto indicativo'],hint:'Garage accanto a una casa bianca.',sol:'Garage vicino a una casa bianca nella contea di Leonard; serve la Key Cloner.',src:'TheBestMods'},
+{t:'c',n:'Royal Sanchez',a:'Mariana County nord',p:[650,1420],ch:null,tags:['Serve un attrezzo','Punto indicativo'],hint:'Un deposito di container: il colore conta.',sol:'Nel container arancione; serve un apri-casse.',src:'TheBestMods'},
+{t:'c',n:'Caliente Picador',a:'Mariana County nord',p:[662,1430],ch:null,tags:['Punto indicativo'],hint:'Stesso deposito, ma sepolta tra i container.',sol:'Nel container giallo dello stesso deposito: sposta gli altri con un bulldozer.',src:'TheBestMods'},
+{t:'c',n:'Vapid Sandking',a:'Mariana County nord',p:[640,1405],ch:null,tags:['Guidabile subito','Punto indicativo'],hint:'Dietro un grosso capannone industriale.',sol:'Dietro un grande magazzino/fabbrica (una fonte parla di fattoria industriale).',src:'GTA6-Help'},
+{t:'c',n:'Dundreary Chino 1965',a:'Watson Bay',p:[700,1605],ch:null,tags:[],hint:'Tra i cespugli, vicino all\'acqua.',sol:'Nascosta nei cespugli vicino all\'acqua a Watson Bay; livrea con bandiera cubana.',src:'GTABase'},
+{t:'c',n:'Western Sovereign 107',a:'Noleggio canoe',p:null,ch:null,tags:['Moto'],hint:'Dietro un cancello chiuso, dove si affittano barchette.',sol:'Dietro il cancello chiuso di un noleggio "Canoes and Kayaks".',src:'GTABase'},
+{t:'h',n:'Cantiere navale',a:'Port Gellhorn nord',p:[480,730],ch:2,tags:['Gang'],hint:'Covo dei Kolt & Associates. La mappa appesa al muro non è solo decorativa.',sol:'Brooks Boatworks, cassaforte 6823. La mappa rivela anche i codici degli altri due covi della stessa gang.',src:'Space4Games, Dexerto'},
+{t:'h',n:'Sala da bowling',a:'Port Gellhorn sud',p:[525,900],ch:2,tags:['Gang'],hint:'Covo dei Kolt & Associates lungo la US-9. Il codice è su una mappa in un altro loro covo.',sol:'Kingpin Bowling, cassaforte 0300.',src:'Space4Games'},
+{t:'h',n:'Motel sulla ferrovia',a:'Port Gellhorn ovest',p:[462,780],ch:2,tags:['Gang'],hint:'Stessa gang, stesso trucco della mappa. Fuori c\'è anche un\'auto da prendere.',sol:'La Cascara Motel, cassaforte nella stanza del luogotenente: 6969. Fuori la Firebug Dominator.',src:'Space4Games, Gameta'},
+{t:'h',n:'Campeggio sul lago',a:'Cottonmouth Bay',p:[845,1735],ch:2,tags:['Gang'],hint:'Covo dei Kingfishers. Il codice è scritto in una baracca vicino alla rotonda.',sol:'Sunrise RV Park, cassaforte del magazzino sul molo: 6769.',src:'Space4Games, Tracker.gg'},
+{t:'h',n:'Sfasciacarrozze',a:'Hamlet',p:[955,1528],ch:2,tags:['Gang'],hint:'Covo dei motociclisti M7: nel garage una cassaforte e un\'auto.',sol:'Nova Auto Junkyard, cassaforte 7777. Nel garage la Devil\'s Rope Gauntlet.',src:'Space4Games'},
+{t:'h',n:'Club house dei biker',a:'Belville',p:[1062,888],ch:2,tags:['Gang','Capitolo discusso'],hint:'Dietro un locale. Guarda lo stendardo sul muro.',sol:'Dietro The Thirsty Wolf, cassaforte 1982.',src:'Space4Games'},
+{t:'h',n:'Negozio di sneaker',a:'La Perle',p:[1128,1048],ch:3,tags:['Gang'],hint:'Covo dei San4San. Il biglietto nel retro punta a un edificio di fronte.',sol:'Illegal Sneaker Trade (Drip Drops), cassaforte nell\'appartamento di fronte: 4124.',src:'Space4Games, Dexerto'},
+{t:'h',n:'Casa di famiglia',a:'Little Cuba',p:[1110,1190],ch:3,tags:['Gang'],hint:'La casa dei Guardia Brothers, nel nord-est del quartiere.',sol:'Casa Guardia, NW 3rd Avenue, cassaforte 1965.',src:'Space4Games, Dexerto'},
+{t:'h',n:'Impianto di spedizioni',a:'Balsero',p:[958,1142],ch:3,tags:['Gang'],hint:'Guardia Brothers, su Westbrook Drive.',sol:'Saber Shipping Facility, cassaforte 1122.',src:'Space4Games'},
+{t:'h',n:'Piazzale di spedizioni',a:'Little Cuba',p:[1070,1196],ch:3,tags:['Gang'],hint:'Guardia Brothers, su Northbrook Drive.',sol:'Saber Shipping Yard, cassaforte 8046.',src:'Space4Games'},
+{t:'h',n:'Rifugio sulla baia',a:'Watson Bay',p:[718,1585],ch:null,tags:['Gang'],hint:'Covo de La Polilla Negra. Accendi il computer in cucina.',sol:'Cassaforte 1819, dall\'email sul computer della cucina.',src:'Space4Games'},
+{t:'h',n:'Laboratorio',a:'Nord di Belville',p:[1045,860],ch:5,tags:['Gang'],hint:'Su Chastity Avenue; c\'è un blocco note in giro.',sol:'Farm Fix Meth Lab, cassaforte 2121.',src:'Space4Games'},
+{t:'s',n:'Chatfield Storage & Logistics',a:'Waxman Island',p:[1280,1200],ch:null,tags:['Ufficio'],hint:'Un portatile dentro un container aperto nel piazzale.',sol:'5800',src:'Space4Games, Dexerto'},
+{t:'s',n:'Leonida Carrier Warehouse',a:'Balsero',p:[975,1122],ch:null,tags:[],hint:'Esplora il magazzino: le guide non dicono dove sia l\'indizio.',sol:'9256',src:'Space4Games'},
+{t:'s',n:'Magazzino Black Eagle',a:'Balsero',p:[948,1132],ch:null,tags:['Due codici'],hint:'Accanto all\'armeria: prima devi aprire la porta dell\'ufficio.',sol:'Porta 789987 · Cassaforte 031462',src:'Space4Games, Dexerto'},
+{t:'s',n:'Janjak\'s Garage',a:'La Perle',p:[1108,1038],ch:null,tags:[],hint:'Controlla il frigorifero.',sol:'4444',src:'Space4Games'},
+{t:'s',n:'Marbelle Hotel',a:'Crosstown sud',p:[1145,1140],ch:null,tags:['6 cifre'],hint:'C\'è un biglietto dentro l\'hotel, su NW 8th Street.',sol:'955214',src:'Space4Games'},
+{t:'s',n:'Icegem Diamonds & Watches',a:'Downtown',p:[1165,1215],ch:3,tags:[],hint:'Un biglietto sulla scrivania, su East Royale St.',sol:'4228',src:'Space4Games'},
+{t:'s',n:'Rococo Rich',a:'Ocean Beach',p:[1422,1190],ch:null,tags:['Tastierino'],hint:'Un negozio di lusso con cassaforte a tastierino.',sol:'5853',src:'Gameta'},
+{t:'s',n:'Lavanderia abbandonata',a:'Belville',p:[1068,912],ch:null,tags:['A muro'],hint:'L\'indizio è coperto da una carta collezionabile.',sol:'62412',src:'Space4Games, Dexerto'},
+{t:'s',n:'Roulotte sul lago',a:'Cottonmouth Lake',p:[828,1762],ch:null,tags:[],hint:'Le cartoline e le foto sul muro nascondono le cifre. La cassaforte è in cucina.',sol:'44017 (sotto il microonde)',src:'Tracker.gg, Space4Games'},
+{t:'s',n:'Centro di ricerca',a:'Pelican Valley',p:[868,1665],ch:null,tags:['Enigma'],hint:'Un computer dà un numero: va raddoppiato.',sol:'0072 (0212 è il codice di una porta)',src:'Space4Games, Gameta'},
+{t:'s',n:'Base sottomarina',a:'Ovest di Mile Zero',p:[395,1965],ch:null,tags:['Subacquea'],hint:'Sotto la piattaforma gialla; leggi le email.',sol:'80085',src:'Space4Games'},
+{t:'s',n:'Casa sorvegliata',a:'Gloriana Key',p:[1305,1415],ch:null,tags:['Sorvegliata'],hint:'Cassaforte nell\'ufficio di sopra, l\'indizio è al piano terra.',sol:'4567',src:'Space4Games'},
+{t:'s',n:'Casa col tetto bucato',a:'Emerald Springs',p:[760,955],ch:null,tags:[],hint:'Guarda in cima al gabinetto esterno.',sol:'23554',src:'Space4Games'},
+{t:'s',n:'Relitto',a:'Belpoint',p:[290,1240],ch:null,tags:['Subacquea'],hint:'Un relitto: le guide non dicono dove sia l\'indizio.',sol:'4242',src:'Dexerto'},
+{t:'s',n:'Bunker su un\'isola',a:'Sharktooth Island',p:null,ch:null,tags:['Due codici','Enigma'],hint:'Ascolta una trasmissione radio ("Protocollo Due").',sol:'Porta 010317 · Cassaforte 2975',src:'Space4Games'}
+];
+D.forEach((d,i)=>d.id=d.t+i);
+const CH=[1,2,3,4,5,6],chName=c=>c===6?'Finita':String(c);
+let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{}},sel=null,q='',zoom=1;
+try{const o=JSON.parse(localStorage.getItem('leonida2')||'{}');Object.assign(S,o)}catch(e){}
+const save=()=>{try{localStorage.setItem('leonida2',JSON.stringify(S))}catch(e){}};
+if(/[?&]tv=1/.test(location.search)||/(AtlanteApp|LeonidaApp)\/.* TV/.test(navigator.userAgent))document.body.classList.add('tv');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const open=d=>d.ch==null||d.ch<=S.ch;
+const rev=d=>S.lv===2?2:Math.max(S.rev[d.id]||0,S.lv===1?1:0);
+const pending={};
+const off=(id,k)=>{let h=7+k*131;for(const ch of id)h=(h*31+ch.charCodeAt(0))%9973;return (h%100/100-.5)*4.4};
+function controls(){
+ $('chap').innerHTML=CH.map(c=>`<button data-c="${c}" aria-pressed="${S.ch===c}">${chName(c)}</button>`).join('');
+ $('lvl').innerHTML=LV.map((l,i)=>`<button data-l="${i}" aria-pressed="${S.lv===i}">${l.n}</button>`).join('');
+ $('lvlhelp').textContent=LV[S.lv].d;
+ $('tabs').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length;
+  return `<button class="tab" data-t="${k}" style="--c:${c.c}" aria-pressed="${S.t===k}"><img src="${c.img}" alt=""><span>${c.n}<small>${f} di ${all.length} trovati</small></span></button>`}).join('');
+ $('hide').checked=S.hide;
+ $('legend').innerHTML=`<i style="--c:${CAT[S.t].c}"></i>${S.lv===2?'Spilli precisi':'Area = zona approssimata; lo spillo preciso appare con la soluzione'}`}
+function stats(){$('stats').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length,p=all.length?Math.round(f/all.length*100):0;
+ return `<div class="stat" style="--c:${c.c}"><b>${f}/${all.length}</b><small>${c.one}</small><div class="bar"><i style="width:${p}%"></i></div></div>`}).join('')}
+function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a).toLowerCase().includes(qq)))}
+function marks(){const c=CAT[S.t].c;
+ $('marks').innerHTML=visible().filter(d=>d.p).map(d=>{const x=d.p[0]/MW*100,y=d.p[1]/MH*100,exact=rev(d)>=2,cls=(S.done[d.id]?' done':'')+(sel===d.id?' sel':''),
+  ax=x+(exact?0:off(d.id,0)),ay=y+(exact?0:off(d.id,1)*MW/MH);
+  return (exact?'':`<div class="area" style="--c:${c};left:${ax}%;top:${ay}%;width:7%;aspect-ratio:1"></div>`)+
+  `<button class="pin${exact?'':' area-only'}${cls}" style="--c:${c};left:${ax}%;top:${ay}%" data-pin="${d.id}" aria-label="${esc(d.n)}, ${esc(d.a)}"></button>`}).join('')}
+function card(d){const r=rev(d),c=CAT[d.t].c;let h='<div class="rv">';
+ if(r<1)h+=`<button class="g" data-act="hint" data-id="${d.id}">Gratta l'indizio</button>`;
+ else h+=`<p><span class="lbl">Indizio</span>${esc(d.hint)}</p>`;
+ if(r>=1){if(r<2)h+=pending[d.id]?`<div class="confirm"><span>Ti svelo la soluzione?</span><button data-act="sol" data-id="${d.id}">Sì, svela</button><button data-act="no" data-id="${d.id}">Ci provo ancora</button></div>`
+   :`<button class="g s" data-act="ask" data-id="${d.id}">Gratta la soluzione</button>`;
+  else h+=`<p><span class="lbl">Soluzione</span>${d.t==='s'?`<span class="code">${esc(d.sol)}</span>`:esc(d.sol)}</p>`}
+ h+='</div>';
+ const tags=(d.ch?[`Dal cap. ${d.ch}`]:['Capitolo non confermato']).concat(d.tags);
+ return `<article class="card${S.done[d.id]?' done':''}${sel===d.id?' sel':''}" id="k-${d.id}" style="--c:${c}">
+ <div class="head"><div><h3>${esc(d.n)}</h3><p class="where">${esc(d.a)}</p></div>
+ <button class="chk" data-act="done" data-id="${d.id}" aria-pressed="${!!S.done[d.id]}" aria-label="Segna come trovato">${S.done[d.id]?'✓':''}</button></div>
+ <div class="tags">${tags.map(t=>`<span class="tag${/tracker|Sorvegl|verificare|discuss|indicativo/i.test(t)&&!/Senza/.test(t)?' warn':''}">${esc(t)}</span>`).join('')}</div>
+ ${h}<div class="foot"><span class="src">Fonte: ${esc(d.src)}</span>${d.p?`<button class="onmap" data-act="map" data-id="${d.id}">Sulla mappa</button>`:'<span class="src">Non segnato sulla mappa</span>'}</div></article>`}
+function list(){const v=visible();
+ $('list').innerHTML=v.length?v.map(card).join(''):'<div class="empty">Nessun risultato con questi filtri.</div>';
+ const lk=D.filter(d=>d.t===S.t&&!open(d)).length;
+ $('locked').innerHTML=lk?`<div class="locked">Altri ${lk} luoghi di questa categoria si sbloccano nei prossimi capitoli. Nomi e zone restano coperti.</div>`:''}
+function all(){controls();stats();marks();list()}
+function setZoom(z){const box=$('mapbox'),cx=(box.scrollLeft+box.clientWidth/2)/box.scrollWidth,cy=(box.scrollTop+box.clientHeight/2)/box.scrollHeight;
+ zoom=Math.min(4,Math.max(1,z));$('mapin').style.width=zoom*100+'%';
+ box.scrollLeft=cx*box.scrollWidth-box.clientWidth/2;box.scrollTop=cy*box.scrollHeight-box.clientHeight/2}
+function focusPin(id){const d=D.find(x=>x.id===id);if(!d||!d.p)return;sel=id;if(zoom<2)setZoom(2.2);marks();list();
+ const box=$('mapbox');const ex=rev(d)>=2,px=(d.p[0]/MW*100+(ex?0:off(d.id,0)))/100,py=(d.p[1]/MH*100+(ex?0:off(d.id,1)*MW/MH))/100;
+ box.scrollTo({left:px*box.scrollWidth-box.clientWidth/2,top:py*box.scrollHeight-box.clientHeight/2,behavior:'smooth'});
+ const pin=document.querySelector(`[data-pin="${id}"]`);if(pin){pin.classList.add('flash');if(innerWidth<=960)box.scrollIntoView({behavior:'smooth',block:'start'})}}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.c){S.ch=+b.dataset.c;save();all();return}
+ if(b.dataset.l){S.lv=+b.dataset.l;save();all();return}
+ if(b.dataset.t){S.t=b.dataset.t;sel=null;save();all();return}
+ if(b.dataset.pin){sel=b.dataset.pin;marks();list();const k=$('k-'+sel);if(k)k.scrollIntoView({behavior:'smooth',block:'nearest'});return}
+ if(b.id==='zin')return setZoom(zoom*1.5);if(b.id==='zout')return setZoom(zoom/1.5);
+ const id=b.dataset.id,a=b.dataset.act;if(!a)return;
+ if(a==='map')return focusPin(id);
+ if(a==='done'){if(S.done[id])delete S.done[id];else S.done[id]=1}
+ if(a==='hint')S.rev[id]=Math.max(S.rev[id]||0,1);
+ if(a==='ask')pending[id]=1;
+ if(a==='no')delete pending[id];
+ if(a==='sol'){S.rev[id]=2;delete pending[id]}
+ save();controls();stats();marks();list();
+ const k=$('k-'+id);if(k&&a!=='done')k.querySelector('button')?.focus({preventScroll:true})});
+$('q').addEventListener('input',e=>{q=e.target.value;marks();list()});
+$('hide').addEventListener('change',e=>{S.hide=e.target.checked;save();marks();list()});
+all();
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+/* Taccuino di Leonida — service worker: funziona anche senza rete dopo la prima apertura. */
+const VERSION = 'leonida-1.0';
+const FILES = ['./', 'index.html', 'manifest.webmanifest', 'img/map.jpg', 'img/art_beach.jpg', 'img/art_cal.jpg',
+  'img/art_dimez.jpg', 'img/art_raul.jpg', 'icons/icon-192.png', 'icons/icon-512.png'];
+self.addEventListener('install', e => {
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', e => {
+  e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith('leonida-') && n !== VERSION).map(n => caches.delete(n))))
+    .then(() => self.clients.claim()));
+});
+self.addEventListener('fetch', e => {
+  const r = e.request;
+  if (r.method !== 'GET') return;
+  const u = new URL(r.url);
+  // La pagina: prima la rete (così arrivano gli aggiornamenti), poi la copia salvata.
+  if (r.mode === 'navigate') {
+    e.respondWith(fetch(r).then(res => { const c = res.clone(); caches.open(VERSION).then(x => x.put('index.html', c)); return res; })
+      .catch(() => caches.match('index.html')));
+    return;
+  }
+  // Immagini, icone e caratteri: prima la copia salvata.
+  if (u.origin === location.origin || u.host.endsWith('gstatic.com') || u.host.endsWith('googleapis.com')) {
+    e.respondWith(caches.match(r).then(hit => hit || fetch(r).then(res => {
+      if (res.ok || res.type === 'opaque') { const c = res.clone(); caches.open(VERSION).then(x => x.put(r, c)); }
+      return res;
+    })));
+  }
+});

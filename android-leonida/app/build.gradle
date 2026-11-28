@@ -1,0 +1,54 @@
+plugins {
+    id 'com.android.application'
+}
+
+// L'indirizzo del tuo sito lo passa l'automazione (-PbaseUrl=...): https://NOME.github.io/REPOSITORY/
+def baseUrl = (project.findProperty('baseUrl') ?: 'https://example.github.io/videoteca/').toString()
+if (!baseUrl.endsWith('/')) baseUrl = baseUrl + '/'
+// Ogni costruzione ha un numero più alto: così Android la installa sopra la precedente.
+def vcode = (project.findProperty('vc') ?: '1').toString().toInteger()
+
+android {
+    namespace 'it.leonida.taccuino'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'it.leonida.taccuino'
+        minSdk 21
+        targetSdk 34
+        versionCode vcode
+        versionName '1.0.' + vcode
+        buildConfigField 'String', 'BASE_URL', '"' + baseUrl + '"'
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    // Firma fissa e NON segreta, come per gli Atlanti: serve solo a installare gli aggiornamenti sopra la versione precedente.
+    signingConfigs {
+        release {
+            storeFile file('../keystore/leonida.jks')
+            storePassword 'leonida-app'
+            keyAlias 'leonida'
+            keyPassword 'leonida-app'
+        }
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
