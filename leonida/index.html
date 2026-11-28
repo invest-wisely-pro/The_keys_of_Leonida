@@ -48,9 +48,10 @@ button:focus-visible,input:focus-visible,a:focus-visible,.pin:focus-visible{outl
 .tab[aria-pressed=true] img{opacity:.95}
 main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;padding:16px max(4vw,16px) 40px;max-width:1400px;margin:0 auto;align-items:start}
 .mapcol{position:sticky;top:12px}
-.mapbox{position:relative;height:calc(100vh - 110px);min-height:420px;overflow:auto;border-radius:16px;border:1px solid var(--line);background:#3ab3cf;overscroll-behavior:contain}
+.mapbox{cursor:grab;position:relative;height:calc(100vh - 110px);min-height:420px;overflow:auto;border-radius:16px;border:1px solid var(--line);background:#3ab3cf;overscroll-behavior:contain}
 .mapin{position:relative;width:100%}
-.mapin>img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.mapin>img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none;image-rendering:auto}
+.mapbox.drag{cursor:grabbing}
 .area{position:absolute;border-radius:50%;transform:translate(-50%,-50%);background:color-mix(in srgb,var(--c) 30%,transparent);border:2px dashed var(--c);pointer-events:none}
 .pin{position:absolute;transform:translate(-50%,-100%);width:30px;height:38px;border:0;padding:0;background:none;cursor:pointer}
 .pin::before{content:"";position:absolute;left:3px;top:0;width:24px;height:24px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--c);border:3px solid #fff;box-shadow:0 2px 6px #0007}
@@ -97,6 +98,18 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .locked,.empty{padding:16px;border-radius:14px;border:2px dashed var(--line);color:var(--mute);text-align:center}
 footer{max-width:1400px;margin:0 auto;padding:0 max(4vw,16px) 40px;color:var(--mute);font-size:14px}
 footer a{color:inherit}
+.lock{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:2px solid #ffffff55;background:#1d1830aa;color:#fff;font-weight:700;font-size:15px;cursor:pointer}
+.lock[aria-pressed=true]{background:#2fb3a8;border-color:#2fb3a8}
+.lock svg{width:18px;height:18px}
+.seg button.next{border-style:dashed}
+.dlg{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:16px;z-index:10}
+.dlg.on{display:flex}
+.dlg>div{background:var(--panel);color:var(--ink);border-radius:18px;padding:22px;max-width:440px;width:100%;box-shadow:0 20px 60px #0008}
+.dlg h2{font-size:22px;margin-bottom:8px}
+.dlg p{margin:0 0 16px;color:var(--mute)}
+.dlg .bt{display:flex;gap:10px;flex-wrap:wrap}
+.dlg button{flex:1;min-height:48px;border-radius:12px;border:0;font-weight:700;font-size:16px;cursor:pointer;background:var(--soft);color:var(--ink)}
+.dlg button.ok{background:var(--coral);color:#fff}
 @keyframes pulse{0%{box-shadow:0 0 0 0 var(--c)}100%{box-shadow:0 0 0 22px transparent}}
 .pin.flash{animation:pulse 1s 2;border-radius:50%}
 @media(max-width:960px){main{grid-template-columns:minmax(0,1fr)}.mapcol{position:static}.mapbox{height:58vh;min-height:320px}}
@@ -112,12 +125,14 @@ footer a{color:inherit}
     <p>Auto nascoste, covi e casseforti di GTA VI senza spoiler della storia. Scegli il capitolo a cui sei e quanto aiuto vuoi.</p>
     <div class="ctrl">
       <div class="row seg" role="group" aria-label="Capitolo"><b>Sono al capitolo</b><span id="chap" class="row"></span></div>
+      <div class="row"><b></b><button class="lock" id="lockb"></button></div>
       <div class="row seg" role="group" aria-label="Grado di aiuto"><b>Grado di aiuto</b><span id="lvl" class="row"></span></div>
       <p class="help" id="lvlhelp"></p>
     </div>
   </div>
 </header>
 
+<div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgt"><div><h2 id="dlgt"></h2><p id="dlgp"></p><div class="bt"><button id="dlgno">Annulla</button><button class="ok" id="dlgok"></button></div></div></div>
 <nav class="tabs" id="tabs" aria-label="Categoria"></nav>
 
 <main>
@@ -125,7 +140,7 @@ footer a{color:inherit}
     <div class="mapbox" id="mapbox"><div class="mapin" id="mapin"><img src="img/map.jpg" alt="Mappa di Leonida" id="mapimg"><div id="marks"></div></div></div>
     <div class="mapbar">
       <button id="zin" aria-label="Ingrandisci">+</button><button id="zout" aria-label="Riduci">−</button>
-      <span class="legend" id="legend"></span>
+      <span class="legend" id="legend"></span><span id="zlv"></span>
     </div>
   </section>
   <section aria-label="Schede">
@@ -133,6 +148,7 @@ footer a{color:inherit}
     <div class="tools">
       <input type="search" id="q" placeholder="Cerca un nome o un quartiere" aria-label="Cerca">
       <label><input type="checkbox" id="hide"> Nascondi già trovati</label>
+      <label><input type="checkbox" id="unk"> Mostra luoghi senza capitolo confermato</label>
     </div>
     <div class="list" id="list"></div>
     <div id="locked" style="margin-top:12px"></div>
@@ -214,31 +230,38 @@ const D=[
 ];
 D.forEach((d,i)=>d.id=d.t+i);
 const CH=[1,2,3,4,5,6],chName=c=>c===6?'Finita':String(c);
-let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{}},sel=null,q='',zoom=1;
+let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true},sel=null,q='',zoom=1;
 try{const o=JSON.parse(localStorage.getItem('leonida2')||'{}');Object.assign(S,o)}catch(e){}
 const save=()=>{try{localStorage.setItem('leonida2',JSON.stringify(S))}catch(e){}};
 if(/[?&]tv=1/.test(location.search)||/(AtlanteApp|LeonidaApp)\/.* TV/.test(navigator.userAgent))document.body.classList.add('tv');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
-const open=d=>d.ch==null||d.ch<=S.ch;
+const open=d=>d.ch==null?S.unk:d.ch<=S.ch;
 const rev=d=>S.lv===2?2:Math.max(S.rev[d.id]||0,S.lv===1?1:0);
 const pending={};
-const off=(id,k)=>{let h=7+k*131;for(const ch of id)h=(h*31+ch.charCodeAt(0))%9973;return (h%100/100-.5)*4.4};
+let dlgFn=null,dlgBack=null;
+function ask(t,p,ok,fn){dlgFn=fn;dlgBack=document.activeElement;$('dlgt').textContent=t;$('dlgp').textContent=p;$('dlgok').textContent=ok;$('dlg').classList.add('on');$('dlgno').focus()}
+function closeDlg(){$('dlg').classList.remove('on');dlgFn=null;if(dlgBack&&dlgBack.isConnected)dlgBack.focus()}
+const off=(id,k)=>{let h=7+k*131;for(const ch of id)h=(h*31+ch.charCodeAt(0))%9973;return (h%100/100-.5)*2.8};
 function controls(){
- $('chap').innerHTML=CH.map(c=>`<button data-c="${c}" aria-pressed="${S.ch===c}">${chName(c)}</button>`).join('');
+ $('chap').innerHTML=CH.filter(c=>!S.lock||c<=S.ch).map(c=>`<button data-c="${c}" aria-pressed="${S.ch===c}">${chName(c)}</button>`).join('')+
+  (S.lock&&S.ch<6?`<button class="next" data-next="1">${S.ch===5?'Ho finito la storia':'Ho finito il cap. '+S.ch}</button>`:'');
+ $('lockb').setAttribute('aria-pressed',S.lock);
+ $('lockb').innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="${S.lock?'M8 11V7a4 4 0 0 1 8 0v4':'M8 11V7a4 4 0 0 1 7.5-2'}"/></svg>${S.lock?'Lucchetto attivo: niente dei capitoli successivi':'Lucchetto spento: puoi scegliere qualsiasi capitolo'}`;
+ $('unk').checked=S.unk;
  $('lvl').innerHTML=LV.map((l,i)=>`<button data-l="${i}" aria-pressed="${S.lv===i}">${l.n}</button>`).join('');
  $('lvlhelp').textContent=LV[S.lv].d;
  $('tabs').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length;
   return `<button class="tab" data-t="${k}" style="--c:${c.c}" aria-pressed="${S.t===k}"><img src="${c.img}" alt=""><span>${c.n}<small>${f} di ${all.length} trovati</small></span></button>`}).join('');
  $('hide').checked=S.hide;
- $('legend').innerHTML=`<i style="--c:${CAT[S.t].c}"></i>${S.lv===2?'Spilli precisi':'Area = zona approssimata; lo spillo preciso appare con la soluzione'}`}
+ $('legend').innerHTML=`<i style="--c:${CAT[S.t].c}"></i>${S.lv===2?'Spilli precisi':'Area = zona approssimata; lo spillo preciso appare con la soluzione. Doppio clic o + per ingrandire, trascina per spostarti'}`}
 function stats(){$('stats').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length,p=all.length?Math.round(f/all.length*100):0;
  return `<div class="stat" style="--c:${c.c}"><b>${f}/${all.length}</b><small>${c.one}</small><div class="bar"><i style="width:${p}%"></i></div></div>`}).join('')}
 function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a).toLowerCase().includes(qq)))}
 function marks(){const c=CAT[S.t].c;
  $('marks').innerHTML=visible().filter(d=>d.p).map(d=>{const x=d.p[0]/MW*100,y=d.p[1]/MH*100,exact=rev(d)>=2,cls=(S.done[d.id]?' done':'')+(sel===d.id?' sel':''),
   ax=x+(exact?0:off(d.id,0)),ay=y+(exact?0:off(d.id,1)*MW/MH);
-  return (exact?'':`<div class="area" style="--c:${c};left:${ax}%;top:${ay}%;width:7%;aspect-ratio:1"></div>`)+
+  return (exact?'':`<div class="area" style="--c:${c};left:${ax}%;top:${ay}%;width:4.5%;aspect-ratio:1"></div>`)+
   `<button class="pin${exact?'':' area-only'}${cls}" style="--c:${c};left:${ax}%;top:${ay}%" data-pin="${d.id}" aria-label="${esc(d.n)}, ${esc(d.a)}"></button>`}).join('')}
 function card(d){const r=rev(d),c=CAT[d.t].c;let h='<div class="rv">';
  if(r<1)h+=`<button class="g" data-act="hint" data-id="${d.id}">Gratta l'indizio</button>`;
@@ -256,17 +279,24 @@ function card(d){const r=rev(d),c=CAT[d.t].c;let h='<div class="rv">';
 function list(){const v=visible();
  $('list').innerHTML=v.length?v.map(card).join(''):'<div class="empty">Nessun risultato con questi filtri.</div>';
  const lk=D.filter(d=>d.t===S.t&&!open(d)).length;
- $('locked').innerHTML=lk?`<div class="locked">Altri ${lk} luoghi di questa categoria si sbloccano nei prossimi capitoli. Nomi e zone restano coperti.</div>`:''}
+ $('locked').innerHTML=S.lock?(S.ch<6?'<div class="locked">Il resto si sblocca quando vai avanti nella storia.</div>':''):(lk?`<div class="locked">Altri ${lk} luoghi di questa categoria si sbloccano nei prossimi capitoli. Nomi e zone restano coperti.</div>`:'')}
 function all(){controls();stats();marks();list()}
 function setZoom(z){const box=$('mapbox'),cx=(box.scrollLeft+box.clientWidth/2)/box.scrollWidth,cy=(box.scrollTop+box.clientHeight/2)/box.scrollHeight;
- zoom=Math.min(4,Math.max(1,z));$('mapin').style.width=zoom*100+'%';
- box.scrollLeft=cx*box.scrollWidth-box.clientWidth/2;box.scrollTop=cy*box.scrollHeight-box.clientHeight/2}
+ zoom=Math.min(6,Math.max(1,z));$('mapin').style.width=zoom*100+'%';
+ box.scrollTo({left:cx*box.scrollWidth-box.clientWidth/2,top:cy*box.scrollHeight-box.clientHeight/2,behavior:'instant'});$('zlv').textContent=' · zoom '+zoom.toFixed(1).replace('.',',')+'×'}
 function focusPin(id){const d=D.find(x=>x.id===id);if(!d||!d.p)return;sel=id;if(zoom<2)setZoom(2.2);marks();list();
  const box=$('mapbox');const ex=rev(d)>=2,px=(d.p[0]/MW*100+(ex?0:off(d.id,0)))/100,py=(d.p[1]/MH*100+(ex?0:off(d.id,1)*MW/MH))/100;
  box.scrollTo({left:px*box.scrollWidth-box.clientWidth/2,top:py*box.scrollHeight-box.clientHeight/2,behavior:'smooth'});
  const pin=document.querySelector(`[data-pin="${id}"]`);if(pin){pin.classList.add('flash');if(innerWidth<=960)box.scrollIntoView({behavior:'smooth',block:'start'})}}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
- if(b.dataset.c){S.ch=+b.dataset.c;save();all();return}
+ if(b.id==='dlgno'){closeDlg();return}
+ if(b.id==='dlgok'){const f=dlgFn;closeDlg();if(f)f();return}
+ if(b.dataset.c){const c=+b.dataset.c;if(S.lock&&c>S.ch)return;S.ch=c;save();all();return}
+ if(b.dataset.next){const n=S.ch+1;ask(S.ch===5?'Hai finito la storia?':`Hai finito il capitolo ${S.ch}?`,
+   S.ch===5?'Si sbloccano i luoghi riservati a chi ha finito il gioco.':`Passi al capitolo ${n}: si sbloccano i luoghi di quel capitolo. Puoi sempre tornare indietro, ma non saltare avanti.`,
+   'Sì, vado avanti',()=>{S.ch=n;sel=null;save();all()});return}
+ if(b.id==='lockb'){if(!S.lock){S.lock=true;save();all();return}
+   ask('Togliere il lucchetto?','Potrai scegliere qualsiasi capitolo, anche quelli che non hai ancora giocato, e vedere quanti luoghi restano.','Togli il lucchetto',()=>{S.lock=false;save();all()});return}
  if(b.dataset.l){S.lv=+b.dataset.l;save();all();return}
  if(b.dataset.t){S.t=b.dataset.t;sel=null;save();all();return}
  if(b.dataset.pin){sel=b.dataset.pin;marks();list();const k=$('k-'+sel);if(k)k.scrollIntoView({behavior:'smooth',block:'nearest'});return}
@@ -280,8 +310,17 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  if(a==='sol'){S.rev[id]=2;delete pending[id]}
  save();controls();stats();marks();list();
  const k=$('k-'+id);if(k&&a!=='done')k.querySelector('button')?.focus({preventScroll:true})});
+{const box=$('mapbox');let dr=null;
+ box.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.target.closest('.pin'))return;dr={x:e.clientX,y:e.clientY,l:box.scrollLeft,t:box.scrollTop};box.classList.add('drag')});
+ addEventListener('pointermove',e=>{if(!dr)return;box.scrollLeft=dr.l-(e.clientX-dr.x);box.scrollTop=dr.t-(e.clientY-dr.y)});
+ addEventListener('pointerup',()=>{dr=null;box.classList.remove('drag')});
+ box.addEventListener('dblclick',e=>{if(e.target.closest('.pin'))return;const r=box.getBoundingClientRect(),fx=(box.scrollLeft+e.clientX-r.left)/box.scrollWidth,fy=(box.scrollTop+e.clientY-r.top)/box.scrollHeight;
+  setZoom(zoom*1.8);box.scrollTo({left:fx*box.scrollWidth-(e.clientX-r.left),top:fy*box.scrollHeight-(e.clientY-r.top),behavior:'instant'})});
+ box.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();setZoom(zoom*(e.deltaY<0?1.2:1/1.2))},{passive:false});}
 $('q').addEventListener('input',e=>{q=e.target.value;marks();list()});
 $('hide').addEventListener('change',e=>{S.hide=e.target.checked;save();marks();list()});
+$('unk').addEventListener('change',e=>{S.unk=e.target.checked;save();all()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&$('dlg').classList.contains('on'))closeDlg()});
 all();
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
