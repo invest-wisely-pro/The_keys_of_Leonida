@@ -42,25 +42,32 @@ button:focus-visible,input:focus-visible,a:focus-visible,.pin:focus-visible{outl
 .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:16px max(4vw,16px) 0;max-width:1400px;margin:0 auto}
 .tab{position:relative;height:84px;border-radius:14px;overflow:hidden;border:3px solid transparent;cursor:pointer;padding:0;background:#000;color:#fff;text-align:start}
 .tab img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.7}
-.tab span{position:absolute;left:12px;bottom:8px;right:8px;font:400 clamp(15px,2.2vw,20px) "Archivo Black",sans-serif;text-shadow:0 2px 8px #000}
-.tab small{display:block;font:700 13px Archivo,sans-serif}
+.tab::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 15%,#000c 92%)}
+.tab span{position:absolute;z-index:1;left:12px;bottom:8px;right:8px;font:400 clamp(15px,2.2vw,20px)/1.1 "Archivo Black",sans-serif;text-shadow:0 1px 4px #000}
+.tab .sh{display:none}
+.tab small{display:block;font:700 13px Archivo,sans-serif;margin-top:2px;opacity:.92}
 .tab[aria-pressed=true]{border-color:var(--c)}
 .tab[aria-pressed=true] img{opacity:.95}
 main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;padding:16px max(4vw,16px) 40px;max-width:1400px;margin:0 auto;align-items:start}
 .mapcol{position:sticky;top:12px}
-.mapbox{cursor:grab;position:relative;height:calc(100vh - 110px);min-height:420px;overflow:auto;border-radius:16px;border:1px solid var(--line);background:#3ab3cf;overscroll-behavior:contain}
+.mapbox{touch-action:pan-x pan-y;cursor:grab;position:relative;height:calc(100vh - 110px);min-height:420px;overflow:auto;border-radius:16px;border:1px solid var(--line);background:#3ab3cf;overscroll-behavior:contain}
 .mapin{position:relative;width:100%}
 .mapin>img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none;image-rendering:auto}
 .mapbox.drag{cursor:grabbing}
 .area{position:absolute;border-radius:50%;transform:translate(-50%,-50%);background:color-mix(in srgb,var(--c) 30%,transparent);border:2px dashed var(--c);pointer-events:none}
 .pin{position:absolute;transform:translate(-50%,-100%);width:30px;height:38px;border:0;padding:0;background:none;cursor:pointer}
 .pin::before{content:"";position:absolute;left:3px;top:0;width:24px;height:24px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--c);border:3px solid #fff;box-shadow:0 2px 6px #0007}
+.pin::after{content:"";position:absolute;inset:-7px}
 .pin.done::before{background:#5b5b66}
 .pin.sel::before{background:#fff;border-color:var(--c);width:28px;height:28px;left:1px;top:-4px}
 .pin.area-only{transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%}
 .pin.area-only::before{display:none}
-.mapbar{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--mute)}
-.mapbar button{min-width:44px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-weight:700;font-size:18px;cursor:pointer}
+.mapwrap{position:relative}
+.zoomc{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;gap:6px;z-index:3}
+.zoomc button{width:44px;height:44px;border-radius:12px;border:1px solid #0002;background:#fffffff0;color:#221a33;font-weight:700;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 2px 8px #0003;display:grid;place-items:center}
+.zoomc svg{width:20px;height:20px}
+.zlv{position:absolute;left:10px;bottom:10px;z-index:3;background:#fffffff0;color:#221a33;font:700 12px Archivo,sans-serif;padding:4px 8px;border-radius:8px;box-shadow:0 2px 8px #0003}
+.mapbar{margin:8px 0 0;font-size:14px;color:var(--mute)}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--c);vertical-align:-1px;margin-inline-end:4px}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
 .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
@@ -73,6 +80,7 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .tools input[type=checkbox]{width:20px;height:20px;accent-color:var(--coral)}
 .list{display:grid;gap:12px}
 .card{background:var(--panel);border:1px solid var(--line);border-inline-start:5px solid var(--c);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:9px;scroll-margin:12px}
+.card.blink{animation:cb 1.2s ease-out}@keyframes cb{0%{box-shadow:0 0 0 4px var(--c)}100%{box-shadow:0 0 0 0 transparent}}
 .card.sel{box-shadow:0 0 0 3px var(--c)}
 .card.done{opacity:.6}
 .head{display:flex;gap:10px;justify-content:space-between;align-items:flex-start}
@@ -106,7 +114,8 @@ footer{max-width:1400px;margin:0 auto;padding:0 max(4vw,16px) 40px;color:var(--m
 footer a{color:inherit}
 .lock{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:2px solid #ffffff55;background:#1d1830aa;color:#fff;font-weight:700;font-size:15px;cursor:pointer}
 .lock[aria-pressed=true]{background:#2fb3a8;border-color:#2fb3a8}
-.lock svg{width:18px;height:18px}
+.lock svg{width:18px;height:18px;flex:none}
+.lock .sh{display:none}
 .seg button.next{border-style:dashed}
 .dlg{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:16px;z-index:10}
 .dlg.on{display:flex}
@@ -123,14 +132,34 @@ footer a{color:inherit}
 .ret::after{height:2px;width:150%;transform:translate(-50%,-50%);background:linear-gradient(90deg,var(--c) 0 16%,transparent 16% 84%,var(--c) 84%)}
 .ret i{position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1.5px #fff}
 .ret i.no{display:none}
-.ret b{position:absolute;left:calc(100% + 14px);top:50%;transform:translateY(-50%);white-space:nowrap;background:#fff;color:#221a33;font:700 12px/1.2 Archivo,sans-serif;padding:4px 7px;border-radius:6px;box-shadow:0 1px 4px #0005;border-left:3px solid var(--c)}
+.ret b{pointer-events:auto;cursor:pointer;position:absolute;left:calc(100% + 14px);top:50%;transform:translateY(-50%);white-space:nowrap;background:#fff;color:#221a33;font:700 12px/1.2 Archivo,sans-serif;padding:4px 7px;border-radius:6px;box-shadow:0 1px 4px #0005;border-left:3px solid var(--c)}
+.ret.left b{left:auto;right:calc(100% + 14px);border-left:0;border-right:3px solid var(--c)}
 .ret b small{display:block;font-weight:400;color:#6d6378}
 .ret.pulse::marker{}
 .ret.pulse .pr{position:absolute;left:50%;top:50%;width:100%;height:100%;border-radius:50%;border:2px solid var(--c);animation:ring 1.4s ease-out 3;opacity:0;transform:translate(-50%,-50%)}
 #marks.hs .area:not(.sel),#marks.hs .pin:not(.sel){opacity:.3}
 .area.sel{border:1.5px solid var(--c);background:color-mix(in srgb,var(--c) 14%,transparent)}
 @media(max-width:960px){main{grid-template-columns:minmax(0,1fr)}.mapcol{position:static}.mapbox{height:58vh;min-height:320px}}
-@media(max-width:600px){.hero img{width:100%;opacity:.35;-webkit-mask-image:none;mask-image:none}.row>b{min-width:100%}.tab{height:70px}.stats{gap:6px}.stat b{font-size:20px}}
+@media(max-width:600px){
+ .hero img{width:100%;opacity:.3;-webkit-mask-image:none;mask-image:none}
+ .hero .in{padding:18px 16px 16px}
+ h1{font-size:30px}.hero .in>p{display:none}
+ .ret b,.ret.left b{left:50%;right:auto;top:calc(100% + 10px);transform:translateX(-50%);border-left:0;border-right:0;border-top:3px solid var(--c);text-align:center}
+ .ctrl{gap:8px;margin-top:14px}.row>b{min-width:100%;font-size:14px}
+ .seg button{min-height:42px;padding:0 12px;font-size:14px}
+ .lock{min-height:40px;font-size:14px;padding:0 12px}.lock .lg{display:none}.lock .sh{display:inline}
+ #lvl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;width:100%}
+ #lvl button{padding:4px 2px;min-height:48px;border-radius:12px;font-size:11.5px;line-height:1.15;display:flex;flex-direction:column;align-items:center;justify-content:center}
+ #lvl button b{font-size:16px}
+ .help{font-size:13px;line-height:1.4}
+ .tabs{gap:8px;padding:12px 12px 0}.tab{height:62px;border-radius:12px}
+ .tab span{left:9px;bottom:6px;font-size:16px}.tab .lg{display:none}.tab .sh{display:inline}.tab small{font-size:12px}
+ main{padding:12px 12px 32px;gap:14px}
+ .mapbox{height:62vh;min-height:300px;border-radius:14px}
+ .stats{display:none}
+ .tools{gap:4px 8px}.tools label{min-height:40px;font-size:14px}
+ .card{padding:12px}.ret b{font-size:11px}
+}
 @media(prefers-reduced-motion:reduce){.ret .pr{display:none}*{scroll-behavior:auto!important}}
 </style>
 </head>
@@ -154,11 +183,10 @@ footer a{color:inherit}
 
 <main>
   <section class="mapcol" aria-label="Mappa di Leonida">
-    <div class="mapbox" id="mapbox"><div class="mapin" id="mapin"><img src="img/map.jpg" alt="Mappa di Leonida" id="mapimg"><div id="marks"></div></div></div>
-    <div class="mapbar">
-      <button id="zin" aria-label="Ingrandisci">+</button><button id="zout" aria-label="Riduci">−</button>
-      <span class="legend" id="legend"></span><span id="zlv"></span>
-    </div>
+    <div class="mapwrap"><div class="mapbox" id="mapbox"><div class="mapin" id="mapin"><img src="img/map.jpg" alt="Mappa di Leonida" id="mapimg" width="1882" height="2576"><div id="marks"></div></div></div>
+      <div class="zoomc"><button id="zin" aria-label="Ingrandisci">+</button><button id="zout" aria-label="Riduci">−</button><button id="zall" aria-label="Mostra tutta la mappa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+      <span class="zlv" id="zlv">1×</span></div>
+    <p class="mapbar"><span class="legend" id="legend"></span></p>
   </section>
   <section aria-label="Schede">
     <div class="stats" id="stats"></div>
@@ -180,7 +208,7 @@ footer a{color:inherit}
 <script>
 {
 const MW=1650,MH=2270;
-const CAT={c:{n:'Auto nascoste',one:'auto',c:'#ff6f61',img:'img/art_dimez.jpg'},h:{n:'Covi',one:'covi',c:'#2fb3a8',img:'img/art_cal.jpg'},s:{n:'Casseforti',one:'casseforti',c:'#f2b632',img:'img/art_raul.jpg'}};
+const CAT={c:{n:'Auto nascoste',sh:'Auto',one:'auto',c:'#ff6f61',img:'img/art_dimez.jpg'},h:{n:'Covi',sh:'Covi',one:'covi',c:'#2fb3a8',img:'img/art_cal.jpg'},s:{n:'Casseforti',sh:'Casseforti',one:'casseforti',c:'#f2b632',img:'img/art_raul.jpg'}};
 const LV=[{n:'Solo zona',d:'Vedi solo la zona; sulla mappa un\'area larga. Tutto il resto lo scopri tu, un passo alla volta, se vuoi.'},
  {n:'Indizio',d:'Indizi già visibili. Percorso, posizione esatta e codici solo se li chiedi.'},
  {n:'Percorso',d:'Indizio e percorso visibili (come entrare, dove sta l\'indizio del codice). Posizione esatta e codici solo se li chiedi.'},
@@ -211,14 +239,14 @@ function controls(){
  $('chap').innerHTML=CH.filter(c=>!S.lock||c<=S.ch).map(c=>`<button data-c="${c}" aria-pressed="${S.ch===c}">${chName(c)}</button>`).join('')+
   (S.lock&&S.ch<6?`<button class="next" data-next="1">${S.ch===5?'Ho finito la storia':'Ho finito il cap. '+S.ch}</button>`:'');
  $('lockb').setAttribute('aria-pressed',S.lock);
- $('lockb').innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="${S.lock?'M8 11V7a4 4 0 0 1 8 0v4':'M8 11V7a4 4 0 0 1 7.5-2'}"/></svg>${S.lock?'Lucchetto attivo: niente dei capitoli successivi':'Lucchetto spento: puoi scegliere qualsiasi capitolo'}`;
+ $('lockb').innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="${S.lock?'M8 11V7a4 4 0 0 1 8 0v4':'M8 11V7a4 4 0 0 1 7.5-2'}"/></svg><span class="lg">${S.lock?'Lucchetto attivo: niente dei capitoli successivi':'Lucchetto spento: puoi scegliere qualsiasi capitolo'}</span><span class="sh">${S.lock?'Lucchetto attivo':'Lucchetto spento'}</span>`;
  $('unk').checked=S.unk;
- $('lvl').innerHTML=LV.map((l,i)=>`<button data-l="${i}" aria-pressed="${S.lv===i}">${i+1}. ${l.n}</button>`).join('');
+ $('lvl').innerHTML=LV.map((l,i)=>`<button data-l="${i}" aria-pressed="${S.lv===i}"><b>${i+1}</b> ${i?l.n:'Zona'}</button>`).join('');
  $('lvlhelp').textContent=LV[S.lv].d;
  $('tabs').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length;
-  return `<button class="tab" data-t="${k}" style="--c:${c.c}" aria-pressed="${S.t===k}"><img src="${c.img}" alt=""><span>${c.n}<small>${f} di ${all.length} trovati</small></span></button>`}).join('');
+  return `<button class="tab" data-t="${k}" style="--c:${c.c}" aria-pressed="${S.t===k}"><img src="${c.img}" alt=""><span><em class="lg" style="font-style:normal">${c.n}</em><em class="sh" style="font-style:normal">${c.sh}</em><small>${f} di ${all.length} trovati</small></span></button>`}).join('');
  $('hide').checked=S.hide;
- $('legend').innerHTML=`<i style="--c:${CAT[S.t].c}"></i>Area = zona approssimata; lo spillo preciso appare con la posizione esatta. Doppio clic o + per ingrandire, trascina per spostarti`}
+ $('legend').innerHTML=`<i style="--c:${CAT[S.t].c}"></i>Cerchio = zona approssimata, spillo = posizione esatta. Ingrandisci con due dita, doppio tocco o +.`}
 function stats(){$('stats').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length,p=all.length?Math.round(f/all.length*100):0;
  return `<div class="stat" style="--c:${c.c}"><b>${f}/${all.length}</b><small>${c.one}</small><div class="bar"><i style="width:${p}%"></i></div></div>`}).join('')}
 function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a).toLowerCase().includes(qq)))}
@@ -226,7 +254,7 @@ function marks(){const c=CAT[S.t].c;$('marks').classList.toggle('hs',!!sel&&visi
  $('marks').innerHTML=visible().filter(d=>d.p).map(d=>{const[x,y,ex]=pt(d),cls=(S.done[d.id]?' done':'')+(sel===d.id?' sel':'');
   return (ex?'':`<div class="area${sel===d.id?' sel':''}" style="--c:${c};left:${x}%;top:${y}%;width:4.5%;aspect-ratio:1"></div>`)+
   `<button class="pin${ex?'':' area-only'}${cls}" style="--c:${c};left:${x}%;top:${y}%" data-pin="${d.id}" aria-label="${esc(d.n)}, ${esc(d.a)}"></button>`+
-  (sel===d.id?`<div class="ret${flashId===d.id?' pulse':''}" style="--c:${c};left:${x}%;top:${y}%;${ex?'width:34px;height:34px':'width:4.5%;aspect-ratio:1'}"><i class="${ex?'':'no'}"></i>${flashId===d.id?'<span class="pr"></span>':''}<b>${esc(d.n)}<small>${ex?'Posizione esatta':'Zona approssimata: è dentro il cerchio'}</small></b></div>`:'')}).join('')}
+  (sel===d.id?`<div class="ret${flashId===d.id?' pulse':''}${x>58?' left':''}" style="--c:${c};left:${x}%;top:${y}%;${ex?'width:34px;height:34px':'width:4.5%;aspect-ratio:1'}"><i class="${ex?'':'no'}"></i>${flashId===d.id?'<span class="pr"></span>':''}<b data-open="${d.id}" role="button" tabindex="0">${esc(d.n)}<small>${ex?'Posizione esatta':'È dentro il cerchio'} · apri la scheda</small></b></div>`:'')}).join('')}
 function codesHtml(d){return `<div class="codes">${d.codes.map(([k,v,n])=>`<div><span class="lbl">${esc(k)}</span><span class="code">${esc(v)}</span>${n?`<small>${esc(n)}</small>`:''}</div>`).join('')}</div>`}
 function card(d){const r=rev(d),c=CAT[d.t].c,mx=top(d);let h='<div class="rv">';
  for(let i=1;i<=r;i++){const st=STEP[i];
@@ -248,13 +276,16 @@ function list(){const v=visible();
  const lk=D.filter(d=>d.t===S.t&&!open(d)).length;
  $('locked').innerHTML=S.lock?(S.ch<6?'<div class="locked">Il resto si sblocca quando vai avanti nella storia.</div>':''):(lk?`<div class="locked">Altri ${lk} luoghi di questa categoria si sbloccano nei prossimi capitoli. Nomi e zone restano coperti.</div>`:'')}
 function all(){controls();stats();marks();list()}
+function openCard(id){const k=$('k-'+id);if(!k)return;k.scrollIntoView({behavior:'smooth',block:'center'});k.classList.remove('blink');void k.offsetWidth;k.classList.add('blink')}
 function setZoom(z){const box=$('mapbox'),cx=(box.scrollLeft+box.clientWidth/2)/box.scrollWidth,cy=(box.scrollTop+box.clientHeight/2)/box.scrollHeight;
  zoom=Math.min(6,Math.max(1,z));$('mapin').style.width=zoom*100+'%';
- box.scrollTo({left:cx*box.scrollWidth-box.clientWidth/2,top:cy*box.scrollHeight-box.clientHeight/2,behavior:'instant'});$('zlv').textContent=' · zoom '+zoom.toFixed(1).replace('.',',')+'×'}
+ box.scrollTo({left:cx*box.scrollWidth-box.clientWidth/2,top:cy*box.scrollHeight-box.clientHeight/2,behavior:'instant'});$('zlv').textContent=zoom.toFixed(1).replace('.',',').replace(',0','')+'×'}
+function centerOn(id){const d=D.find(x=>x.id===id),box=$('mapbox');if(!d||!d.p)return;const[x,y]=pt(d);box.scrollTo({left:x/100*box.scrollWidth-box.clientWidth/2,top:y/100*box.scrollHeight-box.clientHeight/2,behavior:'smooth'})}
 function focusPin(id){const d=D.find(x=>x.id===id);if(!d||!d.p)return;sel=id;if(zoom<2)setZoom(2.2);marks();list();
  const box=$('mapbox'),[x,y]=pt(d);box.scrollTo({left:x/100*box.scrollWidth-box.clientWidth/2,top:y/100*box.scrollHeight-box.clientHeight/2,behavior:'smooth'});
  flashId=id;marks();flashId=null;if(innerWidth<=960)box.scrollIntoView({behavior:'smooth',block:'start'})}
-document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){openCard(o.dataset.open);return}
+ const b=e.target.closest('button');if(!b)return;
  if(b.id==='dlgno'){closeDlg();return}
  if(b.id==='dlgok'){const f=dlgFn;closeDlg();if(f)f();return}
  if(b.dataset.c){const c=+b.dataset.c;if(S.lock&&c>S.ch)return;S.ch=c;save();all();return}
@@ -265,8 +296,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
    ask('Togliere il lucchetto?','Potrai scegliere qualsiasi capitolo, anche quelli che non hai ancora giocato, e vedere quanti luoghi restano.','Togli il lucchetto',()=>{S.lock=false;save();all()});return}
  if(b.dataset.l){const l=+b.dataset.l;if(l===4&&S.lv<4){ask('Mostrare tutti i codici?','Vedrai subito i codici di porte, garage e casseforti di tutti i luoghi sbloccati.','Sì, mostra tutto',()=>{S.lv=4;save();all()});return}S.lv=l;save();all();return}
  if(b.dataset.t){S.t=b.dataset.t;sel=null;save();all();return}
- if(b.dataset.pin){sel=b.dataset.pin;marks();list();const k=$('k-'+sel);if(k)k.scrollIntoView({behavior:'smooth',block:'nearest'});return}
- if(b.id==='zin')return setZoom(zoom*1.5);if(b.id==='zout')return setZoom(zoom/1.5);
+ if(b.dataset.pin){sel=b.dataset.pin;marks();list();centerOn(sel);if(innerWidth>960)openCard(sel);return}
+ if(b.id==='zin')return setZoom(zoom*1.5);if(b.id==='zout')return setZoom(zoom/1.5);if(b.id==='zall')return setZoom(1);
  const id=b.dataset.id,a=b.dataset.act;if(!a)return;
  const d=D.find(x=>x.id===id);
  if(a==='map')return focusPin(id);
@@ -280,8 +311,18 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  box.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.target.closest('.pin'))return;dr={x:e.clientX,y:e.clientY,l:box.scrollLeft,t:box.scrollTop};box.classList.add('drag')});
  addEventListener('pointermove',e=>{if(!dr)return;box.scrollLeft=dr.l-(e.clientX-dr.x);box.scrollTop=dr.t-(e.clientY-dr.y)});
  addEventListener('pointerup',()=>{dr=null;box.classList.remove('drag')});
- box.addEventListener('dblclick',e=>{if(e.target.closest('.pin'))return;const r=box.getBoundingClientRect(),fx=(box.scrollLeft+e.clientX-r.left)/box.scrollWidth,fy=(box.scrollTop+e.clientY-r.top)/box.scrollHeight;
+ box.addEventListener('dblclick',e=>{if(e.target.closest('.pin')||Date.now()-lastTouch<800)return;const r=box.getBoundingClientRect(),fx=(box.scrollLeft+e.clientX-r.left)/box.scrollWidth,fy=(box.scrollTop+e.clientY-r.top)/box.scrollHeight;
   setZoom(zoom*1.8);box.scrollTo({left:fx*box.scrollWidth-(e.clientX-r.left),top:fy*box.scrollHeight-(e.clientY-r.top),behavior:'instant'})});
+ let pin=null,lastTap=0,lastTouch=0;
+ const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+ box.addEventListener('touchstart',e=>{lastTouch=Date.now();if(e.touches.length===2){const r=box.getBoundingClientRect(),mx=(e.touches[0].clientX+e.touches[1].clientX)/2-r.left,my=(e.touches[0].clientY+e.touches[1].clientY)/2-r.top;
+   pin={d:dist(e.touches),z:zoom,fx:(box.scrollLeft+mx)/box.scrollWidth,fy:(box.scrollTop+my)/box.scrollHeight,mx,my}}},{passive:true});
+ box.addEventListener('touchmove',e=>{if(!pin||e.touches.length!==2)return;e.preventDefault();setZoom(pin.z*dist(e.touches)/pin.d);
+   box.scrollTo({left:pin.fx*box.scrollWidth-pin.mx,top:pin.fy*box.scrollHeight-pin.my,behavior:'instant'})},{passive:false});
+ box.addEventListener('touchend',e=>{if(e.touches.length<2)pin=null;
+   if(e.touches.length||e.changedTouches.length!==1||e.target.closest('.pin,[data-open]'))return;const t=e.changedTouches[0],now=Date.now();
+   if(now-lastTap<320){lastTap=0;const r=box.getBoundingClientRect(),mx=t.clientX-r.left,my=t.clientY-r.top,fx=(box.scrollLeft+mx)/box.scrollWidth,fy=(box.scrollTop+my)/box.scrollHeight;
+     setZoom(zoom*1.8);box.scrollTo({left:fx*box.scrollWidth-mx,top:fy*box.scrollHeight-my,behavior:'instant'})}else lastTap=now});
  box.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();setZoom(zoom*(e.deltaY<0?1.2:1/1.2))},{passive:false});}
 $('q').addEventListener('input',e=>{q=e.target.value;marks();list()});
 $('hide').addEventListener('change',e=>{S.hide=e.target.checked;save();marks();list()});
