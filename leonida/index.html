@@ -54,7 +54,7 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .mapin{position:relative;width:100%}
 .mapin>img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none;image-rendering:auto}
 .mapbox.drag{cursor:grabbing}
-.area{position:absolute;border-radius:50%;transform:translate(-50%,-50%);background:color-mix(in srgb,var(--c) 30%,transparent);border:2px dashed var(--c);pointer-events:none}
+.area{position:absolute;border-radius:50%;transform:translate(-50%,-50%);background:color-mix(in srgb,var(--c) 34%,transparent);border:2.5px solid var(--c);box-shadow:0 0 0 1.5px #fffd,inset 0 0 0 1.5px #fff8;pointer-events:none}
 .pin{position:absolute;transform:translate(-50%,-100%);width:30px;height:38px;border:0;padding:0;background:none;cursor:pointer}
 .pin::before{content:"";position:absolute;left:3px;top:0;width:24px;height:24px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--c);border:3px solid #fff;box-shadow:0 2px 6px #0007}
 .pin::after{content:"";position:absolute;inset:-7px}
@@ -211,7 +211,7 @@ footer a{color:inherit}
 <script>
 {
 const MW=1650,MH=2270;
-const CAT={c:{n:'Auto nascoste',sh:'Auto',one:'auto',c:'#ff6f61',img:'img/art_dimez.jpg'},h:{n:'Covi',sh:'Covi',one:'covi',c:'#2fb3a8',img:'img/art_cal.jpg'},s:{n:'Casseforti',sh:'Casseforti',one:'casseforti',c:'#f2b632',img:'img/art_raul.jpg'}};
+const CAT={c:{n:'Auto nascoste',sh:'Auto',one:'auto',c:'#ff6f61',img:'img/art_dimez.jpg'},h:{n:'Covi',sh:'Covi',one:'covi',c:'#d23cf5',img:'img/art_cal.jpg'},s:{n:'Casseforti',sh:'Casseforti',one:'casseforti',c:'#f2b632',img:'img/art_raul.jpg'}};
 const LV=[{n:'Solo zona',d:'Vedi solo la zona; sulla mappa un\'area larga. Tutto il resto lo scopri tu, un passo alla volta, se vuoi.'},
  {n:'Indizio',d:'Indizi già visibili. Percorso, posizione esatta e codici solo se li chiedi.'},
  {n:'Percorso',d:'Indizio e percorso visibili (come entrare, dove sta l\'indizio del codice). Posizione esatta e codici solo se li chiedi.'},
