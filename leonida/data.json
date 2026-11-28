@@ -22,7 +22,11 @@
    "src": "CodexHQ, Skycoach, Timesaver",
    "k": [
     "charred toros"
-   ]
+   ],
+   "auto": {
+    "menzioni": 7,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -45,7 +49,11 @@
     "black and yellow toros",
     "black & yellow toros",
     "black and gold toros"
-   ]
+   ],
+   "auto": {
+    "menzioni": 1,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -67,7 +75,11 @@
     "lustrous toros",
     "gold toros",
     "casanova island gold suv"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -90,7 +102,11 @@
    "src": "TheBestMods, Skycoach, CodexHQ",
    "k": [
     "firebug dominator"
-   ]
+   ],
+   "auto": {
+    "menzioni": 6,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -113,7 +129,11 @@
    "k": [
     "devil's rope gauntlet",
     "devils rope gauntlet"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -136,7 +156,11 @@
    "k": [
     "teniente manana",
     "teniente mañana"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -161,7 +185,11 @@
     "paul walker's penumbra",
     "paul walker's eclipse",
     "paul walker penumbra"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -185,7 +213,11 @@
    "src": "GTA Scoop, Timesaver, Skycoach",
    "k": [
     "royal ruby emerus"
-   ]
+   ],
+   "auto": {
+    "menzioni": 7,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -209,7 +241,11 @@
    "src": "Everything Edinburgh, GTA Scoop, Timesaver",
    "k": [
     "purple drank emerus"
-   ]
+   ],
+   "auto": {
+    "menzioni": 7,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -232,7 +268,11 @@
    "src": "Everything Edinburgh, Timesaver",
    "k": [
     "gold rush tempesta"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -255,7 +295,11 @@
    "k": [
     "tsunami zorrusso",
     "zorrusso"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -279,7 +323,11 @@
    "k": [
     "pegassi vitello",
     "vitello"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -301,7 +349,11 @@
    "src": "GTA Scoop, GTABase",
    "k": [
     "itali rsx"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -324,7 +376,11 @@
    "src": "GTA6Pat, Timesaver",
    "k": [
     "infernus"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -348,7 +404,11 @@
    "k": [
     "gauntlet hellfire",
     "hellfire"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -371,7 +431,11 @@
    "k": [
     "truffade thrax",
     "thrax"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -391,7 +455,11 @@
    "src": "AlcastHQ, Timesaver",
    "k": [
     "blood moon bandito"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -411,7 +479,11 @@
    "src": "AlcastHQ",
    "k": [
     "muckspreader bandito"
-   ]
+   ],
+   "auto": {
+    "menzioni": 0,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -431,7 +503,11 @@
    "src": "AlcastHQ",
    "k": [
     "peppermint stanier"
-   ]
+   ],
+   "auto": {
+    "menzioni": 1,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -453,7 +529,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "bourbon windsor"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -473,7 +553,11 @@
    "src": "AlcastHQ",
    "k": [
     "diamond jubilee"
-   ]
+   ],
+   "auto": {
+    "menzioni": 1,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -496,7 +580,11 @@
    "src": "TheBestMods, Timesaver",
    "k": [
     "brimstone golfer"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -518,7 +606,11 @@
    "src": "GTA Scoop, TheBestMods",
    "k": [
     "drifter elegy"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -540,7 +632,11 @@
    "src": "AlcastHQ",
    "k": [
     "gentrifier comet"
-   ]
+   ],
+   "auto": {
+    "menzioni": 0,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -561,7 +657,11 @@
    "k": [
     "sludge wraith injection",
     "sludge wraith"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -585,7 +685,11 @@
    "k": [
     "copperheads gauntlet",
     "copperhead gauntlet"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -608,7 +712,11 @@
    "src": "TheBestMods, Timesaver",
    "k": [
     "bloodless jugular"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -631,7 +739,11 @@
    "src": "TheBestMods",
    "k": [
     "royal sanchez"
-   ]
+   ],
+   "auto": {
+    "menzioni": 1,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -653,7 +765,11 @@
    "src": "TheBestMods, Timesaver",
    "k": [
     "caliente picador"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -676,7 +792,11 @@
    "k": [
     "cultivator sandking",
     "vapid sandking"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -698,7 +818,11 @@
    "src": "GTA Scoop, CodexHQ",
    "k": [
     "cherry bomb chino"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -720,7 +844,11 @@
    "src": "GTA Scoop, CodexHQ",
    "k": [
     "nightlight schafter"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -742,7 +870,11 @@
    "src": "GTA Scoop, Timesaver",
    "k": [
     "pink gin tulip"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -765,7 +897,11 @@
    "src": "GTA Scoop, CodexHQ",
    "k": [
     "bloodbath phoenix"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -787,7 +923,11 @@
    "src": "GTA Scoop, Skycoach",
    "k": [
     "gunrunner kamacho"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -809,7 +949,11 @@
    "src": "GTA Scoop, Outputlag",
    "k": [
     "monarch avarus"
-   ]
+   ],
+   "auto": {
+    "menzioni": 6,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -832,7 +976,11 @@
    "k": [
     "searing zombie bobber",
     "zombie bobber"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -854,7 +1002,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "black moth kamacho"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -877,7 +1029,11 @@
    "k": [
     "truth & justice caracara",
     "truth and justice caracara"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -899,7 +1055,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "smuggler caracara"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -921,7 +1081,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "verdant buccaneer"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -950,7 +1114,13 @@
    "k": [
     "spiderweb coquette",
     "party house garage"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {
+     "092319": 5
+    }
+   }
   },
   {
    "t": "c",
@@ -980,7 +1150,13 @@
     "'74 declasse vamos",
     "declasse vamos",
     "rockledge"
-   ]
+   ],
+   "auto": {
+    "menzioni": 6,
+    "conferme": {
+     "2727": 4
+    }
+   }
   },
   {
    "t": "c",
@@ -1008,7 +1184,13 @@
    "src": "GTA Field Guide, Raiddex",
    "k": [
     "red apple orchard"
-   ]
+   ],
+   "auto": {
+    "menzioni": 6,
+    "conferme": {
+     "360782": 4
+    }
+   }
   },
   {
    "t": "c",
@@ -1029,7 +1211,11 @@
    "k": [
     "leopard-print supercar",
     "leopard print supercar"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -1050,7 +1236,11 @@
    "k": [
     "anime-wrapped annis elegy",
     "anime elegy"
-   ]
+   ],
+   "auto": {
+    "menzioni": 1,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -1070,7 +1260,11 @@
    "src": "GTABase",
    "k": [
     "cuban flag"
-   ]
+   ],
+   "auto": {
+    "menzioni": 0,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -1090,7 +1284,11 @@
    "src": "GTABase, GTA6-Maps",
    "k": [
     "western sovereign"
-   ]
+   ],
+   "auto": {
+    "menzioni": 1,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1112,7 +1310,11 @@
    "src": "CodexHQ, Outputlag, IGN",
    "k": [
     "fishing shacks"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1141,7 +1343,13 @@
    "src": "Raiddex, Dexerto, Outputlag",
    "k": [
     "sunrise rv park"
-   ]
+   ],
+   "auto": {
+    "menzioni": 16,
+    "conferme": {
+     "6769": 12
+    }
+   }
   },
   {
    "t": "h",
@@ -1163,7 +1371,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "manatee motel"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1191,7 +1403,13 @@
    "src": "Raiddex, GTA Field Guide",
    "k": [
     "kingpin bowling"
-   ]
+   ],
+   "auto": {
+    "menzioni": 16,
+    "conferme": {
+     "0300": 11
+    }
+   }
   },
   {
    "t": "h",
@@ -1225,7 +1443,13 @@
    "src": "GTA Field Guide, Outputlag",
    "k": [
     "brooks boatworks"
-   ]
+   ],
+   "auto": {
+    "menzioni": 16,
+    "conferme": {
+     "6823": 11
+    }
+   }
   },
   {
    "t": "h",
@@ -1254,7 +1478,13 @@
    "k": [
     "la cascara motel",
     "la cascara"
-   ]
+   ],
+   "auto": {
+    "menzioni": 19,
+    "conferme": {
+     "6969": 12
+    }
+   }
   },
   {
    "t": "h",
@@ -1276,7 +1506,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "june warehouse"
-   ]
+   ],
+   "auto": {
+    "menzioni": 7,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1298,7 +1532,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "stash house"
-   ]
+   ],
+   "auto": {
+    "menzioni": 7,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1320,7 +1558,11 @@
    "src": "CodexHQ, IGN",
    "k": [
     "backroom weed front"
-   ]
+   ],
+   "auto": {
+    "menzioni": 6,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1342,7 +1584,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "walker farm"
-   ]
+   ],
+   "auto": {
+    "menzioni": 6,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1364,7 +1610,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "gas station meth front"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1386,7 +1636,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "carter mining boathouse"
-   ]
+   ],
+   "auto": {
+    "menzioni": 7,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1414,7 +1668,13 @@
    "src": "GTA Field Guide, Outputlag",
    "k": [
     "nova auto junkyard"
-   ]
+   ],
+   "auto": {
+    "menzioni": 17,
+    "conferme": {
+     "7777": 13
+    }
+   }
   },
   {
    "t": "h",
@@ -1439,7 +1699,11 @@
     "m7 weed grow",
     "weed grow (m7",
     "lake tallaloko"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1467,7 +1731,13 @@
    "src": "Raiddex, Dexerto, CodexHQ",
    "k": [
     "palmer fishing warehouse"
-   ]
+   ],
+   "auto": {
+    "menzioni": 14,
+    "conferme": {
+     "1886": 7
+    }
+   }
   },
   {
    "t": "h",
@@ -1496,7 +1766,13 @@
    "k": [
     "watson bay safehouse",
     "watson bay safe house"
-   ]
+   ],
+   "auto": {
+    "menzioni": 15,
+    "conferme": {
+     "1819": 8
+    }
+   }
   },
   {
    "t": "h",
@@ -1525,7 +1801,13 @@
    "k": [
     "farm fix meth lab",
     "farm fix"
-   ]
+   ],
+   "auto": {
+    "menzioni": 16,
+    "conferme": {
+     "2121": 11
+    }
+   }
   },
   {
    "t": "h",
@@ -1555,7 +1837,13 @@
    "k": [
     "thirsty wolf",
     "biker hideout"
-   ]
+   ],
+   "auto": {
+    "menzioni": 18,
+    "conferme": {
+     "1982": 10
+    }
+   }
   },
   {
    "t": "h",
@@ -1578,7 +1866,11 @@
    "k": [
     "hog stars garage",
     "hog stars"
-   ]
+   ],
+   "auto": {
+    "menzioni": 8,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1600,7 +1892,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "irons building supply"
-   ]
+   ],
+   "auto": {
+    "menzioni": 7,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1623,7 +1919,11 @@
    "k": [
     "sound4sound studio",
     "sound4sound"
-   ]
+   ],
+   "auto": {
+    "menzioni": 7,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1645,7 +1945,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "la perle trap house"
-   ]
+   ],
+   "auto": {
+    "menzioni": 6,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1675,7 +1979,13 @@
    "k": [
     "illegal sneaker trade",
     "drip drops"
-   ]
+   ],
+   "auto": {
+    "menzioni": 16,
+    "conferme": {
+     "4124": 11
+    }
+   }
   },
   {
    "t": "h",
@@ -1704,7 +2014,13 @@
    "k": [
     "janjak's garage",
     "janjak"
-   ]
+   ],
+   "auto": {
+    "menzioni": 18,
+    "conferme": {
+     "4444": 13
+    }
+   }
   },
   {
    "t": "h",
@@ -1726,7 +2042,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "parlor apartments"
-   ]
+   ],
+   "auto": {
+    "menzioni": 6,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1748,7 +2068,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "southside trap house"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1771,7 +2095,11 @@
    "k": [
     "kamar devon community center",
     "kamar devon"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1799,7 +2127,13 @@
    "src": "Raiddex, GTA Field Guide",
    "k": [
     "casa guardia"
-   ]
+   ],
+   "auto": {
+    "menzioni": 17,
+    "conferme": {
+     "1965": 9
+    }
+   }
   },
   {
    "t": "h",
@@ -1827,7 +2161,13 @@
    "src": "Raiddex, Dexerto",
    "k": [
     "saber shipping yard"
-   ]
+   ],
+   "auto": {
+    "menzioni": 14,
+    "conferme": {
+     "8046": 9
+    }
+   }
   },
   {
    "t": "h",
@@ -1855,7 +2195,13 @@
    "src": "Raiddex, GTA Field Guide",
    "k": [
     "saber shipping facility"
-   ]
+   ],
+   "auto": {
+    "menzioni": 14,
+    "conferme": {
+     "1122": 8
+    }
+   }
   },
   {
    "t": "h",
@@ -1878,7 +2224,11 @@
    "k": [
     "exotic animals front",
     "exotic animal front"
-   ]
+   ],
+   "auto": {
+    "menzioni": 7,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1900,7 +2250,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "mill station radar base"
-   ]
+   ],
+   "auto": {
+    "menzioni": 6,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1922,7 +2276,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "industrial weed grow"
-   ]
+   ],
+   "auto": {
+    "menzioni": 7,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1945,7 +2303,11 @@
    "k": [
     "slator towing",
     "slater towing"
-   ]
+   ],
+   "auto": {
+    "menzioni": 8,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -1973,7 +2335,13 @@
    "src": "Raiddex, Outputlag",
    "k": [
     "leonida carrier warehouse"
-   ]
+   ],
+   "auto": {
+    "menzioni": 18,
+    "conferme": {
+     "9256": 10
+    }
+   }
   },
   {
    "t": "h",
@@ -2001,7 +2369,13 @@
    "src": "GTA Field Guide, CodexHQ",
    "k": [
     "cigar import front"
-   ]
+   ],
+   "auto": {
+    "menzioni": 10,
+    "conferme": {
+     "1426": 4
+    }
+   }
   },
   {
    "t": "h",
@@ -2029,7 +2403,13 @@
    "src": "Raiddex, Dexerto",
    "k": [
     "chatfield storage"
-   ]
+   ],
+   "auto": {
+    "menzioni": 18,
+    "conferme": {
+     "5800": 10
+    }
+   }
   },
   {
    "t": "h",
@@ -2051,7 +2431,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "ocean beach lab"
-   ]
+   ],
+   "auto": {
+    "menzioni": 7,
+    "conferme": {}
+   }
   },
   {
    "t": "h",
@@ -2074,7 +2458,11 @@
    "src": "CodexHQ, Skycoach",
    "k": [
     "vespucci mansion"
-   ]
+   ],
+   "auto": {
+    "menzioni": 7,
+    "conferme": {}
+   }
   },
   {
    "t": "s",
@@ -2102,7 +2490,13 @@
     "cottonmouth lake trailer",
     "trailer at cottonmouth",
     "cottonmouth lake"
-   ]
+   ],
+   "auto": {
+    "menzioni": 10,
+    "conferme": {
+     "44017": 8
+    }
+   }
   },
   {
    "t": "s",
@@ -2143,7 +2537,15 @@
     "pelican valley research",
     "crab research outpost",
     "pelican valley outpost"
-   ]
+   ],
+   "auto": {
+    "menzioni": 9,
+    "conferme": {
+     "CLEAVES": 8,
+     "0072": 9,
+     "0212": 7
+    }
+   }
   },
   {
    "t": "s",
@@ -2176,7 +2578,14 @@
    "src": "Raiddex, Dexerto, GTA Field Guide",
    "k": [
     "black eagle"
-   ]
+   ],
+   "auto": {
+    "menzioni": 9,
+    "conferme": {
+     "789987": 8,
+     "031462": 7
+    }
+   }
   },
   {
    "t": "s",
@@ -2205,7 +2614,13 @@
    "src": "Raiddex, Dexerto",
    "k": [
     "marbelle hotel"
-   ]
+   ],
+   "auto": {
+    "menzioni": 9,
+    "conferme": {
+     "955214": 9
+    }
+   }
   },
   {
    "t": "s",
@@ -2234,7 +2649,13 @@
    "k": [
     "abandoned laundromat",
     "abandoned laundry"
-   ]
+   ],
+   "auto": {
+    "menzioni": 9,
+    "conferme": {
+     "62412": 9
+    }
+   }
   },
   {
    "t": "s",
@@ -2262,7 +2683,13 @@
    "src": "Raiddex, GTA Field Guide",
    "k": [
     "firewatch tower"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {
+     "69185": 5
+    }
+   }
   },
   {
    "t": "s",
@@ -2302,7 +2729,15 @@
    "k": [
     "sharktooth island",
     "president's bunker"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {
+     "010317": 5,
+     "2975": 3,
+     "085355": 3
+    }
+   }
   },
   {
    "t": "s",
@@ -2331,7 +2766,13 @@
    "k": [
     "burg",
     "riquezas keys"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {
+     "80085": 3
+    }
+   }
   },
   {
    "t": "s",
@@ -2359,7 +2800,13 @@
    "src": "Space4Games",
    "k": [
     "gloriana key"
-   ]
+   ],
+   "auto": {
+    "menzioni": 1,
+    "conferme": {
+     "4567": 1
+    }
+   }
   },
   {
    "t": "s",
@@ -2387,7 +2834,13 @@
     "emerald springs",
     "deserted home",
     "abandoned house"
-   ]
+   ],
+   "auto": {
+    "menzioni": 8,
+    "conferme": {
+     "23554": 1
+    }
+   }
   },
   {
    "t": "s",
@@ -2417,7 +2870,13 @@
    "k": [
     "belpoint shipwreck",
     "belpoint"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {
+     "4242": 3
+    }
+   }
   },
   {
    "t": "s",
@@ -2445,7 +2904,13 @@
    "src": "GTABase, Metaforge",
    "k": [
     "keyline paint shop"
-   ]
+   ],
+   "auto": {
+    "menzioni": 1,
+    "conferme": {
+     "9946": 1
+    }
+   }
   },
   {
    "t": "s",
@@ -2474,7 +2939,15 @@
    "k": [
     "mount hailes country club",
     "mount hailes"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {
+     "1818": 2
+    }
+   }
   }
- ]
+ ],
+ "verificato": "2026-11-28",
+ "fonti_raggiunte": 21
 }
