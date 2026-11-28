@@ -33,4 +33,6 @@ jobs:
           git add leonida/data.json tools/rapporto_fonti.md
           if git diff --cached --quiet; then echo "Nessuna novità"; exit 0; fi
           git commit -m "Verifica luoghi Leonida: $(date -u +%Y-%m-%d)"
+          # se nel frattempo hai caricato dei file, li unisce prima di pubblicare
+          git pull --rebase --autostash origin main
           git push
