@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-11-28",
- "note": "Aggiornamento iniziale",
+ "note": "Prima verifica notturna: codici dei covi confermati da 7-13 guide; tolti gli avvisi a 3 casseforti ora confermate; luoghi con codici mostrati solo se ogni codice è confermato da 2 guide.",
  "luoghi": [
   {
    "t": "c",
@@ -1698,7 +1698,7 @@
    "k": [
     "m7 weed grow",
     "weed grow (m7",
-    "lake tallaloko"
+    "m7 robbery opportunity"
    ],
    "auto": {
     "menzioni": 5,
@@ -1820,7 +1820,7 @@
    "ch": null,
    "tags": [
     "Gang",
-    "Sblocco discusso"
+    "Sblocco incerto"
    ],
    "h1": "Una club house dietro un bar.",
    "h2": "Covo dei Final Chapter. Guarda la bandiera nera accanto all'uscita sul retro: c'è l'anno di fondazione.",
@@ -2489,7 +2489,7 @@
    "k": [
     "cottonmouth lake trailer",
     "trailer at cottonmouth",
-    "cottonmouth lake"
+    "abandoned trailer"
    ],
    "auto": {
     "menzioni": 10,
@@ -2667,7 +2667,7 @@
    ],
    "ch": null,
    "tags": [
-    "Da verificare"
+    "Confermato da 5 guide"
    ],
    "h1": "Una torre antincendio nel parco nazionale.",
    "h2": "Sali in cima: nella cabina c'è un biglietto viola su una bacheca.",
@@ -2676,7 +2676,7 @@
     [
      "Capanno",
      "69185",
-     "segnalato da poche fonti"
+     ""
     ]
    ],
    "vid": null,
@@ -2765,7 +2765,7 @@
    "src": "Space4Games, Op.gg",
    "k": [
     "burg",
-    "riquezas keys"
+    "underwater facility"
    ],
    "auto": {
     "menzioni": 3,
@@ -2799,7 +2799,9 @@
    "vid": null,
    "src": "Space4Games",
    "k": [
-    "gloriana key"
+    "guarded house on gloriana",
+    "gloriana key guarded house",
+    "guarded house"
    ],
    "auto": {
     "menzioni": 1,
@@ -2831,9 +2833,9 @@
    "vid": null,
    "src": "Space4Games, GTABase",
    "k": [
-    "emerald springs",
     "deserted home",
-    "abandoned house"
+    "abandoned house",
+    "hole in the roof"
    ],
    "auto": {
     "menzioni": 8,
@@ -2852,8 +2854,7 @@
    ],
    "ch": null,
    "tags": [
-    "Subacquea",
-    "Codice discusso"
+    "Subacquea"
    ],
    "h1": "Un relitto vicino al faro.",
    "h2": "Immergiti vicino al Belpoint Lighthouse.",
@@ -2862,14 +2863,14 @@
     [
      "Cassaforte",
      "4242",
-     "un'altra fonte riporta 7319"
+     "confermato da 3 guide; una fonte riporta 7319"
     ]
    ],
    "vid": null,
    "src": "Dexerto, Op.gg",
    "k": [
     "belpoint shipwreck",
-    "belpoint"
+    "shipwreck safe"
    ],
    "auto": {
     "menzioni": 5,
@@ -2922,7 +2923,7 @@
    ],
    "ch": null,
    "tags": [
-    "Da verificare"
+    "Segnalato dalla community"
    ],
    "h1": "Una grande cassaforte in un club esclusivo.",
    "h2": "Cerca negli uffici del club.",
@@ -2931,14 +2932,14 @@
     [
      "Cassaforte",
      "1818",
-     "segnalato dalla community"
+     "confermato da 2 guide"
     ]
    ],
    "vid": null,
    "src": "Op.gg, GTABase",
    "k": [
     "mount hailes country club",
-    "mount hailes"
+    "country club"
    ],
    "auto": {
     "menzioni": 2,

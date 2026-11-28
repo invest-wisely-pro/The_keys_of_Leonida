@@ -335,7 +335,8 @@ $('vidc').addEventListener('change',e=>{if(e.target.checked&&!S.vid){e.target.ch
 addEventListener('keydown',e=>{if(e.key==='Escape'&&$('dlg').classList.contains('on'))closeDlg()});
 async function boot(){
  try{const r=await fetch('data.json',{cache:'no-cache'});const j=await r.json();META=j;D=j.luoghi||[]}catch(e){$('list').innerHTML='<div class="empty">Non riesco a caricare i luoghi. Controlla la connessione e riapri l\'app.</div>';return}
- D.forEach(d=>{d.id=d.t+'-'+slug(d.n+'-'+d.a);d.ok=(d.src.split(',').filter(x=>x.trim()).length>=2||((d.auto||{}).menzioni||0)>=2)&&!d.tags.some(t=>FLAG.test(t))});
+ D.forEach(d=>{d.id=d.t+'-'+slug(d.n+'-'+d.a);const au=d.auto,cv=au?Object.values(au.conferme||{}):[];
+  d.ok=(au&&cv.length?cv.every(n=>n>=2):(d.src.split(',').filter(x=>x.trim()).length>=2||((au||{}).menzioni||0)>=2))&&!d.tags.some(t=>FLAG.test(t))});
  const dt=META.aggiornato?new Date(META.aggiornato+'T12:00:00').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'}):'';
  const fd=x=>new Date(x+'T12:00:00').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'});
  $('upd').textContent=(dt?`Dati aggiornati al ${dt} · ${D.length} luoghi in archivio`:'')+(META.verificato?` · ricontrollati sulle guide il ${fd(META.verificato)} (${META.fonti_raggiunte} fonti raggiunte)`:'');
