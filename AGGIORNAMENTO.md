@@ -1,0 +1,55 @@
+# Aggiornamento giornaliero del Taccuino di Leonida
+
+Istruzioni per chi aggiorna i dati a mano e descrizione della verifica notturna automatica. L'app è una guida **senza spoiler** di GTA VI a auto nascoste, covi (Illegal Operations) e casseforti. L'unico file da modificare è `leonida/data.json`. Non toccare `index.html`, `sw.js`, le immagini, `android-leonida/` o `.github/`.
+
+## Regola numero uno: niente spoiler della storia
+Chi usa l'app non deve scoprire nulla della trama. Quindi, nei testi (`n`, `a`, `h1`, `h2`, `pos`, `tags`, `codes`):
+- **mai** nomi di personaggi della storia, missioni, eventi della trama, rifugi dei protagonisti, finali;
+- **mai** frasi come "dopo la missione…", "nel capitolo…": il capitolo va solo nel campo `ch`;
+- gli attrezzi che si sbloccano con la storia si descrivono in modo generico ("l'attrezzo per clonare le chiavi, che ottieni più avanti");
+- **esclusi del tutto**: casseforti, porte, garage e auto che fanno parte di missioni principali; rapine a banche e gioiellerie (codici casuali); i rifugi della storia;
+- nel dubbio, **non aggiungere**.
+
+`tools/verifica_dati.py` blocca le parole vietate più note, ma non può capire tutto: rileggi ogni testo nuovo.
+
+## Affidabilità
+- Aggiungi un luogo solo se **almeno due fonti indipendenti** concordano su posizione (e codice, se c'è). Con una sola fonte puoi aggiungerlo, ma l'app lo nasconderà di base (lo mostra solo a chi sceglie di vedere i luoghi poco verificati).
+- Se le fonti sono in disaccordo, scrivilo nel testo e metti un tag con "discussa"/"discusso" (es. `"Posizione discussa"`, `"Codice discusso"`).
+- Codici che cambiano tra partite: nota `"può cambiare tra le partite"` e tag `"Può variare"`.
+- Fonti buone: guide con tabelle e più verifiche (Raiddex, CodexHQ, Skycoach, GTA Field Guide, Op.gg, Dexerto, PowerPyx, IGN, Game8, GTABase, MapGenie, Timesaver, Outputlag). Forum e social solo come conferma, mai da soli.
+- Correggi i luoghi esistenti se nuove fonti affidabili li smentiscono; togli quelli rivelatisi falsi.
+- Riscrivi sempre con parole tue (niente frasi copiate dalle guide).
+
+## Capitolo (`ch`)
+- Numero da 1 a 5 solo se almeno una fonte affidabile dice da quando è disponibile; altrimenti `null`.
+- Se un luogo richiede un attrezzo o una funzione che arriva con la storia, metti il capitolo in cui arriva (prudenza: nel dubbio il più alto).
+
+## Formato di ogni luogo
+```json
+{"t":"c","n":"Nome","a":"Zona","p":[x,y],"ch":null,"tags":["Senza tracker"],
+ "h1":"Indizio vago","h2":"Percorso: come arrivarci / dove sta l'indizio del codice",
+ "pos":"Posizione esatta","codes":[["Cassaforte","1234","nota o stringa vuota"]],
+ "vid":"IDvideo11ch","src":"Fonte 1, Fonte 2"}
+```
+- `t`: `c` auto, `h` covo, `s` cassaforte fuori dai covi.
+- I gradi d'aiuto vanno dal più vago al più preciso: `a` → `h1` → `h2` → `pos` → `codes`. L'indizio `h1` non deve dire il nome del posto.
+- `src`: fonti separate da virgola (l'app conta le virgole per decidere se il luogo è confermato).
+- `vid`: solo l'ID YouTube (11 caratteri) di un video specifico sul luogo, con titolo e descrizione coerenti con le guide; altrimenti `null`. Preferisci IGN e canali di guide.
+- `p`: coordinate sulla mappa `leonida/img/map.jpg` in una base **1650 × 2270** (x da sinistra, y dall'alto); `null` se non si sa dove sia.
+
+Punti di riferimento (base 1650 × 2270): Port Gellhorn 505,805 · Draper Island 405,675 · Gellhorn Raceway 495,990 · Grayson 615,495 · Bonanza 787,318 · Mount Kalaga 800,510 · Thrillbilly Mud Club 790,705 · Ambrosia 915,805 · Lake Leonida 1000,700 · Belville 1085,895 · Waning Sands 1220,730 · Little Hardin Island 1270,560 · Leaf Links 1280,945 · Penmarch Isle 1320,1000 · Washington Island 1370,975 · La Perle 1120,1050 · Stockyard 1180,1015 · Rialto Islands 1265,1060 · Casanova Island 1315,1075 · Vespucci Island 1280,1100 · Balsero 965,1130 · Rockridge 1080,1125 · Crosstown 1150,1125 · Starfish Island 1300,1160 · Ocean Beach 1420,1180 · Little Cuba 1090,1205 · Downtown 1160,1210 · Waxman Island 1270,1205 · Salton 1140,1220 · Emerald Springs 760,950 · Capri 470,1195 · Belpoint 290,1240 · Breakwater Quarry 712,1322 · Big Pine 650,1405 · Bobcat Key 540,1460 · Peacock Bay 1060,1445 · Peacock Estates 1095,1495 · Gloriana Key 1305,1415 · Hamlet 925,1550 · Boone Speedway 905,1580 · Watson Bay 715,1590 · Pelican Valley 860,1660 · Cottonmouth Lake 840,1750 · Key Lento 940,1880 · Riquezas Keys 360,1875 · Mile Zero Air Station 455,1980.
+
+## Verifica notturna automatica (senza chiavi)
+Ogni notte il workflow **"Verifica luoghi Leonida"** (`.github/workflows/aggiorna-leonida.yml`) esegue `tools/aggiorna_dati.py`:
+- legge le guide elencate in `tools/fonti.json` (aggiungine o togline liberamente);
+- per ogni luogo cerca le parole chiave del campo `k` (nomi in inglese, minuscoli) e conta in quante guide compare (`auto.menzioni`) e quante confermano ogni codice (`auto.conferme`);
+- un luogo citato da almeno due guide diventa "confermato" e compare nell'app;
+- se nessuna guida conferma il nostro codice e almeno due indicano lo stesso codice diverso, aggiunge il tag `Codice da ricontrollare` e l'app lo nasconde; il tag sparisce da solo quando il codice torna confermato;
+- se raggiunge meno di 3 pagine non cambia nulla;
+- scrive `tools/rapporto_fonti.md` con lo stato delle fonti, i codici da ricontrollare e le **possibili novità**, che non entrano mai nell'app da sole.
+
+## Aggiungere novità (a mano)
+1. Leggi `tools/rapporto_fonti.md` e controlla le possibili novità su almeno due guide.
+2. Aggiungi il luogo in `leonida/data.json` con tutti i campi, comprese le parole chiave `k`; aggiorna `"aggiornato"` e `"note"`.
+3. Esegui `python3 tools/verifica_dati.py` finché non dice OK.
+4. Aggiungi una riga in cima a `tools/registro_aggiornamenti.md` e fai commit su `main`.

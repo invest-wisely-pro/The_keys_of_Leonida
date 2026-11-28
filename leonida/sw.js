@@ -1,6 +1,6 @@
 /* Taccuino di Leonida — service worker: funziona anche senza rete dopo la prima apertura. */
-const VERSION = 'leonida-1.7';
-const FILES = ['./', 'index.html', 'manifest.webmanifest', 'img/map.jpg', 'img/art_beach.jpg', 'img/art_cal.jpg',
+const VERSION = 'leonida-2.0';
+const FILES = ['./', 'index.html', 'data.json', 'manifest.webmanifest', 'img/map.jpg', 'img/art_beach.jpg', 'img/art_cal.jpg',
   'img/art_dimez.jpg', 'img/art_raul.jpg', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
@@ -13,6 +13,12 @@ self.addEventListener('fetch', e => {
   const r = e.request;
   if (r.method !== 'GET') return;
   const u = new URL(r.url);
+  // I luoghi: prima la rete (aggiornamento giornaliero), poi la copia salvata.
+  if (u.origin === location.origin && u.pathname.endsWith('/data.json')) {
+    e.respondWith(fetch(r).then(res => { const c = res.clone(); caches.open(VERSION).then(x => x.put('data.json', c)); return res; })
+      .catch(() => caches.match('data.json')));
+    return;
+  }
   // La pagina: prima la rete (così arrivano gli aggiornamenti), poi la copia salvata.
   if (r.mode === 'navigate') {
     e.respondWith(fetch(r).then(res => { const c = res.clone(); caches.open(VERSION).then(x => x.put('index.html', c)); return res; })
