@@ -103,7 +103,10 @@ def main():
             stato.append((f['nome'], f'non raggiunta ({type(e).__name__})', 0))
 
     ok = len(pagine)
-    righe = [f'# Rapporto fonti – {oggi_italia()}', '', f'Pagine raggiunte: **{ok} su {len(fonti)}**', '']
+    righe = [f'# Rapporto fonti – {oggi_italia()}', '',
+             '> Rapporto tecnico per l\'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: '
+             'quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.', '',
+             f'Pagine raggiunte: **{ok} su {len(fonti)}**', '']
     righe += ['| Fonte | Stato |', '|---|---|'] + [f'| {n} | {s} |' for n, s, _ in stato] + ['']
     if ok < MIN_FONTI:
         righe += [f'Troppe poche pagine raggiunte (servono almeno {MIN_FONTI}): nessuna modifica ai dati.']
@@ -155,6 +158,9 @@ def main():
     codici_noti = {c[1].lower() for d in dati['luoghi'] for c in d['codes']}
     vuote = {'safe', 'code', 'codes', 'the', 'is', 'at', 'in', 'on', 'of', 'a', 'an', 'and', 'combination', 'door',
              'keypad', 'office', 'wall', 'room', 'its', 'it', 'with', 'use', 'enter', 'number', 'opens', 'reported'}
+    sys.path.insert(0, str(BASE / 'tools'))
+    from verifica_dati import PROIBITI          # le stesse parole vietate dell'app: niente spoiler neanche nel rapporto
+    vietate = re.compile(r'(?<![\w\'])(' + '|'.join(re.escape(w) for w in PROIBITI) + r')(?![\w])', re.I)
     ignora_file = BASE / 'tools' / 'ignora.json'
     ignora = [x.lower() for x in json.loads(ignora_file.read_text(encoding='utf-8'))] if ignora_file.exists() else []
     candidati = defaultdict(lambda: [set(), Counter()])
@@ -171,7 +177,7 @@ def main():
             while parole and parole[0] in vuote:
                 parole.pop(0)
             frase = ' '.join(parole)
-            if len(parole) < 2 or any(a in frase or frase in a for a in noti) or any(x in frase for x in ignora):
+            if len(parole) < 2 or any(a in frase or frase in a for a in noti) or any(x in frase for x in ignora) or vietate.search(pezzo + ' ' + re.split(r'[.;|!?]', t[m.end():m.end() + 160])[0]):
                 continue
             candidati[frase][0].add(nome)
             candidati[frase][1][codice] += 1
