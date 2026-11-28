@@ -1,3 +1,4 @@
 # Registro degli aggiornamenti
 
+- **2026-11-28 (sera)** – Letto il primo rapporto notturno (21 guide su 22). Codici di covi e casseforti confermati da 3 a 13 guide; tolti gli avvisi a torre di avvistamento, relitto e country club. Nuova regola: un luogo con codici compare solo se ogni codice è confermato da almeno 2 guide (nascoste: casa sorvegliata, casa col tetto bucato, carrozzeria). Parole chiave meno generiche per 7 luoghi. Novità del rapporto scartate: un garage di una missione, prezzi di un'auto, un passaggio di un enigma, codici di banche.
 - **2026-11-28** – Versione iniziale: 100 luoghi (48 auto, 39 covi, 13 casseforti), 82 confermati da almeno due fonti. Fonti: Raiddex, CodexHQ, Skycoach, GTA Field Guide, Op.gg, Dexerto, Gameta, Outputlag, Timesaver, GTA Scoop, Space4Games, TheBestMods, AlcastHQ, GTABase, GTA6Pat, Everything Edinburgh, IGN (video).

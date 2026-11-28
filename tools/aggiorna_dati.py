@@ -155,6 +155,8 @@ def main():
     codici_noti = {c[1].lower() for d in dati['luoghi'] for c in d['codes']}
     vuote = {'safe', 'code', 'codes', 'the', 'is', 'at', 'in', 'on', 'of', 'a', 'an', 'and', 'combination', 'door',
              'keypad', 'office', 'wall', 'room', 'its', 'it', 'with', 'use', 'enter', 'number', 'opens', 'reported'}
+    ignora_file = BASE / 'tools' / 'ignora.json'
+    ignora = [x.lower() for x in json.loads(ignora_file.read_text(encoding='utf-8'))] if ignora_file.exists() else []
     candidati = defaultdict(lambda: [set(), Counter()])
     for nome, t in pagine.items():
         for m in re.finditer(r'(?<![\w$.,])(\d{4,6})(?![\w%]|,\d|\.\d)', t):
@@ -169,7 +171,7 @@ def main():
             while parole and parole[0] in vuote:
                 parole.pop(0)
             frase = ' '.join(parole)
-            if len(parole) < 2 or any(a in frase or frase in a for a in noti):
+            if len(parole) < 2 or any(a in frase or frase in a for a in noti) or any(x in frase for x in ignora):
                 continue
             candidati[frase][0].add(nome)
             candidati[frase][1][codice] += 1
