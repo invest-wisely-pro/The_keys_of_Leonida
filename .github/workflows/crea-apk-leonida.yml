@@ -1,0 +1,45 @@
+# Costruisce l'APK del Taccuino di Leonida (telefono e televisore Android).
+# Avvio: scheda "Actions" → "Crea l'APK Leonida" → "Run workflow".
+name: Crea l'APK Leonida
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+      - name: Indirizzo del sito
+        id: url
+        run: |
+          OWNER="${GITHUB_REPOSITORY_OWNER,,}"
+          REPO="${GITHUB_REPOSITORY#*/}"
+          if [ "${REPO,,}" = "${OWNER}.github.io" ]; then BASE="https://${OWNER}.github.io/"; else BASE="https://${OWNER}.github.io/${REPO}/"; fi
+          echo "base=$BASE" >> "$GITHUB_OUTPUT"
+          echo "La guida verrà aperta da: ${BASE}leonida/"
+      - name: Costruisci l'APK
+        run: gradle -p android-leonida assembleRelease -PbaseUrl="${{ steps.url.outputs.base }}" -Pvc="${{ github.run_number }}" --no-daemon
+      - name: Prepara il file
+        run: cp android-leonida/app/build/outputs/apk/release/app-release.apk Taccuino-di-Leonida.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Taccuino-di-Leonida
+          path: Taccuino-di-Leonida.apk
+      - name: Pubblica nei Releases (indirizzo fisso)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete leonida-apk --yes --cleanup-tag || true
+          gh release create leonida-apk Taccuino-di-Leonida.apk \
+            --title "Taccuino di Leonida (versione 1.0.${{ github.run_number }})" \
+            --notes "APK per telefono e televisore Android. Installalo sopra la versione precedente: progressi e impostazioni restano." \
+            --latest=false
