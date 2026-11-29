@@ -68,6 +68,10 @@ La mappa usa Leaflet (`leonida/lib/`), con due sfondi: **Dettagliata** (tasselli
 - Campo `lm` = `["L123", dx, dy]`: il luogo è agganciato al punto gtadb `L123` (più uno spostamento). Ogni notte `tools/luoghi_gtadb.py` lo riallinea se gtadb.org corregge quel punto.
 - Campo `lk` = tipi di posto in inglese (`motel`, `hangar`, `gas station`...): per le "zone indicative" lo script propone nel rapporto i luoghi gtadb di quel tipo nei dintorni. Le proposte vanno controllate a mano.
 
+## Posizioni segnate dai giocatori
+
+Nella scheda veloce della mappa c'è "L'hai trovato? Segna il punto esatto": il punto resta sul telefono (campo `fix` nel salvataggio) e con Filtri → "Copia le tue posizioni" diventa un testo `id | x,y | nome` in coordinate del poster. Per metterle nell'app per tutti: aggiorna `p` di quel luogo e togli `Zona indicativa`.
+
 ## Regole sulle fonti (a norma di legge)
 
 - Dalle guide si prendono solo **fatti** (dove si trova un veicolo, un codice), riscritti con parole nostre, e ogni fonte è citata. Non si copiano testi, immagini o archivi di altri siti.

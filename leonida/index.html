@@ -95,6 +95,8 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .pp .vt{width:44px;height:30px}.pp .vt svg{width:38px;height:20px}
 .ppb{display:flex;gap:6px;flex-wrap:wrap}.ppb button{flex:1;min-height:38px;border-radius:9px;border:0;font:700 13px Archivo,sans-serif;cursor:pointer;background:#f3e6d8;color:#221a33;padding:0 10px}
 .ppb button.pr{background:var(--c);color:#fff}
+.ppfix{display:block;width:100%;margin-top:8px;min-height:34px;border-radius:9px;border:1px dashed #b9adc8;background:none;color:#4d4459;font:700 12.5px Archivo,sans-serif;cursor:pointer}
+.picking{cursor:crosshair!important}.picking .leaflet-interactive{cursor:crosshair}
 .leaflet-popup-content{margin:12px 14px;min-width:200px}
 .leaflet-popup-content-wrapper{border-radius:14px}
 .leaflet-control-attribution{font-size:10px}
@@ -292,7 +294,7 @@ function vGlyph(v){const t=VT[v];if(!t)return'';let g;
 function vIcon(v){const t=VT[v];if(!t)return'';return `<span class="vt" title="${t[0]}" aria-hidden="true"><svg viewBox="0 0 48 24">${vGlyph(v)}</svg></span>`}
 const CH=[1,2,3,4,5,6],chName=c=>c===6?'Finita':String(c);
 let flashId=null;
-let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0},v:3},sel=null,q='',zoom=1;
+let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0},fix:{},v:3},sel=null,q='',zoom=1;
 try{const o=JSON.parse(localStorage.getItem('leonida2')||'{}');if(o.v!==3){o.done={};o.rev={};o.lv=0;o.v=3}Object.assign(S,o)}catch(e){}
 const save=()=>{try{localStorage.setItem('leonida2',JSON.stringify(S))}catch(e){}};
 if(/[?&]tv=1/.test(location.search)||/(AtlanteApp|LeonidaApp)\/.* TV/.test(navigator.userAgent))document.body.classList.add('tv');
@@ -305,9 +307,9 @@ const pending={};
 let dlgFn=null,dlgBack=null;
 function ask(t,p,ok,fn){$('dlgta').hidden=true;dlgFn=fn;dlgBack=document.activeElement;$('dlgt').textContent=t;$('dlgp').textContent=p;$('dlgok').textContent=ok;$('dlg').classList.add('on');$('dlgno').focus()}
 function askText(t,p,ok,val,fn){ask(t,p,ok,()=>fn($('dlgta').value));const a=$('dlgta');a.hidden=false;a.value=val||'';setTimeout(()=>{a.focus();if(val)a.select()},50)}
-function closeDlg(){$('dlg').classList.remove('on');dlgFn=null;if(dlgBack&&dlgBack.isConnected)dlgBack.focus()}
+function closeDlg(){setTimeout(()=>{const n=$('dlgno');n.textContent='Annulla';n.onclick=null},0);$('dlg').classList.remove('on');dlgFn=null;if(dlgBack&&dlgBack.isConnected)dlgBack.focus()}
 const off=(id,k)=>{let h=7+k*131;for(const ch of id)h=(h*31+ch.charCodeAt(0))%9973;return (h%100/100-.5)*2.8};
-const pt=d=>{const ex=rev(d)>=3&&!d.tags.includes('Zona indicativa');return[d.p[0]/MW*100+(ex?0:off(d.id,0)),d.p[1]/MH*100+(ex?0:off(d.id,1)*MW/MH),ex]};
+const pt=d=>{const f=S.fix&&S.fix[d.id];if(f)return[f[0]/MW*100,f[1]/MH*100,true];const ex=rev(d)>=3&&!d.tags.includes('Zona indicativa');return[d.p[0]/MW*100+(ex?0:off(d.id,0)),d.p[1]/MH*100+(ex?0:off(d.id,1)*MW/MH),ex]};
 function controls(){
  $('chap').innerHTML=CH.filter(c=>!S.lock||c<=S.ch).map(c=>`<button data-c="${c}" aria-pressed="${S.ch===c}">${chName(c)}</button>`).join('')+
   (S.lock&&S.ch<6?`<button class="next" data-next="1">${S.ch===5?'Ho finito la storia':'Ho finito il cap. '+S.ch}</button>`:'');
@@ -380,6 +382,7 @@ function initMap(){if(map||!window.L)return;
  map.createPane('lbl').style.zIndex=450;
  lblLayer=L.layerGroup(LBL.map(([n,x,y,b])=>L.marker(LL(x,y),{pane:'lbl',interactive:false,keyboard:false,icon:L.divIcon({className:'lbi',iconSize:[0,0],html:`<span class="lb${b?' big':''}">${n}</span>`})})));
  areaLayer=L.layerGroup().addTo(map);markLayer=L.layerGroup().addTo(map);
+ map.on('click',onMapPick);
  map.on('zoomend',()=>{zcls();marks(!!(sel&&mk[sel]&&mk[sel].isPopupOpen&&mk[sel].isPopupOpen()))});map.on('popupclose',()=>{if(!rebuilding){sel=null;markSel()}});
  setMode();map.fitBounds(ISL);zcls();
  addEventListener('resize',()=>map.invalidateSize())}
@@ -391,8 +394,9 @@ function setMode(){if(!map)return;const det=S.mm==='det'&&!tilesBad;
  document.querySelectorAll('[data-mm]').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.mm==='det')===det))}
 function mapVisible(){const qq=q.toLowerCase();return D.filter(d=>d.p&&S.ml[d.t]&&open(d)&&(d.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
 function popHtml(d){const r=rev(d),c=CAT[d.t].c;
- return `<div class="pp" style="--c:${c}"><div class="t">${d.t==='c'?vIcon(d.v):''}<div><b>${esc(d.n)}</b><small>${d.t==='c'&&VT[d.v]?VT[d.v][0]:ONE[d.t]} · ${esc(d.a)}${(r<3||d.tags.includes('Zona indicativa'))?' · zona approssimata':''}</small></div></div>
- ${r>=1?`<p class="ph">${esc(d.h1)}</p>`:''}<div class="ppb"><button class="pr" data-act="card" data-id="${d.id}">Apri la scheda</button><button data-act="done" data-id="${d.id}">${S.done[d.id]?'Trovato ✓':'Segna trovato'}</button><button data-act="share" data-id="${d.id}" aria-label="Condividi il luogo">Condividi</button></div></div>`}
+ return `<div class="pp" style="--c:${c}"><div class="t">${d.t==='c'?vIcon(d.v):''}<div><b>${esc(d.n)}</b><small>${d.t==='c'&&VT[d.v]?VT[d.v][0]:ONE[d.t]} · ${esc(d.a)}${S.fix[d.id]?' · punto segnato da te':d.tags.includes('Zona indicativa')?' · zona approssimata':r<3?' · zona: il punto esatto si vede dal grado Posizione':' · punto esatto'}</small></div></div>
+ ${r>=1?`<p class="ph">${esc(d.h1)}</p>`:''}<div class="ppb"><button class="pr" data-act="card" data-id="${d.id}">Apri la scheda</button><button data-act="done" data-id="${d.id}">${S.done[d.id]?'Trovato ✓':'Segna trovato'}</button><button data-act="share" data-id="${d.id}" aria-label="Condividi il luogo">Condividi</button></div>
+ <button class="ppfix" data-act="fix" data-id="${d.id}">${S.fix[d.id]?'Posizione segnata da te · cambia o togli':'L\'hai trovato? Segna il punto esatto'}</button></div>`}
 function marks(reopen){if(!map)return;rebuilding=true;markLayer.clearLayers();areaLayer.clearLayers();mk={};rebuilding=false;
  const z=map.getZoom(),clu=z<(S.mm==='det'&&!tilesBad?2.75:1.25),cells={},solo=[];
  for(const d of mapVisible()){const[x,y,ex]=pt(d),ll=LL(x*16.5,y*22.7),it={d,ll,ex};
@@ -406,7 +410,7 @@ function marks(reopen){if(!map)return;rebuilding=true;markLayer.clearLayers();ar
   const m=L.marker(ll,{title:d.n,alt:d.n,riseOnHover:true,zIndexOffset:sel===d.id?1000:0,
    icon:L.divIcon({className:'',iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-12],html:`<div class="mk${ex?'':' ap'}${S.done[d.id]?' done':''}${sel===d.id?' sel':''}" style="--c:${c}">${glyph(d)}</div>`})});
   m.bindPopup(()=>popHtml(d),{maxWidth:290,autoPanPaddingTopLeft:[10,70],autoPanPaddingBottomRight:[60,20]});
-  m.on('click',()=>{sel=d.id;markSel()});mk[d.id]=m;markLayer.addLayer(m)}
+  m.on('click',()=>{if(fixId){fixId=null;map.getContainer().classList.remove('picking');toast('Annullato.')}sel=d.id;markSel()});mk[d.id]=m;markLayer.addLayer(m)}
  if(reopen&&sel&&mk[sel])mk[sel].openPopup()}
 function markSel(){for(const id in mk){const e=mk[id].getElement();if(e)e.querySelector('.mk').classList.toggle('sel',id===sel);mk[id].setZIndexOffset(id===sel?1000:0)}
  document.querySelectorAll('.card.sel').forEach(k=>k.classList.remove('sel'));if(sel&&$('k-'+sel))$('k-'+sel).classList.add('sel')}
@@ -425,6 +429,15 @@ function shareLoc(id){const d=D.find(x=>x.id===id);if(!d)return;const url=locati
  if(navigator.share)navigator.share({title:d.n+' · Taccuino di Leonida',url}).catch(()=>{});
  else if(navigator.clipboard)navigator.clipboard.writeText(url).then(()=>toast('Link copiato: chi lo apre vede questo luogo solo se è già arrivato a quel capitolo.'),()=>toast(url,8000));
  else toast(url,8000)}
+let fixId=null;
+function startFix(id){const d=D.find(x=>x.id===id);if(!d)return;map.closePopup();
+ if(S.fix[id]){ask('Posizione segnata da te','Vuoi spostare il punto o tornare alla posizione della guida?','Sposta il punto',()=>{fixId=id;fixHint()});
+  setTimeout(()=>{const no=$('dlgno');no.textContent='Torna alla guida';no.onclick=()=>{delete S.fix[id];save();marks();fpanel();toast('Tornata la posizione della guida.');no.textContent='Annulla';no.onclick=null}},0);return}
+ fixId=id;fixHint()}
+function fixHint(){map.getContainer().classList.add('picking');toast('Ingrandisci e tocca sulla mappa il punto esatto in cui l\'hai trovato. Per annullare tocca di nuovo un\'icona.',6000)}
+function onMapPick(e){if(!fixId)return;const id=fixId;fixId=null;map.getContainer().classList.remove('picking');
+ const x=Math.round((e.latlng.lng*4-TS.tx)/TS.sx),y=Math.round((-e.latlng.lat*4-TS.ty)/TS.sy);S.fix[id]=[x,y];save();sel=id;marks(true);fpanel();
+ toast('Punto salvato su questo telefono. Con "Copia le tue posizioni" in Filtri puoi mandarle per correggere l\'app per tutti.',5000)}
 let toastT;function toast(t,ms=3500){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>e.classList.remove('on'),ms)}
 function fpanel(){const P=$('fpanel');if(!P)return;
  const cnt=k=>D.filter(d=>d.t===k&&d.p&&open(d)).length,vs=Object.keys(VT).filter(k=>D.some(d=>d.t==='c'&&d.v===k&&d.p&&open(d)));
@@ -433,7 +446,8 @@ function fpanel(){const P=$('fpanel');if(!P)return;
  <h4>Categorie</h4>${Object.entries(CAT).map(([k,c])=>`<label style="--c:${c.c}"><i>${k==='c'?`<svg viewBox="0 0 48 24">${vGlyph('sport')}</svg>`:`<svg viewBox="0 0 24 24">${GL[k]}</svg>`}</i><span>${c.n}</span><small>${cnt(k)}</small><input type="checkbox" data-ml="${k}"${S.ml[k]?' checked':''}></label>`).join('')}
  ${S.ml.c?`<h4>Tipo di veicolo</h4><label style="--c:${CAT.c.c}"><i></i><span>Tutti</span><input type="radio" name="fvt" value=""${!S.vt?' checked':''}></label>${vs.map(k=>`<label style="--c:${CAT.c.c}"><i><svg viewBox="0 0 48 24">${vGlyph(k)}</svg></i><span>${VT[k][0]}</span><small>${D.filter(d=>d.t==='c'&&d.v===k&&d.p&&open(d)).length}</small><input type="radio" name="fvt" value="${k}"${S.vt===k?' checked':''}></label>`).join('')}`:''}
  <h4>Progressi</h4><label><span>Nascondi già trovati</span><input type="checkbox" id="fhide"${S.hide?' checked':''}></label>
- <div class="fb"><button data-bk="exp">Copia salvataggio</button><button data-bk="imp">Incolla salvataggio</button></div>`}
+ <div class="fb"><button data-bk="exp">Copia salvataggio</button><button data-bk="imp">Incolla salvataggio</button></div>
+ ${Object.keys(S.fix||{}).length?`<div class="fb"><button data-bk="fix">Copia le tue posizioni (${Object.keys(S.fix).length})</button></div>`:''}`}
 function mapClick(b){
  if(b.dataset.mm){if(b.dataset.mm==='det'&&tilesBad){toast('La mappa dettagliata non è ancora sul sito: avvia il workflow "Scarica mappa Leonida" su GitHub.',6000);return true}
   S.mm=b.dataset.mm;save();setMode();return true}
@@ -442,11 +456,13 @@ function mapClick(b){
  if(b.id==='zfs'){fs(!$('mapwrap').classList.contains('fs'));return true}
  if(b.id==='mfil'){const o=$('fpanel').hidden;$('fpanel').hidden=!o;b.setAttribute('aria-expanded',o);return true}
  if(b.dataset.fall!=null){const on=b.dataset.fall==='1'?1:0;S.ml={c:on,h:on,s:on};if(on)S.vt='';save();all();return true}
- if(b.dataset.bk==='exp'){const t='LEONIDA1:'+btoa(unescape(encodeURIComponent(JSON.stringify({done:S.done,rev:S.rev,ch:S.ch,lv:S.lv}))));
+ if(b.dataset.bk==='exp'){const t='LEONIDA1:'+btoa(unescape(encodeURIComponent(JSON.stringify({done:S.done,rev:S.rev,ch:S.ch,lv:S.lv,fix:S.fix}))));
   askText('Il tuo salvataggio','Copia questo testo e incollalo sull\'altro telefono con "Incolla salvataggio". Contiene solo i luoghi trovati, i suggerimenti scoperti e il capitolo.','Copia',t,()=>{if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>toast('Salvataggio copiato.'),()=>{})});return true}
+ if(b.dataset.bk==='fix'){const t='POSIZIONI LEONIDA\n'+Object.entries(S.fix).map(([id,[x,y]])=>{const d=D.find(z=>z.id===id);return `${id} | ${x},${y} | ${d?d.n:''}`}).join('\n');
+  askText('Le tue posizioni','Copia questo testo e mandalo nella chat di Claude: le posizioni verranno controllate e messe nell\'app per tutti.','Copia',t,()=>{if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>toast('Posizioni copiate.'),()=>{})});return true}
  if(b.dataset.bk==='imp'){askText('Incolla il salvataggio','Incolla qui il testo copiato dall\'altro telefono (inizia con LEONIDA1:).','Carica','',t=>{if(!t||!t.trim())return;
   try{const o=JSON.parse(decodeURIComponent(escape(atob(t.trim().replace(/^LEONIDA1:/,'')))));
-   setTimeout(()=>ask('Sostituire i tuoi progressi?',`Il salvataggio ha ${Object.keys(o.done||{}).length} luoghi trovati, capitolo ${o.ch||1}. I progressi attuali di questo telefono verranno sostituiti.`,'Sì, sostituisci',()=>{S.done=o.done||{};S.rev=o.rev||{};S.ch=o.ch||1;S.lv=o.lv||0;save();all();toast('Progressi caricati.')}),50)}
+   setTimeout(()=>ask('Sostituire i tuoi progressi?',`Il salvataggio ha ${Object.keys(o.done||{}).length} luoghi trovati, capitolo ${o.ch||1}. I progressi attuali di questo telefono verranno sostituiti.`,'Sì, sostituisci',()=>{S.done=o.done||{};S.rev=o.rev||{};S.ch=o.ch||1;S.lv=o.lv||0;S.fix=o.fix||S.fix||{};save();all();toast('Progressi caricati.')}),50)}
   catch(e){toast('Questo testo non è un salvataggio valido.')}});return true}
  return false}
 document.addEventListener('change',e=>{const t=e.target;if(!t.closest('#fpanel'))return;
@@ -474,6 +490,7 @@ document.addEventListener('click',e=>{
  if(a==='map')return focusPin(id);
  if(a==='card')return showCard(id);
  if(a==='share')return shareLoc(id);
+ if(a==='fix')return startFix(id);
  if(a==='done'){if(S.done[id])delete S.done[id];else S.done[id]=1}
  if(a==='next'){const r=rev(d);if(STEP[r+1].ask)pending[id]=1;else S.rev[id]=r+1}
  if(a==='no')delete pending[id];
