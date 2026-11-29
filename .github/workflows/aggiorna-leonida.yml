@@ -2,6 +2,7 @@
 # Legge le guide elencate in tools/fonti.json e, per ogni luogo, conta quante lo citano e confermano i codici.
 # Può solo: segnare un luogo come confermato, oppure nasconderlo con "Codice da ricontrollare".
 # Non scrive mai testi nuovi: le possibili novità finiscono in tools/rapporto_fonti.md.
+# Rispetta il robots.txt di ogni sito e si presenta come TaccuinoLeonidaBot. Allinea i punti ai luoghi di gtadb.org (CC BY 4.0).
 # Si può avviare anche a mano: scheda "Actions" → "Verifica luoghi Leonida" → "Run workflow".
 name: Verifica luoghi Leonida
 on:
@@ -24,6 +25,11 @@ jobs:
           python-version: '3.12'
       - name: Controlla i luoghi sulle guide online
         run: python tools/aggiorna_dati.py
+      - name: Posizioni più precise dai luoghi di gtadb.org (CC BY 4.0)
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/rolux/gtadb.org /tmp/gtadb || exit 0
+          git -C /tmp/gtadb sparse-checkout set --no-cone /map/data/6/landmarks.json /LICENSE-DATA || exit 0
+          python tools/luoghi_gtadb.py /tmp/gtadb/map/data/6/landmarks.json
       - name: Controllo anti-spoiler e formato
         run: python tools/verifica_dati.py
       - name: Pubblica se è cambiato
