@@ -32,7 +32,8 @@ Chi usa l'app non deve scoprire nulla della trama. Quindi, nei testi (`n`, `a`, 
  "vid":"IDvideo11ch","src":"Fonte 1, Fonte 2"}
 ```
 - `t`: `c` auto, `h` covo, `s` cassaforte fuori dai covi.
-- `v` (solo per le auto): tipo di veicolo per l'icona, uno tra `super`, `sport`, `muscle`, `suv`, `pickup`, `berlina`, `epoca`, `buggy`, `moto`.
+- `v` (solo per le auto): tipo di veicolo per l'icona, uno tra `super`, `sport`, `muscle`, `suv`, `pickup`, `berlina`, `epoca`, `buggy`, `moto`, `furgone`, `bici`, `barca`, `aereo`, `elicottero`, `caddy` (golf cart), `scooter` (scooter per anziani).
+- Tag `Zona indicativa`: il punto sulla mappa è il centro del quartiere, non l'indirizzo. Anche al livello "Posizione" la mappa mostra il cerchio e non lo spillo. I veicoli unici ("Standout") aggiunti il 29/11 hanno tutti questo tag: quando una guida dà il punto preciso, correggi `p` e togli il tag.
 - I gradi d'aiuto vanno dal più vago al più preciso: `a` → `h1` → `h2` → `pos` → `codes`. L'indizio `h1` non deve dire il nome del posto.
 - `src`: fonti separate da virgola (l'app conta le virgole per decidere se il luogo è confermato).
 - `vid`: solo l'ID YouTube (11 caratteri) di un video specifico sul luogo, con titolo e descrizione coerenti con le guide; altrimenti `null`. Preferisci IGN e canali di guide.

@@ -36,7 +36,8 @@ PROIBITI = [
 
 CAMPI = {'t', 'n', 'a', 'p', 'ch', 'tags', 'h1', 'h2', 'pos', 'codes', 'vid', 'src'}
 OPZIONALI = {'k', 'auto', 'v'}   # parole chiave per le fonti, risultati della verifica notturna, tipo di veicolo
-TIPI = {'super', 'sport', 'muscle', 'suv', 'pickup', 'berlina', 'epoca', 'buggy', 'moto'}
+TIPI = {'super', 'sport', 'muscle', 'suv', 'pickup', 'berlina', 'epoca', 'buggy', 'moto',
+        'furgone', 'bici', 'barca', 'aereo', 'elicottero', 'caddy', 'scooter'}
 MAP_W, MAP_H = 1650, 2270
 
 

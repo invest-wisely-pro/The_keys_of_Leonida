@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-11-29",
- "note": "Aggiunte la Grotti Cheetah 1010 e il Thrax personalizzato di Starfish Island; Brimstone Golfer spostata a Leaf Links; dettagli su Drifter Elegy e Vamos.",
+ "note": "Aggiunti 196 veicoli unici (Standout) con un filtro per tipo; Grotti Cheetah 1010 e Thrax personalizzato di Starfish Island; Brimstone Golfer spostata a Leaf Links.",
  "luoghi": [
   {
    "t": "c",
@@ -360,7 +360,8 @@
    "vid": null,
    "src": "GTA Scoop, GTABase",
    "k": [
-    "itali rsx"
+    "itali rsx",
+    "dolce vita rsx"
    ],
    "auto": {
     "menzioni": 3,
@@ -1254,7 +1255,8 @@
    "src": "GTA Scoop, Timesaver",
    "k": [
     "leopard-print supercar",
-    "leopard print supercar"
+    "leopard print supercar",
+    "big cat furia"
    ],
    "auto": {
     "menzioni": 2,
@@ -3051,6 +3053,4505 @@
     "1010 murals"
    ],
    "v": "super"
+  },
+  {
+   "t": "c",
+   "n": "Beer Nuts Yosemite",
+   "a": "Port Gellhorn",
+   "p": [
+    513,
+    802
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Leonida Man». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Davanti a una casa di Port Gellhorn. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "beer nuts yosemite"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Burning Cypher",
+   "a": "Port Gellhorn",
+   "p": [
+    500,
+    805
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva. È chiusa in un container o in una cassa.",
+   "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
+   "pos": "In un container per spedizioni a Port Gellhorn. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "burning cypher"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Busted Cheater Rebel",
+   "a": "Port Gellhorn",
+   "p": [
+    500,
+    798
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Leonida Man». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "A Port Gellhorn, presso la casa di una coppia di sposini. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "busted cheater rebel"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Candyman Scorcher",
+   "a": "Port Gellhorn",
+   "p": [
+    517,
+    822
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una bicicletta della collezione «Pedal Power». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Fuori da un minimarket di Port Gellhorn. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "candyman scorcher"
+   ],
+   "v": "bici"
+  },
+  {
+   "t": "c",
+   "n": "Cheshire Rebel",
+   "a": "Port Gellhorn",
+   "p": [
+    509,
+    799
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Demolition Derby». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage nei dintorni di Port Gellhorn. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "cheshire rebel"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Circles of Hell Youga",
+   "a": "Port Gellhorn",
+   "p": [
+    495,
+    816
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone. È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "A Port Gellhorn, presso un gruppo di fan dell'occulto (furgone in stile metal). Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "circles of hell youga"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "DriveShaft Marshall",
+   "a": "Port Gellhorn",
+   "p": [
+    512,
+    812
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un SUV della collezione «DriveShaft Famous». È all'aperto, da qualche parte nel quartiere.",
+   "h2": "Gira con calma per le strade della zona.",
+   "pos": "Nella zona di Port Gellhorn. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "driveshaft marshall"
+   ],
+   "v": "suv"
+  },
+  {
+   "t": "c",
+   "n": "Fruit Outlet Walton",
+   "a": "Port Gellhorn",
+   "p": [
+    496,
+    812
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up. È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "A Port Gellhorn, usato come insegna da una bancarella di frutta. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "fruit outlet walton"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Ghost Cruiser",
+   "a": "Port Gellhorn",
+   "p": [
+    500,
+    813
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una bicicletta della collezione «Pedal Power». È all'aperto, da qualche parte nel quartiere.",
+   "h2": "Gira con calma per le strade della zona.",
+   "pos": "Accanto a un memoriale a bordo strada a Port Gellhorn. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "ghost cruiser"
+   ],
+   "v": "bici"
+  },
+  {
+   "t": "c",
+   "n": "Glacier Erode",
+   "a": "Port Gellhorn",
+   "p": [
+    505,
+    810
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una bicicletta della collezione «Pedal Power». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Sul retro di un negozio di Port Gellhorn. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "glacier erode"
+   ],
+   "v": "bici"
+  },
+  {
+   "t": "c",
+   "n": "Love Buggy Outlaw",
+   "a": "Port Gellhorn",
+   "p": [
+    504,
+    819
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un fuoristrada leggero della collezione «Mudder». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage di Port Gellhorn. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "love buggy outlaw"
+   ],
+   "v": "buggy"
+  },
+  {
+   "t": "c",
+   "n": "Monster Futo",
+   "a": "Port Gellhorn",
+   "p": [
+    506,
+    822
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva. È chiusa in un container o in una cassa.",
+   "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
+   "pos": "In un container per spedizioni a Port Gellhorn. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "monster futo"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Mud Crasher Rancher",
+   "a": "Port Gellhorn",
+   "p": [
+    507,
+    804
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up. È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un box chiuso a Port Gellhorn. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "mud crasher rancher"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Partytime Caddy",
+   "a": "Port Gellhorn",
+   "p": [
+    503,
+    806
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un golf cart della collezione «Leonida Man». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Fuori da un discount di Port Gellhorn. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "partytime caddy"
+   ],
+   "v": "caddy"
+  },
+  {
+   "t": "c",
+   "n": "She's All That Blista",
+   "a": "Port Gellhorn",
+   "p": [
+    493,
+    802
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto della collezione «Girlypop». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Fuori da un negozio di prodotti di bellezza a Port Gellhorn. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "she's all that blista"
+   ],
+   "v": "berlina"
+  },
+  {
+   "t": "c",
+   "n": "Shining Sea Squalo",
+   "a": "Port Gellhorn",
+   "p": [
+    495,
+    804
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una barca della collezione «Patriot». È sull'acqua o vicino a un molo.",
+   "h2": "Segui la riva e guarda i pontili.",
+   "pos": "Ormeggiata a un molo di Port Gellhorn. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "shining sea squalo"
+   ],
+   "v": "barca"
+  },
+  {
+   "t": "c",
+   "n": "Smokescreen Carbon RS",
+   "a": "Port Gellhorn",
+   "p": [
+    494,
+    810
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto. È chiusa in un container o in una cassa.",
+   "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
+   "pos": "In un cantiere edile di Port Gellhorn, dentro un container. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "smokescreen carbon rs"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Yesteryear Boomazoom",
+   "a": "Port Gellhorn",
+   "p": [
+    513,
+    802
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: uno scooter per anziani della collezione «Leonida Man». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Dietro un negozio dell'usato a Port Gellhorn. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "yesteryear boomazoom"
+   ],
+   "v": "scooter"
+  },
+  {
+   "t": "c",
+   "n": "1776 Phantom",
+   "a": "Ambrosia",
+   "p": [
+    922,
+    806
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone della collezione «Patriot». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Allo stabilimento Allied Crystal di Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "1776 phantom"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "Allegiance Dorado",
+   "a": "Ambrosia",
+   "p": [
+    922,
+    798
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un SUV della collezione «Patriot». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "In un autolavaggio di Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "allegiance dorado"
+   ],
+   "v": "suv"
+  },
+  {
+   "t": "c",
+   "n": "Blue Drake Penumbra",
+   "a": "Ambrosia",
+   "p": [
+    911,
+    802
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva della collezione «Stock Car». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "All'Ambrosia Raceway. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "blue drake penumbra"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Emancipator Stallion",
+   "a": "Ambrosia",
+   "p": [
+    923,
+    804
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «Ripped & Shredded». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage nei dintorni di Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "emancipator stallion"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Final Chapter Avarus",
+   "a": "Ambrosia",
+   "p": [
+    907,
+    809
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Chopper». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Presso una casa di periferia ad Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "final chapter avarus"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Getaway Grouse",
+   "a": "Ambrosia",
+   "p": [
+    927,
+    803
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto della collezione «Demolition Derby». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage di Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "getaway grouse"
+   ],
+   "v": "berlina"
+  },
+  {
+   "t": "c",
+   "n": "Gold Rope Infernus",
+   "a": "Ambrosia",
+   "p": [
+    921,
+    807
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una supercar della collezione «Blinged Up». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Davanti a una casa di Ambrosia. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "gold rope infernus"
+   ],
+   "v": "super"
+  },
+  {
+   "t": "c",
+   "n": "Henshaw Rhode",
+   "a": "Lake Leonida",
+   "p": [
+    941,
+    744
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una barca della collezione «Patriot». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Sul Lake Leonida, vicino ad Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "henshaw rhode"
+   ],
+   "v": "barca"
+  },
+  {
+   "t": "c",
+   "n": "Holdout Sungrazer",
+   "a": "Ambrosia",
+   "p": [
+    927,
+    811
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto della collezione «Retro». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Presso una casa accanto all'ampliamento di una fabbrica, ad Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "holdout sungrazer"
+   ],
+   "v": "berlina"
+  },
+  {
+   "t": "c",
+   "n": "Murica Dominator",
+   "a": "Ambrosia",
+   "p": [
+    911,
+    808
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «Stock Car». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "All'Ambrosia Raceway Park. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "murica dominator"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Old Glory Caracara",
+   "a": "Ambrosia",
+   "p": [
+    927,
+    800
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Patriot». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Allo stabilimento Allied Crystal di Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "old glory caracara"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Revenant Gauntlet",
+   "a": "Ambrosia",
+   "p": [
+    903,
+    820
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «Ripped & Shredded». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "In un fienile di Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "revenant gauntlet"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Sweet Land Caddy",
+   "a": "Ambrosia",
+   "p": [
+    905,
+    811
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un golf cart della collezione «Patriot». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Al mercatino delle pulci di Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "sweet land caddy"
+   ],
+   "v": "caddy"
+  },
+  {
+   "t": "c",
+   "n": "Trash Rebel",
+   "a": "Ambrosia",
+   "p": [
+    918,
+    813
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Demolition Derby». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Presso una roulotte ad Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "trash rebel"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Bugstars Burrito",
+   "a": "Capri",
+   "p": [
+    472,
+    1206
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone della collezione «Throwback». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Davanti a una casa di Capri. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "bugstars burrito"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "Buttermilk Comet Retro",
+   "a": "Capri",
+   "p": [
+    469,
+    1189
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva della collezione «Blinged Up». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Presso una villa sulla costa di Capri. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "buttermilk comet retro"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Citrus Ganado",
+   "a": "Capri",
+   "p": [
+    466,
+    1204
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «Ripped & Shredded». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Presso una casa nei dintorni di Capri. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "citrus ganado"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Enforcer Coquette",
+   "a": "Capri",
+   "p": [
+    483,
+    1196
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva della collezione «Law & Order». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Esposta fuori dal comando di polizia di Capri. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "enforcer coquette"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "GILF Windsor",
+   "a": "Capri",
+   "p": [
+    463,
+    1205
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto. È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Davanti a una residenza di lusso a Capri. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "gilf windsor"
+   ],
+   "v": "berlina"
+  },
+  {
+   "t": "c",
+   "n": "Ghosts Exposed Parkland",
+   "a": "Capri",
+   "p": [
+    473,
+    1207
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto della collezione «Leonida Man». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Nel vialetto di una casa decorata per Halloween, a Capri. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "ghosts exposed parkland"
+   ],
+   "v": "berlina"
+  },
+  {
+   "t": "c",
+   "n": "Jackals Caracara",
+   "a": "Capri",
+   "p": [
+    482,
+    1185
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Clout Chaser». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Allo stadio di Capri. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "jackals caracara"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Party Girl Penumbra",
+   "a": "Capri",
+   "p": [
+    478,
+    1202
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva della collezione «Girlypop». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Nel parcheggio di un hotel di Capri. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "party girl penumbra"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Pixel Elegy",
+   "a": "Capri",
+   "p": [
+    475,
+    1188
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva. È chiusa in un container o in una cassa.",
+   "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
+   "pos": "In un container per spedizioni a Capri. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "pixel elegy"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Red Hot Hustler",
+   "a": "Capri",
+   "p": [
+    479,
+    1199
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto d'epoca della collezione «Hot Rods». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Presso un hotel sul lungomare di Capri. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "red hot hustler"
+   ],
+   "v": "epoca"
+  },
+  {
+   "t": "c",
+   "n": "Seaspray Emerus",
+   "a": "Capri",
+   "p": [
+    482,
+    1202
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una supercar della collezione «Stock Car». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage di Capri. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "seaspray emerus"
+   ],
+   "v": "super"
+  },
+  {
+   "t": "c",
+   "n": "Splattered Vitello",
+   "a": "Capri",
+   "p": [
+    476,
+    1195
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva. È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Davanti a una casa di Capri decorata con schizzi di vernice, come l'auto. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "splattered vitello"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Springtime Sungrazer",
+   "a": "Capri",
+   "p": [
+    487,
+    1189
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto della collezione «Retro». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Fuori da un negozio di antiquariato a Capri. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "springtime sungrazer"
+   ],
+   "v": "berlina"
+  },
+  {
+   "t": "c",
+   "n": "Cousin Carlo's Akane",
+   "a": "Key Lento",
+   "p": [
+    938,
+    1894
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto della collezione «Topper». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Presso una pizzeria di Key Lento. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "cousin carlo's akane"
+   ],
+   "v": "berlina"
+  },
+  {
+   "t": "c",
+   "n": "DriveShaft Hustler",
+   "a": "Key Lento",
+   "p": [
+    952,
+    1897
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto d'epoca. È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "A Key Lento, presso la casa di un anziano residente. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "driveshaft hustler"
+   ],
+   "v": "epoca"
+  },
+  {
+   "t": "c",
+   "n": "Flower Child Woodland",
+   "a": "Key Lento",
+   "p": [
+    946,
+    1878
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto. È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Accanto allo studio di una sensitiva a Key Lento. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "flower child woodland"
+   ],
+   "v": "berlina"
+  },
+  {
+   "t": "c",
+   "n": "Revolutionary Azure",
+   "a": "Key Lento",
+   "p": [
+    947,
+    1874
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una barca. È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Davanti a una casa di Key Lento. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "revolutionary azure"
+   ],
+   "v": "barca"
+  },
+  {
+   "t": "c",
+   "n": "Rudolph Tao",
+   "a": "Key Lento",
+   "p": [
+    938,
+    1895
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una barca della collezione «Leonida Man». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Davanti a una casa di Key Lento. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "rudolph tao"
+   ],
+   "v": "barca"
+  },
+  {
+   "t": "c",
+   "n": "Shrimp and Save Shifter",
+   "a": "Key Lento",
+   "p": [
+    949,
+    1892
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone della collezione «Topper». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Presso un ristorante di gamberi a Key Lento. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "shrimp and save shifter"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "Street Art Squalo",
+   "a": "Key Lento",
+   "p": [
+    929,
+    1891
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una barca. È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Davanti a una casa di Key Lento. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "street art squalo"
+   ],
+   "v": "barca"
+  },
+  {
+   "t": "c",
+   "n": "Tropic Dawn Youga",
+   "a": "Key Lento",
+   "p": [
+    929,
+    1890
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone della collezione «Fine Art». È all'aperto, da qualche parte nel quartiere.",
+   "h2": "Gira con calma per le strade della zona.",
+   "pos": "Presso un'officina per barche a Key Lento. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "tropic dawn youga"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "Turbo Ruiner",
+   "a": "Key Lento",
+   "p": [
+    943,
+    1884
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car. È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Nel cortile di una casa di Key Lento. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "turbo ruiner"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Twinstripe Vigero",
+   "a": "Key Lento",
+   "p": [
+    939,
+    1879
+   ],
+   "ch": 3,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva. È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Fuori da un club privato nel sud di Key Lento. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "twinstripe vigero"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Azalea Street Blazer",
+   "a": "Watson Bay",
+   "p": [
+    713,
+    1581
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un fuoristrada leggero della collezione «Girlypop». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Davanti a una casa di Watson Bay. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "azalea street blazer"
+   ],
+   "v": "buggy"
+  },
+  {
+   "t": "c",
+   "n": "Cold Case L35P",
+   "a": "Watson Bay",
+   "p": [
+    725,
+    1588
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una barca della collezione «Law & Order». È sull'acqua o vicino a un molo.",
+   "h2": "Segui la riva e guarda i pontili.",
+   "pos": "Nelle paludi di Watson Bay. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "cold case l35p"
+   ],
+   "v": "barca"
+  },
+  {
+   "t": "c",
+   "n": "DriveShaft Journey",
+   "a": "Watson Bay",
+   "p": [
+    722,
+    1585
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone della collezione «DriveShaft Famous». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Presso una casa di Watson Bay. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "driveshaft journey"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "Erotic Journey",
+   "a": "Watson Bay",
+   "p": [
+    727,
+    1596
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone della collezione «Leonida Man». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "In un campeggio per camper a Watson Bay. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "erotic journey"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "King of Swing Youga",
+   "a": "Watson Bay",
+   "p": [
+    724,
+    1602
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone della collezione «Fine Art». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "In un campeggio per camper a Watson Bay. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "king of swing youga"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "Magma Cliffhanger",
+   "a": "Watson Bay",
+   "p": [
+    704,
+    1592
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Retro». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Presso una baracca sull'acqua a Watson Bay. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "magma cliffhanger"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Mountain Yosemite",
+   "a": "Watson Bay",
+   "p": [
+    713,
+    1595
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «All-Terrain». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Presso una casa di Watson Bay. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "mountain yosemite"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Rocket Slamvan",
+   "a": "Watson Bay",
+   "p": [
+    721,
+    1588
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Hot Rods». È sull'acqua o vicino a un molo.",
+   "h2": "Segui la riva e guarda i pontili.",
+   "pos": "Al porticciolo di Watson Bay. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "rocket slamvan"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Soaring Phoenix",
+   "a": "Watson Bay",
+   "p": [
+    707,
+    1600
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «Ripped & Shredded». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage di Watson Bay. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "soaring phoenix"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Acid Youga",
+   "a": "Gellhorn",
+   "p": [
+    558,
+    1001
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone della collezione «Fine Art». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Presso una casa delle feste vicino al Gellhorn Raceway. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "acid youga"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "Chrome Street Blazer",
+   "a": "Gellhorn",
+   "p": [
+    562,
+    1000
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un fuoristrada leggero. È chiusa in un container o in una cassa.",
+   "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
+   "pos": "In una cassa per spedizioni a bordo strada, zona Gellhorn. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "chrome street blazer"
+   ],
+   "v": "buggy"
+  },
+  {
+   "t": "c",
+   "n": "Darkling Dominator",
+   "a": "Gellhorn",
+   "p": [
+    554,
+    1002
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «Stock Car». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Al Gellhorn International Raceway. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "darkling dominator"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "DriveShaft Sovereign",
+   "a": "Gellhorn",
+   "p": [
+    559,
+    1008
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «DriveShaft Famous». È all'aperto, da qualche parte nel quartiere.",
+   "h2": "Gira con calma per le strade della zona.",
+   "pos": "Nella zona di Gellhorn. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "driveshaft sovereign"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Elven Queen Youga",
+   "a": "Gellhorn",
+   "p": [
+    567,
+    1004
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone. È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Davanti a una casa delle feste vicino al Gellhorn Raceway. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "elven queen youga"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "Smush! Ganado",
+   "a": "South Kelly County",
+   "p": [
+    646,
+    1148
+   ],
+   "ch": null,
+   "tags": [
+    "Posizione discussa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «Topper». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Accanto all'insegna di un bar di succhi abbandonato, zona Gellhorn / South Kelly County. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "smush! ganado"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Status RSX",
+   "a": "Gellhorn",
+   "p": [
+    571,
+    998
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva. È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Al Gellhorn International Raceway. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "status rsx"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Ambergris Torlan",
+   "a": "Waning Sands",
+   "p": [
+    1215,
+    742
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una barca. È sull'acqua o vicino a un molo.",
+   "h2": "Segui la riva e guarda i pontili.",
+   "pos": "In una rimessa per barche a Waning Sands. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "ambergris torlan"
+   ],
+   "v": "barca"
+  },
+  {
+   "t": "c",
+   "n": "Cotton Candy Devanity",
+   "a": "Waning Sands",
+   "p": [
+    1226,
+    737
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «Girlypop». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage di Waning Sands. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "cotton candy devanity"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Gold Scarab Windsor",
+   "a": "Waning Sands",
+   "p": [
+    1227,
+    735
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto della collezione «Blinged Up». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Presso una grande proprietà a Waning Sands. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "gold scarab windsor"
+   ],
+   "v": "berlina"
+  },
+  {
+   "t": "c",
+   "n": "Jackals Sanchez",
+   "a": "Waning Sands",
+   "p": [
+    1209,
+    733
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Clout Chaser». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Alla pista di motocross di Waning Sands. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "jackals sanchez"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Memorial Sanchez",
+   "a": "Waning Sands",
+   "p": [
+    1220,
+    753
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Race Bikes». È all'aperto, da qualche parte nel quartiere.",
+   "h2": "Gira con calma per le strade della zona.",
+   "pos": "Nella zona di Waning Sands. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "memorial sanchez"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Pink Champagne Caddy",
+   "a": "Waning Sands",
+   "p": [
+    1222,
+    743
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un golf cart della collezione «Girlypop». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Presso una casa di periferia a Waning Sands. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "pink champagne caddy"
+   ],
+   "v": "caddy"
+  },
+  {
+   "t": "c",
+   "n": "Queen Bee Paragon",
+   "a": "Waning Sands",
+   "p": [
+    1209,
+    738
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva della collezione «Blinged Up». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Davanti a un'enorme proprietà a Waning Sands. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "queen bee paragon"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Rampant Stallion",
+   "a": "Waning Sands",
+   "p": [
+    1212,
+    751
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «Hot Rods». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage di Waning Sands. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "rampant stallion"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Cellerica Caddy",
+   "a": "Belville",
+   "p": [
+    1076,
+    908
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un golf cart. È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Nel campus di un'organizzazione a Belville (la usano per spostarsi). Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "cellerica caddy"
+   ],
+   "v": "caddy"
+  },
+  {
+   "t": "c",
+   "n": "Glitterbomb APOC",
+   "a": "Belville",
+   "p": [
+    1078,
+    905
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva della collezione «Girlypop». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Presso una casa di periferia a Belville. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "glitterbomb apoc"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Hung Carbon RS",
+   "a": "Belville",
+   "p": [
+    1039,
+    870
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto. È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Appesa a un albero vicino a un bar di motociclisti, zona Belville. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "hung carbon rs"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Pink Licorice Astron",
+   "a": "Belville",
+   "p": [
+    1084,
+    908
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un SUV della collezione «Girlypop». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "Nel garage di una casa a Belville. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "pink licorice astron"
+   ],
+   "v": "suv"
+  },
+  {
+   "t": "c",
+   "n": "Pink Sunset Baller",
+   "a": "Belville",
+   "p": [
+    1081,
+    895
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un SUV della collezione «Blinged Up». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage di periferia a Belville. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "pink sunset baller"
+   ],
+   "v": "suv"
+  },
+  {
+   "t": "c",
+   "n": "Blood Fever Sovereign",
+   "a": "La Perle",
+   "p": [
+    1122,
+    1044
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Hot Rods». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage di La Perle. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "blood fever sovereign"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "DIY Chavos",
+   "a": "La Perle",
+   "p": [
+    1119,
+    1042
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto della collezione «Leonida Man». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Nel parcheggio di un condominio a La Perle. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "diy chavos"
+   ],
+   "v": "berlina"
+  },
+  {
+   "t": "c",
+   "n": "Oubliette Coquette",
+   "a": "La Perle",
+   "p": [
+    1129,
+    1058
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva. È chiusa in un container o in una cassa.",
+   "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
+   "pos": "Ad arrugginire in un container per spedizioni a La Perle. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "oubliette coquette"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Tap-Tap Walton",
+   "a": "La Perle",
+   "p": [
+    1130,
+    1043
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Fine Art». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "A una stazione di servizio di La Perle. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "tap-tap walton"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Cereza Manana",
+   "a": "Ocean Beach",
+   "p": [
+    1427,
+    1180
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto d'epoca della collezione «Lowriders». È all'aperto, da qualche parte nel quartiere.",
+   "h2": "Gira con calma per le strade della zona.",
+   "pos": "Sulla scena di un crimine a Ocean Beach. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "cereza manana"
+   ],
+   "v": "epoca"
+  },
+  {
+   "t": "c",
+   "n": "Chameleon Elegy",
+   "a": "Ocean Beach",
+   "p": [
+    1412,
+    1192
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva della collezione «Street Racer». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Dietro dei condomini a Ocean Beach. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "chameleon elegy"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Hornet Growler",
+   "a": "Ocean Beach",
+   "p": [
+    1424,
+    1183
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva della collezione «Street Racer». È in un parcheggio multipiano.",
+   "h2": "Sali i piani uno alla volta.",
+   "pos": "In un parcheggio multipiano di Ocean Beach. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "hornet growler"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Lagoon Schafter",
+   "a": "Ocean Beach",
+   "p": [
+    1413,
+    1175
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto. È chiusa in un container o in una cassa.",
+   "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
+   "pos": "In un container per spedizioni a Ocean Beach. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "lagoon schafter"
+   ],
+   "v": "berlina"
+  },
+  {
+   "t": "c",
+   "n": "Seafoam Picador",
+   "a": "Ocean Beach",
+   "p": [
+    1410,
+    1169
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «Lowriders». È in un parcheggio multipiano.",
+   "h2": "Sali i piani uno alla volta.",
+   "pos": "In un parcheggio multipiano di Ocean Beach. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "seafoam picador"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Bubblegum Growler",
+   "a": "Rialto Islands",
+   "p": [
+    1253,
+    1064
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva della collezione «Girlypop». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage delle Rialto Islands. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "bubblegum growler"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Dot Matrix Dibnah",
+   "a": "Rialto Islands",
+   "p": [
+    1260,
+    1063
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una barca della collezione «Fine Art». È sull'acqua o vicino a un molo.",
+   "h2": "Segui la riva e guarda i pontili.",
+   "pos": "Ormeggiata alle Rialto Islands. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "dot matrix dibnah"
+   ],
+   "v": "barca"
+  },
+  {
+   "t": "c",
+   "n": "Nugget Boomazoom",
+   "a": "Rialto Islands",
+   "p": [
+    1266,
+    1064
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: uno scooter per anziani della collezione «Blinged Up». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Davanti a una villa delle Rialto Islands. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "nugget boomazoom"
+   ],
+   "v": "scooter"
+  },
+  {
+   "t": "c",
+   "n": "Princess Jubilee",
+   "a": "Rialto Islands",
+   "p": [
+    1251,
+    1069
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un SUV della collezione «Girlypop». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Presso una casa di lusso alle Rialto Islands. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "princess jubilee"
+   ],
+   "v": "suv"
+  },
+  {
+   "t": "c",
+   "n": "Burnished Alvino",
+   "a": "Starfish Island",
+   "p": [
+    1307,
+    1160
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Race Bikes». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage di Starfish Island. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "burnished alvino"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Class Act Comet",
+   "a": "Starfish Island",
+   "p": [
+    1290,
+    1157
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva. È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Presso una villa di Starfish Island. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "class act comet"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Fatstaks Dubsta",
+   "a": "Starfish Island",
+   "p": [
+    1299,
+    1151
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un SUV della collezione «Ultra-Luxe». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Presso una residenza di lusso a Starfish Island. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "fatstaks dubsta"
+   ],
+   "v": "suv"
+  },
+  {
+   "t": "c",
+   "n": "Gilded Dubsta",
+   "a": "Starfish Island",
+   "p": [
+    1300,
+    1159
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un SUV della collezione «Blinged Up». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Presso una residenza di lusso a Starfish Island. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "gilded dubsta"
+   ],
+   "v": "suv"
+  },
+  {
+   "t": "c",
+   "n": "Emerald Zombie Bobber",
+   "a": "Grayson",
+   "p": [
+    618,
+    500
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Chopper». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Dietro una casa di Grayson. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "emerald zombie bobber"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Gravekeeper Walton",
+   "a": "Grayson",
+   "p": [
+    611,
+    485
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Demolition Derby». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Dietro una casa di Grayson. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "gravekeeper walton"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "MyWays Manchez",
+   "a": "Grayson",
+   "p": [
+    620,
+    497
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Leonida Man». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Abbandonata su un ponte vicino a Grayson. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "myways manchez"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Sunset Sanchez",
+   "a": "Grayson",
+   "p": [
+    614,
+    502
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto. È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Davanti a una casa sulla costa di Grayson. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "sunset sanchez"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Third Eye Youga",
+   "a": "Grayson",
+   "p": [
+    621,
+    489
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone della collezione «Fine Art». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Davanti alla casa di una sensitiva a Grayson. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "third eye youga"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "Bullion Gauntlet",
+   "a": "Millport",
+   "p": [
+    1079,
+    514
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car. È chiusa in un container o in una cassa.",
+   "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
+   "pos": "In un container merci a Millport. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "bullion gauntlet"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "DriveShaft Youga",
+   "a": "Millport",
+   "p": [
+    1095,
+    530
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone della collezione «DriveShaft Famous». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Presso una casa di Millport. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "driveshaft youga"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "Finns Reclaimer",
+   "a": "Millport",
+   "p": [
+    1077,
+    530
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Leonida Man». È all'aperto, da qualche parte nel quartiere.",
+   "h2": "Gira con calma per le strade della zona.",
+   "pos": "A bordo strada a Millport. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "finns reclaimer"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Hellraiser Avarus",
+   "a": "Millport",
+   "p": [
+    1082,
+    523
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Chopper». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Presso un bar di Millport. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "hellraiser avarus"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Truther Burrito",
+   "a": "Millport",
+   "p": [
+    1082,
+    512
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone della collezione «Leonida Man». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Parcheggiato accanto a una casa di Millport. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "truther burrito"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "Alpha Bison",
+   "a": "Moreau",
+   "p": [
+    849,
+    369
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up. È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "A una stazione della polizia stradale a Moreau. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "alpha bison"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Preacher's Moocher",
+   "a": "Moreau",
+   "p": [
+    856,
+    373
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone della collezione «Leonida Man». È all'aperto, da qualche parte nel quartiere.",
+   "h2": "Gira con calma per le strade della zona.",
+   "pos": "Su una strada di montagna a Moreau. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "preacher's moocher"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "Tactical Caddy",
+   "a": "Moreau",
+   "p": [
+    839,
+    379
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un golf cart della collezione «All-Terrain». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Presso un motel di Moreau. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "tactical caddy"
+   ],
+   "v": "caddy"
+  },
+  {
+   "t": "c",
+   "n": "Thirsty Grouse",
+   "a": "Moreau",
+   "p": [
+    854,
+    367
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto della collezione «Demolition Derby». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "A una stazione di servizio di Moreau. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "thirsty grouse"
+   ],
+   "v": "berlina"
+  },
+  {
+   "t": "c",
+   "n": "Apocalypse Stallion",
+   "a": "Mount Kalaga",
+   "p": [
+    811,
+    523
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «Demolition Derby». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage vicino al Mount Kalaga. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "apocalypse stallion"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Dirt Rocket Zombie Bobber",
+   "a": "Mount Kalaga",
+   "p": [
+    800,
+    518
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «All-Terrain». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Fuori da una baita vicino al Mount Kalaga. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "dirt rocket zombie bobber"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Flipside Enduro",
+   "a": "Mount Kalaga",
+   "p": [
+    790,
+    506
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto. È chiusa in un container o in una cassa.",
+   "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
+   "pos": "In un container per spedizioni vicino al Mount Kalaga. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "flipside enduro"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Flower Powered Rancher",
+   "a": "Mount Kalaga",
+   "p": [
+    810,
+    512
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Fine Art». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "In un fienile vicino al Kalaga Reservoir. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "flower powered rancher"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Interdimensional Youga",
+   "a": "Mount Kalaga",
+   "p": [
+    811,
+    513
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone. È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Abbandonato nel Mount Kalaga National Park. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "interdimensional youga"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "Venomous Marshall",
+   "a": "Mount Kalaga",
+   "p": [
+    788,
+    511
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un SUV della collezione «Mudder». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "In un fienile del Mount Kalaga National Park. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "venomous marshall"
+   ],
+   "v": "suv"
+  },
+  {
+   "t": "c",
+   "n": "Atlantic Volatus",
+   "a": "VCIA",
+   "p": [
+    923,
+    1303
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un elicottero della collezione «Ultra-Luxe». Si trova in un'area per aerei.",
+   "h2": "Controlla gli hangar e i bordi della pista.",
+   "pos": "In un hangar del VCIA. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "atlantic volatus"
+   ],
+   "v": "elicottero"
+  },
+  {
+   "t": "c",
+   "n": "Booty Bang Nimbus",
+   "a": "VCIA",
+   "p": [
+    932,
+    1291
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un aereo della collezione «Clout Chaser». Si trova in un'area per aerei.",
+   "h2": "Controlla gli hangar e i bordi della pista.",
+   "pos": "In un hangar del VCIA. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "booty bang nimbus"
+   ],
+   "v": "aereo"
+  },
+  {
+   "t": "c",
+   "n": "Booty FCR 1000",
+   "a": "VCIA",
+   "p": [
+    935,
+    1285
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Blinged Up». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un deposito chiuso al VCIA. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "booty fcr 1000"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Dogfight FCR",
+   "a": "VCIA",
+   "p": [
+    937,
+    1298
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto. Si trova in un'area per aerei.",
+   "h2": "Controlla gli hangar e i bordi della pista.",
+   "pos": "Presso una scuola di volo vicino al VCIA. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "dogfight fcr"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Bogskimmer Sea Sparrow",
+   "a": "Buckskin Swamp",
+   "p": [
+    803,
+    1081
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un elicottero della collezione «Swamp Style». È sull'acqua o vicino a un molo.",
+   "h2": "Segui la riva e guarda i pontili.",
+   "pos": "A un pontile di Buckskin Swamp. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "bogskimmer sea sparrow"
+   ],
+   "v": "elicottero"
+  },
+  {
+   "t": "c",
+   "n": "Camo Caddy",
+   "a": "Buckskin Swamp",
+   "p": [
+    789,
+    1074
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un golf cart della collezione «Swamp Style». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Presso una capanna di Buckskin Swamp. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "camo caddy"
+   ],
+   "v": "caddy"
+  },
+  {
+   "t": "c",
+   "n": "Kowaachobee Airboat",
+   "a": "Buckskin Swamp",
+   "p": [
+    799,
+    1069
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una barca della collezione «Swamp Style». È sull'acqua o vicino a un molo.",
+   "h2": "Segui la riva e guarda i pontili.",
+   "pos": "Presso una piattaforma panoramica di Buckskin Swamp. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "kowaachobee airboat"
+   ],
+   "v": "barca"
+  },
+  {
+   "t": "c",
+   "n": "Naughty Boy Airboat",
+   "a": "Buckskin Swamp",
+   "p": [
+    782,
+    1080
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una barca della collezione «Swamp Style». È all'aperto, da qualche parte nel quartiere.",
+   "h2": "Gira con calma per le strade della zona.",
+   "pos": "Nelle acque di Buckskin Swamp. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "naughty boy airboat"
+   ],
+   "v": "barca"
+  },
+  {
+   "t": "c",
+   "n": "Will O' The Wisp Airboat",
+   "a": "Buckskin Swamp",
+   "p": [
+    792,
+    1070
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una barca della collezione «Swamp Style». È sull'acqua o vicino a un molo.",
+   "h2": "Segui la riva e guarda i pontili.",
+   "pos": "A un pontile di Buckskin Swamp. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "will o' the wisp airboat"
+   ],
+   "v": "barca"
+  },
+  {
+   "t": "c",
+   "n": "DriveShaft Banshee",
+   "a": "Hamlet",
+   "p": [
+    931,
+    1551
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva della collezione «DriveShaft Famous». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "In uno sfasciacarrozze di Hamlet. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "driveshaft banshee"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Immortal BMX",
+   "a": "Hamlet",
+   "p": [
+    936,
+    1551
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una bicicletta della collezione «Pedal Power». È all'aperto, da qualche parte nel quartiere.",
+   "h2": "Gira con calma per le strade della zona.",
+   "pos": "In una piscina abbandonata a Hamlet. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "immortal bmx"
+   ],
+   "v": "bici"
+  },
+  {
+   "t": "c",
+   "n": "Midnight Sun Avarus",
+   "a": "Hamlet",
+   "p": [
+    936,
+    1556
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Chopper». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage di Hamlet. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "midnight sun avarus"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Millionaire BMX",
+   "a": "Little Cuba",
+   "p": [
+    1101,
+    1207
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una bicicletta della collezione «Pedal Power». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Dietro un negozio di prestiti a Little Cuba. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "millionaire bmx"
+   ],
+   "v": "bici"
+  },
+  {
+   "t": "c",
+   "n": "Speedy Boomazoom",
+   "a": "Little Cuba",
+   "p": [
+    1100,
+    1216
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: uno scooter per anziani della collezione «Leonida Man». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage di Little Cuba. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "speedy boomazoom"
+   ],
+   "v": "scooter"
+  },
+  {
+   "t": "c",
+   "n": "Blue Silk Walton",
+   "a": "Rockridge",
+   "p": [
+    1068,
+    1126
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Donks». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "In un parcheggio di Rockridge. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "blue silk walton"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Donk Verus",
+   "a": "Rockridge",
+   "p": [
+    1089,
+    1126
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un fuoristrada leggero. È chiusa in un container o in una cassa.",
+   "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
+   "pos": "In un container per spedizioni a Rockridge. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "donk verus"
+   ],
+   "v": "buggy"
+  },
+  {
+   "t": "c",
+   "n": "Emilio's Lectro",
+   "a": "Rockridge",
+   "p": [
+    1078,
+    1121
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Race Bikes». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Presso un'officina di auto a Rockridge. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "emilio's lectro"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Kinetic Dominator",
+   "a": "Rockridge",
+   "p": [
+    1071,
+    1118
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «Street Racer». È in un parcheggio multipiano.",
+   "h2": "Sali i piani uno alla volta.",
+   "pos": "In un parcheggio multipiano di Rockridge. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "kinetic dominator"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Crushed Velvet Double-T",
+   "a": "Stockyard",
+   "p": [
+    1181,
+    1030
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Race Bikes». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Vicino allo studio di registrazione Sound4Sound, a Stockyard. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "crushed velvet double-t"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Sunrise Emperor",
+   "a": "Stockyard",
+   "p": [
+    1174,
+    1011
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto della collezione «Lowriders». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "In un vicolo di Stockyard. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "sunrise emperor"
+   ],
+   "v": "berlina"
+  },
+  {
+   "t": "c",
+   "n": "Vice Vinyl Coquette",
+   "a": "Stockyard",
+   "p": [
+    1172,
+    1030
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva della collezione «Street Racer». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Presso il negozio di dischi Vice Vinyl, a Stockyard. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "vice vinyl coquette"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Beach Candy Bobcat",
+   "a": "Bobcat Key",
+   "p": [
+    538,
+    1457
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Girlypop». È all'aperto, da qualche parte nel quartiere.",
+   "h2": "Gira con calma per le strade della zona.",
+   "pos": "In un piazzale di Bobcat Key. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "beach candy bobcat"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Blazing Mallard",
+   "a": "Bobcat Key",
+   "p": [
+    531,
+    1455
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un aereo della collezione «Hot Rods». Si trova in un'area per aerei.",
+   "h2": "Controlla gli hangar e i bordi della pista.",
+   "pos": "All'aeroporto di Bobcat Key. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "blazing mallard"
+   ],
+   "v": "aereo"
+  },
+  {
+   "t": "c",
+   "n": "Stolen Valor 300-H",
+   "a": "Bobcat Key",
+   "p": [
+    537,
+    1458
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un aereo della collezione «Retro». Si trova in un'area per aerei.",
+   "h2": "Controlla gli hangar e i bordi della pista.",
+   "pos": "Sulla pista di Bobcat Key, accanto al suo hangar. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "stolen valor 300-h"
+   ],
+   "v": "aereo"
+  },
+  {
+   "t": "c",
+   "n": "Midsummer Erode",
+   "a": "Bonanza",
+   "p": [
+    799,
+    315
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una bicicletta della collezione «Pedal Power». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Nel bosco vicino a Bonanza. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "midsummer erode"
+   ],
+   "v": "bici"
+  },
+  {
+   "t": "c",
+   "n": "Tormentor Street Blazer",
+   "a": "Bonanza",
+   "p": [
+    782,
+    331
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un fuoristrada leggero della collezione «Mudder». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Presso una vecchia baracca da pesca a Bonanza. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "tormentor street blazer"
+   ],
+   "v": "buggy"
+  },
+  {
+   "t": "c",
+   "n": "Donk Caddy",
+   "a": "Dwindle Wood",
+   "p": null,
+   "ch": null,
+   "tags": [
+    "Zona non sulla mappa"
+   ],
+   "h1": "Veicolo unico: un golf cart della collezione «Leonida Man». È all'aperto, da qualche parte nel quartiere.",
+   "h2": "Gira con calma per le strade della zona.",
+   "pos": "Nella comunità per anziani di Dwindle Wood. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "donk caddy"
+   ],
+   "v": "caddy"
+  },
+  {
+   "t": "c",
+   "n": "Lowrider Boomazoom",
+   "a": "Dwindle Wood",
+   "p": null,
+   "ch": null,
+   "tags": [
+    "Zona non sulla mappa"
+   ],
+   "h1": "Veicolo unico: uno scooter per anziani della collezione «Leonida Man». È all'aperto, da qualche parte nel quartiere.",
+   "h2": "Gira con calma per le strade della zona.",
+   "pos": "Nella comunità per anziani di Dwindle Wood. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "lowrider boomazoom"
+   ],
+   "v": "scooter"
+  },
+  {
+   "t": "c",
+   "n": "Lowrider Caddy",
+   "a": "Dwindle Wood",
+   "p": null,
+   "ch": null,
+   "tags": [
+    "Zona non sulla mappa"
+   ],
+   "h1": "Veicolo unico: un golf cart della collezione «Leonida Man». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Davanti a una casa di Dwindle Wood. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "lowrider caddy"
+   ],
+   "v": "caddy"
+  },
+  {
+   "t": "c",
+   "n": "Cherry Popper Boxville",
+   "a": "Grassrivers",
+   "p": [
+    734,
+    1510
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un furgone della collezione «Topper». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Presso una pasticceria di Grassrivers. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "cherry popper boxville"
+   ],
+   "v": "furgone"
+  },
+  {
+   "t": "c",
+   "n": "Peacock Sovereign",
+   "a": "Grassrivers",
+   "p": [
+    734,
+    1499
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Retro». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Nel retrobottega di un minimarket di Grassrivers. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "peacock sovereign"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Pussycat Mammatus",
+   "a": "Grassrivers",
+   "p": [
+    746,
+    1513
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un aereo della collezione «Girlypop». Si trova in un'area per aerei.",
+   "h2": "Controlla gli hangar e i bordi della pista.",
+   "pos": "In un hangar di Grassrivers. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "pussycat mammatus"
+   ],
+   "v": "aereo"
+  },
+  {
+   "t": "c",
+   "n": "Red Queen Dubsta",
+   "a": "Leaf Links",
+   "p": [
+    1283,
+    953
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un SUV della collezione «Blinged Up». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "Nel garage di una grande proprietà a Leaf Links. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "red queen dubsta"
+   ],
+   "v": "suv"
+  },
+  {
+   "t": "c",
+   "n": "Celebration Caddy",
+   "a": "Mount Hailes",
+   "p": [
+    1100,
+    632
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un golf cart della collezione «Leonida Man». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage del Mount Hailes Country Club. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "celebration caddy"
+   ],
+   "v": "caddy"
+  },
+  {
+   "t": "c",
+   "n": "Glamor Caddy",
+   "a": "Mount Hailes",
+   "p": [
+    1093,
+    626
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un golf cart della collezione «Blinged Up». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Al Mount Hailes Country Club. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "glamor caddy"
+   ],
+   "v": "caddy"
+  },
+  {
+   "t": "c",
+   "n": "Punk Putter Caddy",
+   "a": "Mount Hailes",
+   "p": [
+    1100,
+    626
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un golf cart della collezione «Leonida Man». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Al Mount Hailes Country Club. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "punk putter caddy"
+   ],
+   "v": "caddy"
+  },
+  {
+   "t": "c",
+   "n": "Cultist Nightblade",
+   "a": "Salton",
+   "p": [
+    1150,
+    1221
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Chopper». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un magazzino di Salton. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "cultist nightblade"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Avalanche Supervolito",
+   "a": "Tequesta",
+   "p": [
+    1119,
+    1360
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un elicottero. È in alto, su un tetto.",
+   "h2": "Ti serve un modo per salire: scale, ascensore o un mezzo volante.",
+   "pos": "Sul tetto dei Neo Paloma Apartments, a Tequesta. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "avalanche supervolito"
+   ],
+   "v": "elicottero"
+  },
+  {
+   "t": "c",
+   "n": "Mojito Tempesta",
+   "a": "Tequesta",
+   "p": [
+    1111,
+    1362
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una supercar della collezione «Street Racer». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Davanti a un hotel di Tequesta Retreat. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "mojito tempesta"
+   ],
+   "v": "super"
+  },
+  {
+   "t": "c",
+   "n": "Ocean Pearl CB69",
+   "a": "Tequesta",
+   "p": [
+    1101,
+    1343
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una barca della collezione «Girlypop». È sull'acqua o vicino a un molo.",
+   "h2": "Segui la riva e guarda i pontili.",
+   "pos": "A un molo di Tequesta. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "ocean pearl cb69"
+   ],
+   "v": "barca"
+  },
+  {
+   "t": "c",
+   "n": "Beer Buggy Bandito",
+   "a": "Wild Hog Point",
+   "p": [
+    406,
+    881
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un fuoristrada leggero della collezione «Patriot». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Davanti a una casa di Wild Hog Point. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "beer buggy bandito"
+   ],
+   "v": "buggy"
+  },
+  {
+   "t": "c",
+   "n": "Pharaoh Sanchez",
+   "a": "Wild Hog Point",
+   "p": [
+    409,
+    876
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Race Bikes». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Presso una casa di Wild Hog Point. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "pharaoh sanchez"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Silver Bullet Mallard",
+   "a": "Wild Hog Point",
+   "p": [
+    411,
+    872
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un aereo della collezione «Retro». Si trova in un'area per aerei.",
+   "h2": "Controlla gli hangar e i bordi della pista.",
+   "pos": "In un hangar di Wild Hog Point. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "silver bullet mallard"
+   ],
+   "v": "aereo"
+  },
+  {
+   "t": "c",
+   "n": "Anarchist Dominator",
+   "a": "Balsero",
+   "p": [
+    961,
+    1135
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «Ripped & Shredded». È in un parcheggio multipiano.",
+   "h2": "Sali i piani uno alla volta.",
+   "pos": "In un parcheggio multipiano di Balsero. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "anarchist dominator"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Bareback Cypher",
+   "a": "Crosstown",
+   "p": [
+    1143,
+    1137
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva della collezione «Street Racer». È al chiuso, in un garage o un deposito.",
+   "h2": "Spesso si entra da una porta laterale.",
+   "pos": "In un garage di Crosstown. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "bareback cypher"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Lacewing Maverick",
+   "a": "Crosstown",
+   "p": [
+    1160,
+    1122
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un elicottero. È in alto, su un tetto.",
+   "h2": "Ti serve un modo per salire: scale, ascensore o un mezzo volante.",
+   "pos": "Sul tetto di un edificio di Crosstown. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "lacewing maverick"
+   ],
+   "v": "elicottero"
+  },
+  {
+   "t": "c",
+   "n": "Dragonfly Volatus",
+   "a": "Downtown",
+   "p": [
+    1152,
+    1219
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un elicottero della collezione «Ultra-Luxe». È in alto, su un tetto.",
+   "h2": "Ti serve un modo per salire: scale, ascensore o un mezzo volante.",
+   "pos": "In cima alla New Quay Plaza, a Downtown. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "dragonfly volatus"
+   ],
+   "v": "elicottero"
+  },
+  {
+   "t": "c",
+   "n": "Narcos Cavalcade",
+   "a": "Downtown",
+   "p": [
+    1154,
+    1220
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un SUV della collezione «Clout Chaser». È in un parcheggio multipiano.",
+   "h2": "Sali i piani uno alla volta.",
+   "pos": "In un parcheggio multipiano di Downtown. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "narcos cavalcade"
+   ],
+   "v": "suv"
+  },
+  {
+   "t": "c",
+   "n": "Cuban Hermes",
+   "a": "Draper Island",
+   "p": [
+    413,
+    686
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto d'epoca. È chiusa in un container o in una cassa.",
+   "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
+   "pos": "In un container per spedizioni su Draper Island. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "cuban hermes"
+   ],
+   "v": "epoca"
+  },
+  {
+   "t": "c",
+   "n": "Obsidian Sovereign",
+   "a": "Draper Island",
+   "p": [
+    396,
+    690
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto. È chiusa in un container o in una cassa.",
+   "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
+   "pos": "In un container per spedizioni su Draper Island. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "obsidian sovereign"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Trippin' Picador",
+   "a": "Frogswater",
+   "p": [
+    725,
+    784
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «Fine Art». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "In una fattoria di Frogswater. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "trippin' picador"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Independence Boomazoom",
+   "a": "Lake Leonida",
+   "p": [
+    976,
+    739
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: uno scooter per anziani. È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Presso un bar sulle rive del Lake Leonida. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "independence boomazoom"
+   ],
+   "v": "scooter"
+  },
+  {
+   "t": "c",
+   "n": "Red Apple Orchard Rancher",
+   "a": "Manifest Canyon",
+   "p": [
+    649,
+    662
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Topper». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Presso il frutteto turistico Red Apple Orchard, a Manifest Canyon. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "red apple orchard rancher"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Spec Ops Boomazoom",
+   "a": "Manifest Canyon",
+   "p": [
+    652,
+    677
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: uno scooter per anziani della collezione «Swamp Style». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Lungo un sentiero escursionistico di Manifest Canyon. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "spec ops boomazoom"
+   ],
+   "v": "scooter"
+  },
+  {
+   "t": "c",
+   "n": "Broken Oak Bobcat",
+   "a": "North Leonard County",
+   "p": [
+    983,
+    573
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Hot Rods». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "In un ranch di North Leonard County. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "broken oak bobcat"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "DriveShaft Devanity",
+   "a": "North Leonard County",
+   "p": [
+    992,
+    590
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «DriveShaft Famous». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Presso una fattoria di North Leonard County. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "driveshaft devanity"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Booty Bang Cavalcade",
+   "a": "Peacock Estates",
+   "p": [
+    1099,
+    1491
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un SUV della collezione «Clout Chaser». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Davanti alla casa del fondatore di un'azienda, a Peacock Estates. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "booty bang cavalcade"
+   ],
+   "v": "suv"
+  },
+  {
+   "t": "c",
+   "n": "Westbound Azure",
+   "a": "Pelican Valley",
+   "p": [
+    857,
+    1658
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una barca della collezione «Leonida Man». È presso un'abitazione privata.",
+   "h2": "Controlla vialetti, cortili e garage delle case.",
+   "pos": "Vicino al suo proprietario a Pelican Valley. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "westbound azure"
+   ],
+   "v": "barca"
+  },
+  {
+   "t": "c",
+   "n": "Battler Picador",
+   "a": "South Kelly County",
+   "p": [
+    645,
+    1151
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car della collezione «Stock Car». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "In un fienile di South Kelly County. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "battler picador"
+   ],
+   "v": "muscle"
+  },
+  {
+   "t": "c",
+   "n": "Pacific Manchez",
+   "a": "South Kelly County",
+   "p": [
+    646,
+    1141
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Race Bikes». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "A una stazione di servizio di South Kelly County. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "pacific manchez"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Beer Monster Marshall",
+   "a": "Thrillbilly Mud Club",
+   "p": [
+    792,
+    709
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un SUV della collezione «Patriot». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Al Thrillbilly Mud Club. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "beer monster marshall"
+   ],
+   "v": "suv"
+  },
+  {
+   "t": "c",
+   "n": "Donk Boomazoom",
+   "a": "Vice Beach",
+   "p": [
+    1409,
+    1100
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: uno scooter per anziani della collezione «Leonida Man». È all'aperto, da qualche parte nel quartiere.",
+   "h2": "Gira con calma per le strade della zona.",
+   "pos": "Sul lungomare di Vice Beach. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "donk boomazoom"
+   ],
+   "v": "scooter"
+  },
+  {
+   "t": "c",
+   "n": "Valiant Tempesta",
+   "a": "Vice Beach",
+   "p": [
+    1415,
+    1110
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una supercar della collezione «Law & Order». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "A un evento di reclutamento della polizia a Vice Beach. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "valiant tempesta"
+   ],
+   "v": "super"
+  },
+  {
+   "t": "c",
+   "n": "Big Shot Baller-STD",
+   "a": "Washington Beach",
+   "p": [
+    1418,
+    1001
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un SUV della collezione «Blinged Up». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Presso un condominio di lusso a Washington Beach. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "big shot baller-std"
+   ],
+   "v": "suv"
+  },
+  {
+   "t": "c",
+   "n": "Oxygen Zombie Bobber",
+   "a": "Washington Beach",
+   "p": [
+    1424,
+    1018
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «Hot Rods». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "In un parcheggio di Washington Beach. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "oxygen zombie bobber"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Pop Art Cypher",
+   "a": "Bayside",
+   "p": [
+    1176,
+    1072
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva della collezione «Fine Art». È in un parcheggio multipiano.",
+   "h2": "Sali i piani uno alla volta.",
+   "pos": "In un parcheggio multipiano di Bayside. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "pop art cypher"
+   ],
+   "v": "sport"
+  },
+  {
+   "t": "c",
+   "n": "Flamingo Bobcat",
+   "a": "Belpoint",
+   "p": [
+    281,
+    1235
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Leonida Man». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Presso la stazione dei ranger di Belpoint. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "flamingo bobcat"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Gator Shack Bison",
+   "a": "Big Pine",
+   "p": [
+    639,
+    1418
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un pick-up della collezione «Swamp Style». È fuori città, in campagna o nella natura.",
+   "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
+   "pos": "Nella zona di Big Pine. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "gator shack bison"
+   ],
+   "v": "pickup"
+  },
+  {
+   "t": "c",
+   "n": "Sandblasted Cliffhanger",
+   "a": "Breakwater Quarry",
+   "p": [
+    723,
+    1314
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto. È chiusa in un container o in una cassa.",
+   "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
+   "pos": "In un container per spedizioni a Breakwater Quarry. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "sandblasted cliffhanger"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Mosaic Dibnah",
+   "a": "Dalton Island",
+   "p": [
+    1425,
+    1354
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una barca della collezione «Ultra-Luxe». È sull'acqua o vicino a un molo.",
+   "h2": "Segui la riva e guarda i pontili.",
+   "pos": "A un molo di Dalton Island. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "mosaic dibnah"
+   ],
+   "v": "barca"
+  },
+  {
+   "t": "c",
+   "n": "Rainbow Ripple L20S",
+   "a": "Gambit Bay",
+   "p": [
+    923,
+    1788
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una barca della collezione «Clout Chaser». È all'aperto, da qualche parte nel quartiere.",
+   "h2": "Gira con calma per le strade della zona.",
+   "pos": "Presso un isolotto di Gambit Bay. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "rainbow ripple l20s"
+   ],
+   "v": "barca"
+  },
+  {
+   "t": "c",
+   "n": "Meteor Duster",
+   "a": "North Kelly County",
+   "p": [
+    812,
+    626
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un aereo della collezione «Retro». Si trova in un'area per aerei.",
+   "h2": "Controlla gli hangar e i bordi della pista.",
+   "pos": "Su una pista d'atterraggio di North Kelly County. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "meteor duster"
+   ],
+   "v": "aereo"
+  },
+  {
+   "t": "c",
+   "n": "Black Widow Emerus",
+   "a": "Port Vice City",
+   "p": [
+    1330,
+    1254
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una supercar. È chiusa in un container o in una cassa.",
+   "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
+   "pos": "In un container per spedizioni a Port Vice City. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "black widow emerus"
+   ],
+   "v": "super"
+  },
+  {
+   "t": "c",
+   "n": "Thicc Esskey",
+   "a": "Southside",
+   "p": [
+    1030,
+    1468
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una moto della collezione «All-Terrain». È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Presso un minimarket di Southside. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "thicc esskey"
+   ],
+   "v": "moto"
+  },
+  {
+   "t": "c",
+   "n": "Beast Chino",
+   "a": "Tallaloko",
+   "p": [
+    986,
+    421
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car. È presso un locale, un negozio o un luogo pubblico.",
+   "h2": "Guarda nei parcheggi e sul retro degli edifici.",
+   "pos": "Presso un resort di lusso vicino al lago Tallaloko. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.how, Gameta",
+   "k": [
+    "beast chino"
+   ],
+   "v": "muscle"
   }
  ],
  "verificato": "2026-11-29",

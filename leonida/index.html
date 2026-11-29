@@ -76,6 +76,7 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .bar{height:5px;background:var(--soft);border-radius:5px;margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--c)}
 .tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 .tools input[type=search]{flex:1 1 200px;min-height:44px;font-size:16px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.tools select{min-height:44px;font-size:16px;padding:0 10px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
 .tools label{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;cursor:pointer}
 .tools input[type=checkbox]{width:20px;height:20px;accent-color:var(--coral)}
 .list{display:grid;gap:12px}
@@ -196,6 +197,7 @@ footer a{color:inherit}
     <div class="stats" id="stats"></div>
     <div class="tools">
       <input type="search" id="q" placeholder="Cerca un nome o un quartiere" aria-label="Cerca">
+      <select id="vtf" aria-label="Tipo di veicolo"></select>
       <label><input type="checkbox" id="hide"> Nascondi già trovati</label>
       <label><input type="checkbox" id="unk"> Mostra luoghi senza capitolo confermato</label>
       <label><input type="checkbox" id="conf"> Solo luoghi confermati da più fonti</label>
@@ -209,13 +211,13 @@ footer a{color:inherit}
 <footer>
   <p id="upd" style="font-weight:700"></p>
   <p>Guida non ufficiale dei fan, per uso personale. Mappa e artwork sono di Rockstar Games. Posizioni e codici vengono dalle guide della community della prima settimana dopo l'uscita (19 novembre 2026): possono cambiare con le patch, verificali in gioco. Sono escluse di proposito le casseforti, i garage e le auto delle missioni della storia e i rifugi della trama. I codici dei covi di alcune guide possono cambiare tra una partita e l'altra: se uno non funziona, cerca l'indizio sul posto. I video sono della community e sono nascosti finché non li attivi: li ho scelti perché titolo e descrizione coincidono con le guide scritte, ma non li ho guardati uno per uno. Di base vedi solo i luoghi confermati da almeno due fonti indipendenti; nei testi non compaiono nomi di personaggi, missioni o eventi della trama. I luoghi dei capitoli successivi al tuo restano coperti, senza nomi né zone.</p>
-  <p>Fonti principali: <a href="https://raiddex.com/en/gta-6/guides/safe-codes">Raiddex</a> · <a href="https://codexhq.gg/gta-vi/hideouts/">CodexHQ</a> · <a href="https://skycoach.gg/blog/gta-6/articles/gang-operations-locations-guide">Skycoach</a> · <a href="https://gtafieldguide.com/guides/safe-codes/">GTA Field Guide</a> · <a href="https://op.gg/gta6/codes">Op.gg</a> · <a href="https://outputlag.com/guides/gta-6-gang-hideouts-key-valuables/">Outputlag</a> · <a href="https://timesaver.gg/tools/gta-6/cars/free">Timesaver</a> · <a href="https://www.gtasixmap.com/guides/safes">GTA Six Map</a> · <a href="https://space4games.com/en/games-en/gta-6-safe-codes-combinations-locations/">Space4Games</a> · <a href="https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/">Dexerto</a> · <a href="https://gameta.gg/gta6/guides/safe-and-door-codes/">Gameta</a> · <a href="https://tracker.gg/gta6/map/safes">Tracker.gg</a> · <a href="https://thebestmods.com/gta-6/hidden-cars/">TheBestMods</a> · <a href="https://everythingedinburgh.com/games/gaming/gta-6-hidden-stashes/">Everything Edinburgh</a> · <a href="https://gtascoop.com/guides/gta-6-rare-car-locations/">GTA Scoop</a> · <a href="https://alcasthq.com/gta-6-standout-vehicles/">AlcastHQ</a> · <a href="https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn">GTABase</a> · <a href="https://gta6pat.com/secrets/hidden-cars/">GTA6Pat</a></p>
+  <p>Fonti principali: <a href="https://raiddex.com/en/gta-6/guides/safe-codes">Raiddex</a> · <a href="https://codexhq.gg/gta-vi/hideouts/">CodexHQ</a> · <a href="https://skycoach.gg/blog/gta-6/articles/gang-operations-locations-guide">Skycoach</a> · <a href="https://gtafieldguide.com/guides/safe-codes/">GTA Field Guide</a> · <a href="https://op.gg/gta6/codes">Op.gg</a> · <a href="https://outputlag.com/guides/gta-6-gang-hideouts-key-valuables/">Outputlag</a> · <a href="https://timesaver.gg/tools/gta-6/cars/free">Timesaver</a> · <a href="https://www.gtasixmap.com/guides/safes">GTA Six Map</a> · <a href="https://space4games.com/en/games-en/gta-6-safe-codes-combinations-locations/">Space4Games</a> · <a href="https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/">Dexerto</a> · <a href="https://gameta.gg/gta6/guides/safe-and-door-codes/">Gameta</a> · <a href="https://tracker.gg/gta6/map/safes">Tracker.gg</a> · <a href="https://thebestmods.com/gta-6/hidden-cars/">TheBestMods</a> · <a href="https://everythingedinburgh.com/games/gaming/gta-6-hidden-stashes/">Everything Edinburgh</a> · <a href="https://gtascoop.com/guides/gta-6-rare-car-locations/">GTA Scoop</a> · <a href="https://alcasthq.com/gta-6-standout-vehicles/">AlcastHQ</a> · <a href="https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/">AllThings.how</a> · <a href="https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn">GTABase</a> · <a href="https://gta6pat.com/secrets/hidden-cars/">GTA6Pat</a></p>
 </footer>
 
 <script>
 {
 const MW=1650,MH=2270;
-const CAT={c:{n:'Auto nascoste',sh:'Auto',one:'auto',c:'#ff6f61',img:'img/art_dimez.jpg'},h:{n:'Covi',sh:'Covi',one:'covi',c:'#d23cf5',img:'img/art_cal.jpg'},s:{n:'Casseforti',sh:'Casseforti',one:'casseforti',c:'#f2b632',img:'img/art_raul.jpg'}};
+const CAT={c:{n:'Veicoli nascosti',sh:'Veicoli',one:'veicoli',c:'#ff6f61',img:'img/art_dimez.jpg'},h:{n:'Covi',sh:'Covi',one:'covi',c:'#d23cf5',img:'img/art_cal.jpg'},s:{n:'Casseforti',sh:'Casseforti',one:'casseforti',c:'#f2b632',img:'img/art_raul.jpg'}};
 const LV=[{n:'Solo zona',d:'Vedi solo la zona; sulla mappa un\'area larga. Tutto il resto lo scopri tu, un passo alla volta, se vuoi.'},
  {n:'Indizio',d:'Indizi già visibili. Percorso, posizione esatta e codici solo se li chiedi.'},
  {n:'Percorso',d:'Indizio e percorso visibili (come entrare, dove sta l\'indizio del codice). Posizione esatta e codici solo se li chiedi.'},
@@ -232,15 +234,23 @@ const VT={super:['Supercar','M3 18 L6 13 L17 11 L27 7.5 L35 8 L44 13 L45.5 18 Z'
  pickup:['Pick-up','M3 18 L3 10.5 L25 10.5 L27 5 L36 5 L39.5 11 L45 12 L45 18 Z'],
  berlina:['Berlina','M3 18 L3 12.5 L12 11.5 L16 6.5 L31 6.5 L35.5 11.5 L45 12.5 L45 18 Z'],
  epoca:["D'epoca",'M3 18 Q3.5 11.5 10 11.5 L15 11.5 Q18.5 5.5 25 5.5 Q31.5 5.5 34 10.5 L39 11.5 Q45 12.5 45 18 Z'],
- buggy:['Buggy',''],moto:['Moto','']};
+ buggy:['Buggy',''],moto:['Moto',''],
+ furgone:['Furgone','M3 18 L3 6.5 Q3 4.5 5 4.5 L35 4.5 L41.5 11 L45 12 L45 18 Z'],
+ caddy:['Golf cart',''],scooter:['Scooter',''],bici:['Bicicletta',''],barca:['Barca',''],aereo:['Aereo',''],elicottero:['Elicottero','']};
 function vIcon(v){const t=VT[v];if(!t)return'';let g;
  if(v==='moto')g='<path d="M11 17 L20 10 L30 10 L37 17 M21 10 L25 5.5 L30 5.5 M30 10 L34 6" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle class="w" cx="10" cy="17" r="5"/><circle class="w" cx="38" cy="17" r="5"/>';
+ else if(v==='bici')g='<path d="M11 17 L19 8 L31 8 L37 17 M19 8 L24 17 L31 8 M17 5.5 L21.5 5.5 M31 8 L30 4.5 L34 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle class="w" cx="11" cy="17" r="5.5" style="fill:none"/><circle class="w" cx="37" cy="17" r="5.5" style="fill:none"/>';
+ else if(v==='barca')g='<path d="M15 12 L18 6 L30 6 L33 12 Z" fill="currentColor" opacity=".75"/><path d="M2 12.5 L46 12.5 L40 20 L9 20 Z" fill="currentColor"/><path d="M2 22.5 Q8 20.5 14 22.5 T26 22.5 T38 22.5 T46 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>';
+ else if(v==='aereo')g='<path d="M3 13 Q3 10 8 10 L37 10 L43 3 L46 3 L45 11.5 Q45 15 40 15 L8 15 Q3 15 3 13 Z" fill="currentColor"/><path d="M17 12.5 L29 12.5 L23.5 21.5 L19.5 21.5 Z" fill="currentColor"/>';
+ else if(v==='elicottero')g='<path d="M7 12 Q7 6.5 14 6.5 L21 6.5 Q27 6.5 28 11 L43 10 L45.5 6.5 L46.5 6.5 L45.5 13 L28 14 Q26 16.5 20 16.5 L12 16.5 Q7 16.5 7 12 Z" fill="currentColor"/><path d="M3 3 L33 3 M18 3 L18 6.5 M9 21 L28 21 M13 16.5 L12.5 21 M23 16.5 L24 21" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>';
+ else if(v==='caddy')g='<path d="M5 18 L5 12.5 L29 12.5 L31 9.5 L41 9.5 L43 18 Z" fill="currentColor"/><path d="M8 4 L39 4 M10 4 L10 12.5 M36.5 4 L38 9.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle class="w" cx="12" cy="18" r="4"/><circle class="w" cx="36" cy="18" r="4"/>';
+ else if(v==='scooter')g='<path d="M12 15 L34 15 L38 4.5 M35.5 4.5 L41 4.5 M19 15 L19 10 M14 10 L23 10 L23 6.5 L14 6.5 Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle class="w" cx="13" cy="18" r="3.6"/><circle class="w" cx="35" cy="18" r="3.6"/>';
  else if(v==='buggy')g='<path d="M5 15.5 L43 15.5 M12 15.5 L17 6 L31 6 L36 15.5 M24 6 L24 15.5" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle class="w" cx="11" cy="17" r="5.5"/><circle class="w" cx="37" cy="17" r="5.5"/>';
  else{const r=v==='suv'||v==='pickup'?4.8:4.2;g=`<path d="${t[1]}" fill="currentColor"/><circle class="w" cx="12.5" cy="18" r="${r}"/><circle class="w" cx="35.5" cy="18" r="${r}"/>`}
  return `<span class="vt" title="${t[0]}" aria-hidden="true"><svg viewBox="0 0 48 24">${g}</svg></span>`}
 const CH=[1,2,3,4,5,6],chName=c=>c===6?'Finita':String(c);
 let flashId=null;
-let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,v:3},sel=null,q='',zoom=1;
+let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',v:3},sel=null,q='',zoom=1;
 try{const o=JSON.parse(localStorage.getItem('leonida2')||'{}');if(o.v!==3){o.done={};o.rev={};o.lv=0;o.v=3}Object.assign(S,o)}catch(e){}
 const save=()=>{try{localStorage.setItem('leonida2',JSON.stringify(S))}catch(e){}};
 if(/[?&]tv=1/.test(location.search)||/(AtlanteApp|LeonidaApp)\/.* TV/.test(navigator.userAgent))document.body.classList.add('tv');
@@ -254,7 +264,7 @@ let dlgFn=null,dlgBack=null;
 function ask(t,p,ok,fn){dlgFn=fn;dlgBack=document.activeElement;$('dlgt').textContent=t;$('dlgp').textContent=p;$('dlgok').textContent=ok;$('dlg').classList.add('on');$('dlgno').focus()}
 function closeDlg(){$('dlg').classList.remove('on');dlgFn=null;if(dlgBack&&dlgBack.isConnected)dlgBack.focus()}
 const off=(id,k)=>{let h=7+k*131;for(const ch of id)h=(h*31+ch.charCodeAt(0))%9973;return (h%100/100-.5)*2.8};
-const pt=d=>{const ex=rev(d)>=3;return[d.p[0]/MW*100+(ex?0:off(d.id,0)),d.p[1]/MH*100+(ex?0:off(d.id,1)*MW/MH),ex]};
+const pt=d=>{const ex=rev(d)>=3&&!d.tags.includes('Zona indicativa');return[d.p[0]/MW*100+(ex?0:off(d.id,0)),d.p[1]/MH*100+(ex?0:off(d.id,1)*MW/MH),ex]};
 function controls(){
  $('chap').innerHTML=CH.filter(c=>!S.lock||c<=S.ch).map(c=>`<button data-c="${c}" aria-pressed="${S.ch===c}">${chName(c)}</button>`).join('')+
   (S.lock&&S.ch<6?`<button class="next" data-next="1">${S.ch===5?'Ho finito la storia':'Ho finito il cap. '+S.ch}</button>`:'');
@@ -266,10 +276,12 @@ function controls(){
  $('tabs').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length;
   return `<button class="tab" data-t="${k}" style="--c:${c.c}" aria-pressed="${S.t===k}"><img src="${c.img}" alt=""><span><em class="lg" style="font-style:normal">${c.n}</em><em class="sh" style="font-style:normal">${c.sh}</em><small>${f} di ${all.length} trovati</small></span></button>`}).join('');
  $('hide').checked=S.hide;
+ {const vs=Object.keys(VT).filter(k=>D.some(d=>d.t==='c'&&d.v===k&&open(d)));if(S.vt&&!vs.includes(S.vt))S.vt='';
+  $('vtf').hidden=S.t!=='c';$('vtf').innerHTML='<option value="">Tutti i tipi di veicolo</option>'+vs.map(k=>`<option value="${k}"${S.vt===k?' selected':''}>${VT[k][0]} (${D.filter(d=>d.t==='c'&&d.v===k&&open(d)).length})</option>`).join('')}
  $('legend').innerHTML=`<i style="--c:${CAT[S.t].c}"></i>Cerchio = zona approssimata, spillo = posizione esatta. Ingrandisci con due dita, doppio tocco o +.`}
 function stats(){$('stats').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length,p=all.length?Math.round(f/all.length*100):0;
  return `<div class="stat" style="--c:${c.c}"><b>${f}/${all.length}</b><small>${c.one}</small><div class="bar"><i style="width:${p}%"></i></div></div>`}).join('')}
-function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
+function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&(S.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
 function marks(){const c=CAT[S.t].c;$('marks').classList.toggle('hs',!!sel&&visible().some(d=>d.id===sel));
  $('marks').innerHTML=visible().filter(d=>d.p).map(d=>{const[x,y,ex]=pt(d),cls=(S.done[d.id]?' done':'')+(sel===d.id?' sel':'');
   return (ex?'':`<div class="area${sel===d.id?' sel':''}" style="--c:${c};left:${x}%;top:${y}%;width:4.5%;aspect-ratio:1"></div>`)+
@@ -345,6 +357,7 @@ document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if
      setZoom(zoom*1.8);box.scrollTo({left:fx*box.scrollWidth-mx,top:fy*box.scrollHeight-my,behavior:'instant'})}else lastTap=now});
  box.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();setZoom(zoom*(e.deltaY<0?1.2:1/1.2))},{passive:false});}
 $('q').addEventListener('input',e=>{q=e.target.value;marks();list()});
+$('vtf').addEventListener('change',e=>{S.vt=e.target.value;save();marks();list()});
 $('hide').addEventListener('change',e=>{S.hide=e.target.checked;save();marks();list()});
 $('unk').addEventListener('change',e=>{S.unk=e.target.checked;save();all()});
 $('conf').addEventListener('change',e=>{S.conf=e.target.checked;save();all()});
