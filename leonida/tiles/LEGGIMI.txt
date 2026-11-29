@@ -1,0 +1,2 @@
+GTA VI Map Tiles (CC BY 4.0) - https://map.gtadb.org - gtadb.org e collaboratori.
+Tasselli copiati senza modifiche dalla cartella maps/tiles/6/day del repository rolux/gtadb.org.
