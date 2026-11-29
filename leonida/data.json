@@ -24,7 +24,7 @@
     "charred toros"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 11,
     "conferme": {}
    },
    "v": "suv"
@@ -79,7 +79,7 @@
     "casanova island gold suv"
    ],
    "auto": {
-    "menzioni": 3,
+    "menzioni": 5,
     "conferme": {}
    },
    "v": "suv"
@@ -107,7 +107,7 @@
     "firebug dominator"
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 12,
     "conferme": {}
    },
    "v": "muscle",
@@ -140,7 +140,7 @@
     "devils rope gauntlet"
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 9,
     "conferme": {}
    },
    "v": "muscle"
@@ -168,7 +168,7 @@
     "teniente mañana"
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "epoca"
@@ -198,7 +198,7 @@
     "paul walker penumbra"
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 6,
     "conferme": {}
    },
    "v": "sport"
@@ -227,7 +227,7 @@
     "royal ruby emerus"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 13,
     "conferme": {}
    },
    "v": "super"
@@ -256,7 +256,7 @@
     "purple drank emerus"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 13,
     "conferme": {}
    },
    "v": "super"
@@ -284,7 +284,7 @@
     "gold rush tempesta"
    ],
    "auto": {
-    "menzioni": 2,
+    "menzioni": 4,
     "conferme": {}
    },
    "v": "super"
@@ -312,7 +312,7 @@
     "zorrusso"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 8,
     "conferme": {}
    },
    "v": "super"
@@ -341,7 +341,7 @@
     "vitello"
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "super"
@@ -369,7 +369,7 @@
     "dolce vita rsx"
    ],
    "auto": {
-    "menzioni": 3,
+    "menzioni": 6,
     "conferme": {}
    },
    "v": "sport"
@@ -397,7 +397,7 @@
     "infernus"
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "super"
@@ -426,7 +426,7 @@
     "hellfire"
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "muscle"
@@ -455,7 +455,7 @@
     "thrax at boone"
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 0,
     "conferme": {}
    },
    "v": "super"
@@ -480,7 +480,7 @@
     "blood moon bandito"
    ],
    "auto": {
-    "menzioni": 2,
+    "menzioni": 5,
     "conferme": {}
    },
    "v": "buggy"
@@ -505,7 +505,7 @@
     "muckspreader bandito"
    ],
    "auto": {
-    "menzioni": 0,
+    "menzioni": 2,
     "conferme": {}
    },
    "v": "buggy"
@@ -530,7 +530,7 @@
     "peppermint stanier"
    ],
    "auto": {
-    "menzioni": 1,
+    "menzioni": 3,
     "conferme": {}
    },
    "v": "berlina"
@@ -557,7 +557,7 @@
     "bourbon windsor"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 9,
     "conferme": {}
    },
    "v": "berlina"
@@ -582,7 +582,7 @@
     "diamond jubilee"
    ],
    "auto": {
-    "menzioni": 1,
+    "menzioni": 3,
     "conferme": {}
    },
    "v": "berlina"
@@ -609,7 +609,7 @@
     "brimstone golfer"
    ],
    "auto": {
-    "menzioni": 3,
+    "menzioni": 6,
     "conferme": {}
    },
    "v": "epoca"
@@ -636,7 +636,7 @@
     "drifter elegy"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 9,
     "conferme": {}
    },
    "v": "sport"
@@ -663,7 +663,7 @@
     "gentrifier comet"
    ],
    "auto": {
-    "menzioni": 0,
+    "menzioni": 3,
     "conferme": {}
    },
    "v": "sport"
@@ -689,7 +689,7 @@
     "sludge wraith"
    ],
    "auto": {
-    "menzioni": 2,
+    "menzioni": 4,
     "conferme": {}
    },
    "v": "buggy"
@@ -718,7 +718,7 @@
     "copperhead gauntlet"
    ],
    "auto": {
-    "menzioni": 3,
+    "menzioni": 6,
     "conferme": {}
    },
    "v": "muscle"
@@ -746,7 +746,7 @@
     "bloodless jugular"
    ],
    "auto": {
-    "menzioni": 3,
+    "menzioni": 6,
     "conferme": {}
    },
    "v": "sport"
@@ -774,7 +774,7 @@
     "royal sanchez"
    ],
    "auto": {
-    "menzioni": 1,
+    "menzioni": 3,
     "conferme": {}
    },
    "v": "moto"
@@ -801,7 +801,7 @@
     "caliente picador"
    ],
    "auto": {
-    "menzioni": 2,
+    "menzioni": 5,
     "conferme": {}
    },
    "v": "pickup"
@@ -829,7 +829,7 @@
     "vapid sandking"
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "pickup"
@@ -856,7 +856,7 @@
     "cherry bomb chino"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 8,
     "conferme": {}
    },
    "v": "epoca"
@@ -883,7 +883,7 @@
     "nightlight schafter"
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "berlina"
@@ -910,7 +910,7 @@
     "pink gin tulip"
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 8,
     "conferme": {}
    },
    "v": "epoca",
@@ -943,7 +943,7 @@
     "bloodbath phoenix"
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "muscle"
@@ -970,7 +970,7 @@
     "gunrunner kamacho"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 8,
     "conferme": {}
    },
    "v": "pickup"
@@ -997,7 +997,7 @@
     "monarch avarus"
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 8,
     "conferme": {}
    },
    "v": "moto",
@@ -1030,7 +1030,7 @@
     "zombie bobber"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "moto",
@@ -1062,7 +1062,7 @@
     "black moth kamacho"
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 9,
     "conferme": {}
    },
    "v": "pickup"
@@ -1090,7 +1090,7 @@
     "truth and justice caracara"
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "pickup"
@@ -1117,7 +1117,7 @@
     "smuggler caracara"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 8,
     "conferme": {}
    },
    "v": "pickup"
@@ -1144,7 +1144,7 @@
     "verdant buccaneer"
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "muscle"
@@ -1178,9 +1178,9 @@
     "party house garage"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 10,
     "conferme": {
-     "092319": 5
+     "092319": 8
     }
    },
    "v": "epoca"
@@ -1215,9 +1215,9 @@
     "rockledge"
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 12,
     "conferme": {
-     "2727": 4
+     "2727": 6
     }
    },
    "v": "muscle"
@@ -1250,9 +1250,9 @@
     "red apple orchard"
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 12,
     "conferme": {
-     "360782": 4
+     "360782": 8
     }
    },
    "v": "pickup",
@@ -1284,7 +1284,7 @@
     "big cat furia"
    ],
    "auto": {
-    "menzioni": 2,
+    "menzioni": 5,
     "conferme": {}
    },
    "v": "super"
@@ -1360,7 +1360,7 @@
     "western sovereign"
    ],
    "auto": {
-    "menzioni": 1,
+    "menzioni": 4,
     "conferme": {}
    },
    "v": "moto"
@@ -1387,7 +1387,7 @@
     "fishing shacks"
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 8,
     "conferme": {}
    }
   },
@@ -1420,9 +1420,9 @@
     "sunrise rv park"
    ],
    "auto": {
-    "menzioni": 17,
+    "menzioni": 21,
     "conferme": {
-     "6769": 12
+     "6769": 16
     }
    },
    "lm": [
@@ -1453,7 +1453,7 @@
     "manatee motel"
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -1485,9 +1485,9 @@
     "kingpin bowling"
    ],
    "auto": {
-    "menzioni": 17,
+    "menzioni": 22,
     "conferme": {
-     "0300": 11
+     "0300": 16
     }
    }
   },
@@ -1525,9 +1525,9 @@
     "brooks boatworks"
    ],
    "auto": {
-    "menzioni": 17,
+    "menzioni": 23,
     "conferme": {
-     "6823": 11
+     "6823": 17
     }
    }
   },
@@ -1560,9 +1560,9 @@
     "la cascara"
    ],
    "auto": {
-    "menzioni": 20,
+    "menzioni": 28,
     "conferme": {
-     "6969": 12
+     "6969": 17
     }
    },
    "lm": [
@@ -1593,7 +1593,7 @@
     "june warehouse"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 10,
     "conferme": {}
    }
   },
@@ -1619,7 +1619,7 @@
     "stash house"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 10,
     "conferme": {}
    }
   },
@@ -1645,7 +1645,7 @@
     "backroom weed front"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {}
    }
   },
@@ -1671,7 +1671,7 @@
     "walker farm"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {}
    }
   },
@@ -1723,7 +1723,7 @@
     "carter mining boathouse"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 10,
     "conferme": {}
    }
   },
@@ -1755,9 +1755,9 @@
     "nova auto junkyard"
    ],
    "auto": {
-    "menzioni": 17,
+    "menzioni": 22,
     "conferme": {
-     "7777": 13
+     "7777": 17
     }
    }
   },
@@ -1786,7 +1786,7 @@
     "m7 robbery opportunity"
    ],
    "auto": {
-    "menzioni": 1,
+    "menzioni": 2,
     "conferme": {}
    }
   },
@@ -1818,9 +1818,9 @@
     "palmer fishing warehouse"
    ],
    "auto": {
-    "menzioni": 15,
+    "menzioni": 18,
     "conferme": {
-     "1886": 7
+     "1886": 10
     }
    }
   },
@@ -1853,9 +1853,9 @@
     "watson bay safe house"
    ],
    "auto": {
-    "menzioni": 16,
+    "menzioni": 22,
     "conferme": {
-     "1819": 8
+     "1819": 11
     }
    }
   },
@@ -1888,9 +1888,9 @@
     "farm fix"
    ],
    "auto": {
-    "menzioni": 17,
+    "menzioni": 21,
     "conferme": {
-     "2121": 11
+     "2121": 15
     }
    },
    "lm": [
@@ -1929,9 +1929,9 @@
     "biker hideout"
    ],
    "auto": {
-    "menzioni": 19,
+    "menzioni": 21,
     "conferme": {
-     "1982": 10
+     "1982": 12
     }
    },
    "lm": [
@@ -1963,7 +1963,7 @@
     "hog stars"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 11,
     "conferme": {}
    }
   },
@@ -1989,7 +1989,7 @@
     "irons building supply"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 10,
     "conferme": {}
    }
   },
@@ -2016,7 +2016,7 @@
     "sound4sound"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 12,
     "conferme": {}
    }
   },
@@ -2042,7 +2042,7 @@
     "la perle trap house"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {}
    }
   },
@@ -2076,9 +2076,9 @@
     "drip drops"
    ],
    "auto": {
-    "menzioni": 17,
+    "menzioni": 21,
     "conferme": {
-     "4124": 11
+     "4124": 15
     }
    }
   },
@@ -2111,9 +2111,9 @@
     "janjak"
    ],
    "auto": {
-    "menzioni": 19,
+    "menzioni": 24,
     "conferme": {
-     "4444": 13
+     "4444": 17
     }
    },
    "lm": [
@@ -2144,7 +2144,7 @@
     "parlor apartments"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 9,
     "conferme": {}
    }
   },
@@ -2229,9 +2229,9 @@
     "casa guardia"
    ],
    "auto": {
-    "menzioni": 18,
+    "menzioni": 23,
     "conferme": {
-     "1965": 9
+     "1965": 13
     }
    }
   },
@@ -2263,9 +2263,9 @@
     "saber shipping yard"
    ],
    "auto": {
-    "menzioni": 15,
+    "menzioni": 19,
     "conferme": {
-     "8046": 9
+     "8046": 12
     }
    }
   },
@@ -2297,9 +2297,9 @@
     "saber shipping facility"
    ],
    "auto": {
-    "menzioni": 15,
+    "menzioni": 18,
     "conferme": {
-     "1122": 8
+     "1122": 11
     }
    }
   },
@@ -2326,7 +2326,7 @@
     "exotic animal front"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 9,
     "conferme": {}
    }
   },
@@ -2352,7 +2352,7 @@
     "mill station radar base"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {}
    }
   },
@@ -2378,7 +2378,7 @@
     "industrial weed grow"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 10,
     "conferme": {}
    }
   },
@@ -2405,7 +2405,7 @@
     "slater towing"
    ],
    "auto": {
-    "menzioni": 10,
+    "menzioni": 12,
     "conferme": {}
    }
   },
@@ -2437,9 +2437,9 @@
     "leonida carrier warehouse"
    ],
    "auto": {
-    "menzioni": 19,
+    "menzioni": 22,
     "conferme": {
-     "9256": 10
+     "9256": 12
     }
    }
   },
@@ -2471,9 +2471,9 @@
     "cigar import front"
    ],
    "auto": {
-    "menzioni": 11,
+    "menzioni": 13,
     "conferme": {
-     "1426": 4
+     "1426": 5
     }
    }
   },
@@ -2505,9 +2505,9 @@
     "chatfield storage"
    ],
    "auto": {
-    "menzioni": 19,
+    "menzioni": 25,
     "conferme": {
-     "5800": 10
+     "5800": 12
     }
    }
   },
@@ -2533,7 +2533,7 @@
     "ocean beach lab"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 9,
     "conferme": {}
    }
   },
@@ -2560,7 +2560,7 @@
     "vespucci mansion"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 14,
     "conferme": {}
    }
   },
@@ -2592,9 +2592,9 @@
     "abandoned trailer"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 9,
     "conferme": {
-     "44017": 5
+     "44017": 9
     }
    }
   },
@@ -2639,11 +2639,11 @@
     "pelican valley outpost"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 12,
     "conferme": {
-     "CLEAVES": 8,
-     "0072": 9,
-     "0212": 7
+     "CLEAVES": 11,
+     "0072": 12,
+     "0212": 10
     }
    }
   },
@@ -2680,10 +2680,10 @@
     "black eagle"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 13,
     "conferme": {
-     "789987": 8,
-     "031462": 7
+     "789987": 10,
+     "031462": 9
     }
    }
   },
@@ -2716,9 +2716,9 @@
     "marbelle hotel"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 11,
     "conferme": {
-     "955214": 9
+     "955214": 11
     }
    },
    "lm": [
@@ -2756,9 +2756,9 @@
     "abandoned laundry"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 10,
     "conferme": {
-     "62412": 9
+     "62412": 10
     }
    }
   },
@@ -2790,9 +2790,9 @@
     "firewatch tower"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 6,
     "conferme": {
-     "69185": 5
+     "69185": 6
     }
    }
   },
@@ -2836,11 +2836,11 @@
     "president's bunker"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 7,
     "conferme": {
-     "010317": 5,
-     "2975": 3,
-     "085355": 3
+     "010317": 7,
+     "2975": 4,
+     "085355": 4
     }
    },
    "lm": [
@@ -2914,9 +2914,9 @@
     "guarded house"
    ],
    "auto": {
-    "menzioni": 2,
+    "menzioni": 4,
     "conferme": {
-     "4567": 2
+     "4567": 4
     }
    }
   },
@@ -2948,9 +2948,9 @@
     "hole in the roof"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 7,
     "conferme": {
-     "23554": 2
+     "23554": 4
     }
    }
   },
@@ -2983,7 +2983,7 @@
     "shipwreck safe"
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 6,
     "conferme": {
      "4242": 3
     }
@@ -3017,9 +3017,9 @@
     "keyline paint shop"
    ],
    "auto": {
-    "menzioni": 1,
+    "menzioni": 3,
     "conferme": {
-     "9946": 1
+     "9946": 3
     }
    }
   },
@@ -3052,9 +3052,9 @@
     "country club"
    ],
    "auto": {
-    "menzioni": 2,
+    "menzioni": 5,
     "conferme": {
-     "1818": 2
+     "1818": 3
     }
    }
   },
@@ -3080,7 +3080,11 @@
     "thrax",
     "starfish island"
    ],
-   "v": "super"
+   "v": "super",
+   "auto": {
+    "menzioni": 11,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3112,7 +3116,13 @@
     "1010 x grotti",
     "1010 murals"
    ],
-   "v": "super"
+   "v": "super",
+   "auto": {
+    "menzioni": 7,
+    "conferme": {
+     "1010": 7
+    }
+   }
   },
   {
    "t": "c",
@@ -3135,7 +3145,11 @@
    "k": [
     "beer nuts yosemite"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3158,7 +3172,11 @@
    "k": [
     "burning cypher"
    ],
-   "v": "sport"
+   "v": "sport",
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3181,7 +3199,11 @@
    "k": [
     "busted cheater rebel"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3207,7 +3229,11 @@
    "v": "bici",
    "lk": [
     "store"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3230,7 +3256,11 @@
    "k": [
     "cheshire rebel"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3253,7 +3283,11 @@
    "k": [
     "circles of hell youga"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3276,7 +3310,11 @@
    "k": [
     "driveshaft marshall"
    ],
-   "v": "suv"
+   "v": "suv",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3299,7 +3337,11 @@
    "k": [
     "fruit outlet walton"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3325,7 +3367,11 @@
    "v": "bici",
    "lk": [
     "memorial"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3351,7 +3397,11 @@
    "v": "bici",
    "lk": [
     "store"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3374,7 +3424,11 @@
    "k": [
     "love buggy outlaw"
    ],
-   "v": "buggy"
+   "v": "buggy",
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3397,7 +3451,11 @@
    "k": [
     "monster futo"
    ],
-   "v": "sport"
+   "v": "sport",
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3420,7 +3478,11 @@
    "k": [
     "mud crasher rancher"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3446,7 +3508,11 @@
    "v": "caddy",
    "lk": [
     "store"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3472,7 +3538,11 @@
    "v": "berlina",
    "lk": [
     "store"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3503,7 +3573,11 @@
     "L945",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3529,7 +3603,11 @@
    "v": "moto",
    "lk": [
     "construction site"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3555,7 +3633,11 @@
    "v": "scooter",
    "lk": [
     "store"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3583,7 +3665,11 @@
     "L921",
     0,
     8
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3609,7 +3695,11 @@
    "v": "suv",
    "lk": [
     "car wash"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3640,7 +3730,11 @@
     "L590",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3663,7 +3757,11 @@
    "k": [
     "emancipator stallion"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "auto": {
+    "menzioni": 6,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3686,7 +3784,11 @@
    "k": [
     "final chapter avarus"
    ],
-   "v": "moto"
+   "v": "moto",
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3709,7 +3811,11 @@
    "k": [
     "getaway grouse"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3732,7 +3838,11 @@
    "k": [
     "gold rope infernus"
    ],
-   "v": "super"
+   "v": "super",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3758,7 +3868,11 @@
    "v": "barca",
    "lk": [
     "lake"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3781,7 +3895,11 @@
    "k": [
     "holdout sungrazer"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3813,7 +3931,11 @@
     "L590",
     6,
     6
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3841,7 +3963,11 @@
     "L921",
     -8,
     38
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3867,7 +3993,11 @@
    "v": "muscle",
    "lk": [
     "barn"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3893,7 +4023,11 @@
    "v": "caddy",
    "lk": [
     "flea market"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3919,7 +4053,11 @@
    "v": "pickup",
    "lk": [
     "trailer"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3942,7 +4080,11 @@
    "k": [
     "bugstars burrito"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3965,7 +4107,11 @@
    "k": [
     "buttermilk comet retro"
    ],
-   "v": "sport"
+   "v": "sport",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -3988,7 +4134,11 @@
    "k": [
     "citrus ganado"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4017,7 +4167,11 @@
     "L3685",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4040,7 +4194,11 @@
    "k": [
     "gilf windsor"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4063,7 +4221,11 @@
    "k": [
     "ghosts exposed parkland"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "auto": {
+    "menzioni": 7,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4094,7 +4256,11 @@
     "L1064",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4126,7 +4292,11 @@
     "L1729",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4149,7 +4319,11 @@
    "k": [
     "pixel elegy"
    ],
-   "v": "sport"
+   "v": "sport",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4180,7 +4354,11 @@
     "L1729",
     8,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4203,7 +4381,11 @@
    "k": [
     "seaspray emerus"
    ],
-   "v": "super"
+   "v": "super",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4226,7 +4408,11 @@
    "k": [
     "splattered vitello"
    ],
-   "v": "sport"
+   "v": "sport",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4257,7 +4443,11 @@
     "L4384",
     -5,
     -4
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4283,7 +4473,11 @@
    "v": "berlina",
    "lk": [
     "pizza"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4306,7 +4500,11 @@
    "k": [
     "driveshaft hustler"
    ],
-   "v": "epoca"
+   "v": "epoca",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4329,7 +4527,11 @@
    "k": [
     "flower child woodland"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4352,7 +4554,11 @@
    "k": [
     "revolutionary azure"
    ],
-   "v": "barca"
+   "v": "barca",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4375,7 +4581,11 @@
    "k": [
     "rudolph tao"
    ],
-   "v": "barca"
+   "v": "barca",
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4401,7 +4611,11 @@
    "v": "furgone",
    "lk": [
     "restaurant"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4424,7 +4638,11 @@
    "k": [
     "street art squalo"
    ],
-   "v": "barca"
+   "v": "barca",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4447,7 +4665,11 @@
    "k": [
     "tropic dawn youga"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4470,7 +4692,11 @@
    "k": [
     "turbo ruiner"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4496,7 +4722,11 @@
    "v": "sport",
    "lk": [
     "club"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4519,7 +4749,11 @@
    "k": [
     "azalea street blazer"
    ],
-   "v": "buggy"
+   "v": "buggy",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4542,7 +4776,11 @@
    "k": [
     "cold case l35p"
    ],
-   "v": "barca"
+   "v": "barca",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4565,7 +4803,11 @@
    "k": [
     "driveshaft journey"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4592,7 +4834,11 @@
    "lk": [
     "rv park",
     "park"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4619,7 +4865,11 @@
    "lk": [
     "rv park",
     "park"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4645,7 +4895,11 @@
    "v": "moto",
    "lk": [
     "shack"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4668,7 +4922,11 @@
    "k": [
     "mountain yosemite"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4694,7 +4952,11 @@
    "v": "pickup",
    "lk": [
     "marina"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4717,7 +4979,11 @@
    "k": [
     "soaring phoenix"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4743,7 +5009,11 @@
    "v": "furgone",
    "lk": [
     "raceway"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4766,7 +5036,11 @@
    "k": [
     "chrome street blazer"
    ],
-   "v": "buggy"
+   "v": "buggy",
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4797,7 +5071,11 @@
     "L281",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4820,7 +5098,11 @@
    "k": [
     "driveshaft sovereign"
    ],
-   "v": "moto"
+   "v": "moto",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4846,7 +5128,11 @@
    "v": "furgone",
    "lk": [
     "raceway"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4872,7 +5158,11 @@
    "v": "muscle",
    "lk": [
     "bar"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4903,7 +5193,11 @@
     "L281",
     6,
     5
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4929,7 +5223,11 @@
    "v": "barca",
    "lk": [
     "boathouse"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4952,7 +5250,11 @@
    "k": [
     "cotton candy devanity"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -4975,7 +5277,11 @@
    "k": [
     "gold scarab windsor"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5001,7 +5307,11 @@
    "v": "moto",
    "lk": [
     "motocross"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5024,7 +5334,11 @@
    "k": [
     "memorial sanchez"
    ],
-   "v": "moto"
+   "v": "moto",
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5047,7 +5361,11 @@
    "k": [
     "pink champagne caddy"
    ],
-   "v": "caddy"
+   "v": "caddy",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5070,7 +5388,11 @@
    "k": [
     "queen bee paragon"
    ],
-   "v": "sport"
+   "v": "sport",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5093,7 +5415,11 @@
    "k": [
     "rampant stallion"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5124,7 +5450,11 @@
     "L3583",
     0,
     -5
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5147,7 +5477,11 @@
    "k": [
     "glitterbomb apoc"
    ],
-   "v": "sport"
+   "v": "sport",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5173,7 +5507,11 @@
    "v": "moto",
    "lk": [
     "bar"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5196,7 +5534,11 @@
    "k": [
     "pink licorice astron"
    ],
-   "v": "suv"
+   "v": "suv",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5219,7 +5561,11 @@
    "k": [
     "pink sunset baller"
    ],
-   "v": "suv"
+   "v": "suv",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5242,7 +5588,11 @@
    "k": [
     "blood fever sovereign"
    ],
-   "v": "moto"
+   "v": "moto",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5268,7 +5618,11 @@
    "v": "berlina",
    "lk": [
     "apartment"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5291,7 +5645,11 @@
    "k": [
     "oubliette coquette"
    ],
-   "v": "sport"
+   "v": "sport",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5317,7 +5675,11 @@
    "v": "pickup",
    "lk": [
     "gas station"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5343,7 +5705,11 @@
    "v": "epoca",
    "lk": [
     "beach"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5370,7 +5736,11 @@
    "lk": [
     "condo",
     "beach"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5397,7 +5767,11 @@
    "lk": [
     "beach",
     "parking garage"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5423,7 +5797,11 @@
    "v": "berlina",
    "lk": [
     "beach"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5450,7 +5828,11 @@
    "lk": [
     "beach",
     "parking garage"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5476,7 +5858,11 @@
    "v": "sport",
    "lk": [
     "island"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5502,7 +5888,11 @@
    "v": "barca",
    "lk": [
     "island"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5528,7 +5918,11 @@
    "v": "scooter",
    "lk": [
     "island"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5554,7 +5948,11 @@
    "v": "suv",
    "lk": [
     "island"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5580,7 +5978,11 @@
    "v": "moto",
    "lk": [
     "island"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5606,7 +6008,11 @@
    "v": "sport",
    "lk": [
     "island"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5632,7 +6038,11 @@
    "v": "suv",
    "lk": [
     "island"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5658,7 +6068,11 @@
    "v": "suv",
    "lk": [
     "island"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5681,7 +6095,11 @@
    "k": [
     "emerald zombie bobber"
    ],
-   "v": "moto"
+   "v": "moto",
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5704,7 +6122,11 @@
    "k": [
     "gravekeeper walton"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5730,7 +6152,11 @@
    "v": "moto",
    "lk": [
     "bridge"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5753,7 +6179,11 @@
    "k": [
     "sunset sanchez"
    ],
-   "v": "moto"
+   "v": "moto",
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5776,7 +6206,11 @@
    "k": [
     "third eye youga"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5799,7 +6233,11 @@
    "k": [
     "bullion gauntlet"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5822,7 +6260,11 @@
    "k": [
     "driveshaft youga"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5845,7 +6287,11 @@
    "k": [
     "finns reclaimer"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5876,7 +6322,11 @@
     "L3398",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5899,7 +6349,11 @@
    "k": [
     "truther burrito"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5922,7 +6376,11 @@
    "k": [
     "alpha bison"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5945,7 +6403,11 @@
    "k": [
     "preacher's moocher"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5971,7 +6433,11 @@
    "v": "caddy",
    "lk": [
     "motel"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -5997,7 +6463,11 @@
    "v": "berlina",
    "lk": [
     "gas station"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6020,7 +6490,11 @@
    "k": [
     "apocalypse stallion"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6046,7 +6520,11 @@
    "v": "moto",
    "lk": [
     "cabin"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6069,7 +6547,11 @@
    "k": [
     "flipside enduro"
    ],
-   "v": "moto"
+   "v": "moto",
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6101,7 +6583,11 @@
     "L2489",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6127,7 +6613,11 @@
    "v": "furgone",
    "lk": [
     "park"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6154,7 +6644,11 @@
    "lk": [
     "barn",
     "park"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6185,7 +6679,11 @@
     "L708",
     5,
     1
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6216,7 +6714,11 @@
     "L708",
     11,
     7
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6239,7 +6741,11 @@
    "k": [
     "booty fcr 1000"
    ],
-   "v": "moto"
+   "v": "moto",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6265,7 +6771,11 @@
    "v": "moto",
    "lk": [
     "school"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6291,7 +6801,11 @@
    "v": "elicottero",
    "lk": [
     "dock"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6317,7 +6831,11 @@
    "v": "caddy",
    "lk": [
     "hut"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6343,7 +6861,11 @@
    "v": "barca",
    "lk": [
     "platform"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6366,7 +6888,11 @@
    "k": [
     "naughty boy airboat"
    ],
-   "v": "barca"
+   "v": "barca",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6392,7 +6918,11 @@
    "v": "barca",
    "lk": [
     "dock"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6418,7 +6948,11 @@
    "v": "sport",
    "lk": [
     "junkyard"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6444,7 +6978,11 @@
    "v": "bici",
    "lk": [
     "pool"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6467,7 +7005,11 @@
    "k": [
     "midnight sun avarus"
    ],
-   "v": "moto"
+   "v": "moto",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6493,7 +7035,11 @@
    "v": "bici",
    "lk": [
     "store"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6516,7 +7062,11 @@
    "k": [
     "speedy boomazoom"
    ],
-   "v": "scooter"
+   "v": "scooter",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6542,7 +7092,11 @@
    "v": "pickup",
    "lk": [
     "parking lot"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6565,7 +7119,11 @@
    "k": [
     "donk verus"
    ],
-   "v": "buggy"
+   "v": "buggy",
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6591,7 +7149,11 @@
     "L3139",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6622,7 +7184,11 @@
     "L448",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6648,7 +7214,11 @@
    "v": "moto",
    "lk": [
     "studio"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6671,7 +7241,11 @@
    "k": [
     "sunrise emperor"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6697,7 +7271,11 @@
     "L1781",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6720,7 +7298,11 @@
    "k": [
     "beach candy bobcat"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6751,7 +7333,11 @@
     "L1561",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6782,7 +7368,11 @@
     "L1561",
     -6,
     5
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6805,7 +7395,11 @@
    "k": [
     "midsummer erode"
    ],
-   "v": "bici"
+   "v": "bici",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6831,7 +7425,11 @@
    "v": "buggy",
    "lk": [
     "shack"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6851,7 +7449,11 @@
    "k": [
     "donk caddy"
    ],
-   "v": "caddy"
+   "v": "caddy",
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6871,7 +7473,11 @@
    "k": [
     "lowrider boomazoom"
    ],
-   "v": "scooter"
+   "v": "scooter",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6891,7 +7497,11 @@
    "k": [
     "lowrider caddy"
    ],
-   "v": "caddy"
+   "v": "caddy",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6918,7 +7528,11 @@
    "lk": [
     "dessert",
     "shop"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6944,7 +7558,11 @@
    "v": "moto",
    "lk": [
     "store"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6975,7 +7593,11 @@
     "L1568",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -6998,7 +7620,11 @@
    "k": [
     "red queen dubsta"
    ],
-   "v": "suv"
+   "v": "suv",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7025,7 +7651,11 @@
    "lk": [
     "country club",
     "club"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7052,7 +7682,11 @@
    "lk": [
     "country club",
     "club"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7079,7 +7713,11 @@
    "lk": [
     "country club",
     "club"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7105,7 +7743,11 @@
    "v": "moto",
    "lk": [
     "warehouse"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7134,7 +7776,11 @@
     "L461",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7165,7 +7811,11 @@
     "L387",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7191,7 +7841,11 @@
    "v": "barca",
    "lk": [
     "dock"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7214,7 +7868,11 @@
    "k": [
     "beer buggy bandito"
    ],
-   "v": "buggy"
+   "v": "buggy",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7237,7 +7895,11 @@
    "k": [
     "pharaoh sanchez"
    ],
-   "v": "moto"
+   "v": "moto",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7268,7 +7930,11 @@
     "L1554",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7294,7 +7960,11 @@
    "v": "muscle",
    "lk": [
     "parking garage"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7317,7 +7987,11 @@
    "k": [
     "bareback cypher"
    ],
-   "v": "sport"
+   "v": "sport",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7340,7 +8014,11 @@
    "k": [
     "lacewing maverick"
    ],
-   "v": "elicottero"
+   "v": "elicottero",
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7363,7 +8041,11 @@
    "k": [
     "dragonfly volatus"
    ],
-   "v": "elicottero"
+   "v": "elicottero",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7394,7 +8076,11 @@
     "L582",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7420,7 +8106,11 @@
    "v": "epoca",
    "lk": [
     "island"
-   ]
+   ],
+   "auto": {
+    "menzioni": 6,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7446,7 +8136,11 @@
    "v": "moto",
    "lk": [
     "island"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7472,7 +8166,11 @@
    "v": "muscle",
    "lk": [
     "farm"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7499,7 +8197,11 @@
    "lk": [
     "bar",
     "lake"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7530,7 +8232,11 @@
     "L3815",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7557,7 +8263,11 @@
    "lk": [
     "canyon",
     "trail"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7583,7 +8293,11 @@
    "v": "pickup",
    "lk": [
     "ranch"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7606,7 +8320,11 @@
    "k": [
     "driveshaft devanity"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7629,7 +8347,11 @@
    "k": [
     "booty bang cavalcade"
    ],
-   "v": "suv"
+   "v": "suv",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7652,7 +8374,11 @@
    "k": [
     "westbound azure"
    ],
-   "v": "barca"
+   "v": "barca",
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7678,7 +8404,11 @@
    "v": "muscle",
    "lk": [
     "barn"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7707,7 +8437,11 @@
     "L2245",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7738,7 +8472,11 @@
     "L512",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7764,7 +8502,11 @@
    "v": "scooter",
    "lk": [
     "beach"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7790,7 +8532,11 @@
    "v": "super",
    "lk": [
     "beach"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7817,7 +8563,11 @@
    "lk": [
     "apartment",
     "beach"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7844,7 +8594,11 @@
    "lk": [
     "beach",
     "parking lot"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7870,7 +8624,11 @@
    "v": "sport",
    "lk": [
     "parking garage"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7896,7 +8654,11 @@
    "v": "pickup",
    "lk": [
     "ranger station"
-   ]
+   ],
+   "auto": {
+    "menzioni": 4,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7919,7 +8681,11 @@
    "k": [
     "gator shack bison"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7945,7 +8711,11 @@
    "v": "moto",
    "lk": [
     "quarry"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7972,7 +8742,11 @@
    "lk": [
     "dock",
     "island"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -7998,7 +8772,11 @@
    "v": "barca",
    "lk": [
     "island"
-   ]
+   ],
+   "auto": {
+    "menzioni": 5,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -8029,7 +8807,11 @@
     "L1542",
     0,
     0
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -8052,7 +8834,11 @@
    "k": [
     "black widow emerus"
    ],
-   "v": "super"
+   "v": "super",
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -8078,7 +8864,11 @@
    "v": "moto",
    "lk": [
     "store"
-   ]
+   ],
+   "auto": {
+    "menzioni": 3,
+    "conferme": {}
+   }
   },
   {
    "t": "c",
@@ -8105,9 +8895,13 @@
    "lk": [
     "resort",
     "lake"
-   ]
+   ],
+   "auto": {
+    "menzioni": 2,
+    "conferme": {}
+   }
   }
  ],
  "verificato": "2026-11-29",
- "fonti_raggiunte": 22
+ "fonti_raggiunte": 34
 }
