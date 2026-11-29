@@ -1,0 +1,47 @@
+# Scarica la mappa dettagliata di Leonida (tasselli "day" di gtadb.org, licenza CC BY 4.0)
+# e la salva in leonida/tiles/. Nessuna chiave: usa solo git e il token automatico di GitHub.
+# La prima volta avvialo a mano: Actions -> "Scarica mappa Leonida" -> Run workflow.
+# Poi gira da solo ogni lunedì e salva i tasselli solo se gtadb.org li ha cambiati.
+name: Scarica mappa Leonida
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 4 * * 1'
+
+permissions:
+  contents: write
+
+jobs:
+  mappa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Scarica i tasselli da gtadb.org
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/rolux/gtadb.org /tmp/gtadb
+          cd /tmp/gtadb
+          git sparse-checkout set --no-cone /LICENSE-DATA \
+            maps/tiles/6/day/0/ maps/tiles/6/day/1/ maps/tiles/6/day/2/ \
+            maps/tiles/6/day/3/ maps/tiles/6/day/4/ maps/tiles/6/day/5/
+          cd "$GITHUB_WORKSPACE"
+          rm -rf leonida/tiles
+          mkdir -p leonida/tiles
+          cp -r /tmp/gtadb/maps/tiles/6/day/0 /tmp/gtadb/maps/tiles/6/day/1 /tmp/gtadb/maps/tiles/6/day/2 \
+                /tmp/gtadb/maps/tiles/6/day/3 /tmp/gtadb/maps/tiles/6/day/4 /tmp/gtadb/maps/tiles/6/day/5 leonida/tiles/
+          cp /tmp/gtadb/LICENSE-DATA leonida/tiles/LICENZA.txt
+          printf 'GTA VI Map Tiles (CC BY 4.0) - https://map.gtadb.org - gtadb.org e collaboratori.\nTasselli copiati senza modifiche dalla cartella maps/tiles/6/day del repository rolux/gtadb.org.\n' > leonida/tiles/LEGGIMI.txt
+          n=$(find leonida/tiles -name '*.jpg' | wc -l)
+          echo "Tasselli scaricati: $n"
+          test "$n" -gt 7000
+
+      - name: Salva nel repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add leonida/tiles
+          if git diff --cached --quiet; then echo "La mappa è già aggiornata."; exit 0; fi
+          git commit -q -m "Mappa dettagliata: tasselli da gtadb.org (CC BY 4.0)"
+          git pull --rebase --autostash origin main
+          git push
