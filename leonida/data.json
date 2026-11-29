@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-11-28",
- "note": "Prima verifica notturna: codici dei covi confermati da 7-13 guide; tolti gli avvisi a 3 casseforti ora confermate; luoghi con codici mostrati solo se ogni codice è confermato da 2 guide.",
+ "aggiornato": "2026-11-29",
+ "note": "Aggiunte la Grotti Cheetah 1010 e il Thrax personalizzato di Starfish Island; Brimstone Golfer spostata a Leaf Links; dettagli su Drifter Elegy e Vamos.",
  "luoghi": [
   {
    "t": "c",
@@ -26,7 +26,8 @@
    "auto": {
     "menzioni": 7,
     "conferme": {}
-   }
+   },
+   "v": "suv"
   },
   {
    "t": "c",
@@ -53,7 +54,8 @@
    "auto": {
     "menzioni": 1,
     "conferme": {}
-   }
+   },
+   "v": "suv"
   },
   {
    "t": "c",
@@ -79,7 +81,8 @@
    "auto": {
     "menzioni": 3,
     "conferme": {}
-   }
+   },
+   "v": "suv"
   },
   {
    "t": "c",
@@ -106,7 +109,8 @@
    "auto": {
     "menzioni": 6,
     "conferme": {}
-   }
+   },
+   "v": "muscle"
   },
   {
    "t": "c",
@@ -133,7 +137,8 @@
    "auto": {
     "menzioni": 6,
     "conferme": {}
-   }
+   },
+   "v": "muscle"
   },
   {
    "t": "c",
@@ -160,7 +165,8 @@
    "auto": {
     "menzioni": 4,
     "conferme": {}
-   }
+   },
+   "v": "epoca"
   },
   {
    "t": "c",
@@ -189,7 +195,8 @@
    "auto": {
     "menzioni": 4,
     "conferme": {}
-   }
+   },
+   "v": "sport"
   },
   {
    "t": "c",
@@ -217,7 +224,8 @@
    "auto": {
     "menzioni": 7,
     "conferme": {}
-   }
+   },
+   "v": "super"
   },
   {
    "t": "c",
@@ -245,7 +253,8 @@
    "auto": {
     "menzioni": 7,
     "conferme": {}
-   }
+   },
+   "v": "super"
   },
   {
    "t": "c",
@@ -272,7 +281,8 @@
    "auto": {
     "menzioni": 2,
     "conferme": {}
-   }
+   },
+   "v": "super"
   },
   {
    "t": "c",
@@ -299,7 +309,8 @@
    "auto": {
     "menzioni": 5,
     "conferme": {}
-   }
+   },
+   "v": "super"
   },
   {
    "t": "c",
@@ -327,7 +338,8 @@
    "auto": {
     "menzioni": 4,
     "conferme": {}
-   }
+   },
+   "v": "super"
   },
   {
    "t": "c",
@@ -353,7 +365,8 @@
    "auto": {
     "menzioni": 3,
     "conferme": {}
-   }
+   },
+   "v": "sport"
   },
   {
    "t": "c",
@@ -380,7 +393,8 @@
    "auto": {
     "menzioni": 4,
     "conferme": {}
-   }
+   },
+   "v": "super"
   },
   {
    "t": "c",
@@ -408,7 +422,8 @@
    "auto": {
     "menzioni": 4,
     "conferme": {}
-   }
+   },
+   "v": "muscle"
   },
   {
    "t": "c",
@@ -420,22 +435,24 @@
    ],
    "ch": null,
    "tags": [
-    "Con tracker"
+    "Con tracker",
+    "Posizione discussa"
    ],
    "h1": "Un'hypercar in mostra dove si corre.",
    "h2": "Si può rubare subito, ma il tracker si toglie solo più avanti.",
-   "pos": "Su un rimorchio al Boone Speedway. Il tracker si potrà togliere solo più avanti nel gioco.",
+   "pos": "Su un rimorchio al Boone Speedway (una sola guida). Due guide più recenti indicano invece la versione personalizzata in una villa di Starfish Island.",
    "codes": [],
    "vid": null,
    "src": "GTA Scoop",
    "k": [
-    "truffade thrax",
-    "thrax"
+    "boone speedway thrax",
+    "thrax at boone"
    ],
    "auto": {
     "menzioni": 4,
     "conferme": {}
-   }
+   },
+   "v": "super"
   },
   {
    "t": "c",
@@ -459,7 +476,8 @@
    "auto": {
     "menzioni": 2,
     "conferme": {}
-   }
+   },
+   "v": "buggy"
   },
   {
    "t": "c",
@@ -483,7 +501,8 @@
    "auto": {
     "menzioni": 0,
     "conferme": {}
-   }
+   },
+   "v": "buggy"
   },
   {
    "t": "c",
@@ -507,7 +526,8 @@
    "auto": {
     "menzioni": 1,
     "conferme": {}
-   }
+   },
+   "v": "berlina"
   },
   {
    "t": "c",
@@ -533,7 +553,8 @@
    "auto": {
     "menzioni": 5,
     "conferme": {}
-   }
+   },
+   "v": "berlina"
   },
   {
    "t": "c",
@@ -557,34 +578,35 @@
    "auto": {
     "menzioni": 1,
     "conferme": {}
-   }
+   },
+   "v": "berlina"
   },
   {
    "t": "c",
    "n": "Brimstone Golfer",
-   "a": "Penmarch Isle",
+   "a": "Leaf Links",
    "p": [
-    1320,
-    1000
+    1272,
+    952
    ],
    "ch": null,
    "tags": [
-    "Nessuna guardia",
-    "Posizione discussa"
+    "Nessuna guardia"
    ],
-   "h1": "Garage di una villa tranquilla.",
-   "h2": "Nessuna guardia: basta trovare il garage giusto.",
-   "pos": "Garage di una villa su Penmarch Isle (un'altra fonte indica Leaf Links).",
+   "h1": "Una mini hot rod nel garage di una villa vicino al golf.",
+   "h2": "Nessuna guardia: basta trovare il garage giusto tra le ville di Leaf Links.",
+   "pos": "Garage di una villa a Leaf Links (una guida meno recente indicava Penmarch Isle).",
    "codes": [],
    "vid": null,
-   "src": "TheBestMods, Timesaver",
+   "src": "Timesaver, AllThings.How, TheBestMods",
    "k": [
     "brimstone golfer"
    ],
    "auto": {
     "menzioni": 3,
     "conferme": {}
-   }
+   },
+   "v": "epoca"
   },
   {
    "t": "c",
@@ -599,18 +621,19 @@
     "Può avere tracker"
    ],
    "h1": "Un'auto da drift, dove si corre nella contea di Kelly.",
-   "h2": "Entra dalla porta laterale e attraversa gli uffici.",
+   "h2": "Cerca il garage con le serrande gialle dietro la pista di accelerazione; entra dalla porta laterale.",
    "pos": "Garage sul retro del Gellhorn Raceway. Registrarla costa circa 14.000 $.",
    "codes": [],
    "vid": null,
-   "src": "GTA Scoop, TheBestMods",
+   "src": "GTA Scoop, TheBestMods, AllThings.How",
    "k": [
     "drifter elegy"
    ],
    "auto": {
     "menzioni": 5,
     "conferme": {}
-   }
+   },
+   "v": "sport"
   },
   {
    "t": "c",
@@ -636,7 +659,8 @@
    "auto": {
     "menzioni": 0,
     "conferme": {}
-   }
+   },
+   "v": "sport"
   },
   {
    "t": "c",
@@ -661,7 +685,8 @@
    "auto": {
     "menzioni": 2,
     "conferme": {}
-   }
+   },
+   "v": "buggy"
   },
   {
    "t": "c",
@@ -689,7 +714,8 @@
    "auto": {
     "menzioni": 3,
     "conferme": {}
-   }
+   },
+   "v": "muscle"
   },
   {
    "t": "c",
@@ -716,7 +742,8 @@
    "auto": {
     "menzioni": 3,
     "conferme": {}
-   }
+   },
+   "v": "sport"
   },
   {
    "t": "c",
@@ -743,7 +770,8 @@
    "auto": {
     "menzioni": 1,
     "conferme": {}
-   }
+   },
+   "v": "moto"
   },
   {
    "t": "c",
@@ -769,7 +797,8 @@
    "auto": {
     "menzioni": 2,
     "conferme": {}
-   }
+   },
+   "v": "pickup"
   },
   {
    "t": "c",
@@ -796,7 +825,8 @@
    "auto": {
     "menzioni": 4,
     "conferme": {}
-   }
+   },
+   "v": "pickup"
   },
   {
    "t": "c",
@@ -822,7 +852,8 @@
    "auto": {
     "menzioni": 5,
     "conferme": {}
-   }
+   },
+   "v": "epoca"
   },
   {
    "t": "c",
@@ -848,7 +879,8 @@
    "auto": {
     "menzioni": 4,
     "conferme": {}
-   }
+   },
+   "v": "berlina"
   },
   {
    "t": "c",
@@ -874,7 +906,8 @@
    "auto": {
     "menzioni": 4,
     "conferme": {}
-   }
+   },
+   "v": "epoca"
   },
   {
    "t": "c",
@@ -901,7 +934,8 @@
    "auto": {
     "menzioni": 4,
     "conferme": {}
-   }
+   },
+   "v": "muscle"
   },
   {
    "t": "c",
@@ -927,7 +961,8 @@
    "auto": {
     "menzioni": 5,
     "conferme": {}
-   }
+   },
+   "v": "pickup"
   },
   {
    "t": "c",
@@ -953,7 +988,8 @@
    "auto": {
     "menzioni": 6,
     "conferme": {}
-   }
+   },
+   "v": "moto"
   },
   {
    "t": "c",
@@ -980,7 +1016,8 @@
    "auto": {
     "menzioni": 5,
     "conferme": {}
-   }
+   },
+   "v": "moto"
   },
   {
    "t": "c",
@@ -1006,7 +1043,8 @@
    "auto": {
     "menzioni": 4,
     "conferme": {}
-   }
+   },
+   "v": "pickup"
   },
   {
    "t": "c",
@@ -1033,7 +1071,8 @@
    "auto": {
     "menzioni": 4,
     "conferme": {}
-   }
+   },
+   "v": "pickup"
   },
   {
    "t": "c",
@@ -1059,7 +1098,8 @@
    "auto": {
     "menzioni": 5,
     "conferme": {}
-   }
+   },
+   "v": "pickup"
   },
   {
    "t": "c",
@@ -1085,7 +1125,8 @@
    "auto": {
     "menzioni": 4,
     "conferme": {}
-   }
+   },
+   "v": "muscle"
   },
   {
    "t": "c",
@@ -1120,7 +1161,8 @@
     "conferme": {
      "092319": 5
     }
-   }
+   },
+   "v": "epoca"
   },
   {
    "t": "c",
@@ -1130,13 +1172,13 @@
     615,
     495
    ],
-   "ch": null,
+   "ch": 2,
    "tags": [
     "Codice garage"
    ],
    "h1": "Un'auto d'epoca in un capanno chiuso, nel nord.",
-   "h2": "Gli adesivi dentro la casa formano il codice.",
-   "pos": "Garage su Rockledge Rd a Grayson.",
+   "h2": "Casa a nord-est di Grayson: gli adesivi dentro la roulotte principale formano il codice. Il capanno ha una porta laterale con tastierino.",
+   "pos": "Capanno a est della casa su Rockledge Rd, a nord-est di Grayson. Serve anche un attrezzo per forzare la portiera.",
    "codes": [
     [
      "Garage",
@@ -1145,7 +1187,7 @@
     ]
    ],
    "vid": null,
-   "src": "Raiddex, GTA Field Guide",
+   "src": "Raiddex, GTA Field Guide, KeenGamer, PowerPyx",
    "k": [
     "'74 declasse vamos",
     "declasse vamos",
@@ -1156,7 +1198,8 @@
     "conferme": {
      "2727": 4
     }
-   }
+   },
+   "v": "muscle"
   },
   {
    "t": "c",
@@ -1190,7 +1233,8 @@
     "conferme": {
      "360782": 4
     }
-   }
+   },
+   "v": "pickup"
   },
   {
    "t": "c",
@@ -1215,7 +1259,8 @@
    "auto": {
     "menzioni": 2,
     "conferme": {}
-   }
+   },
+   "v": "super"
   },
   {
    "t": "c",
@@ -1240,7 +1285,8 @@
    "auto": {
     "menzioni": 1,
     "conferme": {}
-   }
+   },
+   "v": "sport"
   },
   {
    "t": "c",
@@ -1264,7 +1310,8 @@
    "auto": {
     "menzioni": 0,
     "conferme": {}
-   }
+   },
+   "v": "epoca"
   },
   {
    "t": "c",
@@ -1288,7 +1335,8 @@
    "auto": {
     "menzioni": 1,
     "conferme": {}
-   }
+   },
+   "v": "moto"
   },
   {
    "t": "h",
@@ -2947,6 +2995,62 @@
      "1818": 2
     }
    }
+  },
+  {
+   "t": "c",
+   "n": "Truffade Thrax personalizzato",
+   "a": "Starfish Island",
+   "p": [
+    1305,
+    1172
+   ],
+   "ch": 3,
+   "tags": [
+    "Senza tracker"
+   ],
+   "h1": "Un'hypercar personalizzata custodita nel garage di una villa sull'isola delle ville.",
+   "h2": "Si arriva alla villa giusta completando una piccola sfida di esplorazione che si attiva da sola: segui i messaggi che ricevi.",
+   "pos": "Garage di una villa nella parte sud di Starfish Island, vicino a Sabal Circle.",
+   "codes": [],
+   "vid": null,
+   "src": "AllThings.How, IGGM",
+   "k": [
+    "thrax",
+    "starfish island"
+   ],
+   "v": "super"
+  },
+  {
+   "t": "c",
+   "n": "Grotti Cheetah \"1010\"",
+   "a": "Salton",
+   "p": [
+    1130,
+    1232
+   ],
+   "ch": 3,
+   "tags": [
+    "Codice garage",
+    "Sfida fotografica"
+   ],
+   "h1": "Un'auto d'epoca con una livrea d'artista, premio di un concorso che compare sui social del gioco.",
+   "h2": "Quando vedi il post del concorso, fotografa con il telefono i cinque murales dell'artista sparsi per Leonida; poi ti viene indicato un garage segreto.",
+   "pos": "Garage segreto dietro il deposito di carri attrezzi Slator Towing, a Salton.",
+   "codes": [
+    [
+     "Garage",
+     "1010",
+     ""
+    ]
+   ],
+   "vid": null,
+   "src": "GameRant, AllThings.How",
+   "k": [
+    "1010 cheetah",
+    "1010 x grotti",
+    "1010 murals"
+   ],
+   "v": "super"
   }
  ],
  "verificato": "2026-11-29",

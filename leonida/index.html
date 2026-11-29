@@ -84,6 +84,10 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .card.sel{box-shadow:0 0 0 3px var(--c)}
 .card.done{opacity:.6}
 .head{display:flex;gap:10px;justify-content:space-between;align-items:flex-start}
+.ttl{display:flex;gap:10px;align-items:center}
+.vt{flex:none;width:58px;height:38px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 16%,var(--panel));color:var(--ink)}
+.vt svg{width:48px;height:26px;overflow:visible}
+.vt .w{fill:var(--panel);stroke:currentColor;stroke-width:2.6}
 .where{color:var(--mute);font-size:15px;margin:2px 0 0}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tag{font-size:13px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--soft);white-space:nowrap}
@@ -221,6 +225,19 @@ const STEP=[null,{k:'h1',b:'Scopri l\'indizio',l:'Indizio'},{k:'h2',b:'Scopri il
 let D=[],META={};
 const slug=s=>s.normalize('NFD').replace(/[^\w]+/g,'-').toLowerCase();
 const FLAG=/discuss|verificare|indicativo|ricontrollare/i;
+const VT={super:['Supercar','M3 18 L6 13 L17 11 L27 7.5 L35 8 L44 13 L45.5 18 Z'],
+ sport:['Sportiva','M3 18 L4.5 13 L13 11.5 L19 7 L31 7 L37.5 11 L45 13 L45.5 18 Z'],
+ muscle:['Muscle car','M2 18 L2 12 L9 11.5 L13 7.5 L22 7.5 L26 11 L33 11 L34 9.2 L40 9.2 L41 11.2 L46 12.2 L46 18 Z'],
+ suv:['SUV','M3 18 L3 9.5 L8 5 L35 5 L39.5 10 L45 11 L45 18 Z'],
+ pickup:['Pick-up','M3 18 L3 10.5 L25 10.5 L27 5 L36 5 L39.5 11 L45 12 L45 18 Z'],
+ berlina:['Berlina','M3 18 L3 12.5 L12 11.5 L16 6.5 L31 6.5 L35.5 11.5 L45 12.5 L45 18 Z'],
+ epoca:["D'epoca",'M3 18 Q3.5 11.5 10 11.5 L15 11.5 Q18.5 5.5 25 5.5 Q31.5 5.5 34 10.5 L39 11.5 Q45 12.5 45 18 Z'],
+ buggy:['Buggy',''],moto:['Moto','']};
+function vIcon(v){const t=VT[v];if(!t)return'';let g;
+ if(v==='moto')g='<path d="M11 17 L20 10 L30 10 L37 17 M21 10 L25 5.5 L30 5.5 M30 10 L34 6" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle class="w" cx="10" cy="17" r="5"/><circle class="w" cx="38" cy="17" r="5"/>';
+ else if(v==='buggy')g='<path d="M5 15.5 L43 15.5 M12 15.5 L17 6 L31 6 L36 15.5 M24 6 L24 15.5" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle class="w" cx="11" cy="17" r="5.5"/><circle class="w" cx="37" cy="17" r="5.5"/>';
+ else{const r=v==='suv'||v==='pickup'?4.8:4.2;g=`<path d="${t[1]}" fill="currentColor"/><circle class="w" cx="12.5" cy="18" r="${r}"/><circle class="w" cx="35.5" cy="18" r="${r}"/>`}
+ return `<span class="vt" title="${t[0]}" aria-hidden="true"><svg viewBox="0 0 48 24">${g}</svg></span>`}
 const CH=[1,2,3,4,5,6],chName=c=>c===6?'Finita':String(c);
 let flashId=null;
 let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,v:3},sel=null,q='',zoom=1;
@@ -252,7 +269,7 @@ function controls(){
  $('legend').innerHTML=`<i style="--c:${CAT[S.t].c}"></i>Cerchio = zona approssimata, spillo = posizione esatta. Ingrandisci con due dita, doppio tocco o +.`}
 function stats(){$('stats').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length,p=all.length?Math.round(f/all.length*100):0;
  return `<div class="stat" style="--c:${c.c}"><b>${f}/${all.length}</b><small>${c.one}</small><div class="bar"><i style="width:${p}%"></i></div></div>`}).join('')}
-function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a).toLowerCase().includes(qq)))}
+function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
 function marks(){const c=CAT[S.t].c;$('marks').classList.toggle('hs',!!sel&&visible().some(d=>d.id===sel));
  $('marks').innerHTML=visible().filter(d=>d.p).map(d=>{const[x,y,ex]=pt(d),cls=(S.done[d.id]?' done':'')+(sel===d.id?' sel':'');
   return (ex?'':`<div class="area${sel===d.id?' sel':''}" style="--c:${c};left:${x}%;top:${y}%;width:4.5%;aspect-ratio:1"></div>`)+
@@ -270,7 +287,7 @@ function card(d){const r=rev(d),c=CAT[d.t].c,mx=top(d);let h='<div class="rv">';
  h+='</div>';
  const tags=(d.ch?[`Dal cap. ${d.ch}`]:['Capitolo non confermato']).concat(r>=1?d.tags:d.tags.filter(t=>!/Gang|Banda/.test(t))).concat(d.codes.length&&r<4?['Ha dei codici']:[]).concat(d.ok?[]:['Una sola fonte o fonti in disaccordo']);
  return `<article class="card${S.done[d.id]?' done':''}${sel===d.id?' sel':''}" id="k-${d.id}" style="--c:${c}">
- <div class="head"><div><h3>${esc(d.n)}</h3><p class="where">${esc(d.a)}</p></div>
+ <div class="head"><div class="ttl">${d.t==='c'?vIcon(d.v):''}<div><h3>${esc(d.n)}</h3><p class="where">${d.t==='c'&&VT[d.v]?VT[d.v][0]+' · ':''}${esc(d.a)}</p></div></div>
  <button class="chk" data-act="done" data-id="${d.id}" aria-pressed="${!!S.done[d.id]}" aria-label="Segna come trovato">${S.done[d.id]?'✓':''}</button></div>
  <div class="tags">${tags.map(t=>`<span class="tag${/tracker|Sorvegl|verificare|discuss|indicativo|variare|fonte|ricontrollare/i.test(t)&&!/Senza/.test(t)?' warn':''}">${esc(t)}</span>`).join('')}</div>
  ${h}<div class="foot"><span class="src">Fonti: ${esc(d.src)}</span>${d.p?`<button class="onmap" data-act="map" data-id="${d.id}">Sulla mappa</button>`:'<span class="src">Non segnato sulla mappa</span>'}</div></article>`}

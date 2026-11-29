@@ -35,7 +35,8 @@ PROIBITI = [
 ]
 
 CAMPI = {'t', 'n', 'a', 'p', 'ch', 'tags', 'h1', 'h2', 'pos', 'codes', 'vid', 'src'}
-OPZIONALI = {'k', 'auto'}   # parole chiave per le fonti e risultati della verifica notturna
+OPZIONALI = {'k', 'auto', 'v'}   # parole chiave per le fonti, risultati della verifica notturna, tipo di veicolo
+TIPI = {'super', 'sport', 'muscle', 'suv', 'pickup', 'berlina', 'epoca', 'buggy', 'moto'}
 MAP_W, MAP_H = 1650, 2270
 
 
@@ -66,6 +67,8 @@ def main():
             continue
         if 'k' in d and not (isinstance(d['k'], list) and all(isinstance(x, str) and x.strip() for x in d['k'])):
             errore(err, i, d, 'k (parole chiave per le fonti) deve essere una lista di testi')
+        if d.get('t') == 'c' and d.get('v') not in TIPI:
+            errore(err, i, d, f'v (tipo di veicolo) deve essere uno di: {", ".join(sorted(TIPI))}')
         if 'auto' in d and not isinstance(d['auto'], dict):
             errore(err, i, d, 'auto deve essere un oggetto')
         if d['t'] not in ('c', 'h', 's'):
