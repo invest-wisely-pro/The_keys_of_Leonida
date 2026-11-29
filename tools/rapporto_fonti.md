@@ -2,7 +2,7 @@
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
-Pagine raggiunte: **21 su 22**
+Pagine raggiunte: **22 su 22**
 
 | Fonte | Stato |
 |---|---|
@@ -19,7 +19,7 @@ Pagine raggiunte: **21 su 22**
 | CodexHQ | raggiunta |
 | Skycoach | raggiunta |
 | Outputlag | raggiunta |
-| PowerPyx | non raggiunta (ValueError) |
+| PowerPyx | raggiunta |
 | GTA Scoop operazioni | raggiunta |
 | GTA Scoop auto | raggiunta |
 | Timesaver | raggiunta |
@@ -32,7 +32,7 @@ Pagine raggiunte: **21 su 22**
 ## Esito
 
 - Luoghi citati da almeno 2 guide: **89** su 100
-- Diventati confermati oggi: Base sottomarina
+- Diventati confermati oggi: nessuno
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
