@@ -57,10 +57,11 @@ Ogni notte il workflow **"Verifica luoghi Leonida"** (`.github/workflows/aggiorn
 4. Aggiungi una riga in cima a `tools/registro_aggiornamenti.md` e fai commit su `main`.
 
 
-## Mappa dettagliata
+## Mappa interattiva
 
-Il tasto "Dettagliata" sopra la mappa mostra la mappa a tasselli di gtadb.org (licenza CC BY 4.0, citata sotto la mappa). Ci si può ingrandire fino a 40×, abbastanza per vedere i singoli edifici.
-- I tasselli stanno in `leonida/tiles/` e li scarica il workflow **Scarica mappa Leonida** (`.github/workflows/scarica-mappa-leonida.yml`). La prima volta va avviato a mano; dopo gira da solo ogni lunedì e salva solo se gtadb.org ha cambiato qualcosa. Sono circa 7.800 immagini, in tutto 42 MB.
-- Le coordinate `p` restano quelle del poster: l'app le converte da sola (costanti `TS` in `index.html`, ricavate confrontando le due mappe; l'errore è di pochi punti).
-- I nomi dei quartieri sulla mappa dettagliata sono nell'elenco `LBL` di `index.html`.
-- Se i tasselli mancano, l'app torna al poster e dice di avviare il workflow.
+La mappa usa Leaflet (`leonida/lib/`), con due sfondi: **Dettagliata** (tasselli di gtadb.org, CC BY 4.0, in `leonida/tiles/`) e **Poster**. Icone per categoria e tipo di veicolo, gruppi con il numero quando la mappa è lontana, scheda veloce al tocco (Apri la scheda / Segna trovato / Condividi), pannello Filtri, schermo intero, salvataggio dei progressi da copiare e incollare. Il link condiviso (`#id`) mostra il luogo solo a chi è già arrivato a quel capitolo.
+
+- I tasselli li scarica il workflow **Scarica mappa Leonida** (`.github/workflows/scarica-mappa-leonida.yml`): la prima volta va avviato a mano, poi gira ogni lunedì. Circa 7.800 immagini, 42 MB. Se mancano, l'app usa il poster e lo segnala.
+- Le coordinate `p` restano quelle del poster (base 1650×2270): l'app le converte con le costanti `TS` in `index.html`.
+- **Posizioni più precise**: gtadb.org pubblica oltre 5.000 luoghi con nome (`map/data/6/landmarks.json`, CC BY 4.0). Coordinate del gioco → poster: `X=(gx+16384)/32`, `Y=(16384-gy)/32`, poi `x=(4X-637.894)/1.16226`, `y=(4Y-635.266)/1.15611`. Quando una guida nomina un luogo preciso (un negozio, un motel, una pista), usa quel punto: per un edificio togli `Zona indicativa` (spillo esatto); per un complesso grande (pista, aeroporto, stadio) lascialo, così resta il cerchio centrato sul complesso.
+- I nomi dei quartieri sulla mappa sono nell'elenco `LBL` di `index.html`.

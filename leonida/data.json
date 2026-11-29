@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-11-29",
- "note": "Aggiunti 196 veicoli unici (Standout) con un filtro per tipo; Grotti Cheetah 1010 e Thrax personalizzato di Starfish Island; Brimstone Golfer spostata a Leaf Links.",
+ "note": "Mappa interattiva nuova; 196 veicoli unici; posizioni corrette con i luoghi di gtadb.org (laboratorio della fattoria, bunker, motel, officina e altri).",
  "luoghi": [
   {
    "t": "c",
@@ -89,8 +89,8 @@
    "n": "Firebug Dominator",
    "a": "Port Gellhorn",
    "p": [
-    470,
-    775
+    475,
+    793
    ],
    "ch": 2,
    "tags": [
@@ -888,8 +888,8 @@
    "n": "Pink Gin Tulip (lowrider)",
    "a": "La Perle",
    "p": [
-    1105,
-    1085
+    1077,
+    1092
    ],
    "ch": null,
    "tags": [
@@ -970,7 +970,7 @@
    "n": "Monarch Avarus (chopper)",
    "a": "Ambrosia est",
    "p": [
-    990,
+    996,
     800
    ],
    "ch": null,
@@ -995,10 +995,10 @@
   {
    "t": "c",
    "n": "Searing Zombie Bobber (moto)",
-   "a": "Belville nord",
+   "a": "Kelly County (Frogswater)",
    "p": [
-    1010,
-    840
+    785,
+    787
    ],
    "ch": 5,
    "tags": [
@@ -1207,8 +1207,8 @@
    "n": "Declasse Bobcat del frutteto",
    "a": "Manifest Canyon",
    "p": [
-    575,
-    655
+    586,
+    652
    ],
    "ch": null,
    "tags": [
@@ -1371,8 +1371,8 @@
    "n": "Campeggio sul lago",
    "a": "Cottonmouth Bay",
    "p": [
-    845,
-    1735
+    839,
+    1708
    ],
    "ch": 2,
    "tags": [
@@ -1506,8 +1506,8 @@
    "n": "Motel sulla ferrovia",
    "a": "Port Gellhorn ovest",
    "p": [
-    462,
-    782
+    475,
+    793
    ],
    "ch": 2,
    "tags": [
@@ -1827,10 +1827,10 @@
   {
    "t": "h",
    "n": "Laboratorio nella fattoria",
-   "a": "Belville nord",
+   "a": "Kelly County (Frogswater)",
    "p": [
-    1010,
-    840
+    785,
+    787
    ],
    "ch": 5,
    "tags": [
@@ -1864,7 +1864,7 @@
    "n": "Bar dei motociclisti",
    "a": "Ambrosia est",
    "p": [
-    990,
+    996,
     800
    ],
    "ch": null,
@@ -2042,8 +2042,8 @@
    "n": "Officina di quartiere",
    "a": "La Perle sud",
    "p": [
-    1105,
-    1085
+    1077,
+    1092
    ],
    "ch": null,
    "tags": [
@@ -2642,8 +2642,8 @@
    "n": "Hotel di Crosstown",
    "a": "Crosstown",
    "p": [
-    1145,
-    1140
+    1144,
+    1150
    ],
    "ch": null,
    "tags": [
@@ -2744,10 +2744,10 @@
   {
    "t": "s",
    "n": "Bunker su un'isoletta",
-   "a": "Little Hardin Island",
+   "a": "Sharktooth Island",
    "p": [
-    1270,
-    560
+    1230,
+    650
    ],
    "ch": null,
    "tags": [
@@ -3473,8 +3473,8 @@
    "n": "1776 Phantom",
    "a": "Ambrosia",
    "p": [
-    922,
-    806
+    914,
+    800
    ],
    "ch": null,
    "tags": [
@@ -3482,7 +3482,7 @@
    ],
    "h1": "Veicolo unico: un furgone della collezione «Patriot». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Allo stabilimento Allied Crystal di Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Allo stabilimento Allied Crystal di Ambrosia. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -3519,8 +3519,8 @@
    "n": "Blue Drake Penumbra",
    "a": "Ambrosia",
    "p": [
-    911,
-    802
+    893,
+    720
    ],
    "ch": null,
    "tags": [
@@ -3528,7 +3528,7 @@
    ],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Stock Car». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "All'Ambrosia Raceway. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "pos": "All'Ambrosia Raceway. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org). Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -3680,8 +3680,8 @@
    "n": "Murica Dominator",
    "a": "Ambrosia",
    "p": [
-    911,
-    808
+    899,
+    726
    ],
    "ch": null,
    "tags": [
@@ -3689,7 +3689,7 @@
    ],
    "h1": "Veicolo unico: una muscle car della collezione «Stock Car». È fuori città, in campagna o nella natura.",
    "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
-   "pos": "All'Ambrosia Raceway Park. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "All'Ambrosia Raceway Park. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -3703,8 +3703,8 @@
    "n": "Old Glory Caracara",
    "a": "Ambrosia",
    "p": [
-    927,
-    800
+    906,
+    830
    ],
    "ch": null,
    "tags": [
@@ -3712,7 +3712,7 @@
    ],
    "h1": "Veicolo unico: un pick-up della collezione «Patriot». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Allo stabilimento Allied Crystal di Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Allo stabilimento Allied Crystal di Ambrosia. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -3864,16 +3864,14 @@
    "n": "Enforcer Coquette",
    "a": "Capri",
    "p": [
-    483,
-    1196
+    456,
+    1201
    ],
    "ch": null,
-   "tags": [
-    "Zona indicativa"
-   ],
+   "tags": [],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Law & Order». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Esposta fuori dal comando di polizia di Capri. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "pos": "Esposta fuori dal comando di polizia di Capri. Il segnaposto è sul luogo indicato dalla guida (posizione del luogo da gtadb.org). Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -3933,8 +3931,8 @@
    "n": "Jackals Caracara",
    "a": "Capri",
    "p": [
-    482,
-    1185
+    524,
+    1245
    ],
    "ch": null,
    "tags": [
@@ -3942,7 +3940,7 @@
    ],
    "h1": "Veicolo unico: un pick-up della collezione «Clout Chaser». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Allo stadio di Capri. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Allo stadio di Capri. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -4071,8 +4069,8 @@
    "n": "Springtime Sungrazer",
    "a": "Capri",
    "p": [
-    487,
-    1189
+    470,
+    1198
    ],
    "ch": null,
    "tags": [
@@ -4080,7 +4078,7 @@
    ],
    "h1": "Veicolo unico: un'auto della collezione «Retro». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Fuori da un negozio di antiquariato a Capri. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Fuori da un negozio di antiquariato a Capri. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -4577,8 +4575,8 @@
    "n": "Darkling Dominator",
    "a": "Gellhorn",
    "p": [
-    554,
-    1002
+    489,
+    971
    ],
    "ch": null,
    "tags": [
@@ -4586,7 +4584,7 @@
    ],
    "h1": "Veicolo unico: una muscle car della collezione «Stock Car». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Al Gellhorn International Raceway. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Al Gellhorn International Raceway. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -4669,8 +4667,8 @@
    "n": "Status RSX",
    "a": "Gellhorn",
    "p": [
-    571,
-    998
+    495,
+    976
    ],
    "ch": null,
    "tags": [
@@ -4678,7 +4676,7 @@
    ],
    "h1": "Veicolo unico: un'auto sportiva. È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Al Gellhorn International Raceway. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "pos": "Al Gellhorn International Raceway. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org). Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -4877,7 +4875,7 @@
    "a": "Belville",
    "p": [
     1076,
-    908
+    927
    ],
    "ch": null,
    "tags": [
@@ -4885,7 +4883,7 @@
    ],
    "h1": "Veicolo unico: un golf cart. È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Nel campus di un'organizzazione a Belville (la usano per spostarsi). Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Nel campus di un'organizzazione a Belville (la usano per spostarsi). Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -5566,8 +5564,8 @@
    "n": "Hellraiser Avarus",
    "a": "Millport",
    "p": [
-    1082,
-    523
+    1095,
+    521
    ],
    "ch": null,
    "tags": [
@@ -5575,7 +5573,7 @@
    ],
    "h1": "Veicolo unico: una moto della collezione «Chopper». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Presso un bar di Millport. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Presso un bar di Millport. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -5773,8 +5771,8 @@
    "n": "Flower Powered Rancher",
    "a": "Mount Kalaga",
    "p": [
-    810,
-    512
+    901,
+    495
    ],
    "ch": null,
    "tags": [
@@ -5782,7 +5780,7 @@
    ],
    "h1": "Veicolo unico: un pick-up della collezione «Fine Art». È fuori città, in campagna o nella natura.",
    "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
-   "pos": "In un fienile vicino al Kalaga Reservoir. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "In un fienile vicino al Kalaga Reservoir. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -5842,8 +5840,8 @@
    "n": "Atlantic Volatus",
    "a": "VCIA",
    "p": [
-    923,
-    1303
+    938,
+    1231
    ],
    "ch": null,
    "tags": [
@@ -5851,7 +5849,7 @@
    ],
    "h1": "Veicolo unico: un elicottero della collezione «Ultra-Luxe». Si trova in un'area per aerei.",
    "h2": "Controlla gli hangar e i bordi della pista.",
-   "pos": "In un hangar del VCIA. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "In un hangar del VCIA. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -5865,8 +5863,8 @@
    "n": "Booty Bang Nimbus",
    "a": "VCIA",
    "p": [
-    932,
-    1291
+    944,
+    1237
    ],
    "ch": null,
    "tags": [
@@ -5874,7 +5872,7 @@
    ],
    "h1": "Veicolo unico: un aereo della collezione «Clout Chaser». Si trova in un'area per aerei.",
    "h2": "Controlla gli hangar e i bordi della pista.",
-   "pos": "In un hangar del VCIA. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "In un hangar del VCIA. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -6210,16 +6208,14 @@
    "n": "Emilio's Lectro",
    "a": "Rockridge",
    "p": [
-    1078,
-    1121
+    1095,
+    1144
    ],
    "ch": null,
-   "tags": [
-    "Zona indicativa"
-   ],
+   "tags": [],
    "h1": "Veicolo unico: una moto della collezione «Race Bikes». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Presso un'officina di auto a Rockridge. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Presso un'officina di auto a Rockridge. Il segnaposto è sul luogo indicato dalla guida (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -6303,15 +6299,13 @@
    "a": "Stockyard",
    "p": [
     1172,
-    1030
+    1042
    ],
    "ch": null,
-   "tags": [
-    "Zona indicativa"
-   ],
+   "tags": [],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Street Racer». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Presso il negozio di dischi Vice Vinyl, a Stockyard. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "pos": "Presso il negozio di dischi Vice Vinyl, a Stockyard. Il segnaposto è sul luogo indicato dalla guida (posizione del luogo da gtadb.org). Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -6348,8 +6342,8 @@
    "n": "Blazing Mallard",
    "a": "Bobcat Key",
    "p": [
-    531,
-    1455
+    578,
+    1489
    ],
    "ch": null,
    "tags": [
@@ -6357,7 +6351,7 @@
    ],
    "h1": "Veicolo unico: un aereo della collezione «Hot Rods». Si trova in un'area per aerei.",
    "h2": "Controlla gli hangar e i bordi della pista.",
-   "pos": "All'aeroporto di Bobcat Key. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "All'aeroporto di Bobcat Key. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -6371,8 +6365,8 @@
    "n": "Stolen Valor 300-H",
    "a": "Bobcat Key",
    "p": [
-    537,
-    1458
+    572,
+    1494
    ],
    "ch": null,
    "tags": [
@@ -6380,7 +6374,7 @@
    ],
    "h1": "Veicolo unico: un aereo della collezione «Retro». Si trova in un'area per aerei.",
    "h2": "Controlla gli hangar e i bordi della pista.",
-   "pos": "Sulla pista di Bobcat Key, accanto al suo hangar. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Sulla pista di Bobcat Key, accanto al suo hangar. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -6684,16 +6678,14 @@
    "n": "Avalanche Supervolito",
    "a": "Tequesta",
    "p": [
-    1119,
-    1360
+    1120,
+    1310
    ],
    "ch": null,
-   "tags": [
-    "Zona indicativa"
-   ],
+   "tags": [],
    "h1": "Veicolo unico: un elicottero. È in alto, su un tetto.",
    "h2": "Ti serve un modo per salire: scale, ascensore o un mezzo volante.",
-   "pos": "Sul tetto dei Neo Paloma Apartments, a Tequesta. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Sul tetto dei Neo Paloma Apartments, a Tequesta. Il segnaposto è sul luogo indicato dalla guida (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -6707,8 +6699,8 @@
    "n": "Mojito Tempesta",
    "a": "Tequesta",
    "p": [
-    1111,
-    1362
+    1208,
+    1339
    ],
    "ch": null,
    "tags": [
@@ -6716,7 +6708,7 @@
    ],
    "h1": "Veicolo unico: una supercar della collezione «Street Racer». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Davanti a un hotel di Tequesta Retreat. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "pos": "Davanti a un hotel di Tequesta Retreat. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org). Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -6799,8 +6791,8 @@
    "n": "Silver Bullet Mallard",
    "a": "Wild Hog Point",
    "p": [
-    411,
-    872
+    424,
+    870
    ],
    "ch": null,
    "tags": [
@@ -6808,7 +6800,7 @@
    ],
    "h1": "Veicolo unico: un aereo della collezione «Retro». Si trova in un'area per aerei.",
    "h2": "Controlla gli hangar e i bordi della pista.",
-   "pos": "In un hangar di Wild Hog Point. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "In un hangar di Wild Hog Point. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -7029,8 +7021,8 @@
    "n": "Red Apple Orchard Rancher",
    "a": "Manifest Canyon",
    "p": [
-    649,
-    662
+    586,
+    652
    ],
    "ch": null,
    "tags": [
@@ -7038,7 +7030,7 @@
    ],
    "h1": "Veicolo unico: un pick-up della collezione «Topper». È fuori città, in campagna o nella natura.",
    "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
-   "pos": "Presso il frutteto turistico Red Apple Orchard, a Manifest Canyon. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Presso il frutteto turistico Red Apple Orchard, a Manifest Canyon. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -7213,8 +7205,8 @@
    "n": "Beer Monster Marshall",
    "a": "Thrillbilly Mud Club",
    "p": [
-    792,
-    709
+    782,
+    708
    ],
    "ch": null,
    "tags": [
@@ -7222,7 +7214,7 @@
    ],
    "h1": "Veicolo unico: un SUV della collezione «Patriot». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Al Thrillbilly Mud Club. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Al Thrillbilly Mud Club. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -7466,8 +7458,8 @@
    "n": "Meteor Duster",
    "a": "North Kelly County",
    "p": [
-    812,
-    626
+    755,
+    622
    ],
    "ch": null,
    "tags": [
@@ -7475,7 +7467,7 @@
    ],
    "h1": "Veicolo unico: un aereo della collezione «Retro». Si trova in un'area per aerei.",
    "h2": "Controlla gli hangar e i bordi della pista.",
-   "pos": "Su una pista d'atterraggio di North Kelly County. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Su una pista d'atterraggio di North Kelly County. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
