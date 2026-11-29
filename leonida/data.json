@@ -131,7 +131,7 @@
     "devils rope gauntlet"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 6,
     "conferme": {}
    }
   },
@@ -297,7 +297,7 @@
     "zorrusso"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -378,7 +378,7 @@
     "infernus"
    ],
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -433,7 +433,7 @@
     "thrax"
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 3,
     "conferme": {}
    }
   },
@@ -1312,7 +1312,7 @@
     "fishing shacks"
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 5,
     "conferme": {}
    }
   },
@@ -1345,7 +1345,7 @@
     "sunrise rv park"
    ],
    "auto": {
-    "menzioni": 17,
+    "menzioni": 16,
     "conferme": {
      "6769": 12
     }
@@ -1373,7 +1373,7 @@
     "manatee motel"
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 5,
     "conferme": {}
    }
   },
@@ -1405,7 +1405,7 @@
     "kingpin bowling"
    ],
    "auto": {
-    "menzioni": 17,
+    "menzioni": 16,
     "conferme": {
      "0300": 11
     }
@@ -1445,7 +1445,7 @@
     "brooks boatworks"
    ],
    "auto": {
-    "menzioni": 17,
+    "menzioni": 16,
     "conferme": {
      "6823": 11
     }
@@ -1480,7 +1480,7 @@
     "la cascara"
    ],
    "auto": {
-    "menzioni": 20,
+    "menzioni": 19,
     "conferme": {
      "6969": 12
     }
@@ -1508,7 +1508,7 @@
     "june warehouse"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -1534,7 +1534,7 @@
     "stash house"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -1560,7 +1560,7 @@
     "backroom weed front"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 6,
     "conferme": {}
    }
   },
@@ -1586,7 +1586,7 @@
     "walker farm"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 6,
     "conferme": {}
    }
   },
@@ -1612,7 +1612,7 @@
     "gas station meth front"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -1733,7 +1733,7 @@
     "palmer fishing warehouse"
    ],
    "auto": {
-    "menzioni": 15,
+    "menzioni": 14,
     "conferme": {
      "1886": 7
     }
@@ -1768,7 +1768,7 @@
     "watson bay safe house"
    ],
    "auto": {
-    "menzioni": 16,
+    "menzioni": 15,
     "conferme": {
      "1819": 8
     }
@@ -1803,7 +1803,7 @@
     "farm fix"
    ],
    "auto": {
-    "menzioni": 17,
+    "menzioni": 16,
     "conferme": {
      "2121": 11
     }
@@ -1839,7 +1839,7 @@
     "biker hideout"
    ],
    "auto": {
-    "menzioni": 19,
+    "menzioni": 18,
     "conferme": {
      "1982": 10
     }
@@ -1868,7 +1868,7 @@
     "hog stars"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 8,
     "conferme": {}
    }
   },
@@ -1947,7 +1947,7 @@
     "la perle trap house"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 6,
     "conferme": {}
    }
   },
@@ -1981,7 +1981,7 @@
     "drip drops"
    ],
    "auto": {
-    "menzioni": 17,
+    "menzioni": 16,
     "conferme": {
      "4124": 11
     }
@@ -2016,7 +2016,7 @@
     "janjak"
    ],
    "auto": {
-    "menzioni": 19,
+    "menzioni": 18,
     "conferme": {
      "4444": 13
     }
@@ -2044,7 +2044,7 @@
     "parlor apartments"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 6,
     "conferme": {}
    }
   },
@@ -2070,7 +2070,7 @@
     "southside trap house"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -2097,7 +2097,7 @@
     "kamar devon"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -2129,7 +2129,7 @@
     "casa guardia"
    ],
    "auto": {
-    "menzioni": 18,
+    "menzioni": 17,
     "conferme": {
      "1965": 9
     }
@@ -2163,7 +2163,7 @@
     "saber shipping yard"
    ],
    "auto": {
-    "menzioni": 15,
+    "menzioni": 14,
     "conferme": {
      "8046": 9
     }
@@ -2197,7 +2197,7 @@
     "saber shipping facility"
    ],
    "auto": {
-    "menzioni": 15,
+    "menzioni": 14,
     "conferme": {
      "1122": 8
     }
@@ -2226,7 +2226,7 @@
     "exotic animal front"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -2252,7 +2252,7 @@
     "mill station radar base"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 6,
     "conferme": {}
    }
   },
@@ -2278,7 +2278,7 @@
     "industrial weed grow"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -2337,7 +2337,7 @@
     "leonida carrier warehouse"
    ],
    "auto": {
-    "menzioni": 19,
+    "menzioni": 18,
     "conferme": {
      "9256": 10
     }
@@ -2371,7 +2371,7 @@
     "cigar import front"
    ],
    "auto": {
-    "menzioni": 11,
+    "menzioni": 10,
     "conferme": {
      "1426": 4
     }
@@ -2405,7 +2405,7 @@
     "chatfield storage"
    ],
    "auto": {
-    "menzioni": 19,
+    "menzioni": 18,
     "conferme": {
      "5800": 10
     }
@@ -2433,7 +2433,7 @@
     "ocean beach lab"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -2460,7 +2460,7 @@
     "vespucci mansion"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -2768,9 +2768,9 @@
     "underwater facility"
    ],
    "auto": {
-    "menzioni": 1,
+    "menzioni": 2,
     "conferme": {
-     "80085": 1
+     "80085": 2
     }
    }
   },
@@ -2840,7 +2840,7 @@
    "auto": {
     "menzioni": 5,
     "conferme": {
-     "23554": 1
+     "23554": 2
     }
    }
   },
@@ -2949,6 +2949,6 @@
    }
   }
  ],
- "verificato": "2026-11-28",
- "fonti_raggiunte": 22
+ "verificato": "2026-11-29",
+ "fonti_raggiunte": 21
 }
