@@ -110,7 +110,12 @@
     "menzioni": 6,
     "conferme": {}
    },
-   "v": "muscle"
+   "v": "muscle",
+   "lm": [
+    "L806",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -908,7 +913,12 @@
     "menzioni": 4,
     "conferme": {}
    },
-   "v": "epoca"
+   "v": "epoca",
+   "lm": [
+    "L2796",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -990,7 +1000,12 @@
     "menzioni": 6,
     "conferme": {}
    },
-   "v": "moto"
+   "v": "moto",
+   "lm": [
+    "L2938",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -1018,7 +1033,12 @@
     "menzioni": 5,
     "conferme": {}
    },
-   "v": "moto"
+   "v": "moto",
+   "lm": [
+    "L4397",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -1235,7 +1255,12 @@
      "360782": 4
     }
    },
-   "v": "pickup"
+   "v": "pickup",
+   "lm": [
+    "L3815",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -1399,7 +1424,12 @@
     "conferme": {
      "6769": 12
     }
-   }
+   },
+   "lm": [
+    "L265",
+    0,
+    0
+   ]
   },
   {
    "t": "h",
@@ -1534,7 +1564,12 @@
     "conferme": {
      "6969": 12
     }
-   }
+   },
+   "lm": [
+    "L806",
+    0,
+    0
+   ]
   },
   {
    "t": "h",
@@ -1857,7 +1892,12 @@
     "conferme": {
      "2121": 11
     }
-   }
+   },
+   "lm": [
+    "L4397",
+    0,
+    0
+   ]
   },
   {
    "t": "h",
@@ -1893,7 +1933,12 @@
     "conferme": {
      "1982": 10
     }
-   }
+   },
+   "lm": [
+    "L2938",
+    0,
+    0
+   ]
   },
   {
    "t": "h",
@@ -2070,7 +2115,12 @@
     "conferme": {
      "4444": 13
     }
-   }
+   },
+   "lm": [
+    "L2796",
+    0,
+    0
+   ]
   },
   {
    "t": "h",
@@ -2670,7 +2720,12 @@
     "conferme": {
      "955214": 9
     }
-   }
+   },
+   "lm": [
+    "L1690",
+    0,
+    0
+   ]
   },
   {
    "t": "s",
@@ -2787,7 +2842,12 @@
      "2975": 3,
      "085355": 3
     }
-   }
+   },
+   "lm": [
+    "L3749",
+    0,
+    0
+   ]
   },
   {
    "t": "s",
@@ -3144,7 +3204,10 @@
    "k": [
     "candyman scorcher"
    ],
-   "v": "bici"
+   "v": "bici",
+   "lk": [
+    "store"
+   ]
   },
   {
    "t": "c",
@@ -3259,7 +3322,10 @@
    "k": [
     "ghost cruiser"
    ],
-   "v": "bici"
+   "v": "bici",
+   "lk": [
+    "memorial"
+   ]
   },
   {
    "t": "c",
@@ -3282,7 +3348,10 @@
    "k": [
     "glacier erode"
    ],
-   "v": "bici"
+   "v": "bici",
+   "lk": [
+    "store"
+   ]
   },
   {
    "t": "c",
@@ -3374,7 +3443,10 @@
    "k": [
     "partytime caddy"
    ],
-   "v": "caddy"
+   "v": "caddy",
+   "lk": [
+    "store"
+   ]
   },
   {
    "t": "c",
@@ -3397,15 +3469,18 @@
    "k": [
     "she's all that blista"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "lk": [
+    "store"
+   ]
   },
   {
    "t": "c",
    "n": "Shining Sea Squalo",
    "a": "Port Gellhorn",
    "p": [
-    495,
-    804
+    503,
+    849
    ],
    "ch": null,
    "tags": [
@@ -3413,14 +3488,22 @@
    ],
    "h1": "Veicolo unico: una barca della collezione «Patriot». È sull'acqua o vicino a un molo.",
    "h2": "Segui la riva e guarda i pontili.",
-   "pos": "Ormeggiata a un molo di Port Gellhorn. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Ormeggiata a un molo di Port Gellhorn. Il cerchio è centrato sul luogo più probabile (posizione del luogo da gtadb.org): controlla nei dintorni.",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
    "k": [
     "shining sea squalo"
    ],
-   "v": "barca"
+   "v": "barca",
+   "lk": [
+    "dock"
+   ],
+   "lm": [
+    "L945",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -3443,7 +3526,10 @@
    "k": [
     "smokescreen carbon rs"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "construction site"
+   ]
   },
   {
    "t": "c",
@@ -3466,7 +3552,10 @@
    "k": [
     "yesteryear boomazoom"
    ],
-   "v": "scooter"
+   "v": "scooter",
+   "lk": [
+    "store"
+   ]
   },
   {
    "t": "c",
@@ -3489,7 +3578,12 @@
    "k": [
     "1776 phantom"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "lm": [
+    "L921",
+    0,
+    8
+   ]
   },
   {
    "t": "c",
@@ -3512,7 +3606,10 @@
    "k": [
     "allegiance dorado"
    ],
-   "v": "suv"
+   "v": "suv",
+   "lk": [
+    "car wash"
+   ]
   },
   {
    "t": "c",
@@ -3535,7 +3632,15 @@
    "k": [
     "blue drake penumbra"
    ],
-   "v": "sport"
+   "v": "sport",
+   "lk": [
+    "raceway"
+   ],
+   "lm": [
+    "L590",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -3650,7 +3755,10 @@
    "k": [
     "henshaw rhode"
    ],
-   "v": "barca"
+   "v": "barca",
+   "lk": [
+    "lake"
+   ]
   },
   {
    "t": "c",
@@ -3696,7 +3804,16 @@
    "k": [
     "murica dominator"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "lk": [
+    "raceway",
+    "park"
+   ],
+   "lm": [
+    "L590",
+    6,
+    6
+   ]
   },
   {
    "t": "c",
@@ -3719,7 +3836,12 @@
    "k": [
     "old glory caracara"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "lm": [
+    "L921",
+    -8,
+    38
+   ]
   },
   {
    "t": "c",
@@ -3742,7 +3864,10 @@
    "k": [
     "revenant gauntlet"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "lk": [
+    "barn"
+   ]
   },
   {
    "t": "c",
@@ -3765,7 +3890,10 @@
    "k": [
     "sweet land caddy"
    ],
-   "v": "caddy"
+   "v": "caddy",
+   "lk": [
+    "flea market"
+   ]
   },
   {
    "t": "c",
@@ -3788,7 +3916,10 @@
    "k": [
     "trash rebel"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "lk": [
+    "trailer"
+   ]
   },
   {
    "t": "c",
@@ -3878,7 +4009,15 @@
    "k": [
     "enforcer coquette"
    ],
-   "v": "sport"
+   "v": "sport",
+   "lk": [
+    "police"
+   ],
+   "lm": [
+    "L3685",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -3947,15 +4086,23 @@
    "k": [
     "jackals caracara"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "lk": [
+    "stadium"
+   ],
+   "lm": [
+    "L1064",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
    "n": "Party Girl Penumbra",
    "a": "Capri",
    "p": [
-    478,
-    1202
+    497,
+    1192
    ],
    "ch": null,
    "tags": [
@@ -3963,14 +4110,23 @@
    ],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Girlypop». È fuori città, in campagna o nella natura.",
    "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
-   "pos": "Nel parcheggio di un hotel di Capri. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "pos": "Nel parcheggio di un hotel di Capri. Il cerchio è centrato sul luogo più probabile (posizione del luogo da gtadb.org): controlla nei dintorni. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
    "k": [
     "party girl penumbra"
    ],
-   "v": "sport"
+   "v": "sport",
+   "lk": [
+    "hotel",
+    "parking lot"
+   ],
+   "lm": [
+    "L1729",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -4000,8 +4156,8 @@
    "n": "Red Hot Hustler",
    "a": "Capri",
    "p": [
-    479,
-    1199
+    505,
+    1192
    ],
    "ch": null,
    "tags": [
@@ -4009,14 +4165,22 @@
    ],
    "h1": "Veicolo unico: un'auto d'epoca della collezione «Hot Rods». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Presso un hotel sul lungomare di Capri. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Presso un hotel sul lungomare di Capri. Il cerchio è centrato sul luogo più probabile (posizione del luogo da gtadb.org): controlla nei dintorni.",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
    "k": [
     "red hot hustler"
    ],
-   "v": "epoca"
+   "v": "epoca",
+   "lk": [
+    "hotel"
+   ],
+   "lm": [
+    "L1729",
+    8,
+    0
+   ]
   },
   {
    "t": "c",
@@ -4085,7 +4249,15 @@
    "k": [
     "springtime sungrazer"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "lk": [
+    "store"
+   ],
+   "lm": [
+    "L4384",
+    -5,
+    -4
+   ]
   },
   {
    "t": "c",
@@ -4108,7 +4280,10 @@
    "k": [
     "cousin carlo's akane"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "lk": [
+    "pizza"
+   ]
   },
   {
    "t": "c",
@@ -4223,7 +4398,10 @@
    "k": [
     "shrimp and save shifter"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "lk": [
+    "restaurant"
+   ]
   },
   {
    "t": "c",
@@ -4315,7 +4493,10 @@
    "k": [
     "twinstripe vigero"
    ],
-   "v": "sport"
+   "v": "sport",
+   "lk": [
+    "club"
+   ]
   },
   {
    "t": "c",
@@ -4407,7 +4588,11 @@
    "k": [
     "erotic journey"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "lk": [
+    "rv park",
+    "park"
+   ]
   },
   {
    "t": "c",
@@ -4430,7 +4615,11 @@
    "k": [
     "king of swing youga"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "lk": [
+    "rv park",
+    "park"
+   ]
   },
   {
    "t": "c",
@@ -4453,7 +4642,10 @@
    "k": [
     "magma cliffhanger"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "shack"
+   ]
   },
   {
    "t": "c",
@@ -4499,7 +4691,10 @@
    "k": [
     "rocket slamvan"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "lk": [
+    "marina"
+   ]
   },
   {
    "t": "c",
@@ -4545,7 +4740,10 @@
    "k": [
     "acid youga"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "lk": [
+    "raceway"
+   ]
   },
   {
    "t": "c",
@@ -4591,7 +4789,15 @@
    "k": [
     "darkling dominator"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "lk": [
+    "raceway"
+   ],
+   "lm": [
+    "L281",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -4637,7 +4843,10 @@
    "k": [
     "elven queen youga"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "lk": [
+    "raceway"
+   ]
   },
   {
    "t": "c",
@@ -4660,7 +4869,10 @@
    "k": [
     "smush! ganado"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "lk": [
+    "bar"
+   ]
   },
   {
    "t": "c",
@@ -4683,7 +4895,15 @@
    "k": [
     "status rsx"
    ],
-   "v": "sport"
+   "v": "sport",
+   "lk": [
+    "raceway"
+   ],
+   "lm": [
+    "L281",
+    6,
+    5
+   ]
   },
   {
    "t": "c",
@@ -4706,7 +4926,10 @@
    "k": [
     "ambergris torlan"
    ],
-   "v": "barca"
+   "v": "barca",
+   "lk": [
+    "boathouse"
+   ]
   },
   {
    "t": "c",
@@ -4775,7 +4998,10 @@
    "k": [
     "jackals sanchez"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "motocross"
+   ]
   },
   {
    "t": "c",
@@ -4890,7 +5116,15 @@
    "k": [
     "cellerica caddy"
    ],
-   "v": "caddy"
+   "v": "caddy",
+   "lk": [
+    "campus"
+   ],
+   "lm": [
+    "L3583",
+    0,
+    -5
+   ]
   },
   {
    "t": "c",
@@ -4936,7 +5170,10 @@
    "k": [
     "hung carbon rs"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "bar"
+   ]
   },
   {
    "t": "c",
@@ -5028,7 +5265,10 @@
    "k": [
     "diy chavos"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "lk": [
+    "apartment"
+   ]
   },
   {
    "t": "c",
@@ -5074,7 +5314,10 @@
    "k": [
     "tap-tap walton"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "lk": [
+    "gas station"
+   ]
   },
   {
    "t": "c",
@@ -5097,7 +5340,10 @@
    "k": [
     "cereza manana"
    ],
-   "v": "epoca"
+   "v": "epoca",
+   "lk": [
+    "beach"
+   ]
   },
   {
    "t": "c",
@@ -5120,7 +5366,11 @@
    "k": [
     "chameleon elegy"
    ],
-   "v": "sport"
+   "v": "sport",
+   "lk": [
+    "condo",
+    "beach"
+   ]
   },
   {
    "t": "c",
@@ -5143,7 +5393,11 @@
    "k": [
     "hornet growler"
    ],
-   "v": "sport"
+   "v": "sport",
+   "lk": [
+    "beach",
+    "parking garage"
+   ]
   },
   {
    "t": "c",
@@ -5166,7 +5420,10 @@
    "k": [
     "lagoon schafter"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "lk": [
+    "beach"
+   ]
   },
   {
    "t": "c",
@@ -5189,7 +5446,11 @@
    "k": [
     "seafoam picador"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "lk": [
+    "beach",
+    "parking garage"
+   ]
   },
   {
    "t": "c",
@@ -5212,7 +5473,10 @@
    "k": [
     "bubblegum growler"
    ],
-   "v": "sport"
+   "v": "sport",
+   "lk": [
+    "island"
+   ]
   },
   {
    "t": "c",
@@ -5235,7 +5499,10 @@
    "k": [
     "dot matrix dibnah"
    ],
-   "v": "barca"
+   "v": "barca",
+   "lk": [
+    "island"
+   ]
   },
   {
    "t": "c",
@@ -5258,7 +5525,10 @@
    "k": [
     "nugget boomazoom"
    ],
-   "v": "scooter"
+   "v": "scooter",
+   "lk": [
+    "island"
+   ]
   },
   {
    "t": "c",
@@ -5281,7 +5551,10 @@
    "k": [
     "princess jubilee"
    ],
-   "v": "suv"
+   "v": "suv",
+   "lk": [
+    "island"
+   ]
   },
   {
    "t": "c",
@@ -5304,7 +5577,10 @@
    "k": [
     "burnished alvino"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "island"
+   ]
   },
   {
    "t": "c",
@@ -5327,7 +5603,10 @@
    "k": [
     "class act comet"
    ],
-   "v": "sport"
+   "v": "sport",
+   "lk": [
+    "island"
+   ]
   },
   {
    "t": "c",
@@ -5350,7 +5629,10 @@
    "k": [
     "fatstaks dubsta"
    ],
-   "v": "suv"
+   "v": "suv",
+   "lk": [
+    "island"
+   ]
   },
   {
    "t": "c",
@@ -5373,7 +5655,10 @@
    "k": [
     "gilded dubsta"
    ],
-   "v": "suv"
+   "v": "suv",
+   "lk": [
+    "island"
+   ]
   },
   {
    "t": "c",
@@ -5442,7 +5727,10 @@
    "k": [
     "myways manchez"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "bridge"
+   ]
   },
   {
    "t": "c",
@@ -5580,7 +5868,15 @@
    "k": [
     "hellraiser avarus"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "bar"
+   ],
+   "lm": [
+    "L3398",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -5672,7 +5968,10 @@
    "k": [
     "tactical caddy"
    ],
-   "v": "caddy"
+   "v": "caddy",
+   "lk": [
+    "motel"
+   ]
   },
   {
    "t": "c",
@@ -5695,7 +5994,10 @@
    "k": [
     "thirsty grouse"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "lk": [
+    "gas station"
+   ]
   },
   {
    "t": "c",
@@ -5741,7 +6043,10 @@
    "k": [
     "dirt rocket zombie bobber"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "cabin"
+   ]
   },
   {
    "t": "c",
@@ -5787,7 +6092,16 @@
    "k": [
     "flower powered rancher"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "lk": [
+    "barn",
+    "reservoir"
+   ],
+   "lm": [
+    "L2489",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -5810,7 +6124,10 @@
    "k": [
     "interdimensional youga"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "lk": [
+    "park"
+   ]
   },
   {
    "t": "c",
@@ -5833,7 +6150,11 @@
    "k": [
     "venomous marshall"
    ],
-   "v": "suv"
+   "v": "suv",
+   "lk": [
+    "barn",
+    "park"
+   ]
   },
   {
    "t": "c",
@@ -5856,7 +6177,15 @@
    "k": [
     "atlantic volatus"
    ],
-   "v": "elicottero"
+   "v": "elicottero",
+   "lk": [
+    "hangar"
+   ],
+   "lm": [
+    "L708",
+    5,
+    1
+   ]
   },
   {
    "t": "c",
@@ -5879,7 +6208,15 @@
    "k": [
     "booty bang nimbus"
    ],
-   "v": "aereo"
+   "v": "aereo",
+   "lk": [
+    "hangar"
+   ],
+   "lm": [
+    "L708",
+    11,
+    7
+   ]
   },
   {
    "t": "c",
@@ -5925,7 +6262,10 @@
    "k": [
     "dogfight fcr"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "school"
+   ]
   },
   {
    "t": "c",
@@ -5948,7 +6288,10 @@
    "k": [
     "bogskimmer sea sparrow"
    ],
-   "v": "elicottero"
+   "v": "elicottero",
+   "lk": [
+    "dock"
+   ]
   },
   {
    "t": "c",
@@ -5971,7 +6314,10 @@
    "k": [
     "camo caddy"
    ],
-   "v": "caddy"
+   "v": "caddy",
+   "lk": [
+    "hut"
+   ]
   },
   {
    "t": "c",
@@ -5994,7 +6340,10 @@
    "k": [
     "kowaachobee airboat"
    ],
-   "v": "barca"
+   "v": "barca",
+   "lk": [
+    "platform"
+   ]
   },
   {
    "t": "c",
@@ -6040,7 +6389,10 @@
    "k": [
     "will o' the wisp airboat"
    ],
-   "v": "barca"
+   "v": "barca",
+   "lk": [
+    "dock"
+   ]
   },
   {
    "t": "c",
@@ -6063,7 +6415,10 @@
    "k": [
     "driveshaft banshee"
    ],
-   "v": "sport"
+   "v": "sport",
+   "lk": [
+    "junkyard"
+   ]
   },
   {
    "t": "c",
@@ -6086,7 +6441,10 @@
    "k": [
     "immortal bmx"
    ],
-   "v": "bici"
+   "v": "bici",
+   "lk": [
+    "pool"
+   ]
   },
   {
    "t": "c",
@@ -6132,7 +6490,10 @@
    "k": [
     "millionaire bmx"
    ],
-   "v": "bici"
+   "v": "bici",
+   "lk": [
+    "store"
+   ]
   },
   {
    "t": "c",
@@ -6178,7 +6539,10 @@
    "k": [
     "blue silk walton"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "lk": [
+    "parking lot"
+   ]
   },
   {
    "t": "c",
@@ -6222,15 +6586,20 @@
    "k": [
     "emilio's lectro"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lm": [
+    "L3139",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
    "n": "Kinetic Dominator",
    "a": "Rockridge",
    "p": [
-    1071,
-    1118
+    1063,
+    1105
    ],
    "ch": null,
    "tags": [
@@ -6238,14 +6607,22 @@
    ],
    "h1": "Veicolo unico: una muscle car della collezione «Street Racer». È in un parcheggio multipiano.",
    "h2": "Sali i piani uno alla volta.",
-   "pos": "In un parcheggio multipiano di Rockridge. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "In un parcheggio multipiano di Rockridge. Il cerchio è centrato sul luogo più probabile (posizione del luogo da gtadb.org): controlla nei dintorni.",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
    "k": [
     "kinetic dominator"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "lk": [
+    "parking garage"
+   ],
+   "lm": [
+    "L448",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -6268,7 +6645,10 @@
    "k": [
     "crushed velvet double-t"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "studio"
+   ]
   },
   {
    "t": "c",
@@ -6312,7 +6692,12 @@
    "k": [
     "vice vinyl coquette"
    ],
-   "v": "sport"
+   "v": "sport",
+   "lm": [
+    "L1781",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -6358,7 +6743,15 @@
    "k": [
     "blazing mallard"
    ],
-   "v": "aereo"
+   "v": "aereo",
+   "lk": [
+    "airport"
+   ],
+   "lm": [
+    "L1561",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -6381,7 +6774,15 @@
    "k": [
     "stolen valor 300-h"
    ],
-   "v": "aereo"
+   "v": "aereo",
+   "lk": [
+    "airport"
+   ],
+   "lm": [
+    "L1561",
+    -6,
+    5
+   ]
   },
   {
    "t": "c",
@@ -6427,7 +6828,10 @@
    "k": [
     "tormentor street blazer"
    ],
-   "v": "buggy"
+   "v": "buggy",
+   "lk": [
+    "shack"
+   ]
   },
   {
    "t": "c",
@@ -6510,7 +6914,11 @@
    "k": [
     "cherry popper boxville"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "lk": [
+    "dessert",
+    "shop"
+   ]
   },
   {
    "t": "c",
@@ -6533,15 +6941,18 @@
    "k": [
     "peacock sovereign"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "store"
+   ]
   },
   {
    "t": "c",
    "n": "Pussycat Mammatus",
    "a": "Grassrivers",
    "p": [
-    746,
-    1513
+    772,
+    1537
    ],
    "ch": null,
    "tags": [
@@ -6549,14 +6960,22 @@
    ],
    "h1": "Veicolo unico: un aereo della collezione «Girlypop». Si trova in un'area per aerei.",
    "h2": "Controlla gli hangar e i bordi della pista.",
-   "pos": "In un hangar di Grassrivers. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "In un hangar di Grassrivers. Il cerchio è centrato sul luogo più probabile (posizione del luogo da gtadb.org): controlla nei dintorni.",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
    "k": [
     "pussycat mammatus"
    ],
-   "v": "aereo"
+   "v": "aereo",
+   "lk": [
+    "hangar"
+   ],
+   "lm": [
+    "L1568",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -6602,7 +7021,11 @@
    "k": [
     "celebration caddy"
    ],
-   "v": "caddy"
+   "v": "caddy",
+   "lk": [
+    "country club",
+    "club"
+   ]
   },
   {
    "t": "c",
@@ -6625,7 +7048,11 @@
    "k": [
     "glamor caddy"
    ],
-   "v": "caddy"
+   "v": "caddy",
+   "lk": [
+    "country club",
+    "club"
+   ]
   },
   {
    "t": "c",
@@ -6648,7 +7075,11 @@
    "k": [
     "punk putter caddy"
    ],
-   "v": "caddy"
+   "v": "caddy",
+   "lk": [
+    "country club",
+    "club"
+   ]
   },
   {
    "t": "c",
@@ -6671,7 +7102,10 @@
    "k": [
     "cultist nightblade"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "warehouse"
+   ]
   },
   {
    "t": "c",
@@ -6692,15 +7126,23 @@
    "k": [
     "avalanche supervolito"
    ],
-   "v": "elicottero"
+   "v": "elicottero",
+   "lk": [
+    "apartment"
+   ],
+   "lm": [
+    "L461",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
    "n": "Mojito Tempesta",
    "a": "Tequesta",
    "p": [
-    1208,
-    1339
+    1173,
+    1353
    ],
    "ch": null,
    "tags": [
@@ -6715,7 +7157,15 @@
    "k": [
     "mojito tempesta"
    ],
-   "v": "super"
+   "v": "super",
+   "lk": [
+    "hotel"
+   ],
+   "lm": [
+    "L387",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -6738,7 +7188,10 @@
    "k": [
     "ocean pearl cb69"
    ],
-   "v": "barca"
+   "v": "barca",
+   "lk": [
+    "dock"
+   ]
   },
   {
    "t": "c",
@@ -6807,7 +7260,15 @@
    "k": [
     "silver bullet mallard"
    ],
-   "v": "aereo"
+   "v": "aereo",
+   "lk": [
+    "hangar"
+   ],
+   "lm": [
+    "L1554",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -6830,7 +7291,10 @@
    "k": [
     "anarchist dominator"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "lk": [
+    "parking garage"
+   ]
   },
   {
    "t": "c",
@@ -6906,8 +7370,8 @@
    "n": "Narcos Cavalcade",
    "a": "Downtown",
    "p": [
-    1154,
-    1220
+    1135,
+    1210
    ],
    "ch": null,
    "tags": [
@@ -6915,14 +7379,22 @@
    ],
    "h1": "Veicolo unico: un SUV della collezione «Clout Chaser». È in un parcheggio multipiano.",
    "h2": "Sali i piani uno alla volta.",
-   "pos": "In un parcheggio multipiano di Downtown. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "In un parcheggio multipiano di Downtown. Il cerchio è centrato sul luogo più probabile (posizione del luogo da gtadb.org): controlla nei dintorni.",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
    "k": [
     "narcos cavalcade"
    ],
-   "v": "suv"
+   "v": "suv",
+   "lk": [
+    "parking garage"
+   ],
+   "lm": [
+    "L582",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -6945,7 +7417,10 @@
    "k": [
     "cuban hermes"
    ],
-   "v": "epoca"
+   "v": "epoca",
+   "lk": [
+    "island"
+   ]
   },
   {
    "t": "c",
@@ -6968,7 +7443,10 @@
    "k": [
     "obsidian sovereign"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "island"
+   ]
   },
   {
    "t": "c",
@@ -6991,7 +7469,10 @@
    "k": [
     "trippin' picador"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "lk": [
+    "farm"
+   ]
   },
   {
    "t": "c",
@@ -7014,7 +7495,11 @@
    "k": [
     "independence boomazoom"
    ],
-   "v": "scooter"
+   "v": "scooter",
+   "lk": [
+    "bar",
+    "lake"
+   ]
   },
   {
    "t": "c",
@@ -7037,7 +7522,15 @@
    "k": [
     "red apple orchard rancher"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "lk": [
+    "canyon"
+   ],
+   "lm": [
+    "L3815",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -7060,7 +7553,11 @@
    "k": [
     "spec ops boomazoom"
    ],
-   "v": "scooter"
+   "v": "scooter",
+   "lk": [
+    "canyon",
+    "trail"
+   ]
   },
   {
    "t": "c",
@@ -7083,7 +7580,10 @@
    "k": [
     "broken oak bobcat"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "lk": [
+    "ranch"
+   ]
   },
   {
    "t": "c",
@@ -7175,30 +7675,39 @@
    "k": [
     "battler picador"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "lk": [
+    "barn"
+   ]
   },
   {
    "t": "c",
    "n": "Pacific Manchez",
    "a": "South Kelly County",
    "p": [
-    646,
-    1141
+    642,
+    1104
    ],
    "ch": null,
-   "tags": [
-    "Zona indicativa"
-   ],
+   "tags": [],
    "h1": "Veicolo unico: una moto della collezione «Race Bikes». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "A una stazione di servizio di South Kelly County. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "A una stazione di servizio di South Kelly County. Il segnaposto è sulla stazione di servizio (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
    "k": [
     "pacific manchez"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "gas station"
+   ],
+   "lm": [
+    "L2245",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -7221,7 +7730,15 @@
    "k": [
     "beer monster marshall"
    ],
-   "v": "suv"
+   "v": "suv",
+   "lk": [
+    "club"
+   ],
+   "lm": [
+    "L512",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -7244,7 +7761,10 @@
    "k": [
     "donk boomazoom"
    ],
-   "v": "scooter"
+   "v": "scooter",
+   "lk": [
+    "beach"
+   ]
   },
   {
    "t": "c",
@@ -7267,7 +7787,10 @@
    "k": [
     "valiant tempesta"
    ],
-   "v": "super"
+   "v": "super",
+   "lk": [
+    "beach"
+   ]
   },
   {
    "t": "c",
@@ -7290,7 +7813,11 @@
    "k": [
     "big shot baller-std"
    ],
-   "v": "suv"
+   "v": "suv",
+   "lk": [
+    "apartment",
+    "beach"
+   ]
   },
   {
    "t": "c",
@@ -7313,7 +7840,11 @@
    "k": [
     "oxygen zombie bobber"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "beach",
+    "parking lot"
+   ]
   },
   {
    "t": "c",
@@ -7336,7 +7867,10 @@
    "k": [
     "pop art cypher"
    ],
-   "v": "sport"
+   "v": "sport",
+   "lk": [
+    "parking garage"
+   ]
   },
   {
    "t": "c",
@@ -7359,7 +7893,10 @@
    "k": [
     "flamingo bobcat"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "lk": [
+    "ranger station"
+   ]
   },
   {
    "t": "c",
@@ -7405,7 +7942,10 @@
    "k": [
     "sandblasted cliffhanger"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "quarry"
+   ]
   },
   {
    "t": "c",
@@ -7428,7 +7968,11 @@
    "k": [
     "mosaic dibnah"
    ],
-   "v": "barca"
+   "v": "barca",
+   "lk": [
+    "dock",
+    "island"
+   ]
   },
   {
    "t": "c",
@@ -7451,7 +7995,10 @@
    "k": [
     "rainbow ripple l20s"
    ],
-   "v": "barca"
+   "v": "barca",
+   "lk": [
+    "island"
+   ]
   },
   {
    "t": "c",
@@ -7474,7 +8021,15 @@
    "k": [
     "meteor duster"
    ],
-   "v": "aereo"
+   "v": "aereo",
+   "lk": [
+    "airstrip"
+   ],
+   "lm": [
+    "L1542",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -7520,7 +8075,10 @@
    "k": [
     "thicc esskey"
    ],
-   "v": "moto"
+   "v": "moto",
+   "lk": [
+    "store"
+   ]
   },
   {
    "t": "c",
@@ -7543,7 +8101,11 @@
    "k": [
     "beast chino"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "lk": [
+    "resort",
+    "lake"
+   ]
   }
  ],
  "verificato": "2026-11-29",

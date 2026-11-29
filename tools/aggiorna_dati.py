@@ -19,7 +19,10 @@ import json
 import re
 import sys
 import time
+import urllib.error
+import urllib.parse
 import urllib.request
+import urllib.robotparser
 from collections import Counter, defaultdict
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -31,8 +34,29 @@ RAPPORTO = BASE / 'tools' / 'rapporto_fonti.md'
 TAG_RICONTROLLA = 'Codice da ricontrollare'
 MIN_FONTI = 3                      # sotto questa soglia di pagine raggiunte non si cambia nulla
 FINESTRA_PRIMA, FINESTRA_DOPO = 250, 400
-UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) '
-      'Chrome/131.0 Safari/537.36')
+# Ci presentiamo per quello che siamo e rispettiamo il robots.txt di ogni sito: una visita al giorno per pagina,
+# si leggono solo nomi e codici per contare le conferme, niente viene copiato nell'app.
+UA = 'TaccuinoLeonidaBot/1.0 (+https://github.com/invest-wisely-pro/The_keys_of_Leonida; guida gratuita dei fan)'
+_robots = {}
+
+
+def permesso(url):
+    """True se il robots.txt del sito consente di leggere la pagina (robots.txt assente = consentito)."""
+    p = urllib.parse.urlsplit(url)
+    base = f'{p.scheme}://{p.netloc}'
+    if base not in _robots:
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            req = urllib.request.Request(base + '/robots.txt', headers={'User-Agent': UA})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                rp.parse(r.read().decode('utf-8', 'replace').splitlines())
+        except urllib.error.HTTPError as e:
+            rp = False if e.code in (401, 403) else None    # 401/403: il sito non vuole robot; 404: nessuna regola
+        except Exception:
+            rp = None
+        _robots[base] = rp
+    rp = _robots[base]
+    return True if rp is None else (rp is not False and rp.can_fetch(UA, url))
 
 
 def oggi_italia():
@@ -92,6 +116,9 @@ def main():
             if cartella:
                 grezzo = (cartella / (re.sub(r'\W+', '_', f['nome']) + '.html')).read_text(encoding='utf-8')
             else:
+                if not permesso(f['url']):
+                    stato.append((f['nome'], 'esclusa: il robots.txt del sito non lo consente', 0))
+                    continue
                 grezzo = scarica(f['url'])
                 time.sleep(1.5)                      # gentilezza verso i siti
             t = testo(grezzo).lower()

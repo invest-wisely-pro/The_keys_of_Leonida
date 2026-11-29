@@ -35,7 +35,8 @@ PROIBITI = [
 ]
 
 CAMPI = {'t', 'n', 'a', 'p', 'ch', 'tags', 'h1', 'h2', 'pos', 'codes', 'vid', 'src'}
-OPZIONALI = {'k', 'auto', 'v'}   # parole chiave per le fonti, risultati della verifica notturna, tipo di veicolo
+OPZIONALI = {'k', 'auto', 'v', 'lm', 'lk'}   # parole chiave per le fonti, verifica notturna, tipo di veicolo,
+                                            # punto gtadb.org [id, dx, dy], tipo di posto per le proposte gtadb
 TIPI = {'super', 'sport', 'muscle', 'suv', 'pickup', 'berlina', 'epoca', 'buggy', 'moto',
         'furgone', 'bici', 'barca', 'aereo', 'elicottero', 'caddy', 'scooter'}
 MAP_W, MAP_H = 1650, 2270
@@ -70,6 +71,10 @@ def main():
             errore(err, i, d, 'k (parole chiave per le fonti) deve essere una lista di testi')
         if d.get('t') == 'c' and d.get('v') not in TIPI:
             errore(err, i, d, f'v (tipo di veicolo) deve essere uno di: {", ".join(sorted(TIPI))}')
+        if 'lm' in d and not (isinstance(d['lm'], list) and len(d['lm']) == 3 and isinstance(d['lm'][0], str) and d['lm'][0].startswith('L')):
+            errore(err, i, d, 'lm deve essere ["L123", dx, dy] (luogo di gtadb.org)')
+        if 'lk' in d and not (isinstance(d['lk'], list) and all(isinstance(x, str) for x in d['lk'])):
+            errore(err, i, d, 'lk deve essere una lista di testi')
         if 'auto' in d and not isinstance(d['auto'], dict):
             errore(err, i, d, 'auto deve essere un oggetto')
         if d['t'] not in ('c', 'h', 's'):

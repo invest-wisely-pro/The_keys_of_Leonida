@@ -65,3 +65,12 @@ La mappa usa Leaflet (`leonida/lib/`), con due sfondi: **Dettagliata** (tasselli
 - Le coordinate `p` restano quelle del poster (base 1650×2270): l'app le converte con le costanti `TS` in `index.html`.
 - **Posizioni più precise**: gtadb.org pubblica oltre 5.000 luoghi con nome (`map/data/6/landmarks.json`, CC BY 4.0). Coordinate del gioco → poster: `X=(gx+16384)/32`, `Y=(16384-gy)/32`, poi `x=(4X-637.894)/1.16226`, `y=(4Y-635.266)/1.15611`. Quando una guida nomina un luogo preciso (un negozio, un motel, una pista), usa quel punto: per un edificio togli `Zona indicativa` (spillo esatto); per un complesso grande (pista, aeroporto, stadio) lascialo, così resta il cerchio centrato sul complesso.
 - I nomi dei quartieri sulla mappa sono nell'elenco `LBL` di `index.html`.
+- Campo `lm` = `["L123", dx, dy]`: il luogo è agganciato al punto gtadb `L123` (più uno spostamento). Ogni notte `tools/luoghi_gtadb.py` lo riallinea se gtadb.org corregge quel punto.
+- Campo `lk` = tipi di posto in inglese (`motel`, `hangar`, `gas station`...): per le "zone indicative" lo script propone nel rapporto i luoghi gtadb di quel tipo nei dintorni. Le proposte vanno controllate a mano.
+
+## Regole sulle fonti (a norma di legge)
+
+- Dalle guide si prendono solo **fatti** (dove si trova un veicolo, un codice), riscritti con parole nostre, e ogni fonte è citata. Non si copiano testi, immagini o archivi di altri siti.
+- Si usano in blocco solo dati con una licenza che lo permette: oggi gtadb.org (CC BY 4.0, citato nell'app e sotto la mappa).
+- Il controllo notturno si presenta come `TaccuinoLeonidaBot`, rispetta il `robots.txt` di ogni sito e legge ogni pagina una volta al giorno.
+- Archivi come quello di GTABase non si scaricano: si possono usare solo con il loro permesso scritto.
