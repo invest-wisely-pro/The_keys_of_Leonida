@@ -55,3 +55,12 @@ Ogni notte il workflow **"Verifica luoghi Leonida"** (`.github/workflows/aggiorn
 2. Aggiungi il luogo in `leonida/data.json` con tutti i campi, comprese le parole chiave `k`; aggiorna `"aggiornato"` e `"note"`.
 3. Esegui `python3 tools/verifica_dati.py` finché non dice OK.
 4. Aggiungi una riga in cima a `tools/registro_aggiornamenti.md` e fai commit su `main`.
+
+
+## Mappa dettagliata
+
+Il tasto "Dettagliata" sopra la mappa mostra la mappa a tasselli di gtadb.org (licenza CC BY 4.0, citata sotto la mappa). Ci si può ingrandire fino a 40×, abbastanza per vedere i singoli edifici.
+- I tasselli stanno in `leonida/tiles/` e li scarica il workflow **Scarica mappa Leonida** (`.github/workflows/scarica-mappa-leonida.yml`). La prima volta va avviato a mano; dopo gira da solo ogni lunedì e salva solo se gtadb.org ha cambiato qualcosa. Sono circa 7.800 immagini, in tutto 42 MB.
+- Le coordinate `p` restano quelle del poster: l'app le converte da sola (costanti `TS` in `index.html`, ricavate confrontando le due mappe; l'errore è di pochi punti).
+- I nomi dei quartieri sulla mappa dettagliata sono nell'elenco `LBL` di `index.html`.
+- Se i tasselli mancano, l'app torna al poster e dice di avviare il workflow.

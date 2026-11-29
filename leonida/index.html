@@ -54,6 +54,16 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .mapin{position:relative;width:100%}
 .mapin>img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none;image-rendering:auto}
 .mapbox.drag{cursor:grabbing}
+#tiles,#labels{position:absolute;inset:0;overflow:hidden;pointer-events:none;display:none}
+#tiles{background:#2f90b0;z-index:0;isolation:isolate}
+#tiles img{position:absolute;display:block;max-width:none;user-select:none}
+.det #mapimg{visibility:hidden}.det #tiles,.det #labels{display:block}.det .mapbox{background:#2f90b0}
+.lb{position:absolute;transform:translate(-50%,-50%);font:700 11px Archivo,sans-serif;color:#1b2232;white-space:nowrap;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff}
+.lb.big{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#14223a}
+#labels.few .lb:not(.big){display:none}
+.mmode{position:absolute;left:10px;top:10px;z-index:3;display:flex;background:#fffffff0;border-radius:12px;box-shadow:0 2px 8px #0003;padding:3px;gap:2px}
+.mmode button{min-height:38px;padding:0 12px;border:0;border-radius:9px;background:none;color:#221a33;font:700 14px Archivo,sans-serif;cursor:pointer}
+.mmode button[aria-pressed=true]{background:#221a33;color:#fff}
 .area{position:absolute;border-radius:50%;transform:translate(-50%,-50%);background:color-mix(in srgb,var(--c) 34%,transparent);border:2.5px solid var(--c);box-shadow:0 0 0 1.5px #fffd,inset 0 0 0 1.5px #fff8;pointer-events:none}
 .pin{position:absolute;transform:translate(-50%,-100%);width:30px;height:38px;border:0;padding:0;background:none;cursor:pointer}
 .pin::before{content:"";position:absolute;left:3px;top:0;width:24px;height:24px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--c);border:3px solid #fff;box-shadow:0 2px 6px #0007}
@@ -188,7 +198,8 @@ footer a{color:inherit}
 
 <main>
   <section class="mapcol" aria-label="Mappa di Leonida">
-    <div class="mapwrap"><div class="mapbox" id="mapbox"><div class="mapin" id="mapin"><img src="img/map.jpg" alt="Mappa di Leonida" id="mapimg" width="1882" height="2576"><div id="marks"></div></div></div>
+    <div class="mapwrap"><div class="mapbox" id="mapbox"><div class="mapin" id="mapin"><img src="img/map.jpg" alt="Mappa di Leonida" id="mapimg" width="1882" height="2576"><div id="tiles" aria-hidden="true"></div><div id="labels" aria-hidden="true"></div><div id="marks"></div></div></div>
+      <div class="mmode" role="group" aria-label="Tipo di mappa"><button data-mm="poster">Poster</button><button data-mm="det">Dettagliata</button></div>
       <div class="zoomc"><button id="zin" aria-label="Ingrandisci">+</button><button id="zout" aria-label="Riduci">−</button><button id="zall" aria-label="Mostra tutta la mappa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
       <span class="zlv" id="zlv">1×</span></div>
     <p class="mapbar"><span class="legend" id="legend"></span></p>
@@ -250,7 +261,7 @@ function vIcon(v){const t=VT[v];if(!t)return'';let g;
  return `<span class="vt" title="${t[0]}" aria-hidden="true"><svg viewBox="0 0 48 24">${g}</svg></span>`}
 const CH=[1,2,3,4,5,6],chName=c=>c===6?'Finita':String(c);
 let flashId=null;
-let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',v:3},sel=null,q='',zoom=1;
+let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'poster',v:3},sel=null,q='',zoom=1;
 try{const o=JSON.parse(localStorage.getItem('leonida2')||'{}');if(o.v!==3){o.done={};o.rev={};o.lv=0;o.v=3}Object.assign(S,o)}catch(e){}
 const save=()=>{try{localStorage.setItem('leonida2',JSON.stringify(S))}catch(e){}};
 if(/[?&]tv=1/.test(location.search)||/(AtlanteApp|LeonidaApp)\/.* TV/.test(navigator.userAgent))document.body.classList.add('tv');
@@ -278,7 +289,11 @@ function controls(){
  $('hide').checked=S.hide;
  {const vs=Object.keys(VT).filter(k=>D.some(d=>d.t==='c'&&d.v===k&&open(d)));if(S.vt&&!vs.includes(S.vt))S.vt='';
   $('vtf').hidden=S.t!=='c';$('vtf').innerHTML='<option value="">Tutti i tipi di veicolo</option>'+vs.map(k=>`<option value="${k}"${S.vt===k?' selected':''}>${VT[k][0]} (${D.filter(d=>d.t==='c'&&d.v===k&&open(d)).length})</option>`).join('')}
- $('legend').innerHTML=`<i style="--c:${CAT[S.t].c}"></i>Cerchio = zona approssimata, spillo = posizione esatta. Ingrandisci con due dita, doppio tocco o +.`}
+ $('legend').innerHTML=`<i style="--c:${CAT[S.t].c}"></i>Cerchio = zona approssimata, spillo = posizione esatta. Ingrandisci con due dita, doppio tocco o +.`+
+  (S.mm==='det'?` <br><small>Mappa dettagliata: <a href="https://map.gtadb.org" target="_blank" rel="noopener">gtadb.org</a> e collaboratori, licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it" target="_blank" rel="noopener">CC BY 4.0</a>. I nomi dei quartieri sono indicativi.</small>`:'');
+ document.body.classList.toggle('det',S.mm==='det');
+ document.querySelectorAll('[data-mm]').forEach(b=>b.setAttribute('aria-pressed',S.mm===b.dataset.mm));
+ drawTiles()}
 function stats(){$('stats').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length,p=all.length?Math.round(f/all.length*100):0;
  return `<div class="stat" style="--c:${c.c}"><b>${f}/${all.length}</b><small>${c.one}</small><div class="bar"><i style="width:${p}%"></i></div></div>`}).join('')}
 function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&(S.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
@@ -308,10 +323,42 @@ function list(){const v=visible();
  const lk=D.filter(d=>d.t===S.t&&!open(d)).length;
  $('locked').innerHTML=S.lock?(S.ch<6?'<div class="locked">Il resto si sblocca quando vai avanti nella storia.</div>':''):(lk?`<div class="locked">Altri ${lk} luoghi di questa categoria si sbloccano nei prossimi capitoli. Nomi e zone restano coperti.</div>`:'')}
 function all(){controls();stats();marks();list()}
+/* Mappa dettagliata a tasselli (gtadb.org, CC BY 4.0). I tasselli stanno in tiles/{z}/{z},{riga},{colonna}.jpg.
+   Conversione poster (base 1650x2270) -> pixel dei tasselli al livello 2, calcolata confrontando le due mappe. */
+const TS={sx:1.16225579,sy:1.15610693,tx:637.894473,ty:635.266234,R:{0:[0,0,2,3],1:[1,1,5,6],2:[2,2,10,12],3:[4,4,20,25],4:[8,8,41,51],5:[17,17,83,103]}};
+const LBL=[['Vice City',1160,1185,1],['Leonida Keys',900,1900,1],['Port Gellhorn',505,800,1],['Ambrosia',915,800,1],['Mount Kalaga',800,500,1],['Grassrivers',740,1500,1],
+ ['Belville',1085,895],['La Perle',1120,1050],['Little Cuba',1090,1205],['Vespucci Island',1280,1100],['Starfish Island',1300,1158],['Ocean Beach',1420,1180],['Waxman Island',1270,1205],
+ ['Salton',1140,1220],['Hamlet',925,1550],['Watson Bay',715,1590],['Key Lento',940,1880],['Capri',470,1195],['Grayson',615,495],['Bonanza',787,318],['Moreau',840,375],['Millport',1095,520],
+ ['Leaf Links',1280,945],['Waning Sands',1220,730],['Rialto Islands',1265,1060],['Bobcat Key',540,1460],['VCIA',930,1300],['Buckskin Swamp',790,1065],['Tequesta',1110,1345],
+ ['Peacock Estates',1095,1495],['Stockyard',1180,1015],['Rockridge',1080,1125],['Downtown',1160,1210],['Crosstown',1150,1125],['Balsero',965,1130],['Gloriana Key',1305,1415],
+ ['Dalton Island',1430,1345],['Wild Hog Point',405,875],['Draper Island',405,675],['Frogswater',730,775],['Pelican Valley',860,1660],['Breakwater Quarry',712,1322],['Big Pine',650,1405],
+ ['Belpoint',290,1240],['Manifest Canyon',640,665],['Lake Leonida',1000,715],['Mile Zero',455,1975],['Gellhorn',580,1015],['Washington Beach',1425,1010],['Bayside',1185,1070],
+ ['Port Vice City',1330,1262],['Southside',1030,1475],['Emerald Springs',760,950],['Thrillbilly Mud Club',790,708],['Mount Hailes',1095,628],['Tallaloko',995,420]];
+const tiles={};let tilesBad=false,tq=0;
+function tileImg(z,r,c){const k=z+','+r+','+c;if(tiles[k])return tiles[k];
+ const u=256*4/2**z,i=document.createElement('img');i.decoding='async';i.alt='';i.draggable=false;
+ i.style.left=((c*u-TS.tx)/TS.sx/1650*100)+'%';i.style.top=((r*u-TS.ty)/TS.sy/2270*100)+'%';
+ i.style.width=`calc(${u/TS.sx/1650*100}% + 1px)`;i.style.height=`calc(${u/TS.sy/2270*100}% + 1px)`;i.style.zIndex=z;
+ i.onerror=()=>{if(z===2&&!tilesBad){tilesBad=true;S.mm='poster';save();all();
+   $('legend').insertAdjacentHTML('beforeend','<br><b>La mappa dettagliata non è ancora sul sito: su GitHub avvia una volta il workflow "Scarica mappa Leonida".</b>')}};
+ i.src=`tiles/${z}/${z},${r},${c}.jpg`;$('tiles').appendChild(i);return tiles[k]=i}
+function drawTiles(){if(tq)return;tq=requestAnimationFrame(()=>{tq=0;
+ if(S.mm!=='det'||tilesBad){for(const k in tiles){tiles[k].remove();delete tiles[k]}return}
+ const box=$('mapbox'),W=$('mapin').clientWidth,H=$('mapin').clientHeight;if(!W||!H)return;
+ if(!$('labels').childElementCount)$('labels').innerHTML=LBL.map(([n,x,y,b])=>`<span class="lb${b?' big':''}" style="left:${x/16.5}%;top:${y/22.7}%">${n}</span>`).join('');
+ $('labels').classList.toggle('few',zoom<2.5);
+ const need=new Set(),px=W/1650*(devicePixelRatio||1);let z=2;while(z<5&&1650*TS.sx*2**z/4<px*1650*.85)z++;
+ const add=(z,r,c)=>{const g=TS.R[z];if(r<g[1]||r>g[3]||c<g[0]||c>g[2])return;tileImg(z,r,c);need.add(z+','+r+','+c)};
+ for(let r=2;r<=12;r++)for(let c=2;c<=10;c++)add(2,r,c);
+ if(z>2){const f=2**z/4,u=256,X=v=>(v/W*1650*TS.sx+TS.tx)*f/u,Y=v=>(v/H*2270*TS.sy+TS.ty)*f/u;
+  const c0=Math.floor(X(box.scrollLeft))-1,c1=Math.floor(X(box.scrollLeft+box.clientWidth))+1,r0=Math.floor(Y(box.scrollTop))-1,r1=Math.floor(Y(box.scrollTop+box.clientHeight))+1;
+  if((c1-c0)*(r1-r0)<400)for(let r=r0;r<=r1;r++)for(let c=c0;c<=c1;c++)add(z,r,c)}
+ for(const k in tiles)if(!need.has(k)){tiles[k].remove();delete tiles[k]}})}
+$('mapbox').addEventListener('scroll',drawTiles,{passive:true});addEventListener('resize',drawTiles);
 function openCard(id){const k=$('k-'+id);if(!k)return;k.scrollIntoView({behavior:'smooth',block:'center'});k.classList.remove('blink');void k.offsetWidth;k.classList.add('blink')}
 function setZoom(z){const box=$('mapbox'),cx=(box.scrollLeft+box.clientWidth/2)/box.scrollWidth,cy=(box.scrollTop+box.clientHeight/2)/box.scrollHeight;
- zoom=Math.min(6,Math.max(1,z));$('mapin').style.width=zoom*100+'%';
- box.scrollTo({left:cx*box.scrollWidth-box.clientWidth/2,top:cy*box.scrollHeight-box.clientHeight/2,behavior:'instant'});$('zlv').textContent=zoom.toFixed(1).replace('.',',').replace(',0','')+'×'}
+ zoom=Math.min(S.mm==='det'?40:6,Math.max(1,z));$('mapin').style.width=zoom*100+'%';
+ box.scrollTo({left:cx*box.scrollWidth-box.clientWidth/2,top:cy*box.scrollHeight-box.clientHeight/2,behavior:'instant'});$('zlv').textContent=(zoom<10?zoom.toFixed(1):Math.round(zoom)+'').replace('.',',').replace(',0','')+'×';drawTiles()}
 function centerOn(id){const d=D.find(x=>x.id===id),box=$('mapbox');if(!d||!d.p)return;const[x,y]=pt(d);box.scrollTo({left:x/100*box.scrollWidth-box.clientWidth/2,top:y/100*box.scrollHeight-box.clientHeight/2,behavior:'smooth'})}
 function focusPin(id){const d=D.find(x=>x.id===id);if(!d||!d.p)return;sel=id;if(zoom<2)setZoom(2.2);marks();list();
  const box=$('mapbox'),[x,y]=pt(d);box.scrollTo({left:x/100*box.scrollWidth-box.clientWidth/2,top:y/100*box.scrollHeight-box.clientHeight/2,behavior:'smooth'});
@@ -329,7 +376,8 @@ document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if
  if(b.dataset.l){const l=+b.dataset.l;if(l===4&&S.lv<4){ask('Mostrare tutti i codici?','Vedrai subito i codici di porte, garage e casseforti di tutti i luoghi sbloccati.','Sì, mostra tutto',()=>{S.lv=4;save();all()});return}S.lv=l;save();all();return}
  if(b.dataset.t){S.t=b.dataset.t;sel=null;save();all();return}
  if(b.dataset.pin){sel=b.dataset.pin;marks();list();centerOn(sel);if(innerWidth>960)openCard(sel);return}
- if(b.id==='zin')return setZoom(zoom*1.5);if(b.id==='zout')return setZoom(zoom/1.5);if(b.id==='zall')return setZoom(1);
+ if(b.dataset.mm){S.mm=b.dataset.mm;save();if(S.mm==='poster'&&zoom>6)setZoom(6);all();return}
+ const zf=S.mm==='det'?2:1.5;if(b.id==='zin')return setZoom(zoom*zf);if(b.id==='zout')return setZoom(zoom/zf);if(b.id==='zall')return setZoom(1);
  const id=b.dataset.id,a=b.dataset.act;if(!a)return;
  const d=D.find(x=>x.id===id);
  if(a==='map')return focusPin(id);
