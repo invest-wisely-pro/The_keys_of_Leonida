@@ -35,7 +35,7 @@ PROIBITI = [
 ]
 
 CAMPI = {'t', 'n', 'a', 'p', 'ch', 'tags', 'h1', 'h2', 'pos', 'codes', 'vid', 'src'}
-OPZIONALI = {'k', 'auto', 'v', 'lm', 'lk', 'val', 'vsrc'}   # parole chiave per le fonti, verifica notturna, tipo di veicolo,
+OPZIONALI = {'k', 'auto', 'v', 'lm', 'lk', 'val', 'vsrc', 'rv', 'uv'}   # parole chiave per le fonti, verifica notturna, tipo di veicolo,
                                             # punto gtadb.org [id, dx, dy], tipo di posto per le proposte gtadb
 TIPI = {'super', 'sport', 'muscle', 'suv', 'pickup', 'berlina', 'epoca', 'buggy', 'moto',
         'furgone', 'bici', 'barca', 'aereo', 'elicottero', 'caddy', 'scooter'}
@@ -75,6 +75,10 @@ def main():
             errore(err, i, d, 'lm deve essere ["L123", dx, dy] (luogo di gtadb.org)')
         if 'lk' in d and not (isinstance(d['lk'], list) and all(isinstance(x, str) for x in d['lk'])):
             errore(err, i, d, 'lk deve essere una lista di testi')
+        if 'rv' in d and (d['t'] != 'c' or d['rv'] not in ('si', 'covo', 'premio')):
+            errore(err, i, d, 'rv vale si, covo o premio, e solo per i veicoli')
+        if 'uv' in d and (d['t'] not in ('h', 's') or not isinstance(d['uv'], list) or not all(isinstance(y, str) and y for y in d['uv'])):
+            errore(err, i, d, 'uv è una lista di testi, solo per covi e casseforti')
         if 'val' in d:
             ok = isinstance(d['val'], list) and d['val'] and all(isinstance(x, list) and len(x) == 2 and all(isinstance(y, str) and y for y in x) for x in d['val'])
             if not ok:
@@ -103,7 +107,7 @@ def main():
             errore(err, i, d, 'codes deve essere una lista di [etichetta, codice, nota]')
         if d['vid'] is not None and not re.fullmatch(r'[A-Za-z0-9_-]{11}', d['vid']):
             errore(err, i, d, f'vid deve essere l\'ID di 11 caratteri di un video YouTube: {d["vid"]}')
-        testo = ' | '.join([d['n'], d['a'], d['h1'], d['h2'], d['pos']] + d['tags'] + [' '.join(c) for c in d['codes']] + [' '.join(v) for v in d.get('val', [])])
+        testo = ' | '.join([d['n'], d['a'], d['h1'], d['h2'], d['pos']] + d['tags'] + [' '.join(c) for c in d['codes']] + [' '.join(v) for v in d.get('val', [])] + d.get('uv', []))
         trovati = sorted({m.group(0) for m in pat.finditer(testo)})
         if trovati:
             errore(err, i, d, f'parole vietate (spoiler): {", ".join(trovati)}')

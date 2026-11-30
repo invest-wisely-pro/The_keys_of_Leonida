@@ -43,7 +43,8 @@
      "circa 14.000 $"
     ]
    ],
-   "vsrc": "GTA Scoop, GTA6-Help"
+   "vsrc": "GTA Scoop, GTA6-Help",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -72,7 +73,8 @@
     "menzioni": 3,
     "conferme": {}
    },
-   "v": "suv"
+   "v": "suv",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -105,7 +107,8 @@
     "L806",
     0,
     0
-   ]
+   ],
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -133,7 +136,8 @@
     "menzioni": 6,
     "conferme": {}
    },
-   "v": "muscle"
+   "v": "muscle",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -162,7 +166,8 @@
     "menzioni": 4,
     "conferme": {}
    },
-   "v": "epoca"
+   "v": "epoca",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -193,7 +198,8 @@
     "menzioni": 4,
     "conferme": {}
    },
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -222,7 +228,8 @@
     "menzioni": 7,
     "conferme": {}
    },
-   "v": "super"
+   "v": "super",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -258,7 +265,8 @@
      "circa 30.000 $"
     ]
    ],
-   "vsrc": "CodexHQ, Everything Edinburgh, GTA Scoop, Timesaver"
+   "vsrc": "CodexHQ, Everything Edinburgh, GTA Scoop, Timesaver",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -270,7 +278,7 @@
    ],
    "ch": 3,
    "tags": [
-    "Serve un attrezzo",
+    "Serve il clonatore di chiavi",
     "Posizione discussa"
    ],
    "h1": "Una supercar dorata parcheggiata vicino al mare.",
@@ -291,7 +299,8 @@
     "L29",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -303,7 +312,7 @@
    ],
    "ch": 3,
    "tags": [
-    "Serve un attrezzo",
+    "Serve il clonatore di chiavi",
     "Zona indicativa"
    ],
    "h1": "Una supercar vistosa, chiusa in un garage di villa.",
@@ -320,7 +329,8 @@
     "menzioni": 5,
     "conferme": {}
    },
-   "v": "super"
+   "v": "super",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -332,7 +342,7 @@
    ],
    "ch": 3,
    "tags": [
-    "Serve un attrezzo",
+    "Serve il clonatore di chiavi",
     "Fragile",
     "Zona indicativa"
    ],
@@ -350,7 +360,8 @@
     "menzioni": 4,
     "conferme": {}
    },
-   "v": "super"
+   "v": "super",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -362,7 +373,7 @@
    ],
    "ch": 3,
    "tags": [
-    "Serve un attrezzo",
+    "Serve il clonatore di chiavi",
     "Zona indicativa"
    ],
    "h1": "Una sportiva in un garage tutto attrezzato.",
@@ -379,7 +390,8 @@
     "menzioni": 3,
     "conferme": {}
    },
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -391,7 +403,7 @@
    ],
    "ch": 3,
    "tags": [
-    "Serve un attrezzo",
+    "Serve il clonatore di chiavi",
     "Può avere tracker",
     "Zona indicativa"
    ],
@@ -408,7 +420,8 @@
     "menzioni": 4,
     "conferme": {}
    },
-   "v": "super"
+   "v": "super",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -420,7 +433,7 @@
    ],
    "ch": 3,
    "tags": [
-    "Serve un attrezzo",
+    "Serve il clonatore di chiavi",
     "Senza tracker",
     "Zona indicativa"
    ],
@@ -473,7 +486,8 @@
     "L1570",
     6,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -505,7 +519,8 @@
     "L1570",
     -6,
     3
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -532,7 +547,8 @@
     "menzioni": 0,
     "conferme": {}
    },
-   "v": "buggy"
+   "v": "buggy",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -559,7 +575,8 @@
     "menzioni": 1,
     "conferme": {}
    },
-   "v": "berlina"
+   "v": "berlina",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -586,7 +603,8 @@
     "menzioni": 5,
     "conferme": {}
    },
-   "v": "berlina"
+   "v": "berlina",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -613,7 +631,8 @@
     "menzioni": 1,
     "conferme": {}
    },
-   "v": "berlina"
+   "v": "berlina",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -641,7 +660,8 @@
     "menzioni": 3,
     "conferme": {}
    },
-   "v": "epoca"
+   "v": "epoca",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -681,7 +701,8 @@
      "circa 14.000 $"
     ]
    ],
-   "vsrc": "GTA Scoop, TheBestMods, AllThings.How"
+   "vsrc": "GTA Scoop, TheBestMods, AllThings.How",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -709,7 +730,8 @@
     "menzioni": 0,
     "conferme": {}
    },
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -742,7 +764,8 @@
     "L512",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -772,7 +795,8 @@
     "menzioni": 3,
     "conferme": {}
    },
-   "v": "muscle"
+   "v": "muscle",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -784,7 +808,7 @@
    ],
    "ch": 3,
    "tags": [
-    "Serve un attrezzo",
+    "Serve il clonatore di chiavi",
     "Punto indicativo",
     "Zona indicativa"
    ],
@@ -801,7 +825,8 @@
     "menzioni": 3,
     "conferme": {}
    },
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -813,7 +838,7 @@
    ],
    "ch": null,
    "tags": [
-    "Serve un attrezzo",
+    "Serve il clonatore di chiavi",
     "Punto indicativo",
     "Zona indicativa"
    ],
@@ -830,7 +855,8 @@
     "menzioni": 1,
     "conferme": {}
    },
-   "v": "moto"
+   "v": "moto",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -858,7 +884,8 @@
     "menzioni": 2,
     "conferme": {}
    },
-   "v": "pickup"
+   "v": "pickup",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -894,7 +921,8 @@
      "circa 16.000 $"
     ]
    ],
-   "vsrc": "CodexHQ, GTAAddict"
+   "vsrc": "CodexHQ, GTAAddict",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -922,7 +950,8 @@
     "menzioni": 5,
     "conferme": {}
    },
-   "v": "epoca"
+   "v": "epoca",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -949,7 +978,8 @@
     "menzioni": 4,
     "conferme": {}
    },
-   "v": "berlina"
+   "v": "berlina",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -981,7 +1011,8 @@
     "L2796",
     0,
     0
-   ]
+   ],
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -993,11 +1024,10 @@
    ],
    "ch": null,
    "tags": [
-    "Nel covo di una gang",
-    "Una volta sola"
+    "Nel covo di una gang"
    ],
    "h1": "Una muscle car rossa e nera in un deposito di carri attrezzi.",
-   "h2": "Il deposito è sorvegliato e si può colpire una sola volta.",
+   "h2": "Il deposito è sorvegliato.",
    "pos": "Slator Towing Inc (Salton, tra la SW 7th e la SW 8th Ave), nel garage del deposito.",
    "codes": [],
    "vid": null,
@@ -1016,7 +1046,8 @@
      "circa 8.300 $"
     ]
    ],
-   "vsrc": "GTA6.house, GTA6Heists"
+   "vsrc": "GTA6.house, GTA6Heists",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -1050,7 +1081,8 @@
      "circa 9.000 $"
     ]
    ],
-   "vsrc": "GTA Scoop, Skycoach"
+   "vsrc": "GTA Scoop, Skycoach",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -1082,7 +1114,8 @@
     "L2938",
     0,
     0
-   ]
+   ],
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -1111,7 +1144,8 @@
     "menzioni": 5,
     "conferme": {}
    },
-   "v": "moto"
+   "v": "moto",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -1138,7 +1172,8 @@
     "menzioni": 4,
     "conferme": {}
    },
-   "v": "pickup"
+   "v": "pickup",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -1166,7 +1201,8 @@
     "menzioni": 4,
     "conferme": {}
    },
-   "v": "pickup"
+   "v": "pickup",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -1193,7 +1229,8 @@
     "menzioni": 5,
     "conferme": {}
    },
-   "v": "pickup"
+   "v": "pickup",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -1221,7 +1258,8 @@
     "menzioni": 4,
     "conferme": {}
    },
-   "v": "muscle"
+   "v": "muscle",
+   "rv": "covo"
   },
   {
    "t": "c",
@@ -1262,7 +1300,8 @@
     "L340",
     -1,
     3
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -1300,7 +1339,8 @@
      "2727": 4
     }
    },
-   "v": "muscle"
+   "v": "muscle",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -1340,7 +1380,8 @@
     "L3815",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -1369,7 +1410,8 @@
     "menzioni": 2,
     "conferme": {}
    },
-   "v": "super"
+   "v": "super",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -1397,7 +1439,8 @@
     "menzioni": 1,
     "conferme": {}
    },
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -1424,7 +1467,8 @@
     "menzioni": 0,
     "conferme": {}
    },
-   "v": "epoca"
+   "v": "epoca",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -1451,7 +1495,8 @@
     "menzioni": 1,
     "conferme": {}
    },
-   "v": "moto"
+   "v": "moto",
+   "rv": "si"
   },
   {
    "t": "h",
@@ -1478,7 +1523,10 @@
    "auto": {
     "menzioni": 6,
     "conferme": {}
-   }
+   },
+   "uv": [
+    "arma unica W-22"
+   ]
   },
   {
    "t": "h",
@@ -1525,7 +1573,10 @@
      "di solito 10.700–15.500 $"
     ]
    ],
-   "vsrc": "Insider Gaming, CodexHQ"
+   "vsrc": "Insider Gaming, CodexHQ",
+   "uv": [
+    "arma unica Akulus"
+   ]
   },
   {
    "t": "h",
@@ -1551,7 +1602,10 @@
    "auto": {
     "menzioni": 6,
     "conferme": {}
-   }
+   },
+   "uv": [
+    "arma unica Laird 350"
+   ]
   },
   {
    "t": "h",
@@ -1592,7 +1646,11 @@
      "di solito 21.000–29.500 $"
     ]
    ],
-   "vsrc": "Insider Gaming, CodexHQ"
+   "vsrc": "Insider Gaming, CodexHQ",
+   "uv": [
+    "arma unica Gutterball Moreland 850",
+    "orologio Crowex Octane 'Orca'"
+   ]
   },
   {
    "t": "h",
@@ -1632,7 +1690,11 @@
     "conferme": {
      "6823": 11
     }
-   }
+   },
+   "uv": [
+    "arma unica Clunker 556",
+    "Smuggler Caracara"
+   ]
   },
   {
    "t": "h",
@@ -1672,6 +1734,10 @@
     "L806",
     0,
     0
+   ],
+   "uv": [
+    "arma unica Scrapper VF5C",
+    "Firebug Dominator"
    ]
   },
   {
@@ -1705,7 +1771,11 @@
      "di solito 9.800–12.400 $"
     ]
    ],
-   "vsrc": "Insider Gaming, CodexHQ"
+   "vsrc": "Insider Gaming, CodexHQ",
+   "uv": [
+    "arma unica Vatra",
+    "Truth & Justice Caracara"
+   ]
   },
   {
    "t": "h",
@@ -1731,7 +1801,10 @@
    "auto": {
     "menzioni": 8,
     "conferme": {}
-   }
+   },
+   "uv": [
+    "arma unica 556 di Kolt & Associates"
+   ]
   },
   {
    "t": "h",
@@ -1768,7 +1841,8 @@
      "circa 1.000 $"
     ]
    ],
-   "vsrc": "Insider Gaming, CodexHQ, GTAAddict"
+   "vsrc": "Insider Gaming, CodexHQ, GTAAddict",
+   "uv": []
   },
   {
    "t": "h",
@@ -1794,7 +1868,8 @@
    "auto": {
     "menzioni": 7,
     "conferme": {}
-   }
+   },
+   "uv": []
   },
   {
    "t": "h",
@@ -1820,7 +1895,8 @@
    "auto": {
     "menzioni": 5,
     "conferme": {}
-   }
+   },
+   "uv": []
   },
   {
    "t": "h",
@@ -1846,7 +1922,8 @@
    "auto": {
     "menzioni": 9,
     "conferme": {}
-   }
+   },
+   "uv": []
   },
   {
    "t": "h",
@@ -1881,7 +1958,11 @@
     "conferme": {
      "7777": 13
     }
-   }
+   },
+   "uv": [
+    "arma unica KZ-59",
+    "Teniente Mañana"
+   ]
   },
   {
    "t": "h",
@@ -1911,7 +1992,11 @@
    "auto": {
     "menzioni": 1,
     "conferme": {}
-   }
+   },
+   "uv": [
+    "arma unica Type 9",
+    "Verdant Buccaneer"
+   ]
   },
   {
    "t": "h",
@@ -1945,7 +2030,11 @@
     "conferme": {
      "1886": 7
     }
-   }
+   },
+   "uv": [
+    "arma unica KZ-59",
+    "orologio Crowex Octane 'Elite'"
+   ]
   },
   {
    "t": "h",
@@ -1980,7 +2069,12 @@
     "conferme": {
      "1819": 8
     }
-   }
+   },
+   "uv": [
+    "arma unica VF-G1",
+    "orologio Ark Royal Quantum",
+    "Black Moth Kamacho"
+   ]
   },
   {
    "t": "h",
@@ -2016,7 +2110,11 @@
     "conferme": {
      "2121": 11
     }
-   }
+   },
+   "uv": [
+    "arma unica Throttler Verro",
+    "Searing Zombie Bobber"
+   ]
   },
   {
    "t": "h",
@@ -2057,6 +2155,10 @@
     "L2938",
     0,
     0
+   ],
+   "uv": [
+    "arma unica H&L .38",
+    "Monarch Avarus"
    ]
   },
   {
@@ -2084,7 +2186,11 @@
    "auto": {
     "menzioni": 9,
     "conferme": {}
-   }
+   },
+   "uv": [
+    "arma unica Shortstraw",
+    "Devil's Rope Gauntlet"
+   ]
   },
   {
    "t": "h",
@@ -2117,7 +2223,10 @@
      "spesso oltre 10.000 $"
     ]
    ],
-   "vsrc": "CodexHQ, Skycoach"
+   "vsrc": "CodexHQ, Skycoach",
+   "uv": [
+    "arma unica KVGA-12"
+   ]
   },
   {
    "t": "h",
@@ -2144,7 +2253,11 @@
    "auto": {
     "menzioni": 7,
     "conferme": {}
-   }
+   },
+   "uv": [
+    "arma unica K17",
+    "Bourbon Windsor"
+   ]
   },
   {
    "t": "h",
@@ -2175,6 +2288,10 @@
     "L2785",
     4,
     5
+   ],
+   "uv": [
+    "arma unica Chromium W-10",
+    "Charred Toros"
    ]
   },
   {
@@ -2216,7 +2333,8 @@
     "L2400",
     1,
     2
-   ]
+   ],
+   "uv": []
   },
   {
    "t": "h",
@@ -2256,6 +2374,10 @@
     "L2796",
     0,
     0
+   ],
+   "uv": [
+    "arma unica KZ-59",
+    "Pink Gin Tulip"
    ]
   },
   {
@@ -2282,7 +2404,10 @@
    "auto": {
     "menzioni": 7,
     "conferme": {}
-   }
+   },
+   "uv": [
+    "arma unica Gorse 425"
+   ]
   },
   {
    "t": "h",
@@ -2309,7 +2434,10 @@
    "auto": {
     "menzioni": 5,
     "conferme": {}
-   }
+   },
+   "uv": [
+    "orologio Ark Royal Ashore"
+   ]
   },
   {
    "t": "h",
@@ -2336,7 +2464,11 @@
    "auto": {
     "menzioni": 5,
     "conferme": {}
-   }
+   },
+   "uv": [
+    "arma unica K17",
+    "orologio Argonaut"
+   ]
   },
   {
    "t": "h",
@@ -2377,7 +2509,12 @@
      "di solito 16.000–24.000 $"
     ]
    ],
-   "vsrc": "CodexHQ, GTA6 Nomanjawad"
+   "vsrc": "CodexHQ, GTA6 Nomanjawad",
+   "uv": [
+    "arma unica FRA",
+    "orologio Crowex Ambassador",
+    "Nightlight Schafter"
+   ]
   },
   {
    "t": "h",
@@ -2412,7 +2549,11 @@
     "conferme": {
      "8046": 9
     }
-   }
+   },
+   "uv": [
+    "arma unica Guardian",
+    "Cherry Bomb Chino"
+   ]
   },
   {
    "t": "h",
@@ -2446,7 +2587,11 @@
     "conferme": {
      "1122": 8
     }
-   }
+   },
+   "uv": [
+    "arma unica VF5",
+    "orologio Ark Royal Ashore"
+   ]
   },
   {
    "t": "h",
@@ -2481,7 +2626,8 @@
      "circa 1.300 $"
     ]
    ],
-   "vsrc": "GTA6.house, Games.gg, CodexHQ"
+   "vsrc": "GTA6.house, Games.gg, CodexHQ",
+   "uv": []
   },
   {
    "t": "h",
@@ -2507,7 +2653,10 @@
    "auto": {
     "menzioni": 7,
     "conferme": {}
-   }
+   },
+   "uv": [
+    "arma unica Super400"
+   ]
   },
   {
    "t": "h",
@@ -2541,7 +2690,11 @@
      "di solito 15.000–28.500 $"
     ]
    ],
-   "vsrc": "Insider Gaming, CodexHQ"
+   "vsrc": "Insider Gaming, CodexHQ",
+   "uv": [
+    "arma unica Chronic Vatra",
+    "Cultivator Sandking"
+   ]
   },
   {
    "t": "h",
@@ -2556,7 +2709,7 @@
     "Banda locale"
    ],
    "h1": "Un deposito di carri attrezzi sorvegliato.",
-   "h2": "Si può colpire una sola volta.",
+   "h2": "Covo sorvegliato: entra dal muretto senza filo spinato a sinistra dell'ingresso.",
    "pos": "Slator Towing Inc, a Salton tra la SW 7th e la SW 8th Ave, in mezzo alle rampe della superstrada: cassaforte e la Bloodbath Phoenix.",
    "codes": [],
    "vid": null,
@@ -2575,7 +2728,10 @@
      "circa 2.800 $"
     ]
    ],
-   "vsrc": "Showgamer, GTA6Heists"
+   "vsrc": "Showgamer, GTA6Heists",
+   "uv": [
+    "Bloodbath Phoenix"
+   ]
   },
   {
    "t": "h",
@@ -2609,7 +2765,12 @@
     "conferme": {
      "9256": 10
     }
-   }
+   },
+   "uv": [
+    "arma unica GRX 556",
+    "orologio Crowex Octane 'Midas'",
+    "Gunrunner Kamacho"
+   ]
   },
   {
    "t": "h",
@@ -2648,7 +2809,8 @@
     "L3765",
     0,
     0
-   ]
+   ],
+   "uv": []
   },
   {
    "t": "h",
@@ -2682,7 +2844,11 @@
     "conferme": {
      "5800": 10
     }
-   }
+   },
+   "uv": [
+    "arma unica Quarter Mile ES9",
+    "Purple Drank Emerus"
+   ]
   },
   {
    "t": "h",
@@ -2713,6 +2879,9 @@
     "L2150",
     0,
     -9
+   ],
+   "uv": [
+    "arma unica Zodiac Nipper .38"
    ]
   },
   {
@@ -2747,7 +2916,11 @@
      "circa 9.000 $ in tutto"
     ]
    ],
-   "vsrc": "GTA6.house, GTAAddict"
+   "vsrc": "GTA6.house, GTAAddict",
+   "uv": [
+    "arma unica Kingpin Heathen",
+    "Royal Ruby Emerus"
+   ]
   },
   {
    "t": "s",
@@ -2832,7 +3005,12 @@
      "0072": 9,
      "0212": 7
     }
-   }
+   },
+   "uv": [
+    "arma unica Crabshack VF5 (nella rimessa sul pontile)",
+    "borsa di soldi segnati nella rimessa",
+    "moto d'acqua"
+   ]
   },
   {
    "t": "s",
@@ -2873,7 +3051,11 @@
      "789987": 8,
      "031462": 7
     }
-   }
+   },
+   "uv": [
+    "arma unica Kalinga .50 (nella cassaforte)",
+    "arma unica M306 TMR (nel magazzino)"
+   ]
   },
   {
    "t": "s",
@@ -2913,6 +3095,9 @@
     "L1690",
     0,
     0
+   ],
+   "uv": [
+    "orologio da collezione"
    ]
   },
   {
@@ -3037,6 +3222,10 @@
     "L3749",
     0,
     0
+   ],
+   "uv": [
+    "mezzo blindato",
+    "pistola d'epoca"
    ]
   },
   {
@@ -3284,7 +3473,8 @@
     "thrax",
     "starfish island"
    ],
-   "v": "super"
+   "v": "super",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3317,7 +3507,8 @@
     "1010 x grotti",
     "1010 murals"
    ],
-   "v": "super"
+   "v": "super",
+   "rv": "premio"
   },
   {
    "t": "c",
@@ -3340,7 +3531,8 @@
    "k": [
     "beer nuts yosemite"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3352,7 +3544,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva. È chiusa in un container o in una cassa.",
    "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
@@ -3363,7 +3556,8 @@
    "k": [
     "burning cypher"
    ],
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3386,7 +3580,8 @@
    "k": [
     "busted cheater rebel"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3412,7 +3607,8 @@
    "v": "bici",
    "lk": [
     "store"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3435,7 +3631,8 @@
    "k": [
     "cheshire rebel"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3458,7 +3655,8 @@
    "k": [
     "circles of hell youga"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3481,7 +3679,8 @@
    "k": [
     "driveshaft marshall"
    ],
-   "v": "suv"
+   "v": "suv",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3504,7 +3703,8 @@
    "k": [
     "fruit outlet walton"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3530,7 +3730,8 @@
    "v": "bici",
    "lk": [
     "memorial"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3556,7 +3757,8 @@
    "v": "bici",
    "lk": [
     "store"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3579,7 +3781,8 @@
    "k": [
     "love buggy outlaw"
    ],
-   "v": "buggy"
+   "v": "buggy",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3591,7 +3794,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva. È chiusa in un container o in una cassa.",
    "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
@@ -3602,7 +3806,8 @@
    "k": [
     "monster futo"
    ],
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3625,7 +3830,8 @@
    "k": [
     "mud crasher rancher"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3651,7 +3857,8 @@
    "v": "caddy",
    "lk": [
     "store"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3677,7 +3884,8 @@
    "v": "berlina",
    "lk": [
     "store"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3708,7 +3916,8 @@
     "L945",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3734,7 +3943,8 @@
    "v": "moto",
    "lk": [
     "construction site"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3760,7 +3970,8 @@
    "v": "scooter",
    "lk": [
     "store"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3788,7 +3999,8 @@
     "L921",
     0,
     8
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3814,7 +4026,8 @@
    "v": "suv",
    "lk": [
     "car wash"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3826,7 +4039,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Stock Car». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
@@ -3845,7 +4059,8 @@
     "L590",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3868,7 +4083,8 @@
    "k": [
     "emancipator stallion"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3891,7 +4107,8 @@
    "k": [
     "final chapter avarus"
    ],
-   "v": "moto"
+   "v": "moto",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3914,7 +4131,8 @@
    "k": [
     "getaway grouse"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3937,7 +4155,8 @@
    "k": [
     "gold rope infernus"
    ],
-   "v": "super"
+   "v": "super",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3960,7 +4179,8 @@
    "k": [
     "henshaw rhode"
    ],
-   "v": "barca"
+   "v": "barca",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -3983,7 +4203,8 @@
    "k": [
     "holdout sungrazer"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4014,7 +4235,8 @@
     "L590",
     6,
     6
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4037,7 +4259,8 @@
    "k": [
     "old glory caracara"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4063,7 +4286,8 @@
    "v": "muscle",
    "lk": [
     "barn"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4089,7 +4313,8 @@
    "v": "caddy",
    "lk": [
     "flea market"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4115,7 +4340,8 @@
    "v": "pickup",
    "lk": [
     "trailer"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4138,7 +4364,8 @@
    "k": [
     "bugstars burrito"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4150,7 +4377,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Blinged Up». È presso un'abitazione privata.",
    "h2": "Controlla vialetti, cortili e garage delle case.",
@@ -4161,7 +4389,8 @@
    "k": [
     "buttermilk comet retro"
    ],
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4184,7 +4413,8 @@
    "k": [
     "citrus ganado"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4195,7 +4425,9 @@
     1201
    ],
    "ch": null,
-   "tags": [],
+   "tags": [
+    "Serve il clonatore di chiavi"
+   ],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Law & Order». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
    "pos": "Esposta fuori dal comando di polizia di Capri. Il segnaposto è sul luogo indicato dalla guida (posizione del luogo da gtadb.org). Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
@@ -4213,7 +4445,8 @@
     "L3685",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4236,7 +4469,8 @@
    "k": [
     "gilf windsor"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4259,7 +4493,8 @@
    "k": [
     "ghosts exposed parkland"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4290,7 +4525,8 @@
     "L1064",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4302,7 +4538,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Girlypop». È fuori città, in campagna o nella natura.",
    "h2": "Segui le strade secondarie e guarda vicino agli edifici isolati.",
@@ -4322,7 +4559,8 @@
     "L1729",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4334,7 +4572,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva. È chiusa in un container o in una cassa.",
    "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
@@ -4345,7 +4584,8 @@
    "k": [
     "pixel elegy"
    ],
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4374,7 +4614,8 @@
     "L1883",
     0,
     3
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4386,7 +4627,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: una supercar della collezione «Stock Car». È al chiuso, in un garage o un deposito.",
    "h2": "Spesso si entra da una porta laterale.",
@@ -4397,7 +4639,8 @@
    "k": [
     "seaspray emerus"
    ],
-   "v": "super"
+   "v": "super",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4409,7 +4652,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva. È presso un'abitazione privata.",
    "h2": "Controlla vialetti, cortili e garage delle case.",
@@ -4420,7 +4664,8 @@
    "k": [
     "splattered vitello"
    ],
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4451,7 +4696,8 @@
     "L4384",
     -5,
     -4
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4477,7 +4723,8 @@
    "v": "berlina",
    "lk": [
     "pizza"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4500,7 +4747,8 @@
    "k": [
     "driveshaft hustler"
    ],
-   "v": "epoca"
+   "v": "epoca",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4523,7 +4771,8 @@
    "k": [
     "flower child woodland"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4546,7 +4795,8 @@
    "k": [
     "revolutionary azure"
    ],
-   "v": "barca"
+   "v": "barca",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4569,7 +4819,8 @@
    "k": [
     "rudolph tao"
    ],
-   "v": "barca"
+   "v": "barca",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4595,7 +4846,8 @@
    "v": "furgone",
    "lk": [
     "restaurant"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4618,7 +4870,8 @@
    "k": [
     "street art squalo"
    ],
-   "v": "barca"
+   "v": "barca",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4641,7 +4894,8 @@
    "k": [
     "tropic dawn youga"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4664,7 +4918,8 @@
    "k": [
     "turbo ruiner"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4676,7 +4931,8 @@
    ],
    "ch": 3,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva. È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
@@ -4695,7 +4951,8 @@
     "L328",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4718,7 +4975,8 @@
    "k": [
     "azalea street blazer"
    ],
-   "v": "buggy"
+   "v": "buggy",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4741,7 +4999,8 @@
    "k": [
     "cold case l35p"
    ],
-   "v": "barca"
+   "v": "barca",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4764,7 +5023,8 @@
    "k": [
     "driveshaft journey"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4790,7 +5050,8 @@
    "v": "furgone",
    "lk": [
     "rv park"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4816,7 +5077,8 @@
    "v": "furgone",
    "lk": [
     "rv park"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4842,7 +5104,8 @@
    "v": "moto",
    "lk": [
     "shack"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4865,7 +5128,8 @@
    "k": [
     "mountain yosemite"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4891,7 +5155,8 @@
    "v": "pickup",
    "lk": [
     "marina"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4914,7 +5179,8 @@
    "k": [
     "soaring phoenix"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4940,7 +5206,8 @@
    "v": "furgone",
    "lk": [
     "raceway"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4963,7 +5230,8 @@
    "k": [
     "chrome street blazer"
    ],
-   "v": "buggy"
+   "v": "buggy",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -4994,7 +5262,8 @@
     "L281",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5017,7 +5286,8 @@
    "k": [
     "driveshaft sovereign"
    ],
-   "v": "moto"
+   "v": "moto",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5043,7 +5313,8 @@
    "v": "furgone",
    "lk": [
     "raceway"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5070,7 +5341,8 @@
    "v": "muscle",
    "lk": [
     "bar"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5082,7 +5354,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva. È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
@@ -5101,7 +5374,8 @@
     "L281",
     6,
     5
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5127,7 +5401,8 @@
    "v": "barca",
    "lk": [
     "boathouse"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5150,7 +5425,8 @@
    "k": [
     "cotton candy devanity"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5173,7 +5449,8 @@
    "k": [
     "gold scarab windsor"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5199,7 +5476,8 @@
    "v": "moto",
    "lk": [
     "motocross"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5222,7 +5500,8 @@
    "k": [
     "memorial sanchez"
    ],
-   "v": "moto"
+   "v": "moto",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5245,7 +5524,8 @@
    "k": [
     "pink champagne caddy"
    ],
-   "v": "caddy"
+   "v": "caddy",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5257,7 +5537,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Blinged Up». È presso un'abitazione privata.",
    "h2": "Controlla vialetti, cortili e garage delle case.",
@@ -5268,7 +5549,8 @@
    "k": [
     "queen bee paragon"
    ],
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5291,7 +5573,8 @@
    "k": [
     "rampant stallion"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5322,7 +5605,8 @@
     "L3583",
     0,
     -5
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5334,7 +5618,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Girlypop». È presso un'abitazione privata.",
    "h2": "Controlla vialetti, cortili e garage delle case.",
@@ -5345,7 +5630,8 @@
    "k": [
     "glitterbomb apoc"
    ],
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5371,7 +5657,8 @@
    "v": "moto",
    "lk": [
     "bar"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5394,7 +5681,8 @@
    "k": [
     "pink licorice astron"
    ],
-   "v": "suv"
+   "v": "suv",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5417,7 +5705,8 @@
    "k": [
     "pink sunset baller"
    ],
-   "v": "suv"
+   "v": "suv",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5440,7 +5729,8 @@
    "k": [
     "blood fever sovereign"
    ],
-   "v": "moto"
+   "v": "moto",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5466,7 +5756,8 @@
    "v": "berlina",
    "lk": [
     "apartment"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5478,7 +5769,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva. È chiusa in un container o in una cassa.",
    "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
@@ -5489,7 +5781,8 @@
    "k": [
     "oubliette coquette"
    ],
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5515,7 +5808,8 @@
    "v": "pickup",
    "lk": [
     "gas station"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5538,7 +5832,8 @@
    "k": [
     "cereza manana"
    ],
-   "v": "epoca"
+   "v": "epoca",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5550,7 +5845,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Street Racer». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
@@ -5564,7 +5860,8 @@
    "v": "sport",
    "lk": [
     "condo"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5576,7 +5873,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Street Racer». È in un parcheggio multipiano.",
    "h2": "Sali i piani uno alla volta.",
@@ -5590,7 +5888,8 @@
    "v": "sport",
    "lk": [
     "parking garage"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5613,7 +5912,8 @@
    "k": [
     "lagoon schafter"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5639,7 +5939,8 @@
    "v": "muscle",
    "lk": [
     "parking garage"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5651,7 +5952,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Girlypop». È al chiuso, in un garage o un deposito.",
    "h2": "Spesso si entra da una porta laterale.",
@@ -5662,7 +5964,8 @@
    "k": [
     "bubblegum growler"
    ],
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5685,7 +5988,8 @@
    "k": [
     "dot matrix dibnah"
    ],
-   "v": "barca"
+   "v": "barca",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5708,7 +6012,8 @@
    "k": [
     "nugget boomazoom"
    ],
-   "v": "scooter"
+   "v": "scooter",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5731,7 +6036,8 @@
    "k": [
     "princess jubilee"
    ],
-   "v": "suv"
+   "v": "suv",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5754,7 +6060,8 @@
    "k": [
     "burnished alvino"
    ],
-   "v": "moto"
+   "v": "moto",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5777,7 +6084,8 @@
    "k": [
     "class act comet"
    ],
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5800,7 +6108,8 @@
    "k": [
     "fatstaks dubsta"
    ],
-   "v": "suv"
+   "v": "suv",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5823,7 +6132,8 @@
    "k": [
     "gilded dubsta"
    ],
-   "v": "suv"
+   "v": "suv",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5846,7 +6156,8 @@
    "k": [
     "emerald zombie bobber"
    ],
-   "v": "moto"
+   "v": "moto",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5869,7 +6180,8 @@
    "k": [
     "gravekeeper walton"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5895,7 +6207,8 @@
    "v": "moto",
    "lk": [
     "bridge"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5918,7 +6231,8 @@
    "k": [
     "sunset sanchez"
    ],
-   "v": "moto"
+   "v": "moto",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5941,7 +6255,8 @@
    "k": [
     "third eye youga"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5964,7 +6279,8 @@
    "k": [
     "bullion gauntlet"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -5987,7 +6303,8 @@
    "k": [
     "driveshaft youga"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6013,7 +6330,8 @@
     "L835",
     2,
     2
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6044,7 +6362,8 @@
     "L3398",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6067,7 +6386,8 @@
    "k": [
     "truther burrito"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6090,7 +6410,8 @@
    "k": [
     "alpha bison"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6113,7 +6434,8 @@
    "k": [
     "preacher's moocher"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6139,7 +6461,8 @@
    "v": "caddy",
    "lk": [
     "motel"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6165,7 +6488,8 @@
    "v": "berlina",
    "lk": [
     "gas station"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6188,7 +6512,8 @@
    "k": [
     "apocalypse stallion"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6214,7 +6539,8 @@
    "v": "moto",
    "lk": [
     "cabin"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6237,7 +6563,8 @@
    "k": [
     "flipside enduro"
    ],
-   "v": "moto"
+   "v": "moto",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6269,7 +6596,8 @@
     "L2489",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6292,7 +6620,8 @@
    "k": [
     "interdimensional youga"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6318,7 +6647,8 @@
    "v": "suv",
    "lk": [
     "barn"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6349,7 +6679,8 @@
     "L708",
     5,
     1
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6380,7 +6711,8 @@
     "L708",
     11,
     7
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6403,7 +6735,8 @@
    "k": [
     "booty fcr 1000"
    ],
-   "v": "moto"
+   "v": "moto",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6429,7 +6762,8 @@
    "v": "moto",
    "lk": [
     "school"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6455,7 +6789,8 @@
    "v": "elicottero",
    "lk": [
     "dock"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6481,7 +6816,8 @@
    "v": "caddy",
    "lk": [
     "hut"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6507,7 +6843,8 @@
    "v": "barca",
    "lk": [
     "platform"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6530,7 +6867,8 @@
    "k": [
     "naughty boy airboat"
    ],
-   "v": "barca"
+   "v": "barca",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6556,7 +6894,8 @@
    "v": "barca",
    "lk": [
     "dock"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6568,7 +6907,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva della collezione «DriveShaft Famous». È presso un'abitazione privata.",
    "h2": "Controlla vialetti, cortili e garage delle case.",
@@ -6582,7 +6922,8 @@
    "v": "sport",
    "lk": [
     "junkyard"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6608,7 +6949,8 @@
    "v": "bici",
    "lk": [
     "pool"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6631,7 +6973,8 @@
    "k": [
     "midnight sun avarus"
    ],
-   "v": "moto"
+   "v": "moto",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6657,7 +7000,8 @@
    "v": "bici",
    "lk": [
     "store"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6680,7 +7024,8 @@
    "k": [
     "speedy boomazoom"
    ],
-   "v": "scooter"
+   "v": "scooter",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6706,7 +7051,8 @@
    "v": "pickup",
    "lk": [
     "parking lot"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6729,7 +7075,8 @@
    "k": [
     "donk verus"
    ],
-   "v": "buggy"
+   "v": "buggy",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6755,7 +7102,8 @@
     "L3139",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6786,7 +7134,8 @@
     "L448",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6812,7 +7161,8 @@
    "v": "moto",
    "lk": [
     "studio"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6835,7 +7185,8 @@
    "k": [
     "sunrise emperor"
    ],
-   "v": "berlina"
+   "v": "berlina",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6846,7 +7197,9 @@
     1042
    ],
    "ch": null,
-   "tags": [],
+   "tags": [
+    "Forse serve il clonatore"
+   ],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Street Racer». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
    "pos": "Presso il negozio di dischi Vice Vinyl, a Stockyard. Il segnaposto è sul luogo indicato dalla guida (posizione del luogo da gtadb.org). Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
@@ -6861,7 +7214,8 @@
     "L1781",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6873,6 +7227,7 @@
    ],
    "ch": null,
    "tags": [
+    "Serve il clonatore di chiavi",
     "Zona indicativa"
    ],
    "h1": "Veicolo unico: un pick-up della collezione «Girlypop». È all'aperto, da qualche parte nel quartiere.",
@@ -6884,7 +7239,8 @@
    "k": [
     "beach candy bobcat"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6915,7 +7271,8 @@
     "L1561",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6946,7 +7303,8 @@
     "L1561",
     -6,
     5
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6969,7 +7327,8 @@
    "k": [
     "midsummer erode"
    ],
-   "v": "bici"
+   "v": "bici",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -6995,7 +7354,8 @@
    "v": "buggy",
    "lk": [
     "shack"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7015,7 +7375,8 @@
    "k": [
     "donk caddy"
    ],
-   "v": "caddy"
+   "v": "caddy",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7035,7 +7396,8 @@
    "k": [
     "lowrider boomazoom"
    ],
-   "v": "scooter"
+   "v": "scooter",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7055,7 +7417,8 @@
    "k": [
     "lowrider caddy"
    ],
-   "v": "caddy"
+   "v": "caddy",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7085,7 +7448,8 @@
     "L4485",
     0,
     2
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7111,7 +7475,8 @@
    "v": "moto",
    "lk": [
     "store"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7142,7 +7507,8 @@
     "L1568",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7165,7 +7531,8 @@
    "k": [
     "red queen dubsta"
    ],
-   "v": "suv"
+   "v": "suv",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7192,7 +7559,8 @@
    "lk": [
     "country club",
     "club"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7219,7 +7587,8 @@
    "lk": [
     "country club",
     "club"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7246,7 +7615,8 @@
    "lk": [
     "country club",
     "club"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7272,7 +7642,8 @@
    "v": "moto",
    "lk": [
     "warehouse"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7301,7 +7672,8 @@
     "L461",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7313,7 +7685,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: una supercar della collezione «Street Racer». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
@@ -7332,7 +7705,8 @@
     "L387",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7358,7 +7732,8 @@
    "v": "barca",
    "lk": [
     "dock"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7381,7 +7756,8 @@
    "k": [
     "beer buggy bandito"
    ],
-   "v": "buggy"
+   "v": "buggy",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7404,7 +7780,8 @@
    "k": [
     "pharaoh sanchez"
    ],
-   "v": "moto"
+   "v": "moto",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7435,7 +7812,8 @@
     "L1554",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7461,7 +7839,8 @@
    "v": "muscle",
    "lk": [
     "parking garage"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7473,7 +7852,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Street Racer». È al chiuso, in un garage o un deposito.",
    "h2": "Spesso si entra da una porta laterale.",
@@ -7484,7 +7864,8 @@
    "k": [
     "bareback cypher"
    ],
-   "v": "sport"
+   "v": "sport",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7507,7 +7888,8 @@
    "k": [
     "lacewing maverick"
    ],
-   "v": "elicottero"
+   "v": "elicottero",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7530,7 +7912,8 @@
    "k": [
     "dragonfly volatus"
    ],
-   "v": "elicottero"
+   "v": "elicottero",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7561,7 +7944,8 @@
     "L582",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7584,7 +7968,8 @@
    "k": [
     "cuban hermes"
    ],
-   "v": "epoca"
+   "v": "epoca",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7607,7 +7992,8 @@
    "k": [
     "obsidian sovereign"
    ],
-   "v": "moto"
+   "v": "moto",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7633,7 +8019,8 @@
    "v": "muscle",
    "lk": [
     "farm"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7659,7 +8046,8 @@
    "v": "scooter",
    "lk": [
     "bar"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7687,7 +8075,8 @@
     "L3815",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7710,7 +8099,8 @@
    "k": [
     "spec ops boomazoom"
    ],
-   "v": "scooter"
+   "v": "scooter",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7736,7 +8126,8 @@
    "v": "pickup",
    "lk": [
     "ranch"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7759,7 +8150,8 @@
    "k": [
     "driveshaft devanity"
    ],
-   "v": "muscle"
+   "v": "muscle",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7782,7 +8174,8 @@
    "k": [
     "booty bang cavalcade"
    ],
-   "v": "suv"
+   "v": "suv",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7805,7 +8198,8 @@
    "k": [
     "westbound azure"
    ],
-   "v": "barca"
+   "v": "barca",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7831,7 +8225,8 @@
    "v": "muscle",
    "lk": [
     "barn"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7860,7 +8255,8 @@
     "L2245",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7889,7 +8285,8 @@
     "L512",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7912,7 +8309,8 @@
    "k": [
     "donk boomazoom"
    ],
-   "v": "scooter"
+   "v": "scooter",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7938,7 +8336,8 @@
     "L85",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7964,7 +8363,8 @@
    "v": "suv",
    "lk": [
     "apartment"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -7990,7 +8390,8 @@
    "v": "moto",
    "lk": [
     "parking lot"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -8002,7 +8403,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: un'auto sportiva della collezione «Fine Art». È in un parcheggio multipiano.",
    "h2": "Sali i piani uno alla volta.",
@@ -8016,7 +8418,8 @@
    "v": "sport",
    "lk": [
     "parking garage"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -8040,7 +8443,8 @@
    "v": "pickup",
    "lk": [
     "ranger station"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -8063,7 +8467,8 @@
    "k": [
     "gator shack bison"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -8089,7 +8494,8 @@
    "v": "moto",
    "lk": [
     "quarry"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -8115,7 +8521,8 @@
    "v": "barca",
    "lk": [
     "dock"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -8138,7 +8545,8 @@
    "k": [
     "rainbow ripple l20s"
    ],
-   "v": "barca"
+   "v": "barca",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -8169,7 +8577,8 @@
     "L1542",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -8181,7 +8590,8 @@
    ],
    "ch": null,
    "tags": [
-    "Zona indicativa"
+    "Zona indicativa",
+    "Forse serve il clonatore"
    ],
    "h1": "Veicolo unico: una supercar. È chiusa in un container o in una cassa.",
    "h2": "Cerca tra i container della zona: potrebbe servire un attrezzo per aprirli o spostarli.",
@@ -8192,7 +8602,8 @@
    "k": [
     "black widow emerus"
    ],
-   "v": "super"
+   "v": "super",
+   "rv": "si"
   },
   {
    "t": "c",
@@ -8223,7 +8634,8 @@
     "L2360",
     0,
     0
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "c",
@@ -8249,7 +8661,8 @@
    "v": "muscle",
    "lk": [
     "resort"
-   ]
+   ],
+   "rv": "si"
   },
   {
    "t": "s",

@@ -142,6 +142,7 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .codes{display:grid;gap:8px;margin-top:4px}
 .codes>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:8px 10px;border-radius:10px;background:var(--soft)}
 .codes .lbl{margin:0;min-width:9em}
+.rvn{font-size:14.5px}
 .val{margin-top:4px;padding:8px 10px;border-radius:10px;border:1px dashed var(--line,#d9cbb8)}.val ul{margin:2px 0 0;padding:0;list-style:none}.val li{display:flex;flex-wrap:wrap;gap:4px 12px}.val li b{min-width:9em;font-weight:600}.val small{display:block;color:var(--mute);font-size:13px;margin-top:4px}.codes small{color:var(--mute);font-size:13px;flex-basis:100%}
 .steps{display:flex;gap:10px;align-items:center}.steps button{flex:1}
 .dots{display:flex;gap:4px;flex:none}.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--c)}
@@ -241,6 +242,7 @@ footer a{color:inherit}
     <div class="tools">
       <input type="search" id="q" placeholder="Cerca un nome o un quartiere" aria-label="Cerca">
       <select id="vtf" aria-label="Tipo di veicolo"></select>
+      <select id="kf" aria-label="Clonatore di chiavi"></select>
       <label><input type="checkbox" id="hide"> Nascondi già trovati</label>
       <label><input type="checkbox" id="unk"> Mostra luoghi senza capitolo confermato</label>
       <label><input type="checkbox" id="conf"> Solo luoghi confermati da più fonti</label>
@@ -304,6 +306,14 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const $=id=>document.getElementById(id);
 const open=d=>(!S.conf||d.ok)&&(d.ch==null?S.unk:d.ch<=S.ch);
 const top=d=>d.codes.length?4:3;
+const KEY=d=>d.tags.includes('Serve il clonatore di chiavi')?'clon':d.tags.includes('Forse serve il clonatore')?'forse':'ora';
+const KF={ora:'Prendibili ora',forse:'Forse serve il clonatore',clon:'Serve il clonatore di chiavi'};
+const RV={si:'Secondo le guide ricompare qui dopo uno o due giorni di gioco: puoi venderla e tornare a prenderla.',covo:'Non torna più: è il bottino di un covo. Se ti piace, registrala invece di venderla. (Se va distrutta prima di registrarla, ricompare quando il covo si ripopola.)',premio:'Non torna più: è un premio. Se ti piace, registrala e tienila con cura.'};
+const lst=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a[a.length-1];
+function backTxt(d){const u=d.uv||[];
+ if(d.t==='h')return 'Dopo parecchio tempo il covo si ripopola: tornano guardie, contanti e droga, e puoi rapinarlo di nuovo (se si ricarica anche la cassaforte non è confermato). '+(u.length?`Solo la prima volta: ${esc(lst(u))}.`:'Qui non ci sono oggetti unici.');
+ return 'Nessuna guida dice che questa cassaforte si ricarichi: conta su una volta sola.'+(u.length?` In ogni caso ${esc(lst(u))} li prendi una volta sola.`:'')}
+const kOk=d=>d.t!=='c'||!S.kf||KEY(d)===S.kf;
 const rev=d=>Math.min(top(d),Math.max(S.rev[d.id]||0,S.lv));
 const pending={};
 let dlgFn=null,dlgBack=null;
@@ -324,12 +334,13 @@ function controls(){
   return `<button class="tab" data-t="${k}" style="--c:${c.c}" aria-pressed="${S.t===k}"><img src="${c.img}" alt=""><span><em class="lg" style="font-style:normal">${c.n}</em><em class="sh" style="font-style:normal">${c.sh}</em><small>${f} di ${all.length} trovati</small></span></button>`}).join('');
  $('hide').checked=S.hide;
  {const vs=Object.keys(VT).filter(k=>D.some(d=>d.t==='c'&&d.v===k&&open(d)));if(S.vt&&!vs.includes(S.vt))S.vt='';
+  $('kf').hidden=S.t!=='c';$('kf').innerHTML='<option value="">Con e senza clonatore di chiavi</option>'+Object.entries(KF).map(([k,l])=>`<option value="${k}"${S.kf===k?' selected':''}>${l} (${D.filter(d=>d.t==='c'&&open(d)&&KEY(d)===k).length})</option>`).join('');
   $('vtf').hidden=S.t!=='c';$('vtf').innerHTML='<option value="">Tutti i tipi di veicolo</option>'+vs.map(k=>`<option value="${k}"${S.vt===k?' selected':''}>${VT[k][0]} (${D.filter(d=>d.t==='c'&&d.v===k&&open(d)).length})</option>`).join('')}
  document.querySelectorAll('[data-mm]').forEach(b=>b.setAttribute('aria-pressed',S.mm===b.dataset.mm));
  fpanel()}
 function stats(){$('stats').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length,p=all.length?Math.round(f/all.length*100):0;
  return `<div class="stat" style="--c:${c.c}"><b>${f}/${all.length}</b><small>${c.one}</small><div class="bar"><i style="width:${p}%"></i></div></div>`}).join('')}
-function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&(S.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
+function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&kOk(d)&&(S.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
 function valHtml(d){const v=d.val||[];if(!v.length&&d.t!=='h')return '';
  return `<div class="val"><span class="lbl">Valori stimati</span>${v.length?`<ul>${v.map(([k,t])=>`<li><b>${esc(k)}</b><span>${esc(t)}</span></li>`).join('')}</ul><small>Stime arrotondate, confermate da almeno due guide (${esc(d.vsrc||'')}). Cambiano da una partita all'altra e con gli aggiornamenti del gioco.</small>`:'<small>Le guide non danno cifre concordi, quindi non ne mostro.</small>'}${d.t==='h'?'<small>In gioco, il valore stimato del covo compare sulla sua icona nella mappa.</small>':''}</div>`}
 function codesHtml(d){return `<div class="codes">${d.codes.map(([k,v,n])=>`<div><span class="lbl">${esc(k)}</span><span class="code">${esc(v)}</span>${n?`<small>${esc(n)}</small>`:''}</div>`).join('')}</div>`}
@@ -338,16 +349,18 @@ function card(d){const r=rev(d),c=CAT[d.t].c,mx=top(d);let h='<div class="rv">';
   if(st.k==='codes')h+=`<div><span class="lbl">${st.l}</span>${codesHtml(d)}</div>`;
   else h+=`<p><span class="lbl">${st.l}</span>${esc(d[st.k])}</p>`;
   if(i===mx&&S.val)h+=valHtml(d);
+  if(i===3&&(d.t==='h'||d.t==='s'))h+=`<p class="rvn"><span class="lbl">Se ci torni</span>${backTxt(d)}</p>`;
+  if(i===3&&d.rv)h+=`<p class="rvn"><span class="lbl">Se la vendi</span>${RV[d.rv]}</p>`;
   if(i===3&&d.vid)h+=`<p class="vid"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(d.vid)}" target="_blank" rel="noopener">Guarda il video su YouTube</a><small>Video della community: conferma il punto esatto, a volte mostra anche i codici. Attenzione ai video suggeriti accanto: possono contenere spoiler della storia.</small></p>`}
  if(r<mx){const nx=STEP[r+1];
   h+=pending[d.id]?`<div class="confirm"><span>${nx.ask}</span><button data-act="go" data-id="${d.id}">Sì, mostra</button><button data-act="no" data-id="${d.id}">Non ancora</button></div>`
    :`<div class="steps"><span class="dots" aria-label="Grado ${r+1} di ${mx+1}">${Array.from({length:mx+1},(_,i)=>`<i class="${i<=r?'on':''}"></i>`).join('')}</span><button class="g${r+1>=3?' s':''}" data-act="next" data-id="${d.id}">${nx.b}</button></div>`}
  h+='</div>';
- const tags=(d.ch?[`Dal cap. ${d.ch}`]:['Capitolo non confermato']).concat(r>=1?d.tags:d.tags.filter(t=>!/Gang|Banda/.test(t))).concat(d.codes.length&&r<4?['Ha dei codici']:[]).concat(d.ok?[]:['Una sola fonte o fonti in disaccordo']);
+ const tags=(d.ch?[`Dal cap. ${d.ch}`]:['Capitolo non confermato']).concat(r>=1?d.tags:d.tags.filter(t=>!/Gang|Banda/.test(t))).concat(d.rv==='covo'||d.rv==='premio'?['Se la vendi non torna']:[]).concat(d.codes.length&&r<4?['Ha dei codici']:[]).concat(d.ok?[]:['Una sola fonte o fonti in disaccordo']);
  return `<article class="card${S.done[d.id]?' done':''}${sel===d.id?' sel':''}" id="k-${d.id}" style="--c:${c}">
  <div class="head"><div class="ttl">${d.t==='c'?vIcon(d.v):''}<div><h3>${esc(d.n)}</h3><p class="where">${d.t==='c'&&VT[d.v]?VT[d.v][0]+' · ':''}${esc(d.a)}</p></div></div>
  <button class="chk" data-act="done" data-id="${d.id}" aria-pressed="${!!S.done[d.id]}" aria-label="Segna come trovato">${S.done[d.id]?'✓':''}</button></div>
- <div class="tags">${tags.map(t=>`<span class="tag${/tracker|Sorvegl|verificare|discuss|indicativo|variare|fonte|ricontrollare/i.test(t)&&!/Senza/.test(t)?' warn':''}">${esc(t)}</span>`).join('')}</div>
+ <div class="tags">${tags.map(t=>`<span class="tag${/tracker|Sorvegl|verificare|discuss|indicativo|variare|fonte|ricontrollare|clonatore|non torna/i.test(t)&&!/Senza/.test(t)?' warn':''}">${esc(t)}</span>`).join('')}</div>
  ${h}<div class="foot"><span class="src">Fonti: ${esc(d.src)}</span>${d.p?`<button class="onmap" data-act="map" data-id="${d.id}">Sulla mappa</button>`:'<span class="src">Non segnato sulla mappa</span>'}</div></article>`}
 function list(){const v=visible();
  $('list').innerHTML=v.length?v.map(card).join(''):'<div class="empty">Nessun risultato con questi filtri.</div>';
@@ -397,7 +410,7 @@ function setMode(){if(!map)return;const det=S.mm==='det'&&!tilesBad;
  else{map.removeLayer(base);map.removeLayer(lblLayer);poster.addTo(map);map.setMaxZoom(3);if(map.getZoom()>3)map.setZoom(3)}
  map.getContainer().classList.toggle('poster',!det);
  document.querySelectorAll('[data-mm]').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.mm==='det')===det))}
-function mapVisible(){const qq=q.toLowerCase();return D.filter(d=>d.p&&S.ml[d.t]&&open(d)&&(d.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
+function mapVisible(){const qq=q.toLowerCase();return D.filter(d=>d.p&&S.ml[d.t]&&open(d)&&kOk(d)&&(d.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
 function popHtml(d){const r=rev(d),c=CAT[d.t].c;
  return `<div class="pp" style="--c:${c}"><div class="t">${d.t==='c'?vIcon(d.v):''}<div><b>${esc(d.n)}</b><small>${d.t==='c'&&VT[d.v]?VT[d.v][0]:ONE[d.t]} · ${esc(d.a)}${S.fix[d.id]?' · punto segnato da te':d.tags.includes('Zona indicativa')?' · zona approssimata':r<3?' · zona: il punto esatto si vede dal grado Posizione':' · punto esatto'}</small></div></div>
  ${r>=1?`<p class="ph">${esc(d.h1)}</p>`:''}<div class="ppb"><button class="pr" data-act="card" data-id="${d.id}">Apri la scheda</button><button data-act="done" data-id="${d.id}">${S.done[d.id]?'Trovato ✓':'Segna trovato'}</button><button data-act="share" data-id="${d.id}" aria-label="Condividi il luogo">Condividi</button></div>
@@ -428,7 +441,7 @@ function markSel(){for(const id in mk){const e=mk[id].getElement();if(e)e.queryS
 function fs(on){$('mapwrap').classList.toggle('fs',on);document.body.style.overflow=on?'hidden':'';$('zfs').setAttribute('aria-label',on?'Esci dallo schermo intero':'Mappa a schermo intero');setTimeout(()=>map.invalidateSize(),60)}
 function focusPin(id){const d=D.find(x=>x.id===id);if(!d||!d.p||!map)return;
  if(!open(d)){toast('Questo luogo è di un capitolo che non hai ancora raggiunto.');return}
- if(!S.ml[d.t]){S.ml[d.t]=1;save();fpanel()}if(d.t==='c'&&S.vt&&S.vt!==d.v){S.vt='';save();controls()}
+ if(!S.ml[d.t]){S.ml[d.t]=1;save();fpanel()}if(d.t==='c'&&S.vt&&S.vt!==d.v){S.vt='';save();controls()}if(d.t==='c'&&S.kf&&KEY(d)!==S.kf){S.kf='';save();controls()}
  if(S.hide&&S.done[id]){S.hide=false;save();controls()}
  sel=id;marks();markSel();const[x,y]=pt(d);
  if(innerWidth<=960&&!$('mapwrap').classList.contains('fs'))$('mapwrap').scrollIntoView({behavior:'smooth',block:'start'});
@@ -455,7 +468,8 @@ function fpanel(){const P=$('fpanel');if(!P)return;
  P.innerHTML=`<h4>Cerca sulla mappa</h4><input type="search" id="fq" placeholder="Nome o quartiere" value="${esc(q)}" aria-label="Cerca sulla mappa">
  <div class="fb"><button data-fall="1">Mostra tutto</button><button data-fall="0">Nascondi tutto</button></div>
  <h4>Categorie</h4>${Object.entries(CAT).map(([k,c])=>`<label style="--c:${c.c}"><i>${k==='c'?`<svg viewBox="0 0 48 24">${vGlyph('sport')}</svg>`:`<svg viewBox="0 0 24 24">${GL[k]}</svg>`}</i><span>${c.n}</span><small>${cnt(k)}</small><input type="checkbox" data-ml="${k}"${S.ml[k]?' checked':''}></label>`).join('')}
- ${S.ml.c?`<h4>Tipo di veicolo</h4><label style="--c:${CAT.c.c}"><i></i><span>Tutti</span><input type="radio" name="fvt" value=""${!S.vt?' checked':''}></label>${vs.map(k=>`<label style="--c:${CAT.c.c}"><i><svg viewBox="0 0 48 24">${vGlyph(k)}</svg></i><span>${VT[k][0]}</span><small>${D.filter(d=>d.t==='c'&&d.v===k&&d.p&&open(d)).length}</small><input type="radio" name="fvt" value="${k}"${S.vt===k?' checked':''}></label>`).join('')}`:''}
+ ${S.ml.c?`<h4>Tipo di veicolo</h4><label style="--c:${CAT.c.c}"><i></i><span>Tutti</span><input type="radio" name="fvt" value=""${!S.vt?' checked':''}></label>${vs.map(k=>`<label style="--c:${CAT.c.c}"><i><svg viewBox="0 0 48 24">${vGlyph(k)}</svg></i><span>${VT[k][0]}</span><small>${D.filter(d=>d.t==='c'&&d.v===k&&d.p&&open(d)).length}</small><input type="radio" name="fvt" value="${k}"${S.vt===k?' checked':''}></label>`).join('')}
+ <h4>Clonatore di chiavi</h4><label style="--c:${CAT.c.c}"><i></i><span>Tutti</span><input type="radio" name="fkf" value=""${!S.kf?' checked':''}></label>${Object.entries(KF).map(([k,l])=>`<label style="--c:${CAT.c.c}"><i></i><span>${l}</span><small>${D.filter(d=>d.t==='c'&&d.p&&open(d)&&KEY(d)===k).length}</small><input type="radio" name="fkf" value="${k}"${S.kf===k?' checked':''}></label>`).join('')}`:''}
  <h4>Progressi</h4><label><span>Nascondi già trovati</span><input type="checkbox" id="fhide"${S.hide?' checked':''}></label>
  <div class="fb"><button data-bk="exp">Copia salvataggio</button><button data-bk="imp">Incolla salvataggio</button></div>
  ${Object.keys(S.fix||{}).length?`<div class="fb"><button data-bk="fix">Copia le tue posizioni (${Object.keys(S.fix).length})</button></div>`:''}`}
@@ -477,7 +491,7 @@ function mapClick(b){
   catch(e){toast('Questo testo non è un salvataggio valido.')}});return true}
  return false}
 document.addEventListener('change',e=>{const t=e.target;if(!t.closest('#fpanel'))return;
- if(t.dataset.ml){S.ml[t.dataset.ml]=t.checked?1:0}else if(t.name==='fvt'){S.vt=t.value}else if(t.id==='fhide'){S.hide=t.checked}else return;
+ if(t.dataset.ml){S.ml[t.dataset.ml]=t.checked?1:0}else if(t.name==='fvt'){S.vt=t.value}else if(t.name==='fkf'){S.kf=t.value}else if(t.id==='fhide'){S.hide=t.checked}else return;
  save();all()});
 document.addEventListener('input',e=>{if(e.target.id!=='fq')return;q=e.target.value;$('q').value=q;marks();list()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&$('mapwrap').classList.contains('fs')&&!$('dlg').classList.contains('on'))fs(false)});
@@ -510,6 +524,7 @@ document.addEventListener('click',e=>{
  const k=$('k-'+id);if(k&&a!=='done'){const f=k.querySelector('.rv button');(f||k.querySelector('.chk')).focus({preventScroll:true})}});
 $('q').addEventListener('input',e=>{q=e.target.value;if($('fq'))$('fq').value=q;marks();list()});
 $('vtf').addEventListener('change',e=>{S.vt=e.target.value;save();marks();list()});
+$('kf').addEventListener('change',e=>{S.kf=e.target.value;save();all()});
 $('hide').addEventListener('change',e=>{S.hide=e.target.checked;save();marks();list()});
 $('unk').addEventListener('change',e=>{S.unk=e.target.checked;save();all()});
 $('conf').addEventListener('change',e=>{S.conf=e.target.checked;save();all()});
