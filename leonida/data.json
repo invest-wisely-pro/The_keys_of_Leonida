@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29",
+ "aggiornato": "2026-11-30",
  "note": "Mappa interattiva nuova; 196 veicoli unici; posizioni corrette con i luoghi di gtadb.org (laboratorio della fattoria, bunker, motel, officina e altri).",
  "luoghi": [
   {
@@ -12,7 +12,8 @@
    ],
    "ch": null,
    "tags": [
-    "Nel covo di una gang"
+    "Nel covo di una gang",
+    "Zona indicativa"
    ],
    "h1": "Un SUV scuro, bottino di un covo di spacciatori nel nord-ovest del quartiere.",
    "h2": "Vicino a un negozio di liquori: entra in silenzio, il covo è sorvegliato.",
@@ -34,8 +35,8 @@
    "n": "Toros nero e giallo",
    "a": "La Perle",
    "p": [
-    1115,
-    1055
+    1133,
+    1039
    ],
    "ch": null,
    "tags": [],
@@ -55,7 +56,12 @@
     "menzioni": 1,
     "conferme": {}
    },
-   "v": "suv"
+   "v": "suv",
+   "lm": [
+    "L2785",
+    4,
+    5
+   ]
   },
   {
    "t": "c",
@@ -66,7 +72,9 @@
     1075
    ],
    "ch": 3,
-   "tags": [],
+   "tags": [
+    "Zona indicativa"
+   ],
    "h1": "Un SUV tutto d'oro nella villa di qualcuno molto ricco.",
    "h2": "Le ville dell'isola hanno garage laterali: cerca tra quelle più grandi.",
    "pos": "Dentro una villa su Casanova Island; dentro ci sarebbero anche un paio di carte collezionabili.",
@@ -127,7 +135,8 @@
    ],
    "ch": null,
    "tags": [
-    "Sorvegliata"
+    "Sorvegliata",
+    "Zona indicativa"
    ],
    "h1": "Una muscle car decorata, custodita da una banda di motociclisti.",
    "h2": "Cerca l'insegna \"Hog Stars\" dietro un autolavaggio; l'ingresso migliore è dal tetto.",
@@ -184,7 +193,8 @@
    ],
    "ch": 3,
    "tags": [
-    "Senza tracker"
+    "Senza tracker",
+    "Zona indicativa"
    ],
    "h1": "Un omaggio a un celebre film d'auto, in una villa sulle isole.",
    "h2": "Entra dalla porta laterale; se scatta l'allarme, usa il pannello a muro.",
@@ -216,7 +226,8 @@
    "tags": [
     "Senza tracker",
     "Molto sorvegliata",
-    "Nitro"
+    "Nitro",
+    "Zona indicativa"
    ],
    "h1": "Una supercar rossa in una villa sorvegliata.",
    "h2": "Le guardie sono al cancello principale: gira di lato e passa la siepe.",
@@ -268,8 +279,8 @@
    "n": "Gold Rush Tempesta",
    "a": "Vice Beach",
    "p": [
-    1415,
-    1100
+    1426,
+    1135
    ],
    "ch": 3,
    "tags": [
@@ -289,7 +300,12 @@
     "menzioni": 2,
     "conferme": {}
    },
-   "v": "super"
+   "v": "super",
+   "lm": [
+    "L29",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -301,7 +317,8 @@
    ],
    "ch": 3,
    "tags": [
-    "Serve un attrezzo"
+    "Serve un attrezzo",
+    "Zona indicativa"
    ],
    "h1": "Una supercar vistosa, chiusa in un garage di villa.",
    "h2": "Si entra dalla porta laterale; per avviarla serve clonare la chiave.",
@@ -330,7 +347,8 @@
    "ch": 3,
    "tags": [
     "Serve un attrezzo",
-    "Fragile"
+    "Fragile",
+    "Zona indicativa"
    ],
    "h1": "Una supercar in una villa recintata.",
    "h2": "Scavalca la recinzione della villa e prova il garage di destra. Si rompe facilmente.",
@@ -358,7 +376,8 @@
    ],
    "ch": 3,
    "tags": [
-    "Serve un attrezzo"
+    "Serve un attrezzo",
+    "Zona indicativa"
    ],
    "h1": "Una sportiva in un garage tutto attrezzato.",
    "h2": "Ti serve una chiave clonata.",
@@ -387,7 +406,8 @@
    "ch": 3,
    "tags": [
     "Serve un attrezzo",
-    "Può avere tracker"
+    "Può avere tracker",
+    "Zona indicativa"
    ],
    "h1": "Il posto più improbabile: dove lavora la polizia.",
    "h2": "Aspetta che il cancello si apra (o passa dal montacarichi laterale) e sali a piedi.",
@@ -439,13 +459,14 @@
    "n": "Truffade Thrax",
    "a": "Hamlet",
    "p": [
-    905,
-    1580
+    886,
+    1585
    ],
    "ch": null,
    "tags": [
     "Con tracker",
-    "Posizione discussa"
+    "Posizione discussa",
+    "Zona indicativa"
    ],
    "h1": "Un'hypercar in mostra dove si corre.",
    "h2": "Si può rubare subito, ma il tracker si toglie solo più avanti.",
@@ -461,18 +482,25 @@
     "menzioni": 4,
     "conferme": {}
    },
-   "v": "super"
+   "v": "super",
+   "lm": [
+    "L1570",
+    6,
+    0
+   ]
   },
   {
    "t": "c",
    "n": "BF Blood Moon Bandito",
    "a": "Hamlet",
    "p": [
-    915,
-    1590
+    874,
+    1588
    ],
    "ch": null,
-   "tags": [],
+   "tags": [
+    "Zona indicativa"
+   ],
    "h1": "Stesso circuito della hypercar.",
    "h2": "Gira attorno alle strutture del circuito.",
    "pos": "Al Boone Speedway.",
@@ -486,7 +514,12 @@
     "menzioni": 2,
     "conferme": {}
    },
-   "v": "buggy"
+   "v": "buggy",
+   "lm": [
+    "L1570",
+    -6,
+    3
+   ]
   },
   {
    "t": "c",
@@ -497,7 +530,9 @@
     1545
    ],
    "ch": null,
-   "tags": [],
+   "tags": [
+    "Zona indicativa"
+   ],
    "h1": "Dentro un container di uno sfasciacarrozze.",
    "h2": "Apri i container uno per uno.",
    "pos": "In un container dello sfasciacarrozze di Hamlet.",
@@ -522,7 +557,9 @@
     1063
    ],
    "ch": null,
-   "tags": [],
+   "tags": [
+    "Zona indicativa"
+   ],
    "h1": "Davanti a un negozio del quartiere.",
    "h2": "Percorri le vie dei negozi di La Perle.",
    "pos": "Fuori da un negozio a La Perle.",
@@ -548,7 +585,8 @@
    ],
    "ch": null,
    "tags": [
-    "Nel covo di una gang"
+    "Nel covo di una gang",
+    "Zona indicativa"
    ],
    "h1": "Un'auto di lusso dove si registra musica.",
    "h2": "Lo studio è vicino all'autostrada, tra Stockyard e La Perle.",
@@ -574,7 +612,9 @@
     945
    ],
    "ch": null,
-   "tags": [],
+   "tags": [
+    "Zona indicativa"
+   ],
    "h1": "Vicino a una megavilla sul campo da golf.",
    "h2": "Gira attorno alle ville più grandi di Leaf Links.",
    "pos": "Accanto a una megavilla a Leaf Links.",
@@ -600,7 +640,8 @@
    ],
    "ch": null,
    "tags": [
-    "Nessuna guardia"
+    "Nessuna guardia",
+    "Zona indicativa"
    ],
    "h1": "Una mini hot rod nel garage di una villa vicino al golf.",
    "h2": "Nessuna guardia: basta trovare il garage giusto tra le ville di Leaf Links.",
@@ -622,12 +663,13 @@
    "n": "Drifter Elegy",
    "a": "Gellhorn Raceway",
    "p": [
-    495,
-    990
+    489,
+    971
    ],
    "ch": null,
    "tags": [
-    "Può avere tracker"
+    "Può avere tracker",
+    "Zona indicativa"
    ],
    "h1": "Un'auto da drift, dove si corre nella contea di Kelly.",
    "h2": "Cerca il garage con le serrande gialle dietro la pista di accelerazione; entra dalla porta laterale.",
@@ -642,7 +684,12 @@
     "menzioni": 5,
     "conferme": {}
    },
-   "v": "sport"
+   "v": "sport",
+   "lm": [
+    "L281",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -654,7 +701,8 @@
    ],
    "ch": null,
    "tags": [
-    "Posizione discussa"
+    "Posizione discussa",
+    "Zona indicativa"
    ],
    "h1": "Davanti a un motel.",
    "h2": "Controlla i parcheggi dei motel della zona.",
@@ -676,11 +724,13 @@
    "n": "BF Sludge Wraith Injection",
    "a": "Kelly County nord",
    "p": [
-    790,
-    705
+    782,
+    708
    ],
    "ch": null,
-   "tags": [],
+   "tags": [
+    "Zona indicativa"
+   ],
    "h1": "Dove ci si diverte nel fango.",
    "h2": "Cerca il club di fuoristrada a nord.",
    "pos": "Al Thrillbilly Mud Club.",
@@ -695,7 +745,12 @@
     "menzioni": 2,
     "conferme": {}
    },
-   "v": "buggy"
+   "v": "buggy",
+   "lm": [
+    "L512",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
@@ -708,7 +763,8 @@
    "ch": null,
    "tags": [
     "Allarme",
-    "Punto indicativo"
+    "Punto indicativo",
+    "Zona indicativa"
    ],
    "h1": "Chiusa in un garage del paese.",
    "h2": "Il garage ha un allarme normale.",
@@ -737,7 +793,8 @@
    "ch": 3,
    "tags": [
     "Serve un attrezzo",
-    "Punto indicativo"
+    "Punto indicativo",
+    "Zona indicativa"
    ],
    "h1": "Garage accanto a una casa bianca.",
    "h2": "Ti servirà una chiave clonata.",
@@ -765,7 +822,8 @@
    "ch": null,
    "tags": [
     "Serve un attrezzo",
-    "Punto indicativo"
+    "Punto indicativo",
+    "Zona indicativa"
    ],
    "h1": "Un deposito di container: il colore conta.",
    "h2": "Cerca il container arancione.",
@@ -792,7 +850,8 @@
    ],
    "ch": null,
    "tags": [
-    "Punto indicativo"
+    "Punto indicativo",
+    "Zona indicativa"
    ],
    "h1": "Stesso deposito della Sanchez, ma sepolta tra i container.",
    "h2": "Cerca il container giallo; gli altri vanno spostati.",
@@ -819,7 +878,8 @@
    ],
    "ch": null,
    "tags": [
-    "Nel covo di una gang"
+    "Nel covo di una gang",
+    "Zona indicativa"
    ],
    "h1": "Un fuoristrada in una grande serra illegale.",
    "h2": "Il complesso industriale è nel nord della contea di Mariana.",
@@ -847,7 +907,8 @@
    ],
    "ch": 3,
    "tags": [
-    "Nel covo di una gang"
+    "Nel covo di una gang",
+    "Zona indicativa"
    ],
    "h1": "Un'auto d'epoca in un piazzale di spedizioni sul fiume.",
    "h2": "Il piazzale è nel lato ovest del quartiere.",
@@ -874,7 +935,8 @@
    ],
    "ch": 3,
    "tags": [
-    "Nel covo di una gang"
+    "Nel covo di una gang",
+    "Zona indicativa"
    ],
    "h1": "Una berlina arancione dietro la casa di una famiglia potente.",
    "h2": "La casa è nel nord-est del quartiere, vicino all'acqua.",
@@ -934,7 +996,8 @@
    "ch": null,
    "tags": [
     "Nel covo di una gang",
-    "Una volta sola"
+    "Una volta sola",
+    "Zona indicativa"
    ],
    "h1": "Una muscle car rossa e nera in un deposito di carri attrezzi.",
    "h2": "Il deposito è sorvegliato e si può colpire una sola volta.",
@@ -961,7 +1024,8 @@
    ],
    "ch": null,
    "tags": [
-    "Nel covo di una gang"
+    "Nel covo di una gang",
+    "Zona indicativa"
    ],
    "h1": "Un fuoristrada in un magazzino di armi.",
    "h2": "Si entra dal tetto; l'auto è nel garage sul retro.",
@@ -1053,7 +1117,8 @@
    ],
    "ch": null,
    "tags": [
-    "Nel covo di una gang"
+    "Nel covo di una gang",
+    "Zona indicativa"
    ],
    "h1": "Un fuoristrada in una villa di un cartello.",
    "h2": "La villa è sul bordo est di Watson Bay.",
@@ -1080,7 +1145,8 @@
    ],
    "ch": 2,
    "tags": [
-    "Nel covo di una gang"
+    "Nel covo di una gang",
+    "Zona indicativa"
    ],
    "h1": "Un pick-up in un magazzino vicino a un locale notturno.",
    "h2": "Il magazzino è a ovest del locale.",
@@ -1136,7 +1202,8 @@
    ],
    "ch": null,
    "tags": [
-    "Nel covo di una gang"
+    "Nel covo di una gang",
+    "Zona indicativa"
    ],
    "h1": "Un'auto in una piantagione illegale nel profondo nord.",
    "h2": "La piantagione è a est del Lake Tallaloko.",
@@ -1158,12 +1225,13 @@
    "n": "Invetero Coquette \"Spiderweb\"",
    "a": "Key Lento",
    "p": [
-    971,
-    1864
+    955,
+    1858
    ],
    "ch": 1,
    "tags": [
-    "Codice garage"
+    "Codice garage",
+    "Zona indicativa"
    ],
    "h1": "Un'auto d'epoca con una livrea a ragnatela, chiusa in un garage.",
    "h2": "Il garage è di una casa delle feste nel sud-est di Key Lento: l'indizio è dentro la casa.",
@@ -1199,7 +1267,8 @@
    ],
    "ch": 2,
    "tags": [
-    "Codice garage"
+    "Codice garage",
+    "Zona indicativa"
    ],
    "h1": "Un'auto d'epoca in un capanno chiuso, nel nord.",
    "h2": "Casa a nord-est di Grayson: gli adesivi dentro la roulotte principale formano il codice. Il capanno ha una porta laterale con tastierino.",
@@ -1275,7 +1344,9 @@
     1158
    ],
    "ch": null,
-   "tags": [],
+   "tags": [
+    "Zona indicativa"
+   ],
    "h1": "Una supercar dalla livrea animalier davanti a una villa.",
    "h2": "Guarda le ville in alto a destra dell'isola; nel garage accanto spesso ci sono altre due Pegassi.",
    "pos": "Davanti alla villa in alto a destra di Starfish Island.",
@@ -1302,7 +1373,9 @@
     1165
    ],
    "ch": null,
-   "tags": [],
+   "tags": [
+    "Zona indicativa"
+   ],
    "h1": "Un'auto con livrea anime nel garage di una casa.",
    "h2": "Lato ovest dell'isola.",
    "pos": "Garage di una casa sul lato ovest di Starfish Island.",
@@ -1328,7 +1401,9 @@
     1605
    ],
    "ch": null,
-   "tags": [],
+   "tags": [
+    "Zona indicativa"
+   ],
    "h1": "Tra i cespugli, vicino all'acqua.",
    "h2": "Livrea con la bandiera cubana.",
    "pos": "Nascosta nei cespugli vicino all'acqua a Watson Bay.",
@@ -1349,11 +1424,13 @@
    "n": "Western Sovereign 107 (moto)",
    "a": "Key Lento",
    "p": [
-    952,
-    1888
+    940,
+    1870
    ],
    "ch": null,
-   "tags": [],
+   "tags": [
+    "Zona indicativa"
+   ],
    "h1": "Dietro un cancello chiuso, dove si affittano barchette.",
    "h2": "Cerca il noleggio vicino al porticciolo.",
    "pos": "Dietro il cancello chiuso del noleggio \"Canoes and Kayaks\".",
@@ -1472,7 +1549,8 @@
    ],
    "ch": 2,
    "tags": [
-    "Gang"
+    "Gang",
+    "Zona indicativa"
    ],
    "h1": "Un vecchio bowling abbandonato.",
    "h2": "Covo dei Kolt & Associates. Un blocco note vicino alla cassaforte rimanda a una mappa in un altro covo.",
@@ -1587,7 +1665,8 @@
    ],
    "ch": 2,
    "tags": [
-    "Gang"
+    "Gang",
+    "Zona indicativa"
    ],
    "h1": "Un magazzino accanto a un locale notturno.",
    "h2": "Covo dei Kolt & Associates, a ovest di un locale notturno.",
@@ -1613,7 +1692,8 @@
    ],
    "ch": 2,
    "tags": [
-    "Gang"
+    "Gang",
+    "Zona indicativa"
    ],
    "h1": "Una casa in una via residenziale.",
    "h2": "Covo dei Kolt & Associates, a est del cantiere navale.",
@@ -1639,7 +1719,8 @@
    ],
    "ch": null,
    "tags": [
-    "Banda locale"
+    "Banda locale",
+    "Zona indicativa"
    ],
    "h1": "Il retro di un salone di bellezza.",
    "h2": "Nella parte sud di Port Gellhorn.",
@@ -1962,7 +2043,8 @@
    ],
    "ch": null,
    "tags": [
-    "Gang"
+    "Gang",
+    "Zona indicativa"
    ],
    "h1": "Un'officina dietro un autolavaggio.",
    "h2": "Covo dei Final Chapter: entra dal tetto.",
@@ -1989,7 +2071,8 @@
    ],
    "ch": null,
    "tags": [
-    "Gang"
+    "Gang",
+    "Zona indicativa"
    ],
    "h1": "Un deposito di materiali edili.",
    "h2": "Covo dei Final Chapter, a sud-ovest del Lake Leonida.",
@@ -2015,7 +2098,8 @@
    ],
    "ch": null,
    "tags": [
-    "Gang"
+    "Gang",
+    "Zona indicativa"
    ],
    "h1": "Uno studio musicale.",
    "h2": "Covo dei San4San, vicino all'autostrada tra Stockyard e La Perle.",
@@ -2042,7 +2126,8 @@
    ],
    "ch": null,
    "tags": [
-    "Gang"
+    "Gang",
+    "Zona indicativa"
    ],
    "h1": "Una casa nel nord-ovest del quartiere.",
    "h2": "Covo dei San4San, a sud di un negozio di liquori.",
@@ -2069,7 +2154,8 @@
    "ch": 3,
    "tags": [
     "Gang",
-    "2 casseforti"
+    "2 casseforti",
+    "Zona indicativa"
    ],
    "h1": "Un negozio di scarpe con un retro interessante.",
    "h2": "Covo dei San4San. Nella prima cassaforte del retro c'è un biglietto: porta a un edificio dall'altra parte del vicolo.",
@@ -2144,7 +2230,8 @@
    ],
    "ch": null,
    "tags": [
-    "Gang"
+    "Gang",
+    "Zona indicativa"
    ],
    "h1": "Appartamenti sopra un salone.",
    "h2": "Covo dei San4San, vicino alla fermata Northbrook Drive A.",
@@ -2170,7 +2257,8 @@
    ],
    "ch": null,
    "tags": [
-    "Gang"
+    "Gang",
+    "Zona indicativa"
    ],
    "h1": "Una casa vicino al centro medico.",
    "h2": "Covo dei PTT Youngin$, vicino a un distributore e un autolavaggio.",
@@ -2196,7 +2284,8 @@
    ],
    "ch": null,
    "tags": [
-    "Gang"
+    "Gang",
+    "Zona indicativa"
    ],
    "h1": "Un centro comunitario del quartiere.",
    "h2": "Covo dei PTT Youngin$, nel nord di Southside.",
@@ -2223,7 +2312,8 @@
    ],
    "ch": 3,
    "tags": [
-    "Gang"
+    "Gang",
+    "Zona indicativa"
    ],
    "h1": "Una casa simbolo di una famiglia criminale.",
    "h2": "Covo dei Guardia Brothers, nel nord-est del quartiere vicino all'acqua e allo svincolo.",
@@ -2257,7 +2347,8 @@
    ],
    "ch": 3,
    "tags": [
-    "Gang"
+    "Gang",
+    "Zona indicativa"
    ],
    "h1": "Un piazzale di spedizioni sul fiume.",
    "h2": "Covo dei Guardia Brothers. Il codice è su una mappa nell'ufficio del piazzale.",
@@ -2291,7 +2382,8 @@
    ],
    "ch": 3,
    "tags": [
-    "Gang"
+    "Gang",
+    "Zona indicativa"
    ],
    "h1": "Un impianto oltre il fiume, sulla Cargo Road.",
    "h2": "Covo dei Guardia Brothers, di fronte al piazzale.",
@@ -2320,16 +2412,17 @@
    "n": "Negozio di animali esotici",
    "a": "Key Lento",
    "p": [
-    945,
-    1875
+    963,
+    1815
    ],
    "ch": null,
    "tags": [
-    "Banda locale"
+    "Banda locale",
+    "Zona indicativa"
    ],
    "h1": "Il cortile di un negozio di liquori.",
    "h2": "Soldi in una grata a muro, vicino al generatore giallo: per aprirla parla con il pappagallo finché non dice la parola giusta.",
-   "pos": "Exotic Animals Front, dietro Three Sheets Liquor: cassaforte a combinazione nel retro.",
+   "pos": "Exotic Animals Front, nel cortile dietro il negozio di liquori Three Sheets, nella parte nord di Key Lento: cassaforte a combinazione nel retro.",
    "codes": [],
    "vid": null,
    "src": "Outputlag, CodexHQ",
@@ -2406,7 +2499,8 @@
    ],
    "ch": null,
    "tags": [
-    "Banda locale"
+    "Banda locale",
+    "Zona indicativa"
    ],
    "h1": "Un deposito di carri attrezzi sorvegliato.",
    "h2": "Si può colpire una sola volta.",
@@ -2433,7 +2527,8 @@
    ],
    "ch": null,
    "tags": [
-    "Banda locale"
+    "Banda locale",
+    "Zona indicativa"
    ],
    "h1": "Un magazzino di spedizioni di armi.",
    "h2": "Entra dal tetto; c'è un'email sul computer tra la stanza della cassaforte e il garage.",
@@ -2573,7 +2668,8 @@
    "ch": null,
    "tags": [
     "Banda locale",
-    "2 casseforti"
+    "2 casseforti",
+    "Zona indicativa"
    ],
    "h1": "Una villa sul lato ovest dell'isola.",
    "h2": "Guardie al cancello: passa di lato.",
@@ -2684,7 +2780,8 @@
    ],
    "ch": null,
    "tags": [
-    "2 codici"
+    "2 codici",
+    "Zona indicativa"
    ],
    "h1": "Il retro di un negozio di armi.",
    "h2": "Il codice della porta è nei numeri sul bersaglio in negozio, da sinistra a destra; quello della cassaforte è la data di nascita sulla schermata del PC.",
@@ -3028,12 +3125,13 @@
    "n": "Carrozzeria",
    "a": "Key Lento",
    "p": [
-    958,
-    1878
+    948,
+    1850
    ],
    "ch": null,
    "tags": [
-    "Può variare"
+    "Può variare",
+    "Zona indicativa"
    ],
    "h1": "L'ufficio di una carrozzeria.",
    "h2": "Un biglietto sopra una cassetta, in fondo al magazzino.",
@@ -3067,7 +3165,8 @@
    ],
    "ch": null,
    "tags": [
-    "Segnalato dalla community"
+    "Segnalato dalla community",
+    "Zona indicativa"
    ],
    "h1": "Una grande cassaforte in un club esclusivo.",
    "h2": "Cerca negli uffici del club.",
@@ -3102,7 +3201,8 @@
    ],
    "ch": 3,
    "tags": [
-    "Senza tracker"
+    "Senza tracker",
+    "Zona indicativa"
    ],
    "h1": "Un'hypercar personalizzata custodita nel garage di una villa sull'isola delle ville.",
    "h2": "Si arriva alla villa giusta completando una piccola sfida di esplorazione che si attiva da sola: segui i messaggi che ricevi.",
@@ -3127,7 +3227,8 @@
    "ch": 3,
    "tags": [
     "Codice garage",
-    "Sfida fotografica"
+    "Sfida fotografica",
+    "Zona indicativa"
    ],
    "h1": "Un'auto d'epoca con una livrea d'artista, premio di un concorso che compare sui social del gioco.",
    "h2": "Quando vedi il post del concorso, fotografa con il telefono i cinque murales dell'artista sparsi per Leonida; poi ti viene indicato un garage segreto.",
@@ -3789,10 +3890,7 @@
    "k": [
     "henshaw rhode"
    ],
-   "v": "barca",
-   "lk": [
-    "lake"
-   ]
+   "v": "barca"
   },
   {
    "t": "c",
@@ -3840,8 +3938,7 @@
    ],
    "v": "muscle",
    "lk": [
-    "raceway",
-    "park"
+    "raceway"
    ],
    "lm": [
     "L590",
@@ -4298,8 +4395,8 @@
    "n": "Cousin Carlo's Akane",
    "a": "Key Lento",
    "p": [
-    938,
-    1894
+    958,
+    1838
    ],
    "ch": null,
    "tags": [
@@ -4324,8 +4421,8 @@
    "n": "DriveShaft Hustler",
    "a": "Key Lento",
    "p": [
-    952,
-    1897
+    970,
+    1814
    ],
    "ch": null,
    "tags": [
@@ -4333,7 +4430,7 @@
    ],
    "h1": "Veicolo unico: un'auto d'epoca. È presso un'abitazione privata.",
    "h2": "Controlla vialetti, cortili e garage delle case.",
-   "pos": "A Key Lento, presso la casa di un anziano residente. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "A Key Lento, presso la casa di un anziano residente. Il cerchio copre la via residenziale nel nord di Key Lento: controlla le case.",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -4348,7 +4445,7 @@
    "a": "Key Lento",
    "p": [
     946,
-    1878
+    1852
    ],
    "ch": null,
    "tags": [
@@ -4370,8 +4467,8 @@
    "n": "Revolutionary Azure",
    "a": "Key Lento",
    "p": [
-    947,
-    1874
+    972,
+    1826
    ],
    "ch": null,
    "tags": [
@@ -4393,8 +4490,8 @@
    "n": "Rudolph Tao",
    "a": "Key Lento",
    "p": [
-    938,
-    1895
+    935,
+    1866
    ],
    "ch": null,
    "tags": [
@@ -4416,8 +4513,8 @@
    "n": "Shrimp and Save Shifter",
    "a": "Key Lento",
    "p": [
-    949,
-    1892
+    925,
+    1880
    ],
    "ch": null,
    "tags": [
@@ -4442,8 +4539,8 @@
    "n": "Street Art Squalo",
    "a": "Key Lento",
    "p": [
-    929,
-    1891
+    988,
+    1808
    ],
    "ch": null,
    "tags": [
@@ -4465,31 +4562,34 @@
    "n": "Tropic Dawn Youga",
    "a": "Key Lento",
    "p": [
-    929,
-    1890
+    938,
+    1862
    ],
    "ch": null,
-   "tags": [
-    "Zona indicativa"
-   ],
+   "tags": [],
    "h1": "Veicolo unico: un furgone della collezione «Fine Art». È all'aperto, da qualche parte nel quartiere.",
    "h2": "Gira con calma per le strade della zona.",
-   "pos": "Presso un'officina per barche a Key Lento. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Presso l'officina per barche del porticciolo di Key Lento. Il segnaposto è sull'officina (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
    "k": [
     "tropic dawn youga"
    ],
-   "v": "furgone"
+   "v": "furgone",
+   "lm": [
+    "L1421",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
    "n": "Turbo Ruiner",
    "a": "Key Lento",
    "p": [
-    943,
-    1884
+    952,
+    1830
    ],
    "ch": null,
    "tags": [
@@ -4511,8 +4611,8 @@
    "n": "Twinstripe Vigero",
    "a": "Key Lento",
    "p": [
-    939,
-    1879
+    936,
+    1847
    ],
    "ch": 3,
    "tags": [
@@ -4520,7 +4620,7 @@
    ],
    "h1": "Veicolo unico: un'auto sportiva. È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Fuori da un club privato nel sud di Key Lento. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "pos": "Fuori da un club privato nel sud di Key Lento. Il cerchio è centrato sul club più probabile (posizione del luogo da gtadb.org): controlla nei dintorni. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -4530,6 +4630,11 @@
    "v": "sport",
    "lk": [
     "club"
+   ],
+   "lm": [
+    "L328",
+    0,
+    0
    ]
   },
   {
@@ -4624,8 +4729,7 @@
    ],
    "v": "furgone",
    "lk": [
-    "rv park",
-    "park"
+    "rv park"
    ]
   },
   {
@@ -4651,8 +4755,7 @@
    ],
    "v": "furgone",
    "lk": [
-    "rv park",
-    "park"
+    "rv park"
    ]
   },
   {
@@ -4687,7 +4790,7 @@
    "a": "Watson Bay",
    "p": [
     713,
-    1595
+    1593
    ],
    "ch": null,
    "tags": [
@@ -4736,7 +4839,7 @@
    "a": "Watson Bay",
    "p": [
     707,
-    1600
+    1596
    ],
    "ch": null,
    "tags": [
@@ -4892,7 +4995,8 @@
    ],
    "ch": null,
    "tags": [
-    "Posizione discussa"
+    "Posizione discussa",
+    "Zona indicativa"
    ],
    "h1": "Veicolo unico: una muscle car della collezione «Topper». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
@@ -4970,7 +5074,7 @@
    "n": "Cotton Candy Devanity",
    "a": "Waning Sands",
    "p": [
-    1226,
+    1224,
     737
    ],
    "ch": null,
@@ -4993,7 +5097,7 @@
    "n": "Gold Scarab Windsor",
    "a": "Waning Sands",
    "p": [
-    1227,
+    1223,
     735
    ],
    "ch": null,
@@ -5374,10 +5478,7 @@
    "k": [
     "cereza manana"
    ],
-   "v": "epoca",
-   "lk": [
-    "beach"
-   ]
+   "v": "epoca"
   },
   {
    "t": "c",
@@ -5402,8 +5503,7 @@
    ],
    "v": "sport",
    "lk": [
-    "condo",
-    "beach"
+    "condo"
    ]
   },
   {
@@ -5429,7 +5529,6 @@
    ],
    "v": "sport",
    "lk": [
-    "beach",
     "parking garage"
    ]
   },
@@ -5454,10 +5553,7 @@
    "k": [
     "lagoon schafter"
    ],
-   "v": "berlina",
-   "lk": [
-    "beach"
-   ]
+   "v": "berlina"
   },
   {
    "t": "c",
@@ -5482,7 +5578,6 @@
    ],
    "v": "muscle",
    "lk": [
-    "beach",
     "parking garage"
    ]
   },
@@ -5491,7 +5586,7 @@
    "n": "Bubblegum Growler",
    "a": "Rialto Islands",
    "p": [
-    1253,
+    1257,
     1064
    ],
    "ch": null,
@@ -5507,10 +5602,7 @@
    "k": [
     "bubblegum growler"
    ],
-   "v": "sport",
-   "lk": [
-    "island"
-   ]
+   "v": "sport"
   },
   {
    "t": "c",
@@ -5533,10 +5625,7 @@
    "k": [
     "dot matrix dibnah"
    ],
-   "v": "barca",
-   "lk": [
-    "island"
-   ]
+   "v": "barca"
   },
   {
    "t": "c",
@@ -5559,17 +5648,14 @@
    "k": [
     "nugget boomazoom"
    ],
-   "v": "scooter",
-   "lk": [
-    "island"
-   ]
+   "v": "scooter"
   },
   {
    "t": "c",
    "n": "Princess Jubilee",
    "a": "Rialto Islands",
    "p": [
-    1251,
+    1255,
     1069
    ],
    "ch": null,
@@ -5585,10 +5671,7 @@
    "k": [
     "princess jubilee"
    ],
-   "v": "suv",
-   "lk": [
-    "island"
-   ]
+   "v": "suv"
   },
   {
    "t": "c",
@@ -5611,10 +5694,7 @@
    "k": [
     "burnished alvino"
    ],
-   "v": "moto",
-   "lk": [
-    "island"
-   ]
+   "v": "moto"
   },
   {
    "t": "c",
@@ -5637,10 +5717,7 @@
    "k": [
     "class act comet"
    ],
-   "v": "sport",
-   "lk": [
-    "island"
-   ]
+   "v": "sport"
   },
   {
    "t": "c",
@@ -5663,10 +5740,7 @@
    "k": [
     "fatstaks dubsta"
    ],
-   "v": "suv",
-   "lk": [
-    "island"
-   ]
+   "v": "suv"
   },
   {
    "t": "c",
@@ -5689,10 +5763,7 @@
    "k": [
     "gilded dubsta"
    ],
-   "v": "suv",
-   "lk": [
-    "island"
-   ]
+   "v": "suv"
   },
   {
    "t": "c",
@@ -6158,10 +6229,7 @@
    "k": [
     "interdimensional youga"
    ],
-   "v": "furgone",
-   "lk": [
-    "park"
-   ]
+   "v": "furgone"
   },
   {
    "t": "c",
@@ -6186,8 +6254,7 @@
    ],
    "v": "suv",
    "lk": [
-    "barn",
-    "park"
+    "barn"
    ]
   },
   {
@@ -6933,7 +7000,7 @@
    "a": "Grassrivers",
    "p": [
     734,
-    1510
+    1512
    ],
    "ch": null,
    "tags": [
@@ -6960,7 +7027,7 @@
    "a": "Grassrivers",
    "p": [
     734,
-    1499
+    1501
    ],
    "ch": null,
    "tags": [
@@ -7451,10 +7518,7 @@
    "k": [
     "cuban hermes"
    ],
-   "v": "epoca",
-   "lk": [
-    "island"
-   ]
+   "v": "epoca"
   },
   {
    "t": "c",
@@ -7477,10 +7541,7 @@
    "k": [
     "obsidian sovereign"
    ],
-   "v": "moto",
-   "lk": [
-    "island"
-   ]
+   "v": "moto"
   },
   {
    "t": "c",
@@ -7513,8 +7574,8 @@
    "n": "Independence Boomazoom",
    "a": "Lake Leonida",
    "p": [
-    976,
-    739
+    966,
+    743
    ],
    "ch": null,
    "tags": [
@@ -7531,8 +7592,7 @@
    ],
    "v": "scooter",
    "lk": [
-    "bar",
-    "lake"
+    "bar"
    ]
   },
   {
@@ -7557,9 +7617,6 @@
     "red apple orchard rancher"
    ],
    "v": "pickup",
-   "lk": [
-    "canyon"
-   ],
    "lm": [
     "L3815",
     0,
@@ -7587,11 +7644,7 @@
    "k": [
     "spec ops boomazoom"
    ],
-   "v": "scooter",
-   "lk": [
-    "canyon",
-    "trail"
-   ]
+   "v": "scooter"
   },
   {
    "t": "c",
@@ -7647,7 +7700,7 @@
    "n": "Booty Bang Cavalcade",
    "a": "Peacock Estates",
    "p": [
-    1099,
+    1097,
     1491
    ],
    "ch": null,
@@ -7795,10 +7848,7 @@
    "k": [
     "donk boomazoom"
    ],
-   "v": "scooter",
-   "lk": [
-    "beach"
-   ]
+   "v": "scooter"
   },
   {
    "t": "c",
@@ -7821,10 +7871,7 @@
    "k": [
     "valiant tempesta"
    ],
-   "v": "super",
-   "lk": [
-    "beach"
-   ]
+   "v": "super"
   },
   {
    "t": "c",
@@ -7849,8 +7896,7 @@
    ],
    "v": "suv",
    "lk": [
-    "apartment",
-    "beach"
+    "apartment"
    ]
   },
   {
@@ -7876,7 +7922,6 @@
    ],
    "v": "moto",
    "lk": [
-    "beach",
     "parking lot"
    ]
   },
@@ -8002,8 +8047,7 @@
    ],
    "v": "barca",
    "lk": [
-    "dock",
-    "island"
+    "dock"
    ]
   },
   {
@@ -8027,10 +8071,7 @@
    "k": [
     "rainbow ripple l20s"
    ],
-   "v": "barca",
-   "lk": [
-    "island"
-   ]
+   "v": "barca"
   },
   {
    "t": "c",
@@ -8091,8 +8132,8 @@
    "n": "Thicc Esskey",
    "a": "Southside",
    "p": [
-    1030,
-    1468
+    1032,
+    1449
    ],
    "ch": null,
    "tags": [
@@ -8100,7 +8141,7 @@
    ],
    "h1": "Veicolo unico: una moto della collezione «All-Terrain». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Presso un minimarket di Southside. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Presso un minimarket di Southside. Il cerchio è centrato sul minimarket più probabile (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
    "src": "AllThings.how, Gameta",
@@ -8110,6 +8151,11 @@
    "v": "moto",
    "lk": [
     "store"
+   ],
+   "lm": [
+    "L2360",
+    0,
+    0
    ]
   },
   {
@@ -8135,8 +8181,7 @@
    ],
    "v": "muscle",
    "lk": [
-    "resort",
-    "lake"
+    "resort"
    ]
   },
   {
@@ -8170,6 +8215,6 @@
    ]
   }
  ],
- "verificato": "2026-11-29",
+ "verificato": "2026-11-30",
  "fonti_raggiunte": 22
 }

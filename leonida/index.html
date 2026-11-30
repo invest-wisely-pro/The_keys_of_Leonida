@@ -232,7 +232,7 @@ footer a{color:inherit}
       <div class="fpanel" id="fpanel" hidden></div>
       <div class="zoomc"><button id="zin" aria-label="Ingrandisci">+</button><button id="zout" aria-label="Riduci">−</button><button id="zall" aria-label="Mostra tutta la mappa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button><button id="zfs" aria-label="Mappa a schermo intero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
     </div>
-    <p class="mapbar"><span class="legend" id="legend">Tocca un'icona per i dettagli. Icona col bordo tratteggiato e cerchio = zona approssimata. Con <b>Filtri</b> scegli cosa vedere.</span></p>
+    <p class="mapbar"><span class="legend" id="legend">Tocca un'icona per i dettagli. Icona piena = punto verificato sulla mappa; bordo tratteggiato = si conosce solo la zona (il cerchio compare quando la tocchi). Con <b>Filtri</b> scegli cosa vedere.</span></p>
   </section>
   <section aria-label="Schede">
     <div class="stats" id="stats"></div>
@@ -264,9 +264,9 @@ const CAT={c:{n:'Veicoli nascosti',sh:'Veicoli',one:'veicoli',c:'#ff6f61',img:'i
 const LV=[{n:'Solo zona',d:'Vedi solo la zona; sulla mappa un\'area larga. Tutto il resto lo scopri tu, un passo alla volta, se vuoi.'},
  {n:'Indizio',d:'Indizi già visibili. Percorso, posizione esatta e codici solo se li chiedi.'},
  {n:'Percorso',d:'Indizio e percorso visibili (come entrare, dove sta l\'indizio del codice). Posizione esatta e codici solo se li chiedi.'},
- {n:'Posizione',d:'Posizione esatta, spillo preciso e video visibili. I codici restano coperti finché non li chiedi.'},
+ {n:'Posizione',d:'Posizione e video visibili: spillo pieno dove il punto è verificato sulla mappa, cerchio dove si conosce solo la zona. I codici restano coperti finché non li chiedi.'},
  {n:'Codici',d:'Tutto visibile, compresi i codici di porte, garage e casseforti.'}];
-const STEP=[null,{k:'h1',b:'Scopri l\'indizio',l:'Indizio'},{k:'h2',b:'Scopri il percorso',l:'Percorso'},{k:'pos',b:'Scopri la posizione esatta',l:'Posizione esatta',ask:'Ti mostro la posizione esatta?'},{k:'codes',b:'Scopri i codici',l:'Codici',ask:'Ti mostro i codici?'}];
+const STEP=[null,{k:'h1',b:'Scopri l\'indizio',l:'Indizio'},{k:'h2',b:'Scopri il percorso',l:'Percorso'},{k:'pos',b:'Scopri la posizione',l:'Posizione',ask:'Ti mostro la posizione?'},{k:'codes',b:'Scopri i codici',l:'Codici',ask:'Ti mostro i codici?'}];
 let D=[],META={};
 const slug=s=>s.normalize('NFD').replace(/[^\w]+/g,'-').toLowerCase();
 const FLAG=/discuss|verificare|indicativo|ricontrollare/i;
@@ -309,7 +309,7 @@ function ask(t,p,ok,fn){$('dlgta').hidden=true;dlgFn=fn;dlgBack=document.activeE
 function askText(t,p,ok,val,fn){ask(t,p,ok,()=>fn($('dlgta').value));const a=$('dlgta');a.hidden=false;a.value=val||'';setTimeout(()=>{a.focus();if(val)a.select()},50)}
 function closeDlg(){setTimeout(()=>{const n=$('dlgno');n.textContent='Annulla';n.onclick=null},0);$('dlg').classList.remove('on');dlgFn=null;if(dlgBack&&dlgBack.isConnected)dlgBack.focus()}
 const off=(id,k)=>{let h=7+k*131;for(const ch of id)h=(h*31+ch.charCodeAt(0))%9973;return (h%100/100-.5)*2.8};
-const pt=d=>{const f=S.fix&&S.fix[d.id];if(f)return[f[0]/MW*100,f[1]/MH*100,true];const ex=rev(d)>=3&&!d.tags.includes('Zona indicativa');return[d.p[0]/MW*100+(ex?0:off(d.id,0)),d.p[1]/MH*100+(ex?0:off(d.id,1)*MW/MH),ex]};
+const pt=d=>{const f=S.fix&&S.fix[d.id];if(f)return[f[0]/MW*100,f[1]/MH*100,true];const zi=d.tags.includes('Zona indicativa'),ex=rev(d)>=3&&!zi,j=!ex&&!zi;return[d.p[0]/MW*100+(j?off(d.id,0):0),d.p[1]/MH*100+(j?off(d.id,1)*MW/MH:0),ex]};
 function controls(){
  $('chap').innerHTML=CH.filter(c=>!S.lock||c<=S.ch).map(c=>`<button data-c="${c}" aria-pressed="${S.ch===c}">${chName(c)}</button>`).join('')+
   (S.lock&&S.ch<6?`<button class="next" data-next="1">${S.ch===5?'Ho finito la storia':'Ho finito il cap. '+S.ch}</button>`:'');
@@ -356,7 +356,7 @@ const LL=(x,y)=>L.latLng(-(y*TS.sy+TS.ty)/4,(x*TS.sx+TS.tx)/4);
 const PB=L.latLngBounds(LL(0,0),LL(1650,2270)),ISL=L.latLngBounds(LL(240,240),LL(1520,2030));
 const LBL=[['Vice City',1160,1185,1],['Leonida Keys',900,1900,1],['Port Gellhorn',505,800,1],['Ambrosia',915,800,1],['Mount Kalaga',800,500,1],['Grassrivers',740,1500,1],
  ['Belville',1085,895],['La Perle',1120,1050],['Little Cuba',1090,1205],['Vespucci Island',1280,1100],['Starfish Island',1300,1158],['Ocean Beach',1420,1180],['Waxman Island',1270,1205],
- ['Salton',1140,1220],['Hamlet',925,1550],['Watson Bay',715,1590],['Key Lento',940,1880],['Capri',470,1195],['Grayson',615,495],['Bonanza',787,318],['Moreau',840,375],['Millport',1095,520],
+ ['Salton',1140,1220],['Hamlet',925,1550],['Watson Bay',715,1590],['Key Lento',958,1842],['Capri',470,1195],['Grayson',615,495],['Bonanza',787,318],['Moreau',840,375],['Millport',1095,520],
  ['Leaf Links',1280,945],['Waning Sands',1220,730],['Rialto Islands',1265,1060],['Bobcat Key',540,1460],['VCIA',930,1300],['Buckskin Swamp',790,1065],['Tequesta',1110,1345],
  ['Peacock Estates',1095,1495],['Stockyard',1180,1015],['Rockridge',1080,1125],['Downtown',1160,1210],['Crosstown',1150,1125],['Balsero',965,1130],['Gloriana Key',1305,1415],
  ['Dalton Island',1430,1345],['Wild Hog Point',405,875],['Draper Island',405,675],['Frogswater',730,775],['Pelican Valley',860,1660],['Breakwater Quarry',712,1322],['Big Pine',650,1405],
@@ -383,7 +383,7 @@ function initMap(){if(map||!window.L)return;
  lblLayer=L.layerGroup(LBL.map(([n,x,y,b])=>L.marker(LL(x,y),{pane:'lbl',interactive:false,keyboard:false,icon:L.divIcon({className:'lbi',iconSize:[0,0],html:`<span class="lb${b?' big':''}">${n}</span>`})})));
  areaLayer=L.layerGroup().addTo(map);markLayer=L.layerGroup().addTo(map);
  map.on('click',onMapPick);
- map.on('zoomend',()=>{zcls();marks(!!(sel&&mk[sel]&&mk[sel].isPopupOpen&&mk[sel].isPopupOpen()))});map.on('popupclose',()=>{if(!rebuilding){sel=null;markSel()}});
+ map.on('zoomend',()=>{zcls();marks(!!(sel&&mk[sel]&&mk[sel].isPopupOpen&&mk[sel].isPopupOpen()))});map.on('popupclose',()=>{if(!rebuilding){sel=null;markSel();if(selArea){areaLayer.removeLayer(selArea);selArea=null}}});
  setMode();map.fitBounds(ISL);zcls();
  addEventListener('resize',()=>map.invalidateSize())}
 function zcls(){const z=map.getZoom(),c=map.getContainer().classList;c.toggle('zs',z<.25);c.toggle('zf',z<1.25)}
@@ -397,7 +397,7 @@ function popHtml(d){const r=rev(d),c=CAT[d.t].c;
  return `<div class="pp" style="--c:${c}"><div class="t">${d.t==='c'?vIcon(d.v):''}<div><b>${esc(d.n)}</b><small>${d.t==='c'&&VT[d.v]?VT[d.v][0]:ONE[d.t]} · ${esc(d.a)}${S.fix[d.id]?' · punto segnato da te':d.tags.includes('Zona indicativa')?' · zona approssimata':r<3?' · zona: il punto esatto si vede dal grado Posizione':' · punto esatto'}</small></div></div>
  ${r>=1?`<p class="ph">${esc(d.h1)}</p>`:''}<div class="ppb"><button class="pr" data-act="card" data-id="${d.id}">Apri la scheda</button><button data-act="done" data-id="${d.id}">${S.done[d.id]?'Trovato ✓':'Segna trovato'}</button><button data-act="share" data-id="${d.id}" aria-label="Condividi il luogo">Condividi</button></div>
  <button class="ppfix" data-act="fix" data-id="${d.id}">${S.fix[d.id]?'Posizione segnata da te · cambia o togli':'L\'hai trovato? Segna il punto esatto'}</button></div>`}
-function marks(reopen){if(!map)return;rebuilding=true;markLayer.clearLayers();areaLayer.clearLayers();mk={};rebuilding=false;
+function marks(reopen){if(!map)return;selArea=null;rebuilding=true;markLayer.clearLayers();areaLayer.clearLayers();mk={};rebuilding=false;
  const z=map.getZoom(),clu=z<(S.mm==='det'&&!tilesBad?2.75:1.25),cells={},solo=[];
  for(const d of mapVisible()){const[x,y,ex]=pt(d),ll=LL(x*16.5,y*22.7),it={d,ll,ex};
   if(!clu||d.id===sel){solo.push(it);continue}const P=map.project(ll,z),k=Math.floor(P.x/52)+','+Math.floor(P.y/52);(cells[k]=cells[k]||[]).push(it)}
@@ -405,13 +405,18 @@ function marks(reopen){if(!map)return;rebuilding=true;markLayer.clearLayers();ar
   const n={};g.forEach(i=>n[i.d.t]=(n[i.d.t]||0)+1);const top=Object.keys(n).sort((a,b)=>n[b]-n[a])[0],b=L.latLngBounds(g.map(i=>i.ll));
   const m=L.marker(b.getCenter(),{title:g.length+' luoghi: tocca per ingrandire',alt:g.length+' luoghi',icon:L.divIcon({className:'',iconSize:[38,38],iconAnchor:[19,19],html:`<div class="cl" style="--c:${CAT[top].c}"><b>${g.length}</b></div>`})});
   m.on('click',()=>map.flyToBounds(b.pad(.3),{maxZoom:Math.max(z+1.5,S.mm==='det'&&!tilesBad?3:1.5),duration:.6}));markLayer.addLayer(m)}
+ const few=solo.length<=6;
  for(const{d,ll,ex}of solo){const c=CAT[d.t].c;
-  if(!ex)areaLayer.addLayer(L.circle(ll,{radius:10.8,color:c,weight:2,opacity:.85,fillColor:c,fillOpacity:.16,interactive:false}));
+  if(!ex&&few&&d.id!==sel)areaLayer.addLayer(L.circle(ll,{radius:10.8,color:c,weight:2,opacity:.9,dashArray:'6 5',fillColor:c,fillOpacity:.1,interactive:false}));
   const m=L.marker(ll,{title:d.n,alt:d.n,riseOnHover:true,zIndexOffset:sel===d.id?1000:0,
    icon:L.divIcon({className:'',iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-12],html:`<div class="mk${ex?'':' ap'}${S.done[d.id]?' done':''}${sel===d.id?' sel':''}" style="--c:${c}">${glyph(d)}</div>`})});
   m.bindPopup(()=>popHtml(d),{maxWidth:290,autoPanPaddingTopLeft:[10,70],autoPanPaddingBottomRight:[60,20]});
-  m.on('click',()=>{if(fixId){fixId=null;map.getContainer().classList.remove('picking');toast('Annullato.')}sel=d.id;markSel()});mk[d.id]=m;markLayer.addLayer(m)}
+  m.on('click',()=>{if(fixId){fixId=null;map.getContainer().classList.remove('picking');toast('Annullato.')}sel=d.id;markSel();if(!ex)drawSelArea()});mk[d.id]=m;markLayer.addLayer(m)}
+ drawSelArea();
  if(reopen&&sel&&mk[sel])mk[sel].openPopup()}
+let selArea=null;
+function drawSelArea(){if(selArea){areaLayer.removeLayer(selArea);selArea=null}const d=sel&&D.find(x=>x.id===sel);if(!d||!mk[sel])return;const[,,ex]=pt(d);if(ex)return;const c=CAT[d.t].c;
+ selArea=L.circle(mk[sel].getLatLng(),{radius:10.8,color:c,weight:2.5,opacity:.95,dashArray:'6 5',fillColor:c,fillOpacity:.18,interactive:false});areaLayer.addLayer(selArea)}
 function markSel(){for(const id in mk){const e=mk[id].getElement();if(e)e.querySelector('.mk').classList.toggle('sel',id===sel);mk[id].setZIndexOffset(id===sel?1000:0)}
  document.querySelectorAll('.card.sel').forEach(k=>k.classList.remove('sel'));if(sel&&$('k-'+sel))$('k-'+sel).classList.add('sel')}
 function fs(on){$('mapwrap').classList.toggle('fs',on);document.body.style.overflow=on?'hidden':'';$('zfs').setAttribute('aria-label',on?'Esci dallo schermo intero':'Mappa a schermo intero');setTimeout(()=>map.invalidateSize(),60)}
