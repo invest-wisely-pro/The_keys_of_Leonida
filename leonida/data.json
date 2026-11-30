@@ -7,53 +7,28 @@
    "n": "Charred Toros",
    "a": "La Perle",
    "p": [
-    1100,
-    1040
-   ],
-   "ch": null,
-   "tags": [
-    "Nel covo di una gang",
-    "Zona indicativa"
-   ],
-   "h1": "Un SUV scuro, bottino di un covo di spacciatori nel nord-ovest del quartiere.",
-   "h2": "Vicino a un negozio di liquori: entra in silenzio, il covo è sorvegliato.",
-   "pos": "La Perle Trap House (San4San), a sud di Zak's Liquor. Ripulisci il covo; registrala per poterla tenere.",
-   "codes": [],
-   "vid": "UNaz-tzP_uw",
-   "src": "CodexHQ, Skycoach, Timesaver",
-   "k": [
-    "charred toros"
-   ],
-   "auto": {
-    "menzioni": 7,
-    "conferme": {}
-   },
-   "v": "suv"
-  },
-  {
-   "t": "c",
-   "n": "Toros nero e giallo",
-   "a": "La Perle",
-   "p": [
     1133,
     1039
    ],
    "ch": null,
-   "tags": [],
-   "h1": "Un altro Toros, parcheggiato davanti a una casa vicino ai pompieri.",
-   "h2": "Arriva dal retro del cortile della caserma: c'è una recinzione rossa da scavalcare.",
-   "pos": "Nel vialetto di una casa accanto alla caserma dei pompieri di La Perle. Registrarla costa circa 14.000 $.",
+   "tags": [
+    "Nel covo di una gang"
+   ],
+   "h1": "Un SUV scuro, bottino di un covo di spacciatori nel nord-ovest del quartiere.",
+   "h2": "Accanto alla caserma dei pompieri: dal tetto della caserma scendi nel cortile sul retro.",
+   "pos": "La Perle Trap House (San4San): la casa gialla recintata accanto alla caserma dei pompieri di La Perle, sulla NW 10th Ave. Ripulisci il covo; registrala per poterla tenere.",
    "codes": [],
-   "vid": null,
-   "src": "GTA Scoop, GTA6-Help",
+   "vid": "UNaz-tzP_uw",
+   "src": "CodexHQ, Skycoach, Timesaver, Leonida Hub, GTA6.house",
    "k": [
+    "black & yellow toros",
+    "black and gold toros",
     "black and yellow pegassi toros",
     "black and yellow toros",
-    "black & yellow toros",
-    "black and gold toros"
+    "charred toros"
    ],
    "auto": {
-    "menzioni": 1,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "suv",
@@ -130,20 +105,19 @@
    "n": "Devil's Rope Gauntlet",
    "a": "Ambrosia",
    "p": [
-    925,
-    820
+    916,
+    786
    ],
    "ch": null,
    "tags": [
-    "Sorvegliata",
-    "Zona indicativa"
+    "Sorvegliata"
    ],
    "h1": "Una muscle car decorata, custodita da una banda di motociclisti.",
    "h2": "Cerca l'insegna \"Hog Stars\" dietro un autolavaggio; l'ingresso migliore è dal tetto.",
    "pos": "Hog Stars Garage, dietro Big Joe's Car Wash (Final Chapter). Sul tetto c'è anche un fucile.",
    "codes": [],
    "vid": "OG-lBfKEm2A",
-   "src": "CodexHQ, GTA Scoop, Timesaver",
+   "src": "CodexHQ, GTA Scoop, Timesaver, LeonidaPulse (coordinate di gioco)",
    "k": [
     "devil's rope gauntlet",
     "devils rope gauntlet"
@@ -159,8 +133,8 @@
    "n": "Teniente Mañana (decappottabile)",
    "a": "Hamlet",
    "p": [
-    902,
-    1584
+    945,
+    1588
    ],
    "ch": null,
    "tags": [
@@ -169,10 +143,10 @@
    ],
    "h1": "Una decappottabile in uno sfasciacarrozze di una gang.",
    "h2": "Lo sfasciacarrozze è lungo l'autostrada; porta una tanica: l'auto è a secco.",
-   "pos": "Nova Auto Junkyard (M7). Ripulisci il covo e fai benzina con una tanica prima di partire.",
+   "pos": "Nova Auto Junkyard (M7), dietro il Sara's Unisex Salon di Hamlet lungo l'autostrada. Ripulisci il covo e fai benzina con una tanica prima di partire.",
    "codes": [],
    "vid": "7mJQum_R-3s",
-   "src": "Timesaver, Outputlag, CodexHQ",
+   "src": "Timesaver, Outputlag, CodexHQ, Gaming.net, Leonida Complete",
    "k": [
     "teniente manana",
     "teniente mañana"
@@ -219,22 +193,21 @@
    "n": "Emerus \"Royal Ruby\"",
    "a": "Vespucci Island",
    "p": [
-    1268,
-    1098
+    1266,
+    1093
    ],
    "ch": null,
    "tags": [
     "Senza tracker",
     "Molto sorvegliata",
-    "Nitro",
-    "Zona indicativa"
+    "Nitro"
    ],
    "h1": "Una supercar rossa in una villa sorvegliata.",
    "h2": "Le guardie sono al cancello principale: gira di lato e passa la siepe.",
    "pos": "Piccolo garage-patio all'ingresso della Vespucci Mansion, dietro la siepe.",
    "codes": [],
    "vid": "VcU_JR79yl4",
-   "src": "GTA Scoop, Timesaver, Skycoach",
+   "src": "GTA Scoop, Timesaver, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "royal ruby emerus"
    ],
@@ -249,22 +222,21 @@
    "n": "Emerus \"Purple Drank\"",
    "a": "Waxman Island",
    "p": [
-    1253,
-    1196
+    1227,
+    1185
    ],
    "ch": 3,
    "tags": [
     "Senza tracker",
     "Sorvegliata",
-    "Nitro",
-    "Zona indicativa"
+    "Nitro"
    ],
    "h1": "Una supercar viola chiusa in un container di un deposito.",
    "h2": "Il deposito è vicino al Pay 'n' Spray; prima va ripulito.",
    "pos": "Chatfield Storage & Logistics, in un container. Registrarla costa circa 29.000 $.",
    "codes": [],
    "vid": "VcU_JR79yl4",
-   "src": "Everything Edinburgh, GTA Scoop, Timesaver",
+   "src": "Everything Edinburgh, GTA Scoop, Timesaver, LeonidaPulse (coordinate di gioco)",
    "k": [
     "purple drank emerus"
    ],
@@ -429,8 +401,8 @@
    "n": "Gauntlet Hellfire",
    "a": "Hamlet",
    "p": [
-    902,
-    1584
+    945,
+    1588
    ],
    "ch": 3,
    "tags": [
@@ -440,10 +412,10 @@
    ],
    "h1": "Una muscle car che compare solo quando un certo cliente te la chiede.",
    "h2": "Se la gang della zona è ancora \"attiva\" sulla mappa, l'auto non c'è ancora.",
-   "pos": "Nello sfasciacarrozze M7 vicino al Boone Speedway, accanto al container blu. Serve l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "pos": "Nello sfasciacarrozze M7 di Hamlet (Nova Auto Junkyard), lungo l'autostrada, accanto al container blu. Serve l'attrezzo per clonare le chiavi, che ottieni più avanti.",
    "codes": [],
    "vid": null,
-   "src": "GTA6Pat (riassume Insider Gaming, ConsolePCGaming, Sportskeeda)",
+   "src": "GTA6Pat (riassume Insider Gaming, ConsolePCGaming, Sportskeeda), Gaming.net, Leonida Complete",
    "k": [
     "gauntlet hellfire",
     "hellfire"
@@ -580,20 +552,19 @@
    "n": "Buckingham Bourbon Windsor",
    "a": "Stockyard",
    "p": [
-    1180,
-    1015
+    1172,
+    1018
    ],
    "ch": null,
    "tags": [
-    "Nel covo di una gang",
-    "Zona indicativa"
+    "Nel covo di una gang"
    ],
    "h1": "Un'auto di lusso dove si registra musica.",
    "h2": "Lo studio è vicino all'autostrada, tra Stockyard e La Perle.",
    "pos": "Sound4Sound Studio (San4San): ripulisci il covo.",
    "codes": [],
    "vid": null,
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "bourbon windsor"
    ],
@@ -696,8 +667,8 @@
    "n": "Pfister Gentrifier Comet",
    "a": "Salton",
    "p": [
-    1140,
-    1220
+    1063,
+    1364
    ],
    "ch": null,
    "tags": [
@@ -706,10 +677,10 @@
    ],
    "h1": "Davanti a un motel.",
    "h2": "Controlla i parcheggi dei motel della zona.",
-   "pos": "Fuori da un motel a Salton (una fonte indica Gloriana Key).",
+   "pos": "A Salton, vicino al deposito Slator Towing (tra la SW 7th e la SW 8th Ave). Una fonte più vecchia indicava Gloriana Key.",
    "codes": [],
    "vid": null,
-   "src": "AlcastHQ",
+   "src": "AlcastHQ, LeonidaPulse (coordinate di gioco)",
    "k": [
     "gentrifier comet"
    ],
@@ -902,8 +873,8 @@
    "n": "Cherry Bomb Chino",
    "a": "Little Cuba",
    "p": [
-    1065,
-    1200
+    1067,
+    1209
    ],
    "ch": 3,
    "tags": [
@@ -930,20 +901,19 @@
    "n": "Nightlight Schafter (arancione)",
    "a": "Little Cuba",
    "p": [
-    1110,
-    1190
+    1092,
+    1184
    ],
    "ch": 3,
    "tags": [
-    "Nel covo di una gang",
-    "Zona indicativa"
+    "Nel covo di una gang"
    ],
    "h1": "Una berlina arancione dietro la casa di una famiglia potente.",
    "h2": "La casa è nel nord-est del quartiere, vicino all'acqua.",
    "pos": "Dietro Casa Guardia (Guardia Brothers). Veloce su strada, debole fuoristrada.",
    "codes": [],
    "vid": "obYwEA6CMtc",
-   "src": "GTA Scoop, CodexHQ",
+   "src": "GTA Scoop, CodexHQ, LeonidaPulse (coordinate di gioco)",
    "k": [
     "nightlight schafter"
    ],
@@ -990,21 +960,20 @@
    "n": "Bloodbath Phoenix",
    "a": "Salton",
    "p": [
-    1125,
-    1225
+    1060,
+    1368
    ],
    "ch": null,
    "tags": [
     "Nel covo di una gang",
-    "Una volta sola",
-    "Zona indicativa"
+    "Una volta sola"
    ],
    "h1": "Una muscle car rossa e nera in un deposito di carri attrezzi.",
    "h2": "Il deposito è sorvegliato e si può colpire una sola volta.",
-   "pos": "Slator Towing Inc, nel garage del deposito.",
+   "pos": "Slator Towing Inc (Salton, tra la SW 7th e la SW 8th Ave), nel garage del deposito.",
    "codes": [],
    "vid": null,
-   "src": "GTA Scoop, CodexHQ",
+   "src": "GTA Scoop, CodexHQ, LeonidaPulse (coordinate di gioco)",
    "k": [
     "bloodbath phoenix"
    ],
@@ -1019,20 +988,19 @@
    "n": "Gunrunner Kamacho",
    "a": "Balsero",
    "p": [
-    965,
-    1125
+    966,
+    1148
    ],
    "ch": null,
    "tags": [
-    "Nel covo di una gang",
-    "Zona indicativa"
+    "Nel covo di una gang"
    ],
    "h1": "Un fuoristrada in un magazzino di armi.",
    "h2": "Si entra dal tetto; l'auto è nel garage sul retro.",
-   "pos": "Leonida Carrier Warehouse. Registrarla al Pay 'n' Spray costa circa 9.000 $.",
+   "pos": "Leonida Carrier Warehouse (sud di Balsero, bordo ovest dello scalo ferroviario), nel garage sul retro. Registrarla al Pay 'n' Spray costa circa 9.000 $.",
    "codes": [],
    "vid": null,
-   "src": "GTA Scoop, Skycoach",
+   "src": "GTA Scoop, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "gunrunner kamacho"
    ],
@@ -1112,20 +1080,19 @@
    "n": "Black Moth Kamacho",
    "a": "Watson Bay",
    "p": [
-    735,
-    1590
+    722,
+    1540
    ],
    "ch": null,
    "tags": [
-    "Nel covo di una gang",
-    "Zona indicativa"
+    "Nel covo di una gang"
    ],
    "h1": "Un fuoristrada in una villa di un cartello.",
-   "h2": "La villa è sul bordo est di Watson Bay.",
+   "h2": "La villa è in fondo a una strada a nord-est di Watson Bay, sull'acqua.",
    "pos": "Watson Bay Safehouse (La Polilla Negra).",
    "codes": [],
    "vid": "RGAZH2mNcGo",
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "black moth kamacho"
    ],
@@ -1140,20 +1107,19 @@
    "n": "Truth & Justice Caracara",
    "a": "Port Gellhorn",
    "p": [
-    500,
-    862
+    515,
+    840
    ],
    "ch": 2,
    "tags": [
-    "Nel covo di una gang",
-    "Zona indicativa"
+    "Nel covo di una gang"
    ],
    "h1": "Un pick-up in un magazzino vicino a un locale notturno.",
    "h2": "Il magazzino è a ovest del locale.",
    "pos": "June Warehouse (Kolt & Associates).",
    "codes": [],
    "vid": "zk674p4LD1c",
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "truth & justice caracara",
     "truth and justice caracara"
@@ -1169,20 +1135,19 @@
    "n": "Smuggler Caracara",
    "a": "Port Gellhorn nord",
    "p": [
-    527,
-    728
+    506,
+    756
    ],
    "ch": 2,
    "tags": [
-    "Nel covo di una gang",
-    "Zona indicativa"
+    "Nel covo di una gang"
    ],
    "h1": "Un pick-up in un cantiere navale.",
-   "h2": "Il cantiere è sulla costa, oltre il ponte stradale per Draper Island.",
+   "h2": "Il cantiere è sulla riva nord di Port Gellhorn, ai piedi del grande ponte.",
    "pos": "Brooks Boatworks (Kolt & Associates). C'è anche una barca.",
    "codes": [],
    "vid": "trWhXR8hWfs",
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "smuggler caracara"
    ],
@@ -1225,17 +1190,16 @@
    "n": "Invetero Coquette \"Spiderweb\"",
    "a": "Key Lento",
    "p": [
-    955,
-    1858
+    1010,
+    1799
    ],
    "ch": 1,
    "tags": [
-    "Codice garage",
-    "Zona indicativa"
+    "Codice garage"
    ],
    "h1": "Un'auto d'epoca con una livrea a ragnatela, chiusa in un garage.",
-   "h2": "Il garage è di una casa delle feste nel sud-est di Key Lento: l'indizio è dentro la casa.",
-   "pos": "Garage della party house nel sud-est di Key Lento.",
+   "h2": "Il garage è di una casa nel nord-est di Key Lento, vicino al ponte che porta verso nord-est: l'indizio è dentro la casa.",
+   "pos": "Garage di una casa nel nord-est di Key Lento: subito a sud del parco con l'eliporto, sul lato est della strada che sale al ponte verso nord-est. Punto controllato sulla mappa di gioco di un video.",
    "codes": [
     [
      "Garage",
@@ -1244,7 +1208,7 @@
     ]
    ],
    "vid": "oMxhbOzZ8Zg",
-   "src": "Raiddex, GTA Field Guide, Duuro",
+   "src": "Raiddex, GTA Field Guide, Duuro, video di gioco su YouTube",
    "k": [
     "spiderweb coquette",
     "party house garage"
@@ -1255,7 +1219,12 @@
      "092319": 5
     }
    },
-   "v": "epoca"
+   "v": "epoca",
+   "lm": [
+    "L340",
+    -1,
+    3
+   ]
   },
   {
    "t": "c",
@@ -1544,17 +1513,16 @@
    "n": "Sala da bowling",
    "a": "Port Gellhorn sud",
    "p": [
-    525,
-    900
+    528,
+    876
    ],
    "ch": 2,
    "tags": [
-    "Gang",
-    "Zona indicativa"
+    "Gang"
    ],
    "h1": "Un vecchio bowling abbandonato.",
    "h2": "Covo dei Kolt & Associates. Un blocco note vicino alla cassaforte rimanda a una mappa in un altro covo.",
-   "pos": "Kingpin Bowling, cassaforte nell'ufficio sul retro; l'orologio è in uno degli uffici.",
+   "pos": "Kingpin Bowling, nel sud di Port Gellhorn subito a sud del Pawn & Gun: cassaforte nell'ufficio sul retro; l'orologio è in uno degli uffici.",
    "codes": [
     [
      "Cassaforte",
@@ -1563,7 +1531,7 @@
     ]
    ],
    "vid": "zk674p4LD1c",
-   "src": "Raiddex, GTA Field Guide",
+   "src": "Raiddex, GTA Field Guide, LeonidaPulse (coordinate di gioco)",
    "k": [
     "kingpin bowling"
    ],
@@ -1579,18 +1547,17 @@
    "n": "Cantiere navale",
    "a": "Port Gellhorn nord",
    "p": [
-    527,
-    728
+    505,
+    758
    ],
    "ch": 2,
    "tags": [
     "Gang",
-    "2 casseforti",
-    "Zona indicativa"
+    "2 casseforti"
    ],
    "h1": "Un cantiere sulla costa nord.",
    "h2": "Covo dei Kolt & Associates. Al piano di sopra c'è una mappa a muro: studiala, ti dà tre codici.",
-   "pos": "Brooks Boatworks: cassaforte nell'ufficio di sopra, vicino al biliardo. La seconda cassaforte va forzata o fatta saltare.",
+   "pos": "Brooks Boatworks, sulla riva nord di Port Gellhorn ai piedi del grande ponte: cassaforte nell'ufficio di sopra, vicino al biliardo. La seconda cassaforte va forzata o fatta saltare.",
    "codes": [
     [
      "Cassaforte (ufficio)",
@@ -1604,7 +1571,7 @@
     ]
    ],
    "vid": "trWhXR8hWfs",
-   "src": "GTA Field Guide, Outputlag",
+   "src": "GTA Field Guide, Outputlag, LeonidaPulse (coordinate di gioco)",
    "k": [
     "brooks boatworks"
    ],
@@ -1660,20 +1627,19 @@
    "n": "Magazzino vicino al locale",
    "a": "Port Gellhorn",
    "p": [
-    500,
-    862
+    514,
+    838
    ],
    "ch": 2,
    "tags": [
-    "Gang",
-    "Zona indicativa"
+    "Gang"
    ],
    "h1": "Un magazzino accanto a un locale notturno.",
    "h2": "Covo dei Kolt & Associates, a ovest di un locale notturno.",
-   "pos": "June Warehouse: mitra unico e un pick-up.",
+   "pos": "June Warehouse, a ovest del locale notturno sull'Interstate 404, accanto alla torre radio: mitra unico e un pick-up.",
    "codes": [],
    "vid": "zk674p4LD1c",
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "june warehouse"
    ],
@@ -1687,20 +1653,19 @@
    "n": "Casa covo",
    "a": "Port Gellhorn nord",
    "p": [
-    505,
-    762
+    529,
+    755
    ],
    "ch": 2,
    "tags": [
-    "Gang",
-    "Zona indicativa"
+    "Gang"
    ],
    "h1": "Una casa in una via residenziale.",
    "h2": "Covo dei Kolt & Associates, a est del cantiere navale.",
-   "pos": "Stash House: cassaforte accanto alla cucina, da forzare.",
+   "pos": "Stash House, nelle case popolari del nord di Port Gellhorn, a est di Brooks Boatworks: cassaforte accanto alla cucina, da forzare.",
    "codes": [],
    "vid": "SSXS8BGQLeA",
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "stash house"
    ],
@@ -1714,20 +1679,19 @@
    "n": "Parrucchiere",
    "a": "Port Gellhorn",
    "p": [
-    538,
-    882
+    531,
+    868
    ],
    "ch": null,
    "tags": [
-    "Banda locale",
-    "Zona indicativa"
+    "Banda locale"
    ],
    "h1": "Il retro di un salone di bellezza.",
    "h2": "Nella parte sud di Port Gellhorn.",
    "pos": "Backroom Weed Front, nel retro del Pearl House Hair Salon.",
    "codes": [],
    "vid": "vhukHTikyQI",
-   "src": "CodexHQ, IGN",
+   "src": "CodexHQ, IGN, LeonidaPulse (coordinate di gioco)",
    "k": [
     "backroom weed front"
    ],
@@ -1741,20 +1705,19 @@
    "n": "Fattoria oltre il fiume",
    "a": "Frogswater",
    "p": [
-    730,
-    775
+    706,
+    773
    ],
    "ch": null,
    "tags": [
-    "Banda locale",
-    "Zona indicativa"
+    "Banda locale"
    ],
    "h1": "Una fattoria a est di Port Gellhorn.",
    "h2": "Attraversa il fiume.",
-   "pos": "Walker Farm, cassaforte chiusa.",
+   "pos": "Walker Farm, il fienile rosso a sud-ovest del Thrillbilly Mud Club: cassaforte chiusa.",
    "codes": [],
    "vid": null,
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "walker farm"
    ],
@@ -1768,20 +1731,19 @@
    "n": "Distributore",
    "a": "Emerald Springs",
    "p": [
-    784,
-    991
+    852,
+    920
    ],
    "ch": null,
    "tags": [
-    "Banda locale",
-    "Zona indicativa"
+    "Banda locale"
    ],
    "h1": "Una stazione di servizio che nasconde un laboratorio.",
    "h2": "A sud-ovest di Ambrosia.",
-   "pos": "Gas Station Meth Front: il 24/7 di Emerald Springs, a sud-ovest di Ambrosia; il laboratorio è nel garage dietro il negozio.",
+   "pos": "Gas Station Meth Front: il 247 sulla strada tra Emerald Springs e Ambrosia (a nord-est di Emerald Springs); il laboratorio è nel garage dietro.",
    "codes": [],
    "vid": "zetXkKG3d48",
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "gas station meth front"
    ],
@@ -1821,8 +1783,8 @@
    "n": "Sfasciacarrozze",
    "a": "Hamlet",
    "p": [
-    902,
-    1584
+    945,
+    1588
    ],
    "ch": null,
    "tags": [
@@ -1831,7 +1793,7 @@
    ],
    "h1": "Uno sfasciacarrozze lungo l'autostrada.",
    "h2": "Covo degli M7. Il codice è sulla targa del lowrider nel garage, sul muro davanti alla cassaforte.",
-   "pos": "Nova Auto Junkyard: cassaforte nell'ufficio del garage. C'è anche la decappottabile.",
+   "pos": "Nova Auto Junkyard (M7 Compound), lungo l'autostrada dietro il Sara's Unisex Salon di Hamlet: cassaforte nell'ufficio del garage. C'è anche la decappottabile.",
    "codes": [
     [
      "Cassaforte",
@@ -1840,7 +1802,7 @@
     ]
    ],
    "vid": "7mJQum_R-3s",
-   "src": "GTA Field Guide, Outputlag",
+   "src": "GTA Field Guide, Outputlag, Gaming.net, Leonida Complete",
    "k": [
     "nova auto junkyard"
    ],
@@ -1886,17 +1848,16 @@
    "n": "Magazzino del pesce",
    "a": "Bobcat Key",
    "p": [
-    540,
-    1470
+    633,
+    1558
    ],
    "ch": null,
    "tags": [
-    "Gang",
-    "Zona indicativa"
+    "Gang"
    ],
    "h1": "Un magazzino sulla punta di un'isola.",
    "h2": "Covo de La Polilla Negra. Il computer al piano terra ha il codice; la cassaforte è di sopra.",
-   "pos": "Palmer Fishing Warehouse, punta sud di Bobcat Key.",
+   "pos": "Palmer Fishing Warehouse, sull'isolotto all'estremità sud-est di Bobcat Key, collegato a Watson Bay da un ponte.",
    "codes": [
     [
      "Cassaforte",
@@ -1905,7 +1866,7 @@
     ]
    ],
    "vid": "vYef8Zl6M8s",
-   "src": "Raiddex, Dexerto, CodexHQ",
+   "src": "Raiddex, Dexerto, CodexHQ, LeonidaPulse (coordinate di gioco)",
    "k": [
     "palmer fishing warehouse"
    ],
@@ -1921,13 +1882,12 @@
    "n": "Villa sulla baia",
    "a": "Watson Bay",
    "p": [
-    735,
-    1590
+    721,
+    1538
    ],
    "ch": null,
    "tags": [
-    "Gang",
-    "Zona indicativa"
+    "Gang"
    ],
    "h1": "Una villa sorvegliata di un cartello.",
    "h2": "Covo de La Polilla Negra. Accendi il computer in cucina e leggi l'ultima riga di un'email.",
@@ -1940,7 +1900,7 @@
     ]
    ],
    "vid": "RGAZH2mNcGo",
-   "src": "Raiddex, Dexerto",
+   "src": "Raiddex, Dexerto, LeonidaPulse (coordinate di gioco)",
    "k": [
     "watson bay safehouse",
     "watson bay safe house"
@@ -2038,20 +1998,19 @@
    "n": "Officina dei biker",
    "a": "Ambrosia",
    "p": [
-    925,
-    820
+    915,
+    784
    ],
    "ch": null,
    "tags": [
-    "Gang",
-    "Zona indicativa"
+    "Gang"
    ],
    "h1": "Un'officina dietro un autolavaggio.",
    "h2": "Covo dei Final Chapter: entra dal tetto.",
-   "pos": "Hog Stars Garage: cassaforte in ufficio, fucile sul tetto, la Devil's Rope Gauntlet.",
+   "pos": "Hog Stars Garage, nel centro di Ambrosia vicino al Pay 'n' Spray: cassaforte in ufficio, fucile sul tetto, la Devil's Rope Gauntlet.",
    "codes": [],
    "vid": "OG-lBfKEm2A",
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "hog stars garage",
     "hog stars"
@@ -2066,20 +2025,19 @@
    "n": "Magazzino edile",
    "a": "Ambrosia",
    "p": [
-    905,
-    800
+    887,
+    794
    ],
    "ch": null,
    "tags": [
-    "Gang",
-    "Zona indicativa"
+    "Gang"
    ],
    "h1": "Un deposito di materiali edili.",
    "h2": "Covo dei Final Chapter, a sud-ovest del Lake Leonida.",
-   "pos": "Irons Building Supply: spesso più di 10.000 $.",
+   "pos": "Irons Building Supply, nella parte ovest di Ambrosia accanto alla ferrovia: spesso più di 10.000 $.",
    "codes": [],
    "vid": null,
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "irons building supply"
    ],
@@ -2093,20 +2051,19 @@
    "n": "Studio di registrazione",
    "a": "Stockyard",
    "p": [
-    1180,
-    1015
+    1171,
+    1016
    ],
    "ch": null,
    "tags": [
-    "Gang",
-    "Zona indicativa"
+    "Gang"
    ],
    "h1": "Uno studio musicale.",
    "h2": "Covo dei San4San, vicino all'autostrada tra Stockyard e La Perle.",
-   "pos": "Sound4Sound Studio: pistola unica e la Bourbon Windsor.",
+   "pos": "Sound4Sound Studio, nel nord-ovest di Stockyard quasi sotto la superstrada: pistola unica e la Bourbon Windsor.",
    "codes": [],
    "vid": "GYUH-uuiB_g",
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "sound4sound studio",
     "sound4sound"
@@ -2121,45 +2078,48 @@
    "n": "Casa dello spaccio",
    "a": "La Perle",
    "p": [
-    1100,
-    1040
+    1133,
+    1039
    ],
    "ch": null,
    "tags": [
-    "Gang",
-    "Zona indicativa"
+    "Gang"
    ],
    "h1": "Una casa nel nord-ovest del quartiere.",
    "h2": "Covo dei San4San, a sud di un negozio di liquori.",
-   "pos": "La Perle Trap House: mitra unico e la Charred Toros.",
+   "pos": "La Perle Trap House, la casa gialla recintata accanto alla caserma dei pompieri: mitra unico e la Charred Toros.",
    "codes": [],
    "vid": "UNaz-tzP_uw",
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, Leonida Hub, GTA6.house",
    "k": [
     "la perle trap house"
    ],
    "auto": {
     "menzioni": 7,
     "conferme": {}
-   }
+   },
+   "lm": [
+    "L2785",
+    4,
+    5
+   ]
   },
   {
    "t": "h",
    "n": "Negozio di sneaker",
    "a": "La Perle",
    "p": [
-    1128,
-    1048
+    1106,
+    1062
    ],
    "ch": 3,
    "tags": [
     "Gang",
-    "2 casseforti",
-    "Zona indicativa"
+    "2 casseforti"
    ],
    "h1": "Un negozio di scarpe con un retro interessante.",
    "h2": "Covo dei San4San. Nella prima cassaforte del retro c'è un biglietto: porta a un edificio dall'altra parte del vicolo.",
-   "pos": "Illegal Sneaker Trade (Drip Drops): la seconda cassaforte è di sopra, stanza 12, terza porta da destra.",
+   "pos": "Illegal Sneaker Trade (Drip Drops), accanto al Vetiver Minimarket di La Perle: la seconda cassaforte è di fronte, al piano di sopra, stanza 12, terza porta da destra.",
    "codes": [
     [
      "Cassaforte stanza 12",
@@ -2168,7 +2128,7 @@
     ]
    ],
    "vid": "grrt348LvOQ",
-   "src": "Raiddex, Gameta",
+   "src": "Raiddex, Gameta, LeonidaPulse (coordinate di gioco)",
    "k": [
     "illegal sneaker trade",
     "drip drops"
@@ -2178,7 +2138,12 @@
     "conferme": {
      "4124": 11
     }
-   }
+   },
+   "lm": [
+    "L2400",
+    1,
+    2
+   ]
   },
   {
    "t": "h",
@@ -2225,20 +2190,19 @@
    "n": "Appartamenti sopra il salone",
    "a": "Rockridge sud",
    "p": [
-    1080,
-    1140
+    1070,
+    1146
    ],
    "ch": null,
    "tags": [
-    "Gang",
-    "Zona indicativa"
+    "Gang"
    ],
    "h1": "Appartamenti sopra un salone.",
    "h2": "Covo dei San4San, vicino alla fermata Northbrook Drive A.",
-   "pos": "Parlor Apartments: fucile unico, cassaforte da forzare.",
+   "pos": "Parlor Apartments, nel sud di Rockridge di fronte al Rockridge Blood Center: fucile unico, cassaforte da forzare.",
    "codes": [],
    "vid": "GYUH-uuiB_g",
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, gta-6-map.com",
    "k": [
     "parlor apartments"
    ],
@@ -2252,8 +2216,8 @@
    "n": "Casa dello spaccio sud",
    "a": "Southside",
    "p": [
-    1045,
-    1475
+    1025,
+    1480
    ],
    "ch": null,
    "tags": [
@@ -2279,20 +2243,19 @@
    "n": "Centro comunitario",
    "a": "Southside",
    "p": [
-    1052,
-    1455
+    1030,
+    1434
    ],
    "ch": null,
    "tags": [
-    "Gang",
-    "Zona indicativa"
+    "Gang"
    ],
    "h1": "Un centro comunitario del quartiere.",
    "h2": "Covo dei PTT Youngin$, nel nord di Southside.",
-   "pos": "Kamar Devon Community Center: pistola unica e orologio.",
+   "pos": "Kamar Devon Community Center, dall'altra parte della strada a sud dell'Illegal Goods Store: pistola unica e orologio.",
    "codes": [],
    "vid": "egKz9FDeVcs",
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, gta-6-map.com",
    "k": [
     "kamar devon community center",
     "kamar devon"
@@ -2307,13 +2270,12 @@
    "n": "Casa di famiglia",
    "a": "Little Cuba",
    "p": [
-    1110,
-    1190
+    1091,
+    1181
    ],
    "ch": 3,
    "tags": [
-    "Gang",
-    "Zona indicativa"
+    "Gang"
    ],
    "h1": "Una casa simbolo di una famiglia criminale.",
    "h2": "Covo dei Guardia Brothers, nel nord-est del quartiere vicino all'acqua e allo svincolo.",
@@ -2326,7 +2288,7 @@
     ]
    ],
    "vid": "obYwEA6CMtc",
-   "src": "Raiddex, GTA Field Guide",
+   "src": "Raiddex, GTA Field Guide, LeonidaPulse (coordinate di gioco)",
    "k": [
     "casa guardia"
    ],
@@ -2342,8 +2304,8 @@
    "n": "Piazzale sul fiume",
    "a": "Little Cuba ovest",
    "p": [
-    1065,
-    1200
+    1067,
+    1209
    ],
    "ch": 3,
    "tags": [
@@ -2361,7 +2323,7 @@
     ]
    ],
    "vid": "obYwEA6CMtc",
-   "src": "Raiddex, Dexerto",
+   "src": "Raiddex, Dexerto, GTA6 Nomanjawad, GTAClub",
    "k": [
     "saber shipping yard"
    ],
@@ -2377,17 +2339,16 @@
    "n": "Impianto di spedizioni",
    "a": "Balsero",
    "p": [
-    980,
-    1150
+    1045,
+    1158
    ],
    "ch": 3,
    "tags": [
-    "Gang",
-    "Zona indicativa"
+    "Gang"
    ],
    "h1": "Un impianto oltre il fiume, sulla Cargo Road.",
    "h2": "Covo dei Guardia Brothers, di fronte al piazzale.",
-   "pos": "Saber Shipping Facility: cassaforte nel magazzino.",
+   "pos": "Saber Shipping Facility, sulla Westbrook Drive nel sud-est di Balsero, sul fiume al confine con Rockridge: cassaforte nel magazzino.",
    "codes": [
     [
      "Cassaforte",
@@ -2396,7 +2357,7 @@
     ]
    ],
    "vid": "obYwEA6CMtc",
-   "src": "Raiddex, GTA Field Guide",
+   "src": "Raiddex, GTA Field Guide, LeonidaPulse (coordinate di gioco)",
    "k": [
     "saber shipping facility"
    ],
@@ -2412,8 +2373,8 @@
    "n": "Negozio di animali esotici",
    "a": "Key Lento",
    "p": [
-    963,
-    1815
+    970,
+    1824
    ],
    "ch": null,
    "tags": [
@@ -2422,10 +2383,10 @@
    ],
    "h1": "Il cortile di un negozio di liquori.",
    "h2": "Soldi in una grata a muro, vicino al generatore giallo: per aprirla parla con il pappagallo finché non dice la parola giusta.",
-   "pos": "Exotic Animals Front, nel cortile dietro il negozio di liquori Three Sheets, nella parte nord di Key Lento: cassaforte a combinazione nel retro.",
+   "pos": "Exotic Animals Front, nel cortile dietro il negozio di liquori Three Sheets, nella zona residenziale centrale di Key Lento vicino al Pay 'n' Spray: cassaforte a terra; soldi nella grata vicino al generatore.",
    "codes": [],
    "vid": null,
-   "src": "Outputlag, CodexHQ",
+   "src": "Outputlag, CodexHQ, Games.gg, Nexzy",
    "k": [
     "exotic animals front",
     "exotic animal front"
@@ -2440,20 +2401,19 @@
    "n": "Base radar",
    "a": "Grassrivers",
    "p": [
-    740,
-    1530
+    680,
+    1498
    ],
    "ch": null,
    "tags": [
-    "Banda locale",
-    "Zona indicativa"
+    "Banda locale"
    ],
    "h1": "Un complesso radar nella palude.",
    "h2": "Sulla strada a nord di Watson Bay; la cassaforte è nel laboratorio sotterraneo.",
-   "pos": "Mill Station Radar Base.",
+   "pos": "Mill Station Radar Base, sulla strada a nord di Watson Bay.",
    "codes": [],
    "vid": "nkSHTIWA3Rc",
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "mill station radar base"
    ],
@@ -2494,20 +2454,19 @@
    "n": "Deposito carri attrezzi",
    "a": "Salton",
    "p": [
-    1125,
-    1225
+    1059,
+    1367
    ],
    "ch": null,
    "tags": [
-    "Banda locale",
-    "Zona indicativa"
+    "Banda locale"
    ],
    "h1": "Un deposito di carri attrezzi sorvegliato.",
    "h2": "Si può colpire una sola volta.",
-   "pos": "Slator Towing Inc: cassaforte e la Bloodbath Phoenix.",
+   "pos": "Slator Towing Inc, a Salton tra la SW 7th e la SW 8th Ave, in mezzo alle rampe della superstrada: cassaforte e la Bloodbath Phoenix.",
    "codes": [],
    "vid": null,
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "slator towing",
     "slater towing"
@@ -2523,16 +2482,15 @@
    "a": "Balsero",
    "p": [
     965,
-    1125
+    1146
    ],
    "ch": null,
    "tags": [
-    "Banda locale",
-    "Zona indicativa"
+    "Banda locale"
    ],
    "h1": "Un magazzino di spedizioni di armi.",
    "h2": "Entra dal tetto; c'è un'email sul computer tra la stanza della cassaforte e il garage.",
-   "pos": "Leonida Carrier Warehouse: cassaforte nell'ufficio sul retro.",
+   "pos": "Leonida Carrier Warehouse, subito a sud della scritta Balsero sul bordo ovest del grande scalo ferroviario: cassaforte nell'ufficio sul retro.",
    "codes": [
     [
      "Cassaforte",
@@ -2541,7 +2499,7 @@
     ]
    ],
    "vid": null,
-   "src": "Raiddex, Outputlag",
+   "src": "Raiddex, Outputlag, LeonidaPulse (coordinate di gioco)",
    "k": [
     "leonida carrier warehouse"
    ],
@@ -2596,17 +2554,16 @@
    "n": "Deposito container",
    "a": "Waxman Island",
    "p": [
-    1253,
-    1196
+    1226,
+    1183
    ],
    "ch": 3,
    "tags": [
-    "Banda locale",
-    "Zona indicativa"
+    "Banda locale"
    ],
    "h1": "Un deposito di container sull'isola.",
    "h2": "Vicino al Pay 'n' Spray: c'è un portatile in un container aperto.",
-   "pos": "Chatfield Storage & Logistics: cassaforte dei contanti di sopra, la Purple Drank Emerus.",
+   "pos": "Chatfield Storage & Logistics, nella parte ovest di Waxman Island subito a nord del Pay 'n' Spray: cassaforte dei contanti di sopra, la Purple Drank Emerus.",
    "codes": [
     [
      "Cassaforte",
@@ -2615,7 +2572,7 @@
     ]
    ],
    "vid": null,
-   "src": "Raiddex, Dexerto",
+   "src": "Raiddex, Dexerto, LeonidaPulse (coordinate di gioco)",
    "k": [
     "chatfield storage"
    ],
@@ -2662,21 +2619,20 @@
    "n": "Villa con armeria",
    "a": "Vespucci Island",
    "p": [
-    1268,
-    1098
+    1265,
+    1091
    ],
    "ch": null,
    "tags": [
     "Banda locale",
-    "2 casseforti",
-    "Zona indicativa"
+    "2 casseforti"
    ],
    "h1": "Una villa sul lato ovest dell'isola.",
    "h2": "Guardie al cancello: passa di lato.",
-   "pos": "Vespucci Mansion: due casseforti dell'armeria e la Royal Ruby Emerus.",
+   "pos": "Vespucci Mansion, la prima villa a sud della strada che attraversa Vespucci Island arrivando da Vice City: due casseforti dell'armeria e la Royal Ruby Emerus.",
    "codes": [],
    "vid": "VcU_JR79yl4",
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, LeonidaPulse (coordinate di gioco)",
    "k": [
     "vespucci mansion"
    ],
@@ -2775,8 +2731,8 @@
    "n": "Magazzino dell'armeria",
    "a": "Balsero",
    "p": [
-    948,
-    1132
+    957,
+    1080
    ],
    "ch": null,
    "tags": [
@@ -2785,7 +2741,7 @@
    ],
    "h1": "Il retro di un negozio di armi.",
    "h2": "Il codice della porta è nei numeri sul bersaglio in negozio, da sinistra a destra; quello della cassaforte è la data di nascita sulla schermata del PC.",
-   "pos": "Black Eagle, ufficio dietro l'armeria: dentro una pistola Kalinga .50 unica.",
+   "pos": "Black Eagle, magazzino accanto all'armeria Black Eagle di Balsero, vicino al poligono Griffin: ufficio nell'angolo davanti, dentro una pistola Kalinga .50 unica.",
    "codes": [
     [
      "Porta ufficio",
@@ -2799,7 +2755,7 @@
     ]
    ],
    "vid": null,
-   "src": "Raiddex, Dexerto, GTA Field Guide",
+   "src": "Raiddex, Dexerto, GTA Field Guide, gta-6-map.com",
    "k": [
     "black eagle"
    ],
@@ -2856,8 +2812,8 @@
    "n": "Lavanderia abbandonata",
    "a": "Belville",
    "p": [
-    1060,
-    880
+    998,
+    842
    ],
    "ch": null,
    "tags": [
@@ -2866,7 +2822,7 @@
    ],
    "h1": "Una lavanderia chiusa nel nord-ovest del paese.",
    "h2": "Entra dal tetto; l'indizio è coperto da una carta collezionabile.",
-   "pos": "Cassaforte a muro dentro la lavanderia.",
+   "pos": "Lavanderia abbandonata (Wash House) nel nord-ovest di Belville, poco a sud del Biker Hideout: cassaforte a muro.",
    "codes": [
     [
      "Cassaforte",
@@ -2875,7 +2831,7 @@
     ]
    ],
    "vid": null,
-   "src": "Raiddex, Dexerto",
+   "src": "Raiddex, Dexerto, Game8, VicecityDB",
    "k": [
     "abandoned laundromat",
     "abandoned laundry"
@@ -3125,17 +3081,16 @@
    "n": "Carrozzeria",
    "a": "Key Lento",
    "p": [
-    948,
-    1850
+    972,
+    1833
    ],
    "ch": null,
    "tags": [
-    "Può variare",
-    "Zona indicativa"
+    "Può variare"
    ],
    "h1": "L'ufficio di una carrozzeria.",
    "h2": "Un biglietto sopra una cassetta, in fondo al magazzino.",
-   "pos": "Keyline Paint Shop, ufficio.",
+   "pos": "Keyline Paint Shop, nel centro di Key Lento (circa 400 m a nord-est del porticciolo): cassaforte nell'ufficio.",
    "codes": [
     [
      "Cassaforte",
@@ -3144,7 +3099,7 @@
     ]
    ],
    "vid": null,
-   "src": "GTABase, Metaforge",
+   "src": "GTABase, Metaforge, LeonidaPulse (coordinate di gioco)",
    "k": [
     "keyline paint shop"
    ],
@@ -3221,8 +3176,8 @@
    "n": "Grotti Cheetah \"1010\"",
    "a": "Salton",
    "p": [
-    1130,
-    1232
+    1061,
+    1371
    ],
    "ch": 3,
    "tags": [
@@ -3232,7 +3187,7 @@
    ],
    "h1": "Un'auto d'epoca con una livrea d'artista, premio di un concorso che compare sui social del gioco.",
    "h2": "Quando vedi il post del concorso, fotografa con il telefono i cinque murales dell'artista sparsi per Leonida; poi ti viene indicato un garage segreto.",
-   "pos": "Garage segreto dietro il deposito di carri attrezzi Slator Towing, a Salton.",
+   "pos": "Garage segreto dietro il deposito Slator Towing, a Salton (tra la SW 7th e la SW 8th Ave).",
    "codes": [
     [
      "Garage",
@@ -3241,7 +3196,7 @@
     ]
    ],
    "vid": null,
-   "src": "GameRant, AllThings.How",
+   "src": "GameRant, AllThings.How, LeonidaPulse (coordinate di gioco)",
    "k": [
     "1010 cheetah",
     "1010 x grotti",
@@ -3372,8 +3327,8 @@
    "n": "Circles of Hell Youga",
    "a": "Port Gellhorn",
    "p": [
-    495,
-    816
+    531,
+    758
    ],
    "ch": null,
    "tags": [
@@ -3384,7 +3339,7 @@
    "pos": "A Port Gellhorn, presso un gruppo di fan dell'occulto (furgone in stile metal). Il segnaposto indica il quartiere, non il punto esatto.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, LeonidaPulse (coordinate di gioco)",
    "k": [
     "circles of hell youga"
    ],
@@ -3725,8 +3680,8 @@
    "n": "Allegiance Dorado",
    "a": "Ambrosia",
    "p": [
-    922,
-    798
+    913,
+    789
    ],
    "ch": null,
    "tags": [
@@ -3737,7 +3692,7 @@
    "pos": "In un autolavaggio di Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, LeonidaPulse (coordinate di gioco)",
    "k": [
     "allegiance dorado"
    ],
@@ -3951,8 +3906,8 @@
    "n": "Old Glory Caracara",
    "a": "Ambrosia",
    "p": [
-    906,
-    830
+    915,
+    787
    ],
    "ch": null,
    "tags": [
@@ -3963,16 +3918,11 @@
    "pos": "Allo stabilimento Allied Crystal di Ambrosia. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, LeonidaPulse (coordinate di gioco)",
    "k": [
     "old glory caracara"
    ],
-   "v": "pickup",
-   "lm": [
-    "L921",
-    -8,
-    38
-   ]
+   "v": "pickup"
   },
   {
    "t": "c",
@@ -4031,8 +3981,8 @@
    "n": "Trash Rebel",
    "a": "Ambrosia",
    "p": [
-    918,
-    813
+    889,
+    797
    ],
    "ch": null,
    "tags": [
@@ -4043,7 +3993,7 @@
    "pos": "Presso una roulotte ad Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, LeonidaPulse (coordinate di gioco)",
    "k": [
     "trash rebel"
    ],

@@ -78,3 +78,4 @@ Nella scheda veloce della mappa c'è "L'hai trovato? Segna il punto esatto": il 
 - Si usano in blocco solo dati con una licenza che lo permette: oggi gtadb.org (CC BY 4.0, citato nell'app e sotto la mappa).
 - Il controllo notturno si presenta come `TaccuinoLeonidaBot`, rispetta il `robots.txt` di ogni sito e legge ogni pagina una volta al giorno.
 - Archivi come quello di GTABase non si scaricano: si possono usare solo con il loro permesso scritto.
+- Per confermare il punto esatto di un singolo covo o di una cassaforte si può leggere, una pagina alla volta, la coordinata di gioco pubblicata da una mappa della community (per esempio LeonidaPulse o gta-6-map.com), solo se coincide con la descrizione delle guide. La fonte va citata nella scheda. Non si copiano liste intere né si scaricano gli archivi di questi siti.
