@@ -517,17 +517,32 @@ $('valc').addEventListener('change',e=>{if(e.target.checked&&!S.val){e.target.ch
 addEventListener('keydown',e=>{if(e.key==='Escape'&&$('dlg').classList.contains('on'))closeDlg()});
 async function boot(){
  initMap();
- try{const r=await fetch('data.json',{cache:'no-cache'});const j=await r.json();META=j;D=j.luoghi||[]}catch(e){$('list').innerHTML='<div class="empty">Non riesco a caricare i luoghi. Controlla la connessione e riapri l\'app.</div>';return}
+ try{const r=await fetch('data.json',{cache:'no-store'});RAW=await r.text();useData(JSON.parse(RAW))}catch(e){$('list').innerHTML='<div class="empty">Non riesco a caricare i luoghi. Controlla la connessione e riapri l\'app.</div>';return}
+ all();
+ const h=decodeURIComponent(location.hash.slice(1));if(h&&D.some(d=>d.id===h))setTimeout(()=>focusPin(h),400)}
+let RAW='',SWR=null,lastCheck=Date.now(),hiddenAt=0;
+function useData(j){META=j;D=j.luoghi||[];
  D.forEach(d=>{d.id=d.t+'-'+slug(d.n+'-'+d.a);const au=d.auto,cv=au?Object.values(au.conferme||{}):[];
   d.ok=(au&&cv.length?cv.every(n=>n>=2):(d.src.split(',').filter(x=>x.trim()).length>=2||((au||{}).menzioni||0)>=2))&&!d.tags.some(t=>FLAG.test(t))});
  const dt=META.aggiornato?new Date(META.aggiornato+'T12:00:00').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'}):'';
  const fd=x=>new Date(x+'T12:00:00').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'});
- $('upd').textContent=(dt?`Dati aggiornati al ${dt} · ${D.length} luoghi in archivio`:'')+(META.verificato?` · ricontrollati sulle guide il ${fd(META.verificato)} (${META.fonti_raggiunte} fonti raggiunte)`:'');
- all();
- const h=decodeURIComponent(location.hash.slice(1));if(h&&D.some(d=>d.id===h))setTimeout(()=>focusPin(h),400)}
+ $('upd').textContent=(dt?`Dati aggiornati al ${dt} · ${D.length} luoghi in archivio`:'')+(META.verificato?` · ricontrollati sulle guide il ${fd(META.verificato)} (${META.fonti_raggiunte} fonti raggiunte)`:'')}
+/* Aggiornamenti: quando riapri l'app (o dopo 30 minuti) controlla se ci sono luoghi o una versione nuova. */
+async function checkUpdates(){lastCheck=Date.now();
+ if(SWR)SWR.update().catch(()=>{});
+ if(!RAW)return;
+ try{const r=await fetch('data.json',{cache:'no-store'});if(!r.ok)return;const t=await r.text();if(t===RAW)return;const j=JSON.parse(t);RAW=t;useData(j);all();toast('Luoghi aggiornati.')}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(document.hidden){hiddenAt=Date.now();return}if(Date.now()-hiddenAt>30000)checkUpdates()});
+addEventListener('pageshow',e=>{if(e.persisted)checkUpdates()});
+setInterval(()=>{if(!document.hidden&&Date.now()-lastCheck>30*60000)checkUpdates()},60000);
+window.leonidaCheck=checkUpdates;
 boot();
 addEventListener('hashchange',()=>{const h=decodeURIComponent(location.hash.slice(1));if(D.some(d=>d.id===h))focusPin(h)});
-if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator&&location.protocol==='https:'){
+ const had=!!navigator.serviceWorker.controller;let reloading=false;
+ /* È arrivata una versione nuova dell'app: si ricarica da sola una volta (i progressi restano salvati). */
+ navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!had||reloading)return;reloading=true;save();location.reload()});
+ navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{SWR=r;r.update().catch(()=>{})}).catch(()=>{})}
 }
 </script>
 </body>
