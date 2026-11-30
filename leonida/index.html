@@ -40,7 +40,7 @@ button:focus-visible,input:focus-visible,a:focus-visible,.pin:focus-visible{outl
 .seg button{min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:2px solid #ffffff55;background:#1d1830aa;color:#fff;font-weight:700;font-size:15px;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--coral);border-color:var(--coral)}
 .help{font-size:14px;color:#d9cce4;margin:0}
-.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:16px max(4vw,16px) 0;max-width:1400px;margin:0 auto}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:16px max(4vw,16px) 0;max-width:1400px;margin:0 auto}
 .tab{position:relative;height:84px;border-radius:14px;overflow:hidden;border:3px solid transparent;cursor:pointer;padding:0;background:#000;color:#fff;text-align:start}
 .tab img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.7}
 .tab::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 15%,#000c 92%)}
@@ -106,7 +106,7 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .toast.on{opacity:1;transform:translate(-50%,0)}
 .mapbar{margin:8px 0 0;font-size:14px;color:var(--mute)}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--c);vertical-align:-1px;margin-inline-end:4px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:12px}
 .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
 .stat b{display:block;font:400 26px "Archivo Black",sans-serif}
 .stat small{color:var(--mute);font-size:13px}
@@ -197,7 +197,7 @@ footer a{color:inherit}
  #lvl button{padding:4px 2px;min-height:48px;border-radius:12px;font-size:11.5px;line-height:1.15;display:flex;flex-direction:column;align-items:center;justify-content:center}
  #lvl button b{font-size:16px}
  .help{font-size:13px;line-height:1.4}
- .tabs{gap:8px;padding:12px 12px 0}.tab{height:62px;border-radius:12px}
+ .tabs{gap:8px;padding:12px 12px 0;grid-template-columns:repeat(2,minmax(0,1fr))}.tab{height:56px;border-radius:12px}
  .tab span{left:9px;bottom:6px;font-size:16px}.tab .lg{display:none}.tab .sh{display:inline}.tab small{font-size:12px}
  main{padding:12px 12px 32px;gap:14px}
  .mapbox{height:62vh;min-height:300px;border-radius:14px}
@@ -213,7 +213,7 @@ footer a{color:inherit}
   <img src="img/art_beach.jpg" alt="">
   <div class="in">
     <h1>Taccuino di Leonida</h1>
-    <p>Auto nascoste, covi e casseforti di GTA VI senza spoiler della storia. Scegli il capitolo a cui sei e quanto aiuto vuoi.</p>
+    <p>Auto nascoste, covi, casseforti e luoghi segreti di GTA VI senza spoiler della storia. Scegli il capitolo a cui sei e quanto aiuto vuoi.</p>
     <div class="ctrl">
       <div class="row seg" role="group" aria-label="Capitolo"><b>Sono al capitolo</b><span id="chap" class="row"></span></div>
       <div class="row"><b></b><button class="lock" id="lockb"></button></div>
@@ -264,7 +264,7 @@ footer a{color:inherit}
 <script>
 {
 const MW=1650,MH=2270;
-const CAT={c:{n:'Veicoli nascosti',sh:'Veicoli',one:'veicoli',c:'#ff6f61',img:'img/art_dimez.jpg'},h:{n:'Covi',sh:'Covi',one:'covi',c:'#d23cf5',img:'img/art_cal.jpg'},s:{n:'Casseforti',sh:'Casseforti',one:'casseforti',c:'#f2b632',img:'img/art_raul.jpg'}};
+const CAT={c:{n:'Veicoli nascosti',sh:'Veicoli',one:'veicoli',c:'#ff6f61',img:'img/art_dimez.jpg'},h:{n:'Covi',sh:'Covi',one:'covi',c:'#d23cf5',img:'img/art_cal.jpg'},s:{n:'Casseforti',sh:'Casseforti',one:'casseforti',c:'#f2b632',img:'img/art_raul.jpg'},x:{n:'Luoghi segreti',sh:'Segreti',one:'luoghi segreti',c:'#2ec4b6',img:'img/art_beach.jpg'}};
 const LV=[{n:'Solo zona',d:'Vedi solo la zona; sulla mappa un\'area larga. Tutto il resto lo scopri tu, un passo alla volta, se vuoi.'},
  {n:'Indizio',d:'Indizi già visibili. Percorso, posizione esatta e codici solo se li chiedi.'},
  {n:'Percorso',d:'Indizio e percorso visibili (come entrare, dove sta l\'indizio del codice). Posizione esatta e codici solo se li chiedi.'},
@@ -298,7 +298,7 @@ function vGlyph(v){const t=VT[v];if(!t)return'';let g;
 function vIcon(v){const t=VT[v];if(!t)return'';return `<span class="vt" title="${t[0]}" aria-hidden="true"><svg viewBox="0 0 48 24">${vGlyph(v)}</svg></span>`}
 const CH=[1,2,3,4,5,6],chName=c=>c===6?'Finita':String(c);
 let flashId=null;
-let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0},fix:{},v:3},sel=null,q='',zoom=1;
+let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0,x:0},fix:{},v:3},sel=null,q='',zoom=1;
 try{const o=JSON.parse(localStorage.getItem('leonida2')||'{}');if(o.v!==3){o.done={};o.rev={};o.lv=0;o.v=3}Object.assign(S,o)}catch(e){}
 const save=()=>{try{localStorage.setItem('leonida2',JSON.stringify(S))}catch(e){}};
 if(/[?&]tv=1/.test(location.search)||/(AtlanteApp|LeonidaApp)\/.* TV/.test(navigator.userAgent))document.body.classList.add('tv');
@@ -311,6 +311,7 @@ const KF={ora:'Prendibili ora',forse:'Forse serve il clonatore',clon:'Serve il c
 const RV={si:'Secondo le guide ricompare qui dopo uno o due giorni di gioco: puoi venderla e tornare a prenderla.',covo:'Non torna più: è il bottino di un covo. Se ti piace, registrala invece di venderla. (Se va distrutta prima di registrarla, ricompare quando il covo si ripopola.)',premio:'Non torna più: è un premio. Se ti piace, registrala e tienila con cura.'};
 const lst=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a[a.length-1];
 function backTxt(d){const u=d.uv||[];
+ if(d.t==='x')return esc(d.rt||'Le guide non dicono se qui cambia qualcosa quando torni.')+(u.length?` Una volta sola: ${esc(lst(u))}.`:'');
  if(d.t==='h')return 'Dopo parecchio tempo il covo si ripopola: tornano guardie, contanti e droga, e puoi rapinarlo di nuovo (se si ricarica anche la cassaforte non è confermato). '+(u.length?`Solo la prima volta: ${esc(lst(u))}.`:'Qui non ci sono oggetti unici.');
  return 'Nessuna guida dice che questa cassaforte si ricarichi: conta su una volta sola.'+(u.length?` In ogni caso ${esc(lst(u))} li prendi una volta sola.`:'')}
 const kOk=d=>d.t!=='c'||!S.kf||KEY(d)===S.kf;
@@ -349,7 +350,7 @@ function card(d){const r=rev(d),c=CAT[d.t].c,mx=top(d);let h='<div class="rv">';
   if(st.k==='codes')h+=`<div><span class="lbl">${st.l}</span>${codesHtml(d)}</div>`;
   else h+=`<p><span class="lbl">${st.l}</span>${esc(d[st.k])}</p>`;
   if(i===mx&&S.val)h+=valHtml(d);
-  if(i===3&&(d.t==='h'||d.t==='s'))h+=`<p class="rvn"><span class="lbl">Se ci torni</span>${backTxt(d)}</p>`;
+  if(i===3&&(d.t==='h'||d.t==='s'||d.t==='x'))h+=`<p class="rvn"><span class="lbl">Se ci torni</span>${backTxt(d)}</p>`;
   if(i===3&&d.rv)h+=`<p class="rvn"><span class="lbl">Se la vendi</span>${RV[d.rv]}</p>`;
   if(i===3&&d.vid)h+=`<p class="vid"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(d.vid)}" target="_blank" rel="noopener">Guarda il video su YouTube</a><small>Video della community: conferma il punto esatto, a volte mostra anche i codici. Attenzione ai video suggeriti accanto: possono contenere spoiler della storia.</small></p>`}
  if(r<mx){const nx=STEP[r+1];
@@ -380,9 +381,9 @@ const LBL=[['Vice City',1160,1185,1],['Leonida Keys',900,1900,1],['Port Gellhorn
  ['Dalton Island',1430,1345],['Wild Hog Point',405,875],['Draper Island',405,675],['Frogswater',730,775],['Pelican Valley',860,1660],['Breakwater Quarry',712,1322],['Big Pine',650,1405],
  ['Belpoint',290,1240],['Manifest Canyon',640,665],['Lake Leonida',1000,715],['Mile Zero',455,1975],['Gellhorn',580,1015],['Washington Beach',1425,1010],['Bayside',1185,1070],
  ['Port Vice City',1330,1262],['Southside',1030,1475],['Emerald Springs',760,950],['Thrillbilly Mud Club',790,708],['Mount Hailes',1095,628],['Tallaloko',995,420]];
-const GL={h:'<path d="M3 11.5 12 4l9 7.5V20h-6v-5.5H9V20H3z" fill="currentColor"/>',
+const GL={x:'<path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="3.3" fill="currentColor"/>',h:'<path d="M3 11.5 12 4l9 7.5V20h-6v-5.5H9V20H3z" fill="currentColor"/>',
  s:'<rect x="3.5" y="3.5" width="17" height="17" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="3.8" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 8.2v1.6M12 14.2v1.6M8.2 12h1.6M14.2 12h1.6" stroke="currentColor" stroke-width="1.8"/>'};
-const ONE={c:'Veicolo',h:'Covo',s:'Cassaforte'};
+const ONE={c:'Veicolo',h:'Covo',s:'Cassaforte',x:'Luogo segreto'};
 const glyph=d=>d.t==='c'?`<svg viewBox="0 0 48 24">${vGlyph(d.v)}</svg>`:`<svg viewBox="0 0 24 24">${GL[d.t]}</svg>`;
 let rebuilding=false,map=null,base,poster,lblLayer,areaLayer,markLayer,mk={},tilesBad=false,tOk=0,tErr=0;
 function initMap(){if(map||!window.L)return;
@@ -480,7 +481,7 @@ function mapClick(b){
  if(b.id==='zall'){map.closePopup();map.flyToBounds(ISL,{duration:.7});return true}
  if(b.id==='zfs'){fs(!$('mapwrap').classList.contains('fs'));return true}
  if(b.id==='mfil'){const o=$('fpanel').hidden;$('fpanel').hidden=!o;b.setAttribute('aria-expanded',o);return true}
- if(b.dataset.fall!=null){const on=b.dataset.fall==='1'?1:0;S.ml={c:on,h:on,s:on};if(on)S.vt='';save();all();return true}
+ if(b.dataset.fall!=null){const on=b.dataset.fall==='1'?1:0;S.ml={c:on,h:on,s:on,x:on};if(on)S.vt='';save();all();return true}
  if(b.dataset.bk==='exp'){const t='LEONIDA1:'+btoa(unescape(encodeURIComponent(JSON.stringify({done:S.done,rev:S.rev,ch:S.ch,lv:S.lv,fix:S.fix}))));
   askText('Il tuo salvataggio','Copia questo testo e incollalo sull\'altro telefono con "Incolla salvataggio". Contiene solo i luoghi trovati, i suggerimenti scoperti e il capitolo.','Copia',t,()=>{if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>toast('Salvataggio copiato.'),()=>{})});return true}
  if(b.dataset.bk==='fix'){const t='POSIZIONI LEONIDA\n'+Object.entries(S.fix).map(([id,[x,y]])=>{const d=D.find(z=>z.id===id);return `${id} | ${x},${y} | ${d?d.n:''}`}).join('\n');
@@ -508,7 +509,7 @@ document.addEventListener('click',e=>{
  if(b.id==='lockb'){if(!S.lock){S.lock=true;save();all();return}
    ask('Togliere il lucchetto?','Potrai scegliere qualsiasi capitolo, anche quelli che non hai ancora giocato, e vedere quanti luoghi restano.','Togli il lucchetto',()=>{S.lock=false;save();all()});return}
  if(b.dataset.l){const l=+b.dataset.l;if(l===4&&S.lv<4){ask('Mostrare tutti i codici?','Vedrai subito i codici di porte, garage e casseforti di tutti i luoghi sbloccati.','Sì, mostra tutto',()=>{S.lv=4;save();all()});return}S.lv=l;save();all();return}
- if(b.dataset.t){S.t=b.dataset.t;S.ml={c:0,h:0,s:0};S.ml[S.t]=1;sel=null;save();all();return}
+ if(b.dataset.t){S.t=b.dataset.t;S.ml={c:0,h:0,s:0,x:0};S.ml[S.t]=1;sel=null;save();all();return}
  if(mapClick(b))return;
  const id=b.dataset.id,a=b.dataset.act;if(!a)return;
  const d=D.find(x=>x.id===id);

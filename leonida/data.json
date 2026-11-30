@@ -8693,6 +8693,299 @@
     0,
     0
    ]
+  },
+  {
+   "t": "x",
+   "n": "Casa del vecchio armato",
+   "a": "Key Lento",
+   "p": [
+    973,
+    1833
+   ],
+   "ch": 1,
+   "tags": [
+    "Arma unica",
+    "Pericoloso",
+    "Zona indicativa"
+   ],
+   "h1": "Una casa su palafitte qualunque, con un cartello che mette in guardia dal cane.",
+   "h2": "Il cane non c'è: dentro c'è un anziano che spara a vista. Al piano di sopra tiene un piccolo arsenale.",
+   "pos": "Nel sud-est di Key Lento, a poche centinaia di metri dalla tua prima casa su palafitte. Sfonda la porta e preparati: il proprietario è armato. In una valigetta c'è il fucile di precisione unico SMS-01, insieme ad altre armi, munizioni e una cassaforte.",
+   "codes": [],
+   "vid": null,
+   "src": "ActuGaming, KeenGamer, gta6map.city, LibertyCity",
+   "k": [
+    "sms-01",
+    "gun nut",
+    "beware of dog"
+   ],
+   "uv": [
+    "fucile di precisione unico SMS-01"
+   ],
+   "rt": "La casa resta lì, ma le guide non dicono se la cassaforte si ricarica."
+  },
+  {
+   "t": "x",
+   "n": "Torre radio sopra il negozio",
+   "a": "Key Lento",
+   "p": [
+    945,
+    1838
+   ],
+   "ch": 1,
+   "tags": [
+    "Arma",
+    "Da scalare",
+    "Zona indicativa"
+   ],
+   "h1": "Una torre di antenne che svetta sopra un negozio di vestiti da isola.",
+   "h2": "In cima trovi un fucile di precisione, un paracadute e una carta collezionabile. Scavalca la recinzione, non serve forzare nulla.",
+   "pos": "Key Lento, la torre radio sopra Nifty Threads Island Wear, a breve distanza in auto dalla tua prima casa. In cima: fucile di precisione SM-69, paracadute e una carta collezionabile. Salva prima di scendere: si cade facilmente.",
+   "codes": [],
+   "vid": null,
+   "src": "games.gg, ItemLevel, gta6map.city, LibertyCity",
+   "k": [
+    "sm-69",
+    "nifty threads",
+    "badger"
+   ],
+   "rt": "Il fucile e la carta li prendi una volta: dopo restano tuoi e non serve tornarci."
+  },
+  {
+   "t": "x",
+   "n": "Relitto della nave spia",
+   "a": "Permit Keys",
+   "p": [
+    615,
+    1945
+   ],
+   "ch": 1,
+   "tags": [
+    "Arma unica",
+    "Serve una barca",
+    "Zona indicativa"
+   ],
+   "h1": "Un relitto arenato tra gli isolotti più a sud-est dell'arcipelago.",
+   "h2": "Cerca una botola nel pavimento del relitto: sotto c'è una pistola unica.",
+   "pos": "Permit Keys, punta sud dell'isolotto a sud-est del gruppo. Dentro il relitto apri la botola nel pavimento: c'è la pistola unica Assassin Nipper .38.",
+   "codes": [],
+   "vid": null,
+   "src": "NoobFeed, GamesFuze, games.gg, MetaForge",
+   "k": [
+    "assassin nipper",
+    "spy ship",
+    "permit keys"
+   ],
+   "uv": [
+    "pistola unica Assassin Nipper .38"
+   ],
+   "rt": "Il relitto resta lì, ma non c'è altro da prendere."
+  },
+  {
+   "t": "x",
+   "n": "Barca abbandonata dei contrabbandieri",
+   "a": "Permit Keys",
+   "p": [
+    589,
+    1870
+   ],
+   "ch": 1,
+   "tags": [
+    "Arma unica",
+    "Serve una barca",
+    "Zona indicativa"
+   ],
+   "h1": "Una barca lasciata a marcire sull'isolotto più a nord.",
+   "h2": "A bordo qualcuno ha dimenticato un fucile a pompa particolare.",
+   "pos": "Permit Keys, sull'isolotto più a nord del gruppo: a bordo della barca abbandonata c'è il fucile a pompa unico Smuggler Gorse 425.",
+   "codes": [],
+   "vid": null,
+   "src": "NoobFeed, GamesFuze, gta6.free",
+   "k": [
+    "smuggler gorse",
+    "permit keys"
+   ],
+   "uv": [
+    "fucile a pompa unico Smuggler Gorse 425"
+   ],
+   "rt": "La barca resta lì, ma non c'è altro da prendere."
+  },
+  {
+   "t": "x",
+   "n": "Bunker sotto il camper",
+   "a": "A sud-ovest del poligono di tiro",
+   "p": [
+    945,
+    1085
+   ],
+   "ch": 1,
+   "tags": [
+    "Arma unica",
+    "Esplosivi",
+    "Zona indicativa"
+   ],
+   "h1": "Un camper pieno di antenne, in un'area di roulotte recintata.",
+   "h2": "Il camper nasconde una botola: sotto c'è il rifugio di un fissato del complotto, ben armato.",
+   "pos": "Area di roulotte recintata a sud-ovest del poligono Griffin, vicino a Balsero. Dentro il camper con le antenne c'è una botola: sotto trovi il lanciarazzi H-AT, il fucile unico Conspiracist Type 9 e delle granate.",
+   "codes": [],
+   "vid": null,
+   "src": "thegta6map (riassume Game Rant, GTA Boom, KeenGamer), grandleonida",
+   "k": [
+    "conspiracist",
+    "h-at",
+    "antenna rv"
+   ],
+   "uv": [
+    "fucile unico Conspiracist Type 9"
+   ],
+   "rt": "Il lanciarazzi e le granate non sono unici: li trovi anche nei negozi di armi."
+  },
+  {
+   "t": "x",
+   "n": "Base aerea militare",
+   "a": "Goose Key",
+   "p": [
+    465,
+    1914
+   ],
+   "ch": 1,
+   "tags": [
+    "Ricercato 3 stelle",
+    "Veicoli militari"
+   ],
+   "h1": "Una base militare all'estremo sud delle isole.",
+   "h2": "Negli hangar ci sono un carro armato e un caccia. Entrare vuol dire tre stelle di ricercato.",
+   "pos": "Mile Zero Air Station, Goose Key. Il carro armato Rhino e il caccia P996-Lazer sono negli hangar sul lato sud. Appena entri scattano tre stelle: entra veloce, prendi il mezzo e scappa.",
+   "codes": [],
+   "vid": null,
+   "lm": [
+    "L354",
+    0,
+    0
+   ],
+   "src": "PC Gamer, PowerPyx, games.gg, GamesFuze",
+   "k": [
+    "mile zero",
+    "rhino",
+    "lazer"
+   ],
+   "rt": "Le guide non dicono ogni quanto il carro e il caccia ricompaiono dopo che li porti via."
+  },
+  {
+   "t": "x",
+   "n": "Luci strane nel bosco",
+   "a": "Kelly County",
+   "p": [
+    622,
+    832
+   ],
+   "ch": 2,
+   "tags": [
+    "Di notte",
+    "Da solo",
+    "Evento casuale",
+    "Zona indicativa"
+   ],
+   "h1": "Di notte, in campagna a est di Port Gellhorn, qualcuno ha lasciato l'auto sul ciglio della strada.",
+   "h2": "Vieni dopo le due di notte e da solo. Se trovi un'auto con i fari che lampeggiano, segui il sentiero nel bosco.",
+   "pos": "Kelly County, strada sterrata a nord-ovest del motel sulla Historic Route 628, dopo le 2:00 e senza compagni. Cerca l'auto con i fari che lampeggiano e segui il sentiero nel bosco fino alla luce in cielo. Porta a termine l'incontro per il trofeo \"The Truth Is Out There\".",
+   "codes": [],
+   "vid": null,
+   "src": "PowerPyx, Beebom, GamesFuze, beatcop, games.gg",
+   "k": [
+    "ufo",
+    "the truth is out there"
+   ],
+   "rt": "Non è garantito: se l'auto non c'è, allontanati e torna più tardi. Il trofeo si ottiene una volta."
+  },
+  {
+   "t": "x",
+   "n": "Aliante impigliato nell'albero",
+   "a": "Bobcat Bight",
+   "p": [
+    488,
+    1330
+   ],
+   "ch": null,
+   "tags": [
+    "Arma unica",
+    "Serve un'arma con mirino",
+    "Zona indicativa"
+   ],
+   "h1": "Un deltaplano a motore è finito tra i rami, in alto.",
+   "h2": "Spara ai cavi che lo tengono: quando cade, sul sedile c'è una pistola unica.",
+   "pos": "Bobcat Bight, punta nord di Bobcat Bay, nel nord della Mariana County. Con un'arma con mirino spara ai cavi del velivolo incastrato nell'albero: sul sedile c'è la pistola unica Turnt Nipper .38.",
+   "codes": [],
+   "vid": null,
+   "src": "gtaviceguides, showgamer, gta6map.city",
+   "k": [
+    "turnt nipper",
+    "paratrike",
+    "bobcat bight"
+   ],
+   "uv": [
+    "pistola unica Turnt Nipper .38"
+   ],
+   "rt": "Una volta fatto cadere il velivolo non c'è altro da prendere."
+  },
+  {
+   "t": "x",
+   "n": "Il cane sulla moto d'acqua",
+   "a": "Gambit Bay",
+   "p": [
+    914,
+    1788
+   ],
+   "ch": 1,
+   "tags": [
+    "In mare",
+    "Evento casuale",
+    "Zona indicativa"
+   ],
+   "h1": "Se resti in mare senza barca, qualcuno di molto peloso potrebbe venire a salvarti.",
+   "h2": "Quando ti soccorre, non scendere dalla moto d'acqua: ti porta su un'isola piena di cani e ti fa trovare un portafoglio.",
+   "pos": "Gambit Bay, vicino a Key Lento: resta in acqua senza barca finché arriva il cane sulla moto d'acqua. Sali e non scendere finché non si ferma sulla spiaggia dell'isola dei cani; seguilo dove abbaia e raccogli il portafoglio.",
+   "codes": [],
+   "vid": null,
+   "src": "GamesFuze, games.gg, Guided.news, GamesHorizon, Gfinity",
+   "k": [
+    "cool dog",
+    "lucky dog",
+    "dog island"
+   ],
+   "val": [
+    [
+     "Portafoglio",
+     "circa 1.200 $"
+    ]
+   ],
+   "vsrc": "GamesHorizon, Guided.news, Gfinity",
+   "rt": "Le guide non dicono se il portafoglio ricompare a un secondo salvataggio."
+  },
+  {
+   "t": "x",
+   "n": "La casa della vecchia foto",
+   "a": "Belville",
+   "p": [
+    1100,
+    905
+   ],
+   "ch": null,
+   "tags": [
+    "Curiosità",
+    "Zona indicativa"
+   ],
+   "h1": "Una casa di periferia che i fan conoscevano da anni, prima ancora di vedere Leonida.",
+   "h2": "È la stessa casa di una foto nascosta in un vecchio GTA. Forza il garage per vedere cosa c'è dentro.",
+   "pos": "Belville, Leonard County: la casa che compare in una foto appesa in un bar di GTA San Andreas Definitive Edition. Nel garage, appunti e scritte sui muri di qualcuno convinto di vivere dentro un videogioco.",
+   "codes": [],
+   "vid": null,
+   "src": "Dexerto, games.gg, Kotaku, Notebookcheck",
+   "k": [
+    "belville house",
+    "san andreas definitive"
+   ],
+   "rt": "Non c'è niente da prendere: puoi tornarci quando vuoi."
   }
  ],
  "verificato": "2026-11-30",

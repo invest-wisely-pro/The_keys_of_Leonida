@@ -35,7 +35,7 @@ PROIBITI = [
 ]
 
 CAMPI = {'t', 'n', 'a', 'p', 'ch', 'tags', 'h1', 'h2', 'pos', 'codes', 'vid', 'src'}
-OPZIONALI = {'k', 'auto', 'v', 'lm', 'lk', 'val', 'vsrc', 'rv', 'uv'}   # parole chiave per le fonti, verifica notturna, tipo di veicolo,
+OPZIONALI = {'k', 'auto', 'v', 'lm', 'lk', 'val', 'vsrc', 'rv', 'uv', 'rt'}   # parole chiave per le fonti, verifica notturna, tipo di veicolo,
                                             # punto gtadb.org [id, dx, dy], tipo di posto per le proposte gtadb
 TIPI = {'super', 'sport', 'muscle', 'suv', 'pickup', 'berlina', 'epoca', 'buggy', 'moto',
         'furgone', 'bici', 'barca', 'aereo', 'elicottero', 'caddy', 'scooter'}
@@ -77,8 +77,10 @@ def main():
             errore(err, i, d, 'lk deve essere una lista di testi')
         if 'rv' in d and (d['t'] != 'c' or d['rv'] not in ('si', 'covo', 'premio')):
             errore(err, i, d, 'rv vale si, covo o premio, e solo per i veicoli')
-        if 'uv' in d and (d['t'] not in ('h', 's') or not isinstance(d['uv'], list) or not all(isinstance(y, str) and y for y in d['uv'])):
-            errore(err, i, d, 'uv è una lista di testi, solo per covi e casseforti')
+        if 'uv' in d and (d['t'] not in ('h', 's', 'x') or not isinstance(d['uv'], list) or not all(isinstance(y, str) and y for y in d['uv'])):
+            errore(err, i, d, 'uv è una lista di testi, solo per covi, casseforti e luoghi segreti')
+        if 'rt' in d and (d['t'] != 'x' or not isinstance(d['rt'], str) or not d['rt'].strip()):
+            errore(err, i, d, 'rt (cosa succede se ci torni) è un testo, solo per i luoghi segreti')
         if 'val' in d:
             ok = isinstance(d['val'], list) and d['val'] and all(isinstance(x, list) and len(x) == 2 and all(isinstance(y, str) and y for y in x) for x in d['val'])
             if not ok:
@@ -87,12 +89,12 @@ def main():
                 errore(err, i, d, 'val richiede vsrc con almeno due fonti')
             elif any(re.search(r'\d', v) and not re.search(r'circa|di solito|oltre|più di', v) for _, v in d['val']):
                 errore(err, i, d, 'ogni cifra in val deve essere una stima ("circa", "di solito", "oltre")')
-        if re.search(r'\d[\d.]*\s?\$', d['h1'] + d['h2'] + d['pos']):
+        if re.search(r'\d[\d.]*\s?\$', d['h1'] + d['h2'] + d['pos'] + d.get('rt', '')):
             errore(err, i, d, 'le cifre in dollari vanno nel campo val, non nei testi')
         if 'auto' in d and not isinstance(d['auto'], dict):
             errore(err, i, d, 'auto deve essere un oggetto')
-        if d['t'] not in ('c', 'h', 's'):
-            errore(err, i, d, 't deve essere c (auto), h (covo) o s (cassaforte)')
+        if d['t'] not in ('c', 'h', 's', 'x'):
+            errore(err, i, d, 't deve essere c (auto), h (covo), s (cassaforte) o x (luogo segreto)')
         for k in ('n', 'a', 'h1', 'h2', 'pos', 'src'):
             if not isinstance(d[k], str) or not d[k].strip():
                 errore(err, i, d, f'"{k}" vuoto')
@@ -107,7 +109,7 @@ def main():
             errore(err, i, d, 'codes deve essere una lista di [etichetta, codice, nota]')
         if d['vid'] is not None and not re.fullmatch(r'[A-Za-z0-9_-]{11}', d['vid']):
             errore(err, i, d, f'vid deve essere l\'ID di 11 caratteri di un video YouTube: {d["vid"]}')
-        testo = ' | '.join([d['n'], d['a'], d['h1'], d['h2'], d['pos']] + d['tags'] + [' '.join(c) for c in d['codes']] + [' '.join(v) for v in d.get('val', [])] + d.get('uv', []))
+        testo = ' | '.join([d['n'], d['a'], d['h1'], d['h2'], d['pos']] + d['tags'] + [' '.join(c) for c in d['codes']] + [' '.join(v) for v in d.get('val', [])] + d.get('uv', []) + [d.get('rt', '')])
         trovati = sorted({m.group(0) for m in pat.finditer(testo)})
         if trovati:
             errore(err, i, d, f'parole vietate (spoiler): {", ".join(trovati)}')

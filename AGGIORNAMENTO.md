@@ -31,7 +31,9 @@ Chi usa l'app non deve scoprire nulla della trama. Quindi, nei testi (`n`, `a`, 
  "pos":"Posizione esatta","codes":[["Cassaforte","1234","nota o stringa vuota"]],
  "vid":"IDvideo11ch","src":"Fonte 1, Fonte 2"}
 ```
-- `t`: `c` auto, `h` covo, `s` cassaforte fuori dai covi.
+- `t`: `c` auto, `h` covo, `s` cassaforte fuori dai covi, `x` luogo segreto (case nascoste, relitti, eventi strani, armi uniche fuori dai covi).
+- `rt` (solo per i luoghi segreti): una frase su cosa succede se ci torni (ricompare? si ripete?). Se le guide non lo dicono, scrivilo.
+- `uv` (covi, casseforti, luoghi segreti): elenco di quello che si prende una volta sola.
 - `v` (solo per le auto): tipo di veicolo per l'icona, uno tra `super`, `sport`, `muscle`, `suv`, `pickup`, `berlina`, `epoca`, `buggy`, `moto`, `furgone`, `bici`, `barca`, `aereo`, `elicottero`, `caddy` (golf cart), `scooter` (scooter per anziani).
 - Tag `Zona indicativa`: il punto sulla mappa è il centro del quartiere, non l'indirizzo. Anche al livello "Posizione" la mappa mostra il cerchio e non lo spillo. I veicoli unici ("Standout") aggiunti il 29/11 hanno tutti questo tag: quando una guida dà il punto preciso, correggi `p` e togli il tag.
 - I gradi d'aiuto vanno dal più vago al più preciso: `a` → `h1` → `h2` → `pos` → `codes`. L'indizio `h1` non deve dire il nome del posto.
