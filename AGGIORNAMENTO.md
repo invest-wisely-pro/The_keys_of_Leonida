@@ -32,6 +32,8 @@ Chi usa l'app non deve scoprire nulla della trama. Quindi, nei testi (`n`, `a`, 
  "vid":"IDvideo11ch","src":"Fonte 1, Fonte 2"}
 ```
 - `t`: `c` auto, `h` covo, `s` cassaforte fuori dai covi, `x` luogo segreto (case nascoste, relitti, eventi strani, armi uniche fuori dai covi).
+- `jr` (facoltativo): codice del punto nei dati di GTAVIMap (jeanropke) da cui viene lo spillo esatto. Non toccarlo a mano.
+- `casseforti.json`: punti delle casseforti a tastierino (GTAVIMap) per il livello che si accende dai Filtri. Formato: `[x, y, zona, codice]`.
 - `rt` (solo per i luoghi segreti): una frase su cosa succede se ci torni (ricompare? si ripete?). Se le guide non lo dicono, scrivilo.
 - `uv` (covi, casseforti, luoghi segreti): elenco di quello che si prende una volta sola.
 - `v` (solo per le auto): tipo di veicolo per l'icona, uno tra `super`, `sport`, `muscle`, `suv`, `pickup`, `berlina`, `epoca`, `buggy`, `moto`, `furgone`, `bici`, `barca`, `aereo`, `elicottero`, `caddy` (golf cart), `scooter` (scooter per anziani).

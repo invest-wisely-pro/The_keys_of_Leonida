@@ -35,7 +35,7 @@ PROIBITI = [
 ]
 
 CAMPI = {'t', 'n', 'a', 'p', 'ch', 'tags', 'h1', 'h2', 'pos', 'codes', 'vid', 'src'}
-OPZIONALI = {'k', 'auto', 'v', 'lm', 'lk', 'val', 'vsrc', 'rv', 'uv', 'rt'}   # parole chiave per le fonti, verifica notturna, tipo di veicolo,
+OPZIONALI = {'k', 'auto', 'v', 'lm', 'lk', 'val', 'vsrc', 'rv', 'uv', 'rt', 'jr'}   # parole chiave per le fonti, verifica notturna, tipo di veicolo,
                                             # punto gtadb.org [id, dx, dy], tipo di posto per le proposte gtadb
 TIPI = {'super', 'sport', 'muscle', 'suv', 'pickup', 'berlina', 'epoca', 'buggy', 'moto',
         'furgone', 'bici', 'barca', 'aereo', 'elicottero', 'caddy', 'scooter'}

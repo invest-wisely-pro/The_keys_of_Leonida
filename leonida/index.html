@@ -72,6 +72,9 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .fpanel label i svg{width:16px;height:16px;color:#fff}
 .fpanel label span{flex:1}.fpanel label small{color:#b9adc8;font-size:13px}
 .fpanel input{width:20px;height:20px;accent-color:var(--coral)}
+.fpanel .fsel select{flex:1;min-height:34px;border-radius:8px;background:#2a2342;color:#fff;border:1px solid #ffffff33;font-size:14px}.fpanel .fnote{margin:6px 0 10px;font-size:12.5px;color:#b9adc8}
+.sfm{width:20px;height:20px;border-radius:6px;background:#d9a400;border:2px solid #1d1830;box-shadow:0 1px 4px #0008;display:grid;place-items:center;font:700 11px/1 system-ui,sans-serif;color:#1d1830}.sfm.done{background:#7d7790;opacity:.75}.sfm:empty::after{content:"";width:6px;height:6px;border-radius:50%;border:2px solid #1d1830}
+.sfsrc{margin:6px 0 0;font-size:11.5px;color:#7d7790}.sfr{margin:6px 0;font-size:14px;line-height:1.4}.sfr small{display:block;color:#6d6378;font-size:12.5px}.sfv{font:700 16px ui-monospace,monospace;letter-spacing:.06em}.sfshow{border:1px solid #d9a400;background:#fff6dc;color:#5c4400;border-radius:8px;padding:3px 10px;font-weight:700;cursor:pointer}
 .fpanel .fb{display:flex;gap:6px;margin:4px 0 10px}.fpanel .fb button{flex:1;min-height:36px;border-radius:9px;border:1px solid #ffffff33;background:none;color:#fff;font-weight:700;cursor:pointer}
 .zoomc{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px;z-index:5}
 .zoomc button{width:44px;height:44px;border-radius:12px;border:1px solid #0002;background:#fffffff0;color:#221a33;font-weight:700;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 2px 8px #0003;display:grid;place-items:center}
@@ -155,6 +158,9 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .onmap{min-height:36px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font-weight:700;font-size:14px;padding:0 12px;cursor:pointer}
 .locked,.empty{padding:16px;border-radius:14px;border:2px dashed var(--line);color:var(--mute);text-align:center}
 footer{max-width:1400px;margin:0 auto;padding:0 max(4vw,16px) 40px;color:var(--mute);font-size:14px}
+.tips{max-width:1400px;margin:0 auto 18px;padding:0 max(4vw,16px)}.tips details{background:var(--panel);border-radius:16px;box-shadow:0 2px 10px #0001;padding:4px 16px}
+.tips summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font:400 17px "Archivo Black",sans-serif;color:var(--ink,#1d1830)}.tips summary small{font:500 13px system-ui,sans-serif;color:var(--mute)}
+.tips ol{margin:4px 0 14px;padding-left:22px;display:grid;gap:12px}.tips li p{margin:2px 0}.tips li small{color:var(--mute);font-size:12.5px}
 footer a{color:inherit}
 .lock{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:2px solid #ffffff55;background:#1d1830aa;color:#fff;font-weight:700;font-size:15px;cursor:pointer}
 .lock[aria-pressed=true]{background:#2fb3a8;border-color:#2fb3a8}
@@ -252,12 +258,14 @@ footer a{color:inherit}
     <div id="locked" style="margin-top:12px"></div>
   </section>
 </main>
+<section class="tips" aria-label="Trucchi utili"><details><summary>Trucchi utili <small>comandi PlayStation / Xbox, controllati su almeno due guide</small></summary><ol><li><b>Guarda l'auto prima di rubarla</b><p>Tieni premuto <b>su</b> sulla croce per aprire WAiNK sul telefono e scansiona l'auto: vedi se ha allarme, localizzatore o se serve il clonatore di chiavi.</p><small>Fonti: games.gg, Shacknews, Bloxodes</small></li><li><b>Entrare piano o entrare subito</b><p>Davanti a un'auto parcheggiata: <b>Triangolo / Y</b> usa il ferretto (silenzioso, solo auto vecchie e poco protette), <b>Cerchio / B</b> rompe il finestrino (veloce ma rumoroso).</p><small>Fonti: AllThings.how, GamesRadar</small></li><li><b>Abbassati in macchina</b><p>Da fermo in auto, tieni premuto <b>Cerchio / B</b> per abbassarti: chi passa fa più fatica a riconoscerti quando sei ricercato.</p><small>Fonti: Gfinity, Mobalytics</small></li><li><b>Seminare la polizia</b><p>Esci dall'area rossa sulla mappa, poi togli gli indizi che la polizia ha su di te (le icone rosse sotto le stelle): cambia vestiti, riverniciati o lascia l'auto, separati dal partner.</p><small>Fonti: beatcop, KeenGamer</small></li><li><b>Il menu del partner</b><p>Tieni premuto <b>destra</b> sulla croce: puoi far guidare il partner, cambiare personaggio o separarvi. Un tocco veloce invece fa esplodere le cariche piazzate.</p><small>Fonti: KeenGamer, Beebom, Shacknews</small></li><li><b>Edifici in cui si entra</b><p>Sulla mappa del gioco gli edifici <b>blu scuro</b> hanno un ingresso o un interno; quelli blu chiaro di solito no. Da vicino la minimappa mostra le porte.</p><small>Fonti: GameRiv, EGW, infografica della community (Reddit)</small></li><li><b>Armi dorate = armi uniche</b><p>Un'icona d'arma dorata indica un'arma unica. Una volta raccolta resta tua per sempre, per entrambi i personaggi: se la perdi la ritrovi nell'armadietto di Ammu-Nation.</p><small>Fonti: GamesFuze, games.gg, thephrasemaker, DTGRE</small></li><li><b>Codici delle casseforti</b><p>Il codice cambia a ogni colpo: cerca foglietti, appunti o schermi sul posto, controlla le guardie a terra o fattelo dire da un dipendente. Altrimenti puoi farla saltare, ma è rumoroso.</p><small>Fonti: PlayNews, GamesFuze, Beebom</small></li><li><b>Vai dove è stata scattata una foto</b><p>Nell'app Snapmatic del telefono puoi segnare sulla mappa il punto in cui è stata fatta una foto e andarci.</p><small>Fonti: games.gg, Stealthy Gaming</small></li><li><b>Riposati</b><p>A piedi, tieni premuto <b>Cerchio / B</b> per sederti o appoggiarti dove capita.</p><small>Fonti: Kotaku, Mobalytics</small></li></ol></details></section>
 
 <footer>
   <p id="upd" style="font-weight:700"></p>
   <p>Guida non ufficiale dei fan, per uso personale. Mappa e artwork sono di Rockstar Games. Posizioni e codici vengono dalle guide della community della prima settimana dopo l'uscita (19 novembre 2026): possono cambiare con le patch, verificali in gioco. Sono escluse di proposito le casseforti, i garage e le auto delle missioni della storia e i rifugi della trama. I codici dei covi di alcune guide possono cambiare tra una partita e l'altra: se uno non funziona, cerca l'indizio sul posto. Il link al video della community compare dal grado Posizione, quando c'è: serve a confermare il punto esatto. I video li ho scelti perché titolo e descrizione coincidono con le guide scritte, ma non li ho guardati uno per uno. Di base vedi solo i luoghi confermati da almeno due fonti indipendenti; nei testi non compaiono nomi di personaggi, missioni o eventi della trama. I luoghi dei capitoli successivi al tuo restano coperti, senza nomi né zone.</p>
   <p>Fonti principali: <a href="https://raiddex.com/en/gta-6/guides/safe-codes">Raiddex</a> · <a href="https://codexhq.gg/gta-vi/hideouts/">CodexHQ</a> · <a href="https://skycoach.gg/blog/gta-6/articles/gang-operations-locations-guide">Skycoach</a> · <a href="https://gtafieldguide.com/guides/safe-codes/">GTA Field Guide</a> · <a href="https://op.gg/gta6/codes">Op.gg</a> · <a href="https://outputlag.com/guides/gta-6-gang-hideouts-key-valuables/">Outputlag</a> · <a href="https://timesaver.gg/tools/gta-6/cars/free">Timesaver</a> · <a href="https://www.gtasixmap.com/guides/safes">GTA Six Map</a> · <a href="https://space4games.com/en/games-en/gta-6-safe-codes-combinations-locations/">Space4Games</a> · <a href="https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/">Dexerto</a> · <a href="https://gameta.gg/gta6/guides/safe-and-door-codes/">Gameta</a> · <a href="https://tracker.gg/gta6/map/safes">Tracker.gg</a> · <a href="https://thebestmods.com/gta-6/hidden-cars/">TheBestMods</a> · <a href="https://everythingedinburgh.com/games/gaming/gta-6-hidden-stashes/">Everything Edinburgh</a> · <a href="https://gtascoop.com/guides/gta-6-rare-car-locations/">GTA Scoop</a> · <a href="https://alcasthq.com/gta-6-standout-vehicles/">AlcastHQ</a> · <a href="https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/">AllThings.how</a> · <a href="https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn">GTABase</a> · <a href="https://gta6pat.com/secrets/hidden-cars/">GTA6Pat</a></p>
   <p>Mappa dettagliata e posizione dei luoghi con un nome (negozi, motel, piste, aeroporti): <a href="https://map.gtadb.org">gtadb.org</a> e collaboratori, licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it">CC BY 4.0</a>. Mappa interattiva realizzata con <a href="https://leafletjs.com">Leaflet</a>.</p>
+  <p>Punti esatti di veicoli unici, covi, casseforti a tastierino e alcuni luoghi segreti: dati di <a href="https://jeanropke.github.io/GTAVIMap/">GTAVIMap</a> di jeanropke, che ne consente il riuso. Dove le guide e questi dati non coincidono, la scheda lo dice.</p>
 </footer>
 
 <script src="lib/leaflet.js"></script>
@@ -273,7 +281,7 @@ const LV=[{n:'Solo zona',d:'Vedi solo la zona; sulla mappa un\'area larga. Tutto
 const STEP=[null,{k:'h1',b:'Scopri l\'indizio',l:'Indizio'},{k:'h2',b:'Scopri il percorso',l:'Percorso'},{k:'pos',b:'Scopri la posizione',l:'Posizione',ask:'Ti mostro la posizione?'},{k:'codes',b:'Scopri i codici',l:'Codici',ask:'Ti mostro i codici?'}];
 let D=[],META={};
 const slug=s=>s.normalize('NFD').replace(/[^\w]+/g,'-').toLowerCase();
-const FLAG=/discuss|verificare|indicativo|ricontrollare/i;
+const FLAG=/discuss|verificare|indicativo|ricontrollare|sola fonte/i;
 const VT={super:['Supercar','M3 18 L6 13 L17 11 L27 7.5 L35 8 L44 13 L45.5 18 Z'],
  sport:['Sportiva','M3 18 L4.5 13 L13 11.5 L19 7 L31 7 L37.5 11 L45 13 L45.5 18 Z'],
  muscle:['Muscle car','M2 18 L2 12 L9 11.5 L13 7.5 L22 7.5 L26 11 L33 11 L34 9.2 L40 9.2 L41 11.2 L46 12.2 L46 18 Z'],
@@ -298,7 +306,7 @@ function vGlyph(v){const t=VT[v];if(!t)return'';let g;
 function vIcon(v){const t=VT[v];if(!t)return'';return `<span class="vt" title="${t[0]}" aria-hidden="true"><svg viewBox="0 0 48 24">${vGlyph(v)}</svg></span>`}
 const CH=[1,2,3,4,5,6],chName=c=>c===6?'Finita':String(c);
 let flashId=null;
-let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0,x:0},fix:{},v:3},sel=null,q='',zoom=1;
+let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0,x:0},fix:{},v:3,sf:0,sfz:'',sfd:{}},sel=null,q='',zoom=1;
 try{const o=JSON.parse(localStorage.getItem('leonida2')||'{}');if(o.v!==3){o.done={};o.rev={};o.lv=0;o.v=3}Object.assign(S,o)}catch(e){}
 const save=()=>{try{localStorage.setItem('leonida2',JSON.stringify(S))}catch(e){}};
 if(/[?&]tv=1/.test(location.search)||/(AtlanteApp|LeonidaApp)\/.* TV/.test(navigator.userAgent))document.body.classList.add('tv');
@@ -310,10 +318,11 @@ const KEY=d=>d.tags.includes('Serve il clonatore di chiavi')?'clon':d.tags.inclu
 const KF={ora:'Prendibili ora',forse:'Forse serve il clonatore',clon:'Serve il clonatore di chiavi'};
 const RV={si:'Secondo le guide ricompare qui dopo uno o due giorni di gioco: puoi venderla e tornare a prenderla.',covo:'Non torna più: è il bottino di un covo. Se ti piace, registrala invece di venderla. (Se va distrutta prima di registrarla, ricompare quando il covo si ripopola.)',premio:'Non torna più: è un premio. Se ti piace, registrala e tienila con cura.'};
 const lst=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a[a.length-1];
+const ARM=u=>u.some(x=>/arma unica|pistola unica|fucile[^,]*unic|unico Conspiracist|lanciarazzi unico/i.test(x))?' Le armi uniche, una volta raccolte, restano tue: se le perdi le ritrovi nell\'armadietto di Ammu-Nation, per entrambi i personaggi.':'';
 function backTxt(d){const u=d.uv||[];
- if(d.t==='x')return esc(d.rt||'Le guide non dicono se qui cambia qualcosa quando torni.')+(u.length?` Una volta sola: ${esc(lst(u))}.`:'');
- if(d.t==='h')return 'Dopo parecchio tempo il covo si ripopola: tornano guardie, contanti e droga, e puoi rapinarlo di nuovo (se si ricarica anche la cassaforte non è confermato). '+(u.length?`Solo la prima volta: ${esc(lst(u))}.`:'Qui non ci sono oggetti unici.');
- return 'Nessuna guida dice che questa cassaforte si ricarichi: conta su una volta sola.'+(u.length?` In ogni caso ${esc(lst(u))} li prendi una volta sola.`:'')}
+ if(d.t==='x')return esc(d.rt||'Le guide non dicono se qui cambia qualcosa quando torni.')+(u.length?` Una volta sola: ${esc(lst(u))}.`:'')+ARM(u);
+ if(d.t==='h')return 'Dopo parecchio tempo il covo si ripopola: tornano guardie, contanti e droga, e puoi rapinarlo di nuovo (se si ricarica anche la cassaforte non è confermato). '+(u.length?`Solo la prima volta: ${esc(lst(u))}.`:'Qui non ci sono oggetti unici.')+ARM(u);
+ return 'Nessuna guida dice che questa cassaforte si ricarichi: conta su una volta sola.'+(u.length?` In ogni caso ${esc(lst(u))} li prendi una volta sola.`:'')+ARM(u)}
 const kOk=d=>d.t!=='c'||!S.kf||KEY(d)===S.kf;
 const rev=d=>Math.min(top(d),Math.max(S.rev[d.id]||0,S.lv));
 const pending={};
@@ -361,13 +370,32 @@ function card(d){const r=rev(d),c=CAT[d.t].c,mx=top(d);let h='<div class="rv">';
  return `<article class="card${S.done[d.id]?' done':''}${sel===d.id?' sel':''}" id="k-${d.id}" style="--c:${c}">
  <div class="head"><div class="ttl">${d.t==='c'?vIcon(d.v):''}<div><h3>${esc(d.n)}</h3><p class="where">${d.t==='c'&&VT[d.v]?VT[d.v][0]+' · ':''}${esc(d.a)}</p></div></div>
  <button class="chk" data-act="done" data-id="${d.id}" aria-pressed="${!!S.done[d.id]}" aria-label="Segna come trovato">${S.done[d.id]?'✓':''}</button></div>
- <div class="tags">${tags.map(t=>`<span class="tag${/tracker|Sorvegl|verificare|discuss|indicativo|variare|fonte|ricontrollare|clonatore|non torna/i.test(t)&&!/Senza/.test(t)?' warn':''}">${esc(t)}</span>`).join('')}</div>
+ <div class="tags">${tags.map(t=>`<span class="tag${/tracker|Sorvegl|verificare|discuss|indicativo|variare|fonte|ricontrollare|clonatore|non torna|dati di gioco/i.test(t)&&!/Senza/.test(t)?' warn':''}">${esc(t)}</span>`).join('')}</div>
  ${h}<div class="foot"><span class="src">Fonti: ${esc(d.src)}</span>${d.p?`<button class="onmap" data-act="map" data-id="${d.id}">Sulla mappa</button>`:'<span class="src">Non segnato sulla mappa</span>'}</div></article>`}
 function list(){const v=visible();
  $('list').innerHTML=v.length?v.map(card).join(''):'<div class="empty">Nessun risultato con questi filtri.</div>';
  const lk=D.filter(d=>d.t===S.t&&!open(d)).length;
  $('locked').innerHTML=S.lock?(S.ch<6?'<div class="locked">Il resto si sblocca quando vai avanti nella storia.</div>':''):(lk?`<div class="locked">Altri ${lk} luoghi di questa categoria si sbloccano nei prossimi capitoli. Nomi e zone restano coperti.</div>`:'')}
-function all(){controls();stats();marks();list()}
+function all(){controls();stats();marks();list();sfDraw()}
+/* Casseforti a tastierino (dati GTAVIMap di jeanropke): livello separato, spento di partenza, filtrabile per zona. */
+let SF=null,sfLayer=null;
+function loadSF(){if(SF)return Promise.resolve(SF);return fetch('casseforti.json').then(r=>r.json()).then(j=>{SF=j;fpanel();return j}).catch(()=>null)}
+function sfDraw(){if(!map)return;if(!sfLayer){map.createPane('sf').style.zIndex=590;sfLayer=L.layerGroup().addTo(map)}sfLayer.clearLayers();if(!S.sf)return;
+ loadSF().then(j=>{if(!j||!S.sf)return;sfLayer.clearLayers();const g={};
+  for(const c of j.c){if(S.sfz!==''&&String(c[2])!==S.sfz)continue;if(S.hide&&S.sfd[c[3]])continue;const k=c[0]+','+c[1];(g[k]=g[k]||[]).push(c)}
+  for(const k in g){const a=g[k],c=a[0],done=a.every(x=>S.sfd[x[3]]);
+   const m=L.marker(LL(c[0],c[1]),{pane:'sf',title:'Cassaforte con tastierino',alt:'Cassaforte',icon:L.divIcon({className:'',iconSize:[20,20],iconAnchor:[10,10],popupAnchor:[0,-8],html:`<div class="sfm${done?' done':''}">${a.length>1?a.length:''}</div>`})});
+   m.bindPopup(()=>sfPop(a,j),{maxWidth:270,autoPanPaddingTopLeft:[10,70]});sfLayer.addLayer(m)}})}
+function sfCode(c){const k=c[5]?c[5].split('/'):[];
+ if(c[4]==='c')return{t:'Codice nei dati del gioco',v:k.join(' · '),h:'Di solito è fisso: se non funziona, cerca l\'indizio sul posto.'};
+ if(c[4]==='p')return{t:'Codici possibili',v:k.join(' · '),h:'Il gioco ne usa uno di questi: provali in ordine.'};
+ if(c[4]==='r')return{t:'',v:'',h:'Il codice lo decide il gioco a ogni colpo: cercalo sul posto (foglietti, appunti, schermi, guardie a terra) o fattelo dire da un dipendente.'};
+ return{t:'',v:'',h:'Nei dati del gioco non c\'è un codice fisso: cerca un indizio sul posto, fattelo dire da un dipendente o falla saltare (rumoroso).'}}
+function sfPop(a,j){const done=a.every(x=>S.sfd[x[3]]),st=a.some(x=>x[6]);
+ const rows=a.map((c,i)=>{const o=sfCode(c),id='sfc'+c[3];return `<div class="sfr">${a.length>1?`<b>${i+1}.</b> `:''}${o.v?`${o.t}: ${S.lv>=4?`<b class="sfv">${esc(o.v)}</b>`:`<button class="sfshow" data-act="sfshow" data-v="${esc(o.v)}">Mostra codice</button>`} <small>${o.h}</small>`:`<small>${o.h}</small>`}${c[7]?` <small>${esc(c[7])}</small>`:''}</div>`}).join('');
+ return `<div class="pp" style="--c:#d9a400"><div class="t"><div><b>${a.length>1?a.length+' casseforti':'Cassaforte'} con tastierino</b><small>${esc(j.zone[a[0][2]])} · ${st?'punto stimato':'punto dai dati del gioco'}</small></div></div>
+ ${rows}
+ <div class="ppb"><button data-act="sfd" data-k="${a.map(x=>x[3]).join(',')}">${done?'Aperta ✓':'Segna aperta'}</button></div><p class="sfsrc">Posizione e codici: GTAVIMap (jeanropke)</p></div>`}
 /* ---- Mappa interattiva (Leaflet). Coordinate dei luoghi: base del poster 1650x2270, convertite nei pixel
    della mappa a tasselli di gtadb.org (CC BY 4.0) con le costanti TS, ricavate confrontando le due mappe. */
 const TS={sx:1.16225579,sy:1.15610693,tx:637.894473,ty:635.266234};
@@ -469,6 +497,8 @@ function fpanel(){const P=$('fpanel');if(!P)return;
  P.innerHTML=`<h4>Cerca sulla mappa</h4><input type="search" id="fq" placeholder="Nome o quartiere" value="${esc(q)}" aria-label="Cerca sulla mappa">
  <div class="fb"><button data-fall="1">Mostra tutto</button><button data-fall="0">Nascondi tutto</button></div>
  <h4>Categorie</h4>${Object.entries(CAT).map(([k,c])=>`<label style="--c:${c.c}"><i>${k==='c'?`<svg viewBox="0 0 48 24">${vGlyph('sport')}</svg>`:`<svg viewBox="0 0 24 24">${GL[k]}</svg>`}</i><span>${c.n}</span><small>${cnt(k)}</small><input type="checkbox" data-ml="${k}"${S.ml[k]?' checked':''}></label>`).join('')}
+ <h4>Casseforti con tastierino</h4><label style="--c:#d9a400"><i><svg viewBox="0 0 24 24">${GL.s}</svg></i><span>Mostra sulla mappa</span><small>${SF?SF.c.length:''}</small><input type="checkbox" id="fsf"${S.sf?' checked':''}></label>
+ ${S.sf?`<label class="fsel"><span>Zona</span><select id="fsfz"><option value="">Tutte</option>${(SF?SF.zone:[]).map((z,i)=>`<option value="${i}"${S.sfz===String(i)?' selected':''}>${esc(z)} (${SF.c.filter(c=>c[2]===i).length})</option>`).join('')}</select></label><p class="fnote">Posizioni dai dati del gioco (GTAVIMap). Aperte: ${Object.keys(S.sfd).length}.</p>`:''}
  ${S.ml.c?`<h4>Tipo di veicolo</h4><label style="--c:${CAT.c.c}"><i></i><span>Tutti</span><input type="radio" name="fvt" value=""${!S.vt?' checked':''}></label>${vs.map(k=>`<label style="--c:${CAT.c.c}"><i><svg viewBox="0 0 48 24">${vGlyph(k)}</svg></i><span>${VT[k][0]}</span><small>${D.filter(d=>d.t==='c'&&d.v===k&&d.p&&open(d)).length}</small><input type="radio" name="fvt" value="${k}"${S.vt===k?' checked':''}></label>`).join('')}
  <h4>Clonatore di chiavi</h4><label style="--c:${CAT.c.c}"><i></i><span>Tutti</span><input type="radio" name="fkf" value=""${!S.kf?' checked':''}></label>${Object.entries(KF).map(([k,l])=>`<label style="--c:${CAT.c.c}"><i></i><span>${l}</span><small>${D.filter(d=>d.t==='c'&&d.p&&open(d)&&KEY(d)===k).length}</small><input type="radio" name="fkf" value="${k}"${S.kf===k?' checked':''}></label>`).join('')}`:''}
  <h4>Progressi</h4><label><span>Nascondi già trovati</span><input type="checkbox" id="fhide"${S.hide?' checked':''}></label>
@@ -482,17 +512,17 @@ function mapClick(b){
  if(b.id==='zfs'){fs(!$('mapwrap').classList.contains('fs'));return true}
  if(b.id==='mfil'){const o=$('fpanel').hidden;$('fpanel').hidden=!o;b.setAttribute('aria-expanded',o);return true}
  if(b.dataset.fall!=null){const on=b.dataset.fall==='1'?1:0;S.ml={c:on,h:on,s:on,x:on};if(on)S.vt='';save();all();return true}
- if(b.dataset.bk==='exp'){const t='LEONIDA1:'+btoa(unescape(encodeURIComponent(JSON.stringify({done:S.done,rev:S.rev,ch:S.ch,lv:S.lv,fix:S.fix}))));
+ if(b.dataset.bk==='exp'){const t='LEONIDA1:'+btoa(unescape(encodeURIComponent(JSON.stringify({done:S.done,rev:S.rev,ch:S.ch,lv:S.lv,fix:S.fix,sfd:S.sfd}))));
   askText('Il tuo salvataggio','Copia questo testo e incollalo sull\'altro telefono con "Incolla salvataggio". Contiene solo i luoghi trovati, i suggerimenti scoperti e il capitolo.','Copia',t,()=>{if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>toast('Salvataggio copiato.'),()=>{})});return true}
  if(b.dataset.bk==='fix'){const t='POSIZIONI LEONIDA\n'+Object.entries(S.fix).map(([id,[x,y]])=>{const d=D.find(z=>z.id===id);return `${id} | ${x},${y} | ${d?d.n:''}`}).join('\n');
   askText('Le tue posizioni','Copia questo testo e mandalo nella chat di Claude: le posizioni verranno controllate e messe nell\'app per tutti.','Copia',t,()=>{if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>toast('Posizioni copiate.'),()=>{})});return true}
  if(b.dataset.bk==='imp'){askText('Incolla il salvataggio','Incolla qui il testo copiato dall\'altro telefono (inizia con LEONIDA1:).','Carica','',t=>{if(!t||!t.trim())return;
   try{const o=JSON.parse(decodeURIComponent(escape(atob(t.trim().replace(/^LEONIDA1:/,'')))));
-   setTimeout(()=>ask('Sostituire i tuoi progressi?',`Il salvataggio ha ${Object.keys(o.done||{}).length} luoghi trovati, capitolo ${o.ch||1}. I progressi attuali di questo telefono verranno sostituiti.`,'Sì, sostituisci',()=>{S.done=o.done||{};S.rev=o.rev||{};S.ch=o.ch||1;S.lv=o.lv||0;S.fix=o.fix||S.fix||{};save();all();toast('Progressi caricati.')}),50)}
+   setTimeout(()=>ask('Sostituire i tuoi progressi?',`Il salvataggio ha ${Object.keys(o.done||{}).length} luoghi trovati, capitolo ${o.ch||1}. I progressi attuali di questo telefono verranno sostituiti.`,'Sì, sostituisci',()=>{S.done=o.done||{};S.rev=o.rev||{};S.ch=o.ch||1;S.lv=o.lv||0;S.fix=o.fix||S.fix||{};S.sfd=o.sfd||S.sfd||{};save();all();toast('Progressi caricati.')}),50)}
   catch(e){toast('Questo testo non è un salvataggio valido.')}});return true}
  return false}
 document.addEventListener('change',e=>{const t=e.target;if(!t.closest('#fpanel'))return;
- if(t.dataset.ml){S.ml[t.dataset.ml]=t.checked?1:0}else if(t.name==='fvt'){S.vt=t.value}else if(t.name==='fkf'){S.kf=t.value}else if(t.id==='fhide'){S.hide=t.checked}else return;
+ if(t.dataset.ml){S.ml[t.dataset.ml]=t.checked?1:0}else if(t.name==='fvt'){S.vt=t.value}else if(t.name==='fkf'){S.kf=t.value}else if(t.id==='fhide'){S.hide=t.checked}else if(t.id==='fsf'){S.sf=t.checked?1:0;if(S.sf)loadSF();save();fpanel();sfDraw();return}else if(t.id==='fsfz'){S.sfz=t.value;save();sfDraw();return}else return;
  save();all()});
 document.addEventListener('input',e=>{if(e.target.id!=='fq')return;q=e.target.value;$('q').value=q;marks();list()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&$('mapwrap').classList.contains('fs')&&!$('dlg').classList.contains('on'))fs(false)});
@@ -517,6 +547,8 @@ document.addEventListener('click',e=>{
  if(a==='card')return showCard(id);
  if(a==='share')return shareLoc(id);
  if(a==='fix')return startFix(id);
+ if(a==='sfshow'){const v=b.dataset.v;b.outerHTML=`<b class="sfv">${esc(v)}</b>`;return}
+ if(a==='sfd'){const ks=b.dataset.k.split(','),on=!ks.every(k=>S.sfd[k]);ks.forEach(k=>{if(on)S.sfd[k]=1;else delete S.sfd[k]});save();map.closePopup();sfDraw();toast(on?'Segnata come aperta.':'Tolto il segno.');return}
  if(a==='done'){if(S.done[id])delete S.done[id];else S.done[id]=1}
  if(a==='next'){const r=rev(d);if(STEP[r+1].ask)pending[id]=1;else S.rev[id]=r+1}
  if(a==='no')delete pending[id];
