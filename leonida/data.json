@@ -620,8 +620,8 @@
    "n": "Brimstone Golfer",
    "a": "Leaf Links",
    "p": [
-    1272,
-    952
+    1303,
+    973
    ],
    "ch": null,
    "tags": [
@@ -630,10 +630,10 @@
    ],
    "h1": "Una mini hot rod nel garage di una villa vicino al golf.",
    "h2": "Nessuna guardia: basta trovare il garage giusto tra le ville di Leaf Links.",
-   "pos": "Garage di una villa a Leaf Links (una guida meno recente indicava Penmarch Isle).",
+   "pos": "Nel garage di una villa su Delamore Dr, nel sud-est di Leaf Links.",
    "codes": [],
    "vid": null,
-   "src": "Timesaver, AllThings.How, TheBestMods",
+   "src": "Timesaver, AllThings.How, TheBestMods, MetaForge",
    "k": [
     "brimstone golfer"
    ],
@@ -749,8 +749,8 @@
    "n": "Copperheads Gauntlet",
    "a": "Ambrosia",
    "p": [
-    935,
-    838
+    933,
+    753
    ],
    "ch": null,
    "tags": [
@@ -760,10 +760,10 @@
    ],
    "h1": "Chiusa in un garage del paese.",
    "h2": "Il garage ha un allarme normale.",
-   "pos": "In un garage ad Ambrosia.",
+   "pos": "Nel garage di una casetta sul fiume, su Reservoir St, nel nord-est di Ambrosia.",
    "codes": [],
    "vid": null,
-   "src": "TheBestMods, Timesaver",
+   "src": "TheBestMods, Timesaver, MetaForge",
    "k": [
     "copperheads gauntlet",
     "copperhead gauntlet"
@@ -779,8 +779,8 @@
    "n": "Bloodless Jugular",
    "a": "Belville",
    "p": [
-    1090,
-    900
+    1040,
+    852
    ],
    "ch": 3,
    "tags": [
@@ -790,10 +790,10 @@
    ],
    "h1": "Garage accanto a una casa bianca.",
    "h2": "Ti servirà una chiave clonata.",
-   "pos": "Garage vicino a una casa bianca a Belville; serve l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "pos": "Nel garage accanto a una villa bianca su Chastity Ave, nel nord di Belville. Serve l'attrezzo per clonare le chiavi, che ottieni più avanti.",
    "codes": [],
    "vid": null,
-   "src": "TheBestMods, Timesaver",
+   "src": "TheBestMods, Timesaver, MetaForge",
    "k": [
     "bloodless jugular"
    ],
@@ -1089,19 +1089,20 @@
    "n": "Searing Zombie Bobber (moto)",
    "a": "Kelly County (Frogswater)",
    "p": [
-    785,
-    787
+    1085,
+    822
    ],
    "ch": 5,
    "tags": [
-    "Nel covo di una gang"
+    "Nel covo di una gang",
+    "Zona indicativa"
    ],
    "h1": "Una moto in una fattoria trasformata in laboratorio.",
    "h2": "Prendi la strada che esce a nord dal centro di Belville.",
-   "pos": "Farm Fix Meth Lab (Final Chapter).",
+   "pos": "Al piano terra del laboratorio Farm Fix, nella fattoria lungo Chastity Ave, a nord di Belville.",
    "codes": [],
    "vid": null,
-   "src": "CodexHQ, Skycoach",
+   "src": "CodexHQ, Skycoach, MetaForge, Space4Games, Gaming.net",
    "k": [
     "searing zombie bobber",
     "zombie bobber"
@@ -1110,12 +1111,7 @@
     "menzioni": 5,
     "conferme": {}
    },
-   "v": "moto",
-   "lm": [
-    "L4397",
-    0,
-    0
-   ]
+   "v": "moto"
   },
   {
    "t": "c",
@@ -1991,16 +1987,17 @@
    "n": "Laboratorio nella fattoria",
    "a": "Kelly County (Frogswater)",
    "p": [
-    785,
-    787
+    1085,
+    822
    ],
    "ch": 5,
    "tags": [
-    "Gang"
+    "Gang",
+    "Zona indicativa"
    ],
    "h1": "Una fattoria con un laboratorio.",
    "h2": "Covo dei Final Chapter. Il codice è su un blocco note nel laboratorio; la cassaforte è di sopra.",
-   "pos": "Farm Fix Meth Lab (McKittrick Farm).",
+   "pos": "Farm Fix Meth Lab, in una fattoria lungo Chastity Ave a nord di Belville (a est di Ambrosia).",
    "codes": [
     [
      "Cassaforte",
@@ -2009,7 +2006,7 @@
     ]
    ],
    "vid": "d5IYZbd8lpc",
-   "src": "Raiddex, Outputlag",
+   "src": "Raiddex, Outputlag, Space4Games, Gaming.net, MetaForge",
    "k": [
     "farm fix meth lab",
     "farm fix"
@@ -2019,12 +2016,7 @@
     "conferme": {
      "2121": 11
     }
-   },
-   "lm": [
-    "L4397",
-    0,
-    0
-   ]
+   }
   },
   {
    "t": "h",
@@ -3274,8 +3266,8 @@
    "n": "Truffade Thrax personalizzato",
    "a": "Starfish Island",
    "p": [
-    1305,
-    1172
+    1300,
+    1185
    ],
    "ch": 3,
    "tags": [
@@ -3287,7 +3279,7 @@
    "pos": "Garage di una villa nella parte sud di Starfish Island, vicino a Sabal Circle.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.How, IGGM",
+   "src": "AllThings.How, IGGM, MetaForge",
    "k": [
     "thrax",
     "starfish island"
@@ -3378,8 +3370,8 @@
    "n": "Busted Cheater Rebel",
    "a": "Port Gellhorn",
    "p": [
-    500,
-    798
+    484,
+    797
    ],
    "ch": null,
    "tags": [
@@ -3387,10 +3379,10 @@
    ],
    "h1": "Veicolo unico: un pick-up della collezione «Leonida Man». È presso un'abitazione privata.",
    "h2": "Controlla vialetti, cortili e garage delle case.",
-   "pos": "A Port Gellhorn, presso la casa di una coppia di sposini. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Nel cortile di una casa mobile nell'ovest di Port Gellhorn, vicino al parcheggio delle roulotte.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, MetaForge",
    "k": [
     "busted cheater rebel"
    ],
@@ -3860,8 +3852,8 @@
    "n": "Emancipator Stallion",
    "a": "Ambrosia",
    "p": [
-    923,
-    804
+    871,
+    770
    ],
    "ch": null,
    "tags": [
@@ -3869,10 +3861,10 @@
    ],
    "h1": "Veicolo unico: una muscle car della collezione «Ripped & Shredded». È al chiuso, in un garage o un deposito.",
    "h2": "Spesso si entra da una porta laterale.",
-   "pos": "In un garage nei dintorni di Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Nel garage dietro una casa malandata appena a ovest di Ambrosia.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, MetaForge",
    "k": [
     "emancipator stallion"
    ],
@@ -3929,8 +3921,8 @@
    "n": "Gold Rope Infernus",
    "a": "Ambrosia",
    "p": [
-    921,
-    807
+    934,
+    757
    ],
    "ch": null,
    "tags": [
@@ -3938,10 +3930,10 @@
    ],
    "h1": "Veicolo unico: una supercar della collezione «Blinged Up». È presso un'abitazione privata.",
    "h2": "Controlla vialetti, cortili e garage delle case.",
-   "pos": "Davanti a una casa di Ambrosia. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "pos": "Sotto la tettoia di una casetta sull'acqua, su Reservoir St, nel nord-est di Ambrosia.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, MetaForge",
    "k": [
     "gold rope infernus"
    ],
@@ -3975,8 +3967,8 @@
    "n": "Holdout Sungrazer",
    "a": "Ambrosia",
    "p": [
-    927,
-    811
+    873,
+    806
    ],
    "ch": null,
    "tags": [
@@ -3984,10 +3976,10 @@
    ],
    "h1": "Veicolo unico: un'auto della collezione «Retro». È presso un'abitazione privata.",
    "h2": "Controlla vialetti, cortili e garage delle case.",
-   "pos": "Presso una casa accanto all'ampliamento di una fabbrica, ad Ambrosia. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Nel garage della casa \"contro lo zucchero\", appena a sud-ovest di Ambrosia.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, MetaForge",
    "k": [
     "holdout sungrazer"
    ],
@@ -4360,19 +4352,17 @@
    "n": "Red Hot Hustler",
    "a": "Capri",
    "p": [
-    505,
-    1192
+    445,
+    1219
    ],
    "ch": null,
-   "tags": [
-    "Zona indicativa"
-   ],
+   "tags": [],
    "h1": "Veicolo unico: un'auto d'epoca della collezione «Hot Rods». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Presso un hotel sul lungomare di Capri. Il cerchio è centrato sul luogo più probabile (posizione del luogo da gtadb.org): controlla nei dintorni.",
+   "pos": "Nel parcheggio sul retro dell'hotel La Costa, sul lungomare di Capri (Vela Rota Dr).",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, MetaForge, TheClick, gtadb.org",
    "k": [
     "red hot hustler"
    ],
@@ -4381,9 +4371,9 @@
     "hotel"
    ],
    "lm": [
-    "L1729",
-    8,
-    0
+    "L1883",
+    0,
+    3
    ]
   },
   {
@@ -4468,8 +4458,8 @@
    "n": "Cousin Carlo's Akane",
    "a": "Key Lento",
    "p": [
-    958,
-    1838
+    897,
+    1922
    ],
    "ch": null,
    "tags": [
@@ -4477,10 +4467,10 @@
    ],
    "h1": "Veicolo unico: un'auto della collezione «Topper». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Presso una pizzeria di Key Lento. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Davanti alla pizzeria Cousin Carlo's, verso l'estremità sud-ovest di Key Lento.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, MetaForge, TheClick",
    "k": [
     "cousin carlo's akane"
    ],
@@ -4494,8 +4484,8 @@
    "n": "DriveShaft Hustler",
    "a": "Key Lento",
    "p": [
-    970,
-    1814
+    1004,
+    1801
    ],
    "ch": null,
    "tags": [
@@ -4503,10 +4493,10 @@
    ],
    "h1": "Veicolo unico: un'auto d'epoca. È presso un'abitazione privata.",
    "h2": "Controlla vialetti, cortili e garage delle case.",
-   "pos": "A Key Lento, presso la casa di un anziano residente. Il cerchio copre la via residenziale nel nord di Key Lento: controlla le case.",
+   "pos": "Nel giardino davanti a una grande casa su Dolphin Dr, nella parte est di Key Lento (la stessa via della Coquette).",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, MetaForge",
    "k": [
     "driveshaft hustler"
    ],
@@ -4639,22 +4629,19 @@
     1862
    ],
    "ch": null,
-   "tags": [],
+   "tags": [
+    "Zona indicativa"
+   ],
    "h1": "Veicolo unico: un furgone della collezione «Fine Art». È all'aperto, da qualche parte nel quartiere.",
    "h2": "Gira con calma per le strade della zona.",
-   "pos": "Presso l'officina per barche del porticciolo di Key Lento. Il segnaposto è sull'officina (posizione del luogo da gtadb.org).",
+   "pos": "In un magazzino privato di un'officina per barche a Key Lento (aprirlo fa scattare l'allarme). Le guide non sono d'accordo su quale: il porticciolo a ovest o la costa est.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, MetaForge",
    "k": [
     "tropic dawn youga"
    ],
-   "v": "furgone",
-   "lm": [
-    "L1421",
-    0,
-    0
-   ]
+   "v": "furgone"
   },
   {
    "t": "c",
@@ -5037,8 +5024,8 @@
    "n": "Elven Queen Youga",
    "a": "Gellhorn",
    "p": [
-    567,
-    1004
+    489,
+    1128
    ],
    "ch": null,
    "tags": [
@@ -5046,10 +5033,10 @@
    ],
    "h1": "Veicolo unico: un furgone. È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Davanti a una casa delle feste vicino al Gellhorn Raceway. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Accanto a una recinzione su una strada laterale vicino a Fort Acid, nell'ovest della South Kelly County.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, MetaForge",
    "k": [
     "elven queen youga"
    ],
@@ -5774,8 +5761,8 @@
    "n": "Class Act Comet",
    "a": "Starfish Island",
    "p": [
-    1290,
-    1157
+    1281,
+    1181
    ],
    "ch": null,
    "tags": [
@@ -5783,10 +5770,10 @@
    ],
    "h1": "Veicolo unico: un'auto sportiva. È presso un'abitazione privata.",
    "h2": "Controlla vialetti, cortili e garage delle case.",
-   "pos": "Presso una villa di Starfish Island. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "pos": "Nel vialetto di una villa con due portoni del garage, nel sud-ovest di Starfish Island.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, MetaForge",
    "k": [
     "class act comet"
    ],
@@ -6007,23 +5994,26 @@
    "n": "Finns Reclaimer",
    "a": "Millport",
    "p": [
-    1077,
-    530
+    1082,
+    459
    ],
    "ch": null,
-   "tags": [
-    "Zona indicativa"
-   ],
+   "tags": [],
    "h1": "Veicolo unico: un pick-up della collezione «Leonida Man». È all'aperto, da qualche parte nel quartiere.",
    "h2": "Gira con calma per le strade della zona.",
-   "pos": "A bordo strada a Millport. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Accanto all'insegna del Finns Diner, sulla strada del Lake Tallaloko (est della Lummox County).",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, MetaForge, gtadb.org",
    "k": [
     "finns reclaimer"
    ],
-   "v": "pickup"
+   "v": "pickup",
+   "lm": [
+    "L835",
+    2,
+    2
+   ]
   },
   {
    "t": "c",
@@ -6878,8 +6868,8 @@
    "n": "Beach Candy Bobcat",
    "a": "Bobcat Key",
    "p": [
-    538,
-    1457
+    505,
+    1348
    ],
    "ch": null,
    "tags": [
@@ -6887,10 +6877,10 @@
    ],
    "h1": "Veicolo unico: un pick-up della collezione «Girlypop». È all'aperto, da qualche parte nel quartiere.",
    "h2": "Gira con calma per le strade della zona.",
-   "pos": "In un piazzale di Bobcat Key. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Nel parcheggio di Bobcat Bight, nella parte nord di Bobcat Key. Serve l'attrezzo per clonare le chiavi.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, MetaForge, TheClick",
    "k": [
     "beach candy bobcat"
    ],
@@ -7072,19 +7062,17 @@
    "n": "Cherry Popper Boxville",
    "a": "Grassrivers",
    "p": [
-    734,
-    1512
+    775,
+    1496
    ],
    "ch": null,
-   "tags": [
-    "Zona indicativa"
-   ],
+   "tags": [],
    "h1": "Veicolo unico: un furgone della collezione «Topper». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Presso una pasticceria di Grassrivers. Il segnaposto indica il quartiere, non il punto esatto.",
+   "pos": "Davanti alla gelateria Cherry Popper, all'incrocio tra Sweetbay Rd e Seabell Ave (Grassrivers).",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, MetaForge, gtadb.org",
    "k": [
     "cherry popper boxville"
    ],
@@ -7092,6 +7080,11 @@
    "lk": [
     "dessert",
     "shop"
+   ],
+   "lm": [
+    "L4485",
+    0,
+    2
    ]
   },
   {
@@ -7878,15 +7871,13 @@
     708
    ],
    "ch": null,
-   "tags": [
-    "Zona indicativa"
-   ],
+   "tags": [],
    "h1": "Veicolo unico: un SUV della collezione «Patriot». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "Al Thrillbilly Mud Club. Il cerchio sulla mappa copre l'area del luogo indicato (posizione del luogo da gtadb.org).",
+   "pos": "Sul tetto del bar del Thrillbilly Mud Club.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, MetaForge, gtadb.org",
    "k": [
     "beer monster marshall"
    ],
@@ -7928,23 +7919,26 @@
    "n": "Valiant Tempesta",
    "a": "Vice Beach",
    "p": [
-    1415,
-    1110
+    1406,
+    1063
    ],
    "ch": null,
-   "tags": [
-    "Zona indicativa"
-   ],
+   "tags": [],
    "h1": "Veicolo unico: una supercar della collezione «Law & Order». È presso un locale, un negozio o un luogo pubblico.",
    "h2": "Guarda nei parcheggi e sul retro degli edifici.",
-   "pos": "A un evento di reclutamento della polizia a Vice Beach. Il segnaposto indica il quartiere, non il punto esatto. Se è chiusa a chiave, ti servirà l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "pos": "Nel cortile del Vice Museum of Art, nel sud di Washington Beach.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta",
+   "src": "AllThings.how, Gameta, MetaForge, gtadb.org",
    "k": [
     "valiant tempesta"
    ],
-   "v": "super"
+   "v": "super",
+   "lm": [
+    "L85",
+    0,
+    0
+   ]
   },
   {
    "t": "c",
