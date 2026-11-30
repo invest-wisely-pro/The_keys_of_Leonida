@@ -74,7 +74,7 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .fpanel input{width:20px;height:20px;accent-color:var(--coral)}
 .fpanel .fsel select{flex:1;min-height:34px;border-radius:8px;background:#2a2342;color:#fff;border:1px solid #ffffff33;font-size:14px}.fpanel .fnote{margin:6px 0 10px;font-size:12.5px;color:#b9adc8}
 .sfm{width:20px;height:20px;border-radius:6px;background:#d9a400;border:2px solid #1d1830;box-shadow:0 1px 4px #0008;display:grid;place-items:center;font:700 11px/1 system-ui,sans-serif;color:#1d1830}.sfm.done{background:#7d7790;opacity:.75}.sfm:empty::after{content:"";width:6px;height:6px;border-radius:50%;border:2px solid #1d1830}
-.sfsrc{margin:6px 0 0;font-size:11.5px;color:#7d7790}.sfr{margin:6px 0;font-size:14px;line-height:1.4}.sfr small{display:block;color:#6d6378;font-size:12.5px}.sfv{font:700 16px ui-monospace,monospace;letter-spacing:.06em}.sfshow{border:1px solid #d9a400;background:#fff6dc;color:#5c4400;border-radius:8px;padding:3px 10px;font-weight:700;cursor:pointer}
+.sfsrc{margin:6px 0 0;font-size:11.5px;color:#7d7790}.exm{width:14px;height:14px;border-radius:50%;background:var(--c);border:2px solid #fff;box-shadow:0 1px 3px #0009}.exm.done{background:#9a93a8;opacity:.7}.wpm{width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid var(--c);display:grid;place-items:center;font:800 11px/1 system-ui,sans-serif;color:#1d1830;box-shadow:0 1px 4px #0007}.sfr{margin:6px 0;font-size:14px;line-height:1.4}.sfr small{display:block;color:#6d6378;font-size:12.5px}.sfv{font:700 16px ui-monospace,monospace;letter-spacing:.06em}.sfshow{border:1px solid #d9a400;background:#fff6dc;color:#5c4400;border-radius:8px;padding:3px 10px;font-weight:700;cursor:pointer}
 .fpanel .fb{display:flex;gap:6px;margin:4px 0 10px}.fpanel .fb button{flex:1;min-height:36px;border-radius:9px;border:1px solid #ffffff33;background:none;color:#fff;font-weight:700;cursor:pointer}
 .zoomc{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px;z-index:5}
 .zoomc button{width:44px;height:44px;border-radius:12px;border:1px solid #0002;background:#fffffff0;color:#221a33;font-weight:700;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 2px 8px #0003;display:grid;place-items:center}
@@ -306,7 +306,7 @@ function vGlyph(v){const t=VT[v];if(!t)return'';let g;
 function vIcon(v){const t=VT[v];if(!t)return'';return `<span class="vt" title="${t[0]}" aria-hidden="true"><svg viewBox="0 0 48 24">${vGlyph(v)}</svg></span>`}
 const CH=[1,2,3,4,5,6],chName=c=>c===6?'Finita':String(c);
 let flashId=null;
-let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0,x:0},fix:{},v:3,sf:0,sfz:'',sfd:{}},sel=null,q='',zoom=1;
+let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0,x:0},fix:{},v:3,sf:0,sfz:'',sfd:{},cg:'',cz:'',cd:{}},sel=null,q='',zoom=1;
 try{const o=JSON.parse(localStorage.getItem('leonida2')||'{}');if(o.v!==3){o.done={};o.rev={};o.lv=0;o.v=3}Object.assign(S,o)}catch(e){}
 const save=()=>{try{localStorage.setItem('leonida2',JSON.stringify(S))}catch(e){}};
 if(/[?&]tv=1/.test(location.search)||/(AtlanteApp|LeonidaApp)\/.* TV/.test(navigator.userAgent))document.body.classList.add('tv');
@@ -376,7 +376,15 @@ function list(){const v=visible();
  $('list').innerHTML=v.length?v.map(card).join(''):'<div class="empty">Nessun risultato con questi filtri.</div>';
  const lk=D.filter(d=>d.t===S.t&&!open(d)).length;
  $('locked').innerHTML=S.lock?(S.ch<6?'<div class="locked">Il resto si sblocca quando vai avanti nella storia.</div>':''):(lk?`<div class="locked">Altri ${lk} luoghi di questa categoria si sbloccano nei prossimi capitoli. Nomi e zone restano coperti.</div>`:'')}
-function all(){controls();stats();marks();list();sfDraw()}
+function all(){controls();stats();marks();list();sfDraw();exDraw()}
+/* Collezionabili, scansioni, attività ed eventi casuali (dati GTAVIMap): un gruppo alla volta, spento di partenza. */
+let EX=null,exLayer=null;const EXC={'Collezionabili':'#3a86ff','Scansioni WAiNK':'#8338ec','Attività':'#fb5607','Eventi casuali':'#2a9d8f'};
+function loadEX(){if(EX)return Promise.resolve(EX);return fetch('extra.json').then(r=>r.json()).then(j=>{EX=j;fpanel();return j}).catch(()=>null)}
+function exDraw(){if(!map)return;if(!exLayer){map.createPane('ex').style.zIndex=585;exLayer=L.layerGroup().addTo(map)}exLayer.clearLayers();if(S.cg==='')return;
+ loadEX().then(j=>{if(!j||S.cg==='')return;exLayer.clearLayers();const gi=+S.cg,g=j.gruppi[gi];if(!g)return;const col=EXC[g.sez]||'#555';
+  for(const c of j.p){if(c[2]!==gi)continue;if(S.cz!==''&&String(c[3])!==S.cz)continue;if(S.hide&&S.cd[c[5]])continue;
+   const m=L.marker(LL(c[0],c[1]),{pane:'ex',title:c[4]||g.nome,alt:c[4]||g.nome,icon:L.divIcon({className:'',iconSize:[16,16],iconAnchor:[8,8],popupAnchor:[0,-6],html:`<div class="exm${S.cd[c[5]]?' done':''}" style="--c:${col}"></div>`})});
+   m.bindPopup(()=>{const d=S.cd[c[5]];return `<div class="pp" style="--c:${col}"><div class="t"><div><b>${esc(c[4]||g.nome)}</b><small>${esc(g.nome)} · ${esc(j.zone[c[3]])}</small></div></div>${g.nota?`<p class="ph">${esc(g.nota)}</p>`:''}<div class="ppb"><button data-act="exd" data-k="${c[5]}">${d?'Fatto ✓':'Segna fatto'}</button></div><p class="sfsrc">Posizione: GTAVIMap (jeanropke). Alcuni potrebbero essere disponibili solo più avanti.</p></div>`},{maxWidth:270,autoPanPaddingTopLeft:[10,70]});exLayer.addLayer(m)}})}
 /* Casseforti a tastierino (dati GTAVIMap di jeanropke): livello separato, spento di partenza, filtrabile per zona. */
 let SF=null,sfLayer=null;
 function loadSF(){if(SF)return Promise.resolve(SF);return fetch('casseforti.json').then(r=>r.json()).then(j=>{SF=j;fpanel();return j}).catch(()=>null)}
@@ -430,7 +438,7 @@ function initMap(){if(map||!window.L)return;
  lblLayer=L.layerGroup(LBL.map(([n,x,y,b])=>L.marker(LL(x,y),{pane:'lbl',interactive:false,keyboard:false,icon:L.divIcon({className:'lbi',iconSize:[0,0],html:`<span class="lb${b?' big':''}">${n}</span>`})})));
  areaLayer=L.layerGroup().addTo(map);markLayer=L.layerGroup().addTo(map);
  map.on('click',onMapPick);
- map.on('zoomend',()=>{zcls();marks(!!(sel&&mk[sel]&&mk[sel].isPopupOpen&&mk[sel].isPopupOpen()))});map.on('popupclose',()=>{if(!rebuilding){sel=null;markSel();if(selArea){areaLayer.removeLayer(selArea);selArea=null}}});
+ map.on('zoomend',()=>{zcls();marks(!!(sel&&mk[sel]&&mk[sel].isPopupOpen&&mk[sel].isPopupOpen()))});map.on('popupclose',()=>{if(!rebuilding){sel=null;markSel();if(wpLayer)wpLayer.clearLayers();if(selArea){areaLayer.removeLayer(selArea);selArea=null}}});
  setMode();map.fitBounds(ISL);zcls();
  addEventListener('resize',()=>map.invalidateSize())}
 function zcls(){const z=map.getZoom(),c=map.getContainer().classList;c.toggle('zs',z<.25);c.toggle('zf',z<1.25)}
@@ -459,10 +467,12 @@ function marks(reopen){if(!map)return;selArea=null;rebuilding=true;markLayer.cle
   const m=L.marker(ll,{title:d.n,alt:d.n,riseOnHover:true,zIndexOffset:sel===d.id?1000:0,
    icon:L.divIcon({className:'',iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-12],html:`<div class="mk${ex?'':' ap'}${S.done[d.id]?' done':''}${sel===d.id?' sel':''}" style="--c:${c}">${glyph(d)}</div>`})});
   m.bindPopup(()=>popHtml(d),{maxWidth:290,autoPanPaddingTopLeft:[10,70],autoPanPaddingBottomRight:[60,20]});
-  m.on('click',()=>{if(fixId){fixId=null;map.getContainer().classList.remove('picking');toast('Annullato.')}sel=d.id;markSel();if(!ex)drawSelArea()});mk[d.id]=m;markLayer.addLayer(m)}
- drawSelArea();
+  m.on('click',()=>{if(fixId){fixId=null;map.getContainer().classList.remove('picking');toast('Annullato.')}sel=d.id;markSel();if(!ex)drawSelArea();drawWp()});mk[d.id]=m;markLayer.addLayer(m)}
+ drawSelArea();drawWp();
  if(reopen&&sel&&mk[sel])mk[sel].openPopup()}
-let selArea=null;
+let selArea=null,wpLayer=null;
+function drawWp(){if(!map)return;if(!wpLayer)wpLayer=L.layerGroup().addTo(map);wpLayer.clearLayers();const d=sel&&D.find(x=>x.id===sel);if(!d||!d.wp||rev(d)<3)return;
+ const c=CAT[d.t].c;d.wp.forEach(([x,y,l],i)=>wpLayer.addLayer(L.marker(LL(x,y),{title:l,alt:l,keyboard:false,zIndexOffset:900,icon:L.divIcon({className:'',iconSize:[24,24],iconAnchor:[12,12],html:`<div class="wpm" style="--c:${c}">${/^\d+/.test(l)?l.match(/^\d+/)[0]:/^Inizio/.test(l)?'▶':/^Fine/.test(l)?'★':i+1}</div>`})}).bindTooltip(esc(l),{direction:'top',offset:[0,-10]})))}
 function drawSelArea(){if(selArea){areaLayer.removeLayer(selArea);selArea=null}const d=sel&&D.find(x=>x.id===sel);if(!d||!mk[sel])return;const[,,ex]=pt(d);if(ex)return;const c=CAT[d.t].c;
  selArea=L.circle(mk[sel].getLatLng(),{radius:10.8,color:c,weight:2.5,opacity:.95,dashArray:'6 5',fillColor:c,fillOpacity:.18,interactive:false});areaLayer.addLayer(selArea)}
 function markSel(){for(const id in mk){const e=mk[id].getElement();if(e)e.querySelector('.mk').classList.toggle('sel',id===sel);mk[id].setZIndexOffset(id===sel?1000:0)}
@@ -474,7 +484,8 @@ function focusPin(id){const d=D.find(x=>x.id===id);if(!d||!d.p||!map)return;
  if(S.hide&&S.done[id]){S.hide=false;save();controls()}
  sel=id;marks();markSel();const[x,y]=pt(d);
  if(innerWidth<=960&&!$('mapwrap').classList.contains('fs'))$('mapwrap').scrollIntoView({behavior:'smooth',block:'start'});
- map.flyTo(LL(x*16.5,y*22.7),Math.max(map.getZoom(),S.mm==='det'&&!tilesBad?3.5:1.75),{duration:.9});
+ if(d.wp&&rev(d)>=3)map.flyToBounds(L.latLngBounds([LL(x*16.5,y*22.7),...d.wp.map(w=>LL(w[0],w[1]))]).pad(.15),{duration:.9,maxZoom:S.mm==='det'&&!tilesBad?3.5:1.75});
+ else map.flyTo(LL(x*16.5,y*22.7),Math.max(map.getZoom(),S.mm==='det'&&!tilesBad?3.5:1.75),{duration:.9});
  map.once('moveend',()=>{if(mk[id])mk[id].openPopup()})}
 function showCard(id){const d=D.find(x=>x.id===id);if(!d)return;if($('mapwrap').classList.contains('fs'))fs(false);
  if(d.t!==S.t){S.t=d.t;save();controls();stats();list()}if(!$('k-'+id)){q='';$('q').value='';list()}sel=id;markSel();openCard(id)}
@@ -499,6 +510,8 @@ function fpanel(){const P=$('fpanel');if(!P)return;
  <h4>Categorie</h4>${Object.entries(CAT).map(([k,c])=>`<label style="--c:${c.c}"><i>${k==='c'?`<svg viewBox="0 0 48 24">${vGlyph('sport')}</svg>`:`<svg viewBox="0 0 24 24">${GL[k]}</svg>`}</i><span>${c.n}</span><small>${cnt(k)}</small><input type="checkbox" data-ml="${k}"${S.ml[k]?' checked':''}></label>`).join('')}
  <h4>Casseforti con tastierino</h4><label style="--c:#d9a400"><i><svg viewBox="0 0 24 24">${GL.s}</svg></i><span>Mostra sulla mappa</span><small>${SF?SF.c.length:''}</small><input type="checkbox" id="fsf"${S.sf?' checked':''}></label>
  ${S.sf?`<label class="fsel"><span>Zona</span><select id="fsfz"><option value="">Tutte</option>${(SF?SF.zone:[]).map((z,i)=>`<option value="${i}"${S.sfz===String(i)?' selected':''}>${esc(z)} (${SF.c.filter(c=>c[2]===i).length})</option>`).join('')}</select></label><p class="fnote">Posizioni dai dati del gioco (GTAVIMap). Aperte: ${Object.keys(S.sfd).length}.</p>`:''}
+ <h4>Collezionabili e attività</h4><label class="fsel"><span>Mostra</span><select id="fcg"><option value="">Nessuno</option>${EX?Object.keys(EXC).map(z=>`<optgroup label="${esc(z)}">${EX.gruppi.map((g,i)=>g.sez===z?`<option value="${i}"${S.cg===String(i)?' selected':''}>${esc(g.nome)} (${g.n})</option>`:'').join('')}</optgroup>`).join(''):(S.cg!==''?'<option selected>…</option>':'<option value="load">Carica l\'elenco…</option>')}</select></label>
+ ${S.cg!==''&&EX?`<label class="fsel"><span>Zona</span><select id="fcz"><option value="">Tutte</option>${EX.zone.map((z,i)=>`<option value="${i}"${S.cz===String(i)?' selected':''}>${esc(z)}</option>`).join('')}</select></label><p class="fnote">${esc(EX.gruppi[+S.cg].nota||'')} Posizioni dai dati del gioco (GTAVIMap). Fatti: ${EX.p.filter(c=>c[2]===+S.cg&&S.cd[c[5]]).length} su ${EX.gruppi[+S.cg].n}.</p>`:''}
  ${S.ml.c?`<h4>Tipo di veicolo</h4><label style="--c:${CAT.c.c}"><i></i><span>Tutti</span><input type="radio" name="fvt" value=""${!S.vt?' checked':''}></label>${vs.map(k=>`<label style="--c:${CAT.c.c}"><i><svg viewBox="0 0 48 24">${vGlyph(k)}</svg></i><span>${VT[k][0]}</span><small>${D.filter(d=>d.t==='c'&&d.v===k&&d.p&&open(d)).length}</small><input type="radio" name="fvt" value="${k}"${S.vt===k?' checked':''}></label>`).join('')}
  <h4>Clonatore di chiavi</h4><label style="--c:${CAT.c.c}"><i></i><span>Tutti</span><input type="radio" name="fkf" value=""${!S.kf?' checked':''}></label>${Object.entries(KF).map(([k,l])=>`<label style="--c:${CAT.c.c}"><i></i><span>${l}</span><small>${D.filter(d=>d.t==='c'&&d.p&&open(d)&&KEY(d)===k).length}</small><input type="radio" name="fkf" value="${k}"${S.kf===k?' checked':''}></label>`).join('')}`:''}
  <h4>Progressi</h4><label><span>Nascondi già trovati</span><input type="checkbox" id="fhide"${S.hide?' checked':''}></label>
@@ -510,19 +523,19 @@ function mapClick(b){
  if(b.id==='zin'){map.zoomIn();return true}if(b.id==='zout'){map.zoomOut();return true}
  if(b.id==='zall'){map.closePopup();map.flyToBounds(ISL,{duration:.7});return true}
  if(b.id==='zfs'){fs(!$('mapwrap').classList.contains('fs'));return true}
- if(b.id==='mfil'){const o=$('fpanel').hidden;$('fpanel').hidden=!o;b.setAttribute('aria-expanded',o);return true}
+ if(b.id==='mfil'){const o=$('fpanel').hidden;$('fpanel').hidden=!o;b.setAttribute('aria-expanded',o);if(o){loadEX();loadSF()}return true}
  if(b.dataset.fall!=null){const on=b.dataset.fall==='1'?1:0;S.ml={c:on,h:on,s:on,x:on};if(on)S.vt='';save();all();return true}
- if(b.dataset.bk==='exp'){const t='LEONIDA1:'+btoa(unescape(encodeURIComponent(JSON.stringify({done:S.done,rev:S.rev,ch:S.ch,lv:S.lv,fix:S.fix,sfd:S.sfd}))));
+ if(b.dataset.bk==='exp'){const t='LEONIDA1:'+btoa(unescape(encodeURIComponent(JSON.stringify({done:S.done,rev:S.rev,ch:S.ch,lv:S.lv,fix:S.fix,sfd:S.sfd,cd:S.cd}))));
   askText('Il tuo salvataggio','Copia questo testo e incollalo sull\'altro telefono con "Incolla salvataggio". Contiene solo i luoghi trovati, i suggerimenti scoperti e il capitolo.','Copia',t,()=>{if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>toast('Salvataggio copiato.'),()=>{})});return true}
  if(b.dataset.bk==='fix'){const t='POSIZIONI LEONIDA\n'+Object.entries(S.fix).map(([id,[x,y]])=>{const d=D.find(z=>z.id===id);return `${id} | ${x},${y} | ${d?d.n:''}`}).join('\n');
   askText('Le tue posizioni','Copia questo testo e mandalo nella chat di Claude: le posizioni verranno controllate e messe nell\'app per tutti.','Copia',t,()=>{if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>toast('Posizioni copiate.'),()=>{})});return true}
  if(b.dataset.bk==='imp'){askText('Incolla il salvataggio','Incolla qui il testo copiato dall\'altro telefono (inizia con LEONIDA1:).','Carica','',t=>{if(!t||!t.trim())return;
   try{const o=JSON.parse(decodeURIComponent(escape(atob(t.trim().replace(/^LEONIDA1:/,'')))));
-   setTimeout(()=>ask('Sostituire i tuoi progressi?',`Il salvataggio ha ${Object.keys(o.done||{}).length} luoghi trovati, capitolo ${o.ch||1}. I progressi attuali di questo telefono verranno sostituiti.`,'Sì, sostituisci',()=>{S.done=o.done||{};S.rev=o.rev||{};S.ch=o.ch||1;S.lv=o.lv||0;S.fix=o.fix||S.fix||{};S.sfd=o.sfd||S.sfd||{};save();all();toast('Progressi caricati.')}),50)}
+   setTimeout(()=>ask('Sostituire i tuoi progressi?',`Il salvataggio ha ${Object.keys(o.done||{}).length} luoghi trovati, capitolo ${o.ch||1}. I progressi attuali di questo telefono verranno sostituiti.`,'Sì, sostituisci',()=>{S.done=o.done||{};S.rev=o.rev||{};S.ch=o.ch||1;S.lv=o.lv||0;S.fix=o.fix||S.fix||{};S.sfd=o.sfd||S.sfd||{};S.cd=o.cd||S.cd||{};save();all();toast('Progressi caricati.')}),50)}
   catch(e){toast('Questo testo non è un salvataggio valido.')}});return true}
  return false}
 document.addEventListener('change',e=>{const t=e.target;if(!t.closest('#fpanel'))return;
- if(t.dataset.ml){S.ml[t.dataset.ml]=t.checked?1:0}else if(t.name==='fvt'){S.vt=t.value}else if(t.name==='fkf'){S.kf=t.value}else if(t.id==='fhide'){S.hide=t.checked}else if(t.id==='fsf'){S.sf=t.checked?1:0;if(S.sf)loadSF();save();fpanel();sfDraw();return}else if(t.id==='fsfz'){S.sfz=t.value;save();sfDraw();return}else return;
+ if(t.dataset.ml){S.ml[t.dataset.ml]=t.checked?1:0}else if(t.name==='fvt'){S.vt=t.value}else if(t.name==='fkf'){S.kf=t.value}else if(t.id==='fhide'){S.hide=t.checked}else if(t.id==='fsf'){S.sf=t.checked?1:0;if(S.sf)loadSF();save();fpanel();sfDraw();return}else if(t.id==='fsfz'){S.sfz=t.value;save();sfDraw();return}else if(t.id==='fcg'){if(t.value==='load'){loadEX();return}S.cg=t.value;save();loadEX().then(()=>{fpanel();exDraw()});return}else if(t.id==='fcz'){S.cz=t.value;save();exDraw();return}else return;
  save();all()});
 document.addEventListener('input',e=>{if(e.target.id!=='fq')return;q=e.target.value;$('q').value=q;marks();list()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&$('mapwrap').classList.contains('fs')&&!$('dlg').classList.contains('on'))fs(false)});
@@ -548,6 +561,7 @@ document.addEventListener('click',e=>{
  if(a==='share')return shareLoc(id);
  if(a==='fix')return startFix(id);
  if(a==='sfshow'){const v=b.dataset.v;b.outerHTML=`<b class="sfv">${esc(v)}</b>`;return}
+ if(a==='exd'){const k=b.dataset.k;if(S.cd[k])delete S.cd[k];else S.cd[k]=1;save();map.closePopup();exDraw();toast(S.cd[k]?'Segnato come fatto.':'Tolto il segno.');return}
  if(a==='sfd'){const ks=b.dataset.k.split(','),on=!ks.every(k=>S.sfd[k]);ks.forEach(k=>{if(on)S.sfd[k]=1;else delete S.sfd[k]});save();map.closePopup();sfDraw();toast(on?'Segnata come aperta.':'Tolto il segno.');return}
  if(a==='done'){if(S.done[id])delete S.done[id];else S.done[id]=1}
  if(a==='next'){const r=rev(d);if(STEP[r+1].ask)pending[id]=1;else S.rev[id]=r+1}

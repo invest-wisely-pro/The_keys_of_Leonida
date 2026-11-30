@@ -3145,7 +3145,7 @@
    ],
    "h1": "Una torre antincendio nel parco nazionale.",
    "h2": "Sali in cima: nella cabina c'è un biglietto viola su una bacheca.",
-   "pos": "Capanno ai piedi della torre, con tastierino.",
+   "pos": "Capanno ai piedi della torre, con tastierino. Nei dati del gioco c'è una torre antincendio con capanno da esplorare vicino a Moreau: potrebbe essere questa (vedi «Misteri di Moreau» tra i luoghi segreti).",
    "codes": [
     [
      "Capanno",
@@ -3180,7 +3180,7 @@
    ],
    "h1": "Un bunker segreto su un'isola raggiungibile solo dall'acqua.",
    "h2": "Il mistero parte da uno sconosciuto al memoriale di guerra di Vice City. Dentro, rispondi al telefono e riordina le cifre secondo il \"Protocollo Due\".",
-   "pos": "Bunker su Sharktooth Island, a nord di Waning Sands. Una seconda botola è nel bosco di Big Pine. Premi: un mezzo blindato e una pistola d'epoca. Punto esatto: posizione nei dati del gioco (GTAVIMap), nella zona indicata dalle guide.",
+   "pos": "Bunker su Sharktooth Island, a nord di Waning Sands. Una seconda botola è nel bosco di Big Pine. Premi: un mezzo blindato e una pistola d'epoca. Punto esatto: posizione nei dati del gioco (GTAVIMap), nella zona indicata dalle guide. Il percorso completo è segnato sulla mappa: memoriale Friends of Freedom a Downtown (parla con Jose Bermudez, poi ascolta la registrazione in un appartamento di Little Cuba), bunker di Sharktooth, botola sull'albero a Big Pine.",
    "codes": [
     [
      "Porta bunker",
@@ -3216,7 +3216,24 @@
     "mezzo blindato",
     "pistola d'epoca"
    ],
-   "jr": "native_safe_7b3dda4905f817bd"
+   "jr": "native_safe_7b3dda4905f817bd",
+   "wp": [
+    [
+     1174,
+     1231,
+     "1 · Memoriale (inizio)"
+    ],
+    [
+     1228,
+     650,
+     "2 · Bunker di Sharktooth"
+    ],
+    [
+     606,
+     1395,
+     "3 · Botola di Big Pine"
+    ]
+   ]
   },
   {
    "t": "s",
@@ -8710,15 +8727,27 @@
    ],
    "h1": "Di notte, in campagna a est di Port Gellhorn, qualcuno ha lasciato l'auto sul ciglio della strada.",
    "h2": "Vieni dopo le due di notte e da solo. Se trovi un'auto con i fari che lampeggiano, segui il sentiero nel bosco.",
-   "pos": "Kelly County, strada sterrata a nord-ovest del motel sulla Historic Route 628, dopo le 2:00 e senza compagni. Cerca l'auto con i fari che lampeggiano e segui il sentiero nel bosco fino alla luce in cielo. Porta a termine l'incontro per il trofeo \"The Truth Is Out There\".",
+   "pos": "Kelly County, strada sterrata a nord-ovest del motel sulla Historic Route 628, dopo le 2:00 e senza compagni. Cerca l'auto con i fari che lampeggiano e segui il sentiero nel bosco fino alla luce in cielo. Porta a termine l'incontro per il trofeo \"The Truth Is Out There\". Nei dati del gioco (GTAVIMap) i punti dell'auto abbandonata sono due, entrambi in Kelly County: sono segnati sulla mappa quando apri questo luogo.",
    "codes": [],
    "vid": null,
-   "src": "PowerPyx, Beebom, GamesFuze, beatcop, games.gg",
+   "src": "PowerPyx, Beebom, GamesFuze, beatcop, games.gg, GTAVIMap (jeanropke)",
    "k": [
     "ufo",
     "the truth is out there"
    ],
-   "rt": "Non è garantito: se l'auto non c'è, allontanati e torna più tardi. Il trofeo si ottiene una volta."
+   "rt": "Non è garantito: se l'auto non c'è, allontanati e torna più tardi. Il trofeo si ottiene una volta.",
+   "wp": [
+    [
+     606,
+     607,
+     "Auto abbandonata (dati del gioco)"
+    ],
+    [
+     552,
+     1088,
+     "Auto abbandonata, sud di Gellhorn (dati del gioco)"
+    ]
+   ]
   },
   {
    "t": "x",
@@ -8766,10 +8795,10 @@
    ],
    "h1": "Se resti in mare senza barca, qualcuno di molto peloso potrebbe venire a salvarti.",
    "h2": "Quando ti soccorre, non scendere dalla moto d'acqua: ti porta su un'isola piena di cani e ti fa trovare un portafoglio.",
-   "pos": "Gambit Bay, vicino a Key Lento: resta in acqua senza barca finché arriva il cane sulla moto d'acqua. Sali e non scendere finché non si ferma sulla spiaggia dell'isola dei cani; seguilo dove abbaia e raccogli il portafoglio.",
+   "pos": "Gambit Bay, vicino a Key Lento: resta in acqua senza barca finché arriva il cane sulla moto d'acqua. Sali e non scendere finché non si ferma sulla spiaggia dell'isola dei cani; seguilo dove abbaia e raccogli il portafoglio. Nei dati del gioco ci sono 8 isole dove il cane può portarti: sono segnate sulla mappa quando apri questo luogo.",
    "codes": [],
    "vid": null,
-   "src": "GamesFuze, games.gg, Guided.news, GamesHorizon, Gfinity",
+   "src": "GamesFuze, games.gg, Guided.news, GamesHorizon, Gfinity, GTAVIMap (jeanropke)",
    "k": [
     "cool dog",
     "lucky dog",
@@ -8782,7 +8811,49 @@
     ]
    ],
    "vsrc": "GamesHorizon, Guided.news, Gfinity",
-   "rt": "Le guide non dicono se il portafoglio ricompare a un secondo salvataggio."
+   "rt": "Le guide non dicono se il portafoglio ricompare a un secondo salvataggio.",
+   "wp": [
+    [
+     805,
+     1788,
+     "Isola possibile 1"
+    ],
+    [
+     526,
+     1466,
+     "Isola possibile 2"
+    ],
+    [
+     278,
+     1233,
+     "Isola possibile 3"
+    ],
+    [
+     499,
+     488,
+     "Isola possibile 4"
+    ],
+    [
+     1084,
+     1713,
+     "Isola possibile 5"
+    ],
+    [
+     1104,
+     324,
+     "Isola possibile 6"
+    ],
+    [
+     215,
+     823,
+     "Isola possibile 7"
+    ],
+    [
+     1239,
+     636,
+     "Isola possibile 8"
+    ]
+   ]
   },
   {
    "t": "x",
@@ -9155,7 +9226,19 @@
     "kirk"
    ],
    "jr": "native_skunk_ape_mystery_skeeters",
-   "rt": "L'avvistamento sul lago può ripetersi; gli incarichi di Kirk si fanno una volta sola."
+   "rt": "L'avvistamento sul lago può ripetersi; gli incarichi di Kirk si fanno una volta sola.",
+   "wp": [
+    [
+     782,
+     1600,
+     "Sentiero di Cottonmouth Lake"
+    ],
+    [
+     934,
+     1642,
+     "Volantino da Skeeter's"
+    ]
+   ]
   },
   {
    "t": "c",
@@ -9228,6 +9311,272 @@
    ],
    "v": "super",
    "jr": "native_story_vehicle_236436bf"
+  },
+  {
+   "t": "x",
+   "n": "Il portale di Vice City",
+   "a": "Key Lento",
+   "p": [
+    928,
+    1874
+   ],
+   "ch": null,
+   "tags": [
+    "Enigma",
+    "Di notte",
+    "Lungo"
+   ],
+   "h1": "In cima alla torre radio di Key Lento c'è una leva che nessuno usa mai.",
+   "h2": "Attiva la corrente in cima alla torre: comparirà un vecchio logo. Le dodici sottostazioni elettriche dell'LPL, prese nell'ordine giusto, compongono un trucco storico di Vice City.",
+   "pos": "Torre Badger R&D, Key Lento: al piano di sopra abbassa la leva e premi il pulsante (compare il logo del Malibu Club). Poi visita le 12 sottostazioni LPL in ordine: le lettere formano LIFE IS PASSING ME BY, il trucco di GTA Vice City che accelerava l'orologio. Viaggio rapido e cambio personaggio azzerano la sequenza. Quando arriva il messaggio «U-235 REACTOR2 19-06», entra nel Reattore 2 della centrale di Tortoise Head (est di Hamlet) tra le 19:00 e le 6:00, con il personaggio maschile: il portale porta al vecchio Malibu Club. Al ritorno sblocchi la camicia di Tommy Vercetti e la Malibu Zombie Bobber. Tutte le tappe sono sulla mappa quando apri questo luogo.",
+   "codes": [
+    [
+     "1 · Downtown",
+     "D",
+     "pulsante"
+    ],
+    [
+     "2 · Balsero",
+     "D",
+     "pulsante"
+    ],
+    [
+     "3 · Key Lento",
+     "•",
+     "pulsante (punto)"
+    ],
+    [
+     "4 · Vice Beach nord",
+     "A",
+     "pulsante"
+    ],
+    [
+     "5 · Vice City nord",
+     "•",
+     "leva (punto)"
+    ],
+    [
+     "6 · Port Gellhorn",
+     "A",
+     "leva"
+    ],
+    [
+     "7 · Hamlet",
+     "A",
+     "pulsante"
+    ],
+    [
+     "8 · Gloriana Key",
+     "A",
+     "pulsante"
+    ],
+    [
+     "9 · Hamlet",
+     "•",
+     "leva (punto)"
+    ],
+    [
+     "10 · Port Gellhorn",
+     "W",
+     "leva"
+    ],
+    [
+     "11 · Hamlet",
+     "D",
+     "leva"
+    ],
+    [
+     "12 · vicino a Breakwater Quarry",
+     "W",
+     "leva"
+    ]
+   ],
+   "vid": null,
+   "src": "Memeio (X), GTAVIMap (jeanropke)",
+   "k": [
+    "vice city portal",
+    "life is passing me by",
+    "malibu club"
+   ],
+   "jr": "native_vice_city_portal_tower",
+   "wp": [
+    [
+     928,
+     1874,
+     "Inizio · torre Badger R&D"
+    ],
+    [
+     1112,
+     1292,
+     "1 · sottostazione (Downtown)"
+    ],
+    [
+     922,
+     1117,
+     "2 · sottostazione (Balsero)"
+    ],
+    [
+     992,
+     1830,
+     "3 · sottostazione (Key Lento)"
+    ],
+    [
+     1325,
+     977,
+     "4 · sottostazione (Vice Beach nord)"
+    ],
+    [
+     1148,
+     1056,
+     "5 · sottostazione (Vice City nord)"
+    ],
+    [
+     515,
+     847,
+     "6 · sottostazione (Port Gellhorn)"
+    ],
+    [
+     977,
+     1588,
+     "7 · sottostazione (Hamlet)"
+    ],
+    [
+     1292,
+     1369,
+     "8 · sottostazione (Gloriana Key)"
+    ],
+    [
+     891,
+     1564,
+     "9 · sottostazione (Hamlet)"
+    ],
+    [
+     516,
+     927,
+     "10 · sottostazione (Port Gellhorn)"
+    ],
+    [
+     909,
+     1610,
+     "11 · sottostazione (Hamlet)"
+    ],
+    [
+     809,
+     1406,
+     "12 · sottostazione (vicino a Breakwater Quarry)"
+    ],
+    [
+     1043,
+     1610,
+     "Fine · Reattore 2"
+    ]
+   ],
+   "uv": [
+    "camicia di Tommy Vercetti",
+    "Malibu Zombie Bobber"
+   ],
+   "rt": "La sequenza va fatta tutta in una volta; i premi si sbloccano una volta sola."
+  },
+  {
+   "t": "x",
+   "n": "Il gatto nero di Grayson",
+   "a": "Grayson",
+   "p": [
+    594,
+    496
+   ],
+   "ch": null,
+   "tags": [
+    "Fantasmi",
+    "Una sola fonte"
+   ],
+   "h1": "A Grayson c'è un gatto nero che compare e scompare.",
+   "h2": "Cercalo nei due punti indicati; se lo vedi solo una volta, lascia Grayson e torna a un'altra ora. Poi seguilo.",
+   "pos": "Grayson: gatto nero davanti a Marlin's Bait Shop e vicino all'officina Ledford Motorcycles (zone di avvistamento approssimate). Poi controlla la porta di Benson Rentals e guarda sotto il tavolo: c'è la rivista di tatuaggi «Zombie Deer». Segui il gatto fino al cimitero degli animali e, se compare il comando, accendi l'ultima candela. È un omaggio a «Pet Sematary» di Stephen King. Dati del gioco (GTAVIMap); nessuna guida lo conferma ancora.",
+   "codes": [],
+   "vid": null,
+   "src": "GTAVIMap (jeanropke)",
+   "k": [
+    "ghost cat grayson",
+    "pet sematary"
+   ],
+   "jr": "grayson_ghost_cat_benson_rentals",
+   "wp": [
+    [
+     594,
+     496,
+     "Avvistamento 1 · Marlin's Bait Shop"
+    ],
+    [
+     620,
+     471,
+     "Avvistamento 2 · Ledford Motorcycles"
+    ]
+   ],
+   "rt": "Il gatto può non esserci: torna a un'altra ora."
+  },
+  {
+   "t": "x",
+   "n": "L'hotel infestato",
+   "a": "Crosstown",
+   "p": [
+    1143,
+    1150
+   ],
+   "ch": null,
+   "tags": [
+    "Fantasmi",
+    "Una sola fonte"
+   ],
+   "h1": "Un vecchio hotel di Crosstown nasconde qualcosa ai piani alti.",
+   "h2": "Entra dal retro ed esplora i piani superiori: cerca dei numeri rossi.",
+   "pos": "Marbelle Hotel, Crosstown: gira sul retro dell'edificio ed esplora i piani alti cercando i numeri rossi. Nello stesso hotel c'è anche la cassaforte della scheda «Hotel di Crosstown». Dati del gioco (GTAVIMap); nessuna guida lo conferma ancora.",
+   "codes": [],
+   "vid": null,
+   "src": "GTAVIMap (jeanropke)",
+   "k": [
+    "haunted marbelle"
+   ],
+   "jr": "native_marbelle_hotel_building",
+   "rt": "Le guide non dicono se cambia qualcosa tornandoci."
+  },
+  {
+   "t": "x",
+   "n": "Misteri di Moreau",
+   "a": "Moreau",
+   "p": [
+    805,
+    381
+   ],
+   "ch": null,
+   "tags": [
+    "Esplorazione",
+    "Una sola fonte"
+   ],
+   "h1": "Sulle colline di Moreau una torre antincendio e una vecchia miniera nascondono qualcosa.",
+   "h2": "Segui il sentiero fino alla torre e ispeziona la cabina, poi scendi nella miniera.",
+   "pos": "Moreau, Mount Kalaga: segui il sentiero fino alla torre antincendio e ispeziona la cabina. Poco lontano c'è l'ingresso di una miniera abbandonata: più all'interno ci sono mucchi di ossa. Dati del gioco (GTAVIMap); nessuna guida lo conferma ancora.",
+   "codes": [],
+   "vid": null,
+   "src": "GTAVIMap (jeanropke)",
+   "k": [
+    "moreau watchtower",
+    "abandoned mine moreau"
+   ],
+   "jr": "native_moreau_mysteries_watchtower",
+   "wp": [
+    [
+     805,
+     381,
+     "Torre antincendio"
+    ],
+    [
+     791,
+     370,
+     "Ingresso della miniera"
+    ]
+   ],
+   "rt": "Le guide non dicono se cambia qualcosa tornandoci."
   }
  ],
  "verificato": "2026-11-30",

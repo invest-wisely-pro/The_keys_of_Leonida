@@ -33,6 +33,8 @@ Chi usa l'app non deve scoprire nulla della trama. Quindi, nei testi (`n`, `a`, 
 ```
 - `t`: `c` auto, `h` covo, `s` cassaforte fuori dai covi, `x` luogo segreto (case nascoste, relitti, eventi strani, armi uniche fuori dai covi).
 - `jr` (facoltativo): codice del punto nei dati di GTAVIMap (jeanropke) da cui viene lo spillo esatto. Non toccarlo a mano.
+- `wp` (facoltativo): tappe di un percorso, lista di `[x, y, "etichetta"]`; compaiono numerate sulla mappa quando apri il luogo al grado Posizione.
+- `extra.json`: collezionabili, scansioni, attività ed eventi casuali (GTAVIMap) per il livello "Collezionabili e attività". Punti `[x, y, gruppo, zona, nome, codice]`.
 - `casseforti.json`: punti delle casseforti a tastierino (GTAVIMap) per il livello che si accende dai Filtri. Formato: `[x, y, zona, codice]`.
 - `rt` (solo per i luoghi segreti): una frase su cosa succede se ci torni (ricompare? si ripete?). Se le guide non lo dicono, scrivilo.
 - `uv` (covi, casseforti, luoghi segreti): elenco di quello che si prende una volta sola.
