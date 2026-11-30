@@ -95,6 +95,7 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .pp .vt{width:44px;height:30px}.pp .vt svg{width:38px;height:20px}
 .ppb{display:flex;gap:6px;flex-wrap:wrap}.ppb button{flex:1;min-height:38px;border-radius:9px;border:0;font:700 13px Archivo,sans-serif;cursor:pointer;background:#f3e6d8;color:#221a33;padding:0 10px}
 .ppb button.pr{background:var(--c);color:#fff}
+.leaflet-container a.ppvid,.ppvid{display:block;margin-top:8px;padding:7px 0;text-align:center;border-radius:9px;background:#f4eee6;color:#2b2233!important;font:700 12.5px Archivo,sans-serif;text-decoration:none}
 .ppfix{display:block;width:100%;margin-top:8px;min-height:34px;border-radius:9px;border:1px dashed #b9adc8;background:none;color:#4d4459;font:700 12.5px Archivo,sans-serif;cursor:pointer}
 .picking{cursor:crosshair!important}.picking .leaflet-interactive{cursor:crosshair}
 .leaflet-popup-content{margin:12px 14px;min-width:200px}
@@ -140,7 +141,8 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .code{font:400 26px "Archivo Black",sans-serif;letter-spacing:.06em;color:var(--coral)}
 .codes{display:grid;gap:8px;margin-top:4px}
 .codes>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:8px 10px;border-radius:10px;background:var(--soft)}
-.codes .lbl{margin:0;min-width:9em}.codes small{color:var(--mute);font-size:13px;flex-basis:100%}
+.codes .lbl{margin:0;min-width:9em}
+.val{margin-top:4px;padding:8px 10px;border-radius:10px;border:1px dashed var(--line,#d9cbb8)}.val ul{margin:2px 0 0;padding:0;list-style:none}.val li{display:flex;flex-wrap:wrap;gap:4px 12px}.val li b{min-width:9em;font-weight:600}.val small{display:block;color:var(--mute);font-size:13px;margin-top:4px}.codes small{color:var(--mute);font-size:13px;flex-basis:100%}
 .steps{display:flex;gap:10px;align-items:center}.steps button{flex:1}
 .dots{display:flex;gap:4px;flex:none}.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--c)}
 .vid a{font-weight:700;color:var(--ink)}.vid small{display:block;color:var(--mute);font-size:13px}
@@ -242,7 +244,7 @@ footer a{color:inherit}
       <label><input type="checkbox" id="hide"> Nascondi già trovati</label>
       <label><input type="checkbox" id="unk"> Mostra luoghi senza capitolo confermato</label>
       <label><input type="checkbox" id="conf"> Solo luoghi confermati da più fonti</label>
-      <label><input type="checkbox" id="vidc"> Mostra i link ai video YouTube</label>
+      <label><input type="checkbox" id="valc"> Mostra i valori stimati (bottino e prezzi)</label>
     </div>
     <div class="list" id="list"></div>
     <div id="locked" style="margin-top:12px"></div>
@@ -251,7 +253,7 @@ footer a{color:inherit}
 
 <footer>
   <p id="upd" style="font-weight:700"></p>
-  <p>Guida non ufficiale dei fan, per uso personale. Mappa e artwork sono di Rockstar Games. Posizioni e codici vengono dalle guide della community della prima settimana dopo l'uscita (19 novembre 2026): possono cambiare con le patch, verificali in gioco. Sono escluse di proposito le casseforti, i garage e le auto delle missioni della storia e i rifugi della trama. I codici dei covi di alcune guide possono cambiare tra una partita e l'altra: se uno non funziona, cerca l'indizio sul posto. I video sono della community e sono nascosti finché non li attivi: li ho scelti perché titolo e descrizione coincidono con le guide scritte, ma non li ho guardati uno per uno. Di base vedi solo i luoghi confermati da almeno due fonti indipendenti; nei testi non compaiono nomi di personaggi, missioni o eventi della trama. I luoghi dei capitoli successivi al tuo restano coperti, senza nomi né zone.</p>
+  <p>Guida non ufficiale dei fan, per uso personale. Mappa e artwork sono di Rockstar Games. Posizioni e codici vengono dalle guide della community della prima settimana dopo l'uscita (19 novembre 2026): possono cambiare con le patch, verificali in gioco. Sono escluse di proposito le casseforti, i garage e le auto delle missioni della storia e i rifugi della trama. I codici dei covi di alcune guide possono cambiare tra una partita e l'altra: se uno non funziona, cerca l'indizio sul posto. Il link al video della community compare dal grado Posizione, quando c'è: serve a confermare il punto esatto. I video li ho scelti perché titolo e descrizione coincidono con le guide scritte, ma non li ho guardati uno per uno. Di base vedi solo i luoghi confermati da almeno due fonti indipendenti; nei testi non compaiono nomi di personaggi, missioni o eventi della trama. I luoghi dei capitoli successivi al tuo restano coperti, senza nomi né zone.</p>
   <p>Fonti principali: <a href="https://raiddex.com/en/gta-6/guides/safe-codes">Raiddex</a> · <a href="https://codexhq.gg/gta-vi/hideouts/">CodexHQ</a> · <a href="https://skycoach.gg/blog/gta-6/articles/gang-operations-locations-guide">Skycoach</a> · <a href="https://gtafieldguide.com/guides/safe-codes/">GTA Field Guide</a> · <a href="https://op.gg/gta6/codes">Op.gg</a> · <a href="https://outputlag.com/guides/gta-6-gang-hideouts-key-valuables/">Outputlag</a> · <a href="https://timesaver.gg/tools/gta-6/cars/free">Timesaver</a> · <a href="https://www.gtasixmap.com/guides/safes">GTA Six Map</a> · <a href="https://space4games.com/en/games-en/gta-6-safe-codes-combinations-locations/">Space4Games</a> · <a href="https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/">Dexerto</a> · <a href="https://gameta.gg/gta6/guides/safe-and-door-codes/">Gameta</a> · <a href="https://tracker.gg/gta6/map/safes">Tracker.gg</a> · <a href="https://thebestmods.com/gta-6/hidden-cars/">TheBestMods</a> · <a href="https://everythingedinburgh.com/games/gaming/gta-6-hidden-stashes/">Everything Edinburgh</a> · <a href="https://gtascoop.com/guides/gta-6-rare-car-locations/">GTA Scoop</a> · <a href="https://alcasthq.com/gta-6-standout-vehicles/">AlcastHQ</a> · <a href="https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/">AllThings.how</a> · <a href="https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn">GTABase</a> · <a href="https://gta6pat.com/secrets/hidden-cars/">GTA6Pat</a></p>
   <p>Mappa dettagliata e posizione dei luoghi con un nome (negozi, motel, piste, aeroporti): <a href="https://map.gtadb.org">gtadb.org</a> e collaboratori, licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it">CC BY 4.0</a>. Mappa interattiva realizzata con <a href="https://leafletjs.com">Leaflet</a>.</p>
 </footer>
@@ -315,7 +317,7 @@ function controls(){
   (S.lock&&S.ch<6?`<button class="next" data-next="1">${S.ch===5?'Ho finito la storia':'Ho finito il cap. '+S.ch}</button>`:'');
  $('lockb').setAttribute('aria-pressed',S.lock);
  $('lockb').innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="${S.lock?'M8 11V7a4 4 0 0 1 8 0v4':'M8 11V7a4 4 0 0 1 7.5-2'}"/></svg><span class="lg">${S.lock?'Lucchetto attivo: niente dei capitoli successivi':'Lucchetto spento: puoi scegliere qualsiasi capitolo'}</span><span class="sh">${S.lock?'Lucchetto attivo':'Lucchetto spento'}</span>`;
- $('unk').checked=S.unk;$('conf').checked=S.conf;$('vidc').checked=S.vid;
+ $('unk').checked=S.unk;$('conf').checked=S.conf;$('valc').checked=!!S.val;
  $('lvl').innerHTML=LV.map((l,i)=>`<button data-l="${i}" aria-pressed="${S.lv===i}"><b>${i+1}</b> ${i?l.n:'Zona'}</button>`).join('');
  $('lvlhelp').textContent=LV[S.lv].d;
  $('tabs').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length;
@@ -328,12 +330,15 @@ function controls(){
 function stats(){$('stats').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length,p=all.length?Math.round(f/all.length*100):0;
  return `<div class="stat" style="--c:${c.c}"><b>${f}/${all.length}</b><small>${c.one}</small><div class="bar"><i style="width:${p}%"></i></div></div>`}).join('')}
 function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&(S.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
+function valHtml(d){const v=d.val||[];if(!v.length&&d.t!=='h')return '';
+ return `<div class="val"><span class="lbl">Valori stimati</span>${v.length?`<ul>${v.map(([k,t])=>`<li><b>${esc(k)}</b><span>${esc(t)}</span></li>`).join('')}</ul><small>Stime arrotondate, confermate da almeno due guide (${esc(d.vsrc||'')}). Cambiano da una partita all'altra e con gli aggiornamenti del gioco.</small>`:'<small>Le guide non danno cifre concordi, quindi non ne mostro.</small>'}${d.t==='h'?'<small>In gioco, il valore stimato del covo compare sulla sua icona nella mappa.</small>':''}</div>`}
 function codesHtml(d){return `<div class="codes">${d.codes.map(([k,v,n])=>`<div><span class="lbl">${esc(k)}</span><span class="code">${esc(v)}</span>${n?`<small>${esc(n)}</small>`:''}</div>`).join('')}</div>`}
 function card(d){const r=rev(d),c=CAT[d.t].c,mx=top(d);let h='<div class="rv">';
  for(let i=1;i<=r;i++){const st=STEP[i];
   if(st.k==='codes')h+=`<div><span class="lbl">${st.l}</span>${codesHtml(d)}</div>`;
   else h+=`<p><span class="lbl">${st.l}</span>${esc(d[st.k])}</p>`;
-  if(i===3&&d.vid&&S.vid)h+=`<p class="vid"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(d.vid)}" target="_blank" rel="noopener">Guarda il video su YouTube</a><small>Video della community: mostra tutto il luogo, a volte anche i codici. Su YouTube i video suggeriti possono contenere spoiler della storia.</small></p>`}
+  if(i===mx&&S.val)h+=valHtml(d);
+  if(i===3&&d.vid)h+=`<p class="vid"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(d.vid)}" target="_blank" rel="noopener">Guarda il video su YouTube</a><small>Video della community: conferma il punto esatto, a volte mostra anche i codici. Attenzione ai video suggeriti accanto: possono contenere spoiler della storia.</small></p>`}
  if(r<mx){const nx=STEP[r+1];
   h+=pending[d.id]?`<div class="confirm"><span>${nx.ask}</span><button data-act="go" data-id="${d.id}">Sì, mostra</button><button data-act="no" data-id="${d.id}">Non ancora</button></div>`
    :`<div class="steps"><span class="dots" aria-label="Grado ${r+1} di ${mx+1}">${Array.from({length:mx+1},(_,i)=>`<i class="${i<=r?'on':''}"></i>`).join('')}</span><button class="g${r+1>=3?' s':''}" data-act="next" data-id="${d.id}">${nx.b}</button></div>`}
@@ -396,6 +401,7 @@ function mapVisible(){const qq=q.toLowerCase();return D.filter(d=>d.p&&S.ml[d.t]
 function popHtml(d){const r=rev(d),c=CAT[d.t].c;
  return `<div class="pp" style="--c:${c}"><div class="t">${d.t==='c'?vIcon(d.v):''}<div><b>${esc(d.n)}</b><small>${d.t==='c'&&VT[d.v]?VT[d.v][0]:ONE[d.t]} · ${esc(d.a)}${S.fix[d.id]?' · punto segnato da te':d.tags.includes('Zona indicativa')?' · zona approssimata':r<3?' · zona: il punto esatto si vede dal grado Posizione':' · punto esatto'}</small></div></div>
  ${r>=1?`<p class="ph">${esc(d.h1)}</p>`:''}<div class="ppb"><button class="pr" data-act="card" data-id="${d.id}">Apri la scheda</button><button data-act="done" data-id="${d.id}">${S.done[d.id]?'Trovato ✓':'Segna trovato'}</button><button data-act="share" data-id="${d.id}" aria-label="Condividi il luogo">Condividi</button></div>
+ ${r>=3&&d.vid?`<a class="ppvid" href="https://www.youtube.com/watch?v=${encodeURIComponent(d.vid)}" target="_blank" rel="noopener">Guarda il video del punto esatto</a>`:''}
  <button class="ppfix" data-act="fix" data-id="${d.id}">${S.fix[d.id]?'Posizione segnata da te · cambia o togli':'L\'hai trovato? Segna il punto esatto'}</button></div>`}
 function marks(reopen){if(!map)return;selArea=null;rebuilding=true;markLayer.clearLayers();areaLayer.clearLayers();mk={};rebuilding=false;
  const z=map.getZoom(),clu=z<(S.mm==='det'&&!tilesBad?2.75:1.25),cells={},solo=[];
@@ -507,7 +513,7 @@ $('vtf').addEventListener('change',e=>{S.vt=e.target.value;save();marks();list()
 $('hide').addEventListener('change',e=>{S.hide=e.target.checked;save();marks();list()});
 $('unk').addEventListener('change',e=>{S.unk=e.target.checked;save();all()});
 $('conf').addEventListener('change',e=>{S.conf=e.target.checked;save();all()});
-$('vidc').addEventListener('change',e=>{if(e.target.checked&&!S.vid){e.target.checked=false;ask('Mostrare i link ai video?','I video sono della community e mostrano il luogo per intero. Su YouTube, i video suggeriti accanto possono contenere spoiler della storia: guardali con attenzione.','Sì, mostra i link',()=>{S.vid=true;save();all()});return}S.vid=e.target.checked;save();all()});
+$('valc').addEventListener('change',e=>{if(e.target.checked&&!S.val){e.target.checked=false;ask('Mostrare i valori stimati?','Nell\'ultimo grado di aiuto di ogni scheda compariranno, quando le guide sono d\'accordo, il bottino tipico di covi e casseforti e i prezzi delle auto (vendita o registrazione). Sono stime: in gioco possono cambiare. Se preferisci la sorpresa, lascia spento.','Sì, mostrali',()=>{S.val=true;save();all()});return}S.val=e.target.checked;save();all()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&$('dlg').classList.contains('on'))closeDlg()});
 async function boot(){
  initMap();

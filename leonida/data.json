@@ -36,7 +36,14 @@
     "L2785",
     4,
     5
-   ]
+   ],
+   "val": [
+    [
+     "Registrazione",
+     "circa 14.000 $"
+    ]
+   ],
+   "vsrc": "GTA Scoop, GTA6-Help"
   },
   {
    "t": "c",
@@ -233,7 +240,7 @@
    ],
    "h1": "Una supercar viola chiusa in un container di un deposito.",
    "h2": "Il deposito è vicino al Pay 'n' Spray; prima va ripulito.",
-   "pos": "Chatfield Storage & Logistics, in un container. Registrarla costa circa 29.000 $.",
+   "pos": "Chatfield Storage & Logistics, in un container.",
    "codes": [],
    "vid": "VcU_JR79yl4",
    "src": "Everything Edinburgh, GTA Scoop, Timesaver, LeonidaPulse (coordinate di gioco)",
@@ -244,7 +251,14 @@
     "menzioni": 7,
     "conferme": {}
    },
-   "v": "super"
+   "v": "super",
+   "val": [
+    [
+     "Registrazione",
+     "circa 30.000 $"
+    ]
+   ],
+   "vsrc": "CodexHQ, Everything Edinburgh, GTA Scoop, Timesaver"
   },
   {
    "t": "c",
@@ -644,7 +658,7 @@
    ],
    "h1": "Un'auto da drift, dove si corre nella contea di Kelly.",
    "h2": "Cerca il garage con le serrande gialle dietro la pista di accelerazione; entra dalla porta laterale.",
-   "pos": "Garage sul retro del Gellhorn Raceway. Registrarla costa circa 14.000 $.",
+   "pos": "Garage sul retro del Gellhorn Raceway.",
    "codes": [],
    "vid": null,
    "src": "GTA Scoop, TheBestMods, AllThings.How",
@@ -660,7 +674,14 @@
     "L281",
     0,
     0
-   ]
+   ],
+   "val": [
+    [
+     "Registrazione",
+     "circa 14.000 $"
+    ]
+   ],
+   "vsrc": "GTA Scoop, TheBestMods, AllThings.How"
   },
   {
    "t": "c",
@@ -866,7 +887,14 @@
     "menzioni": 4,
     "conferme": {}
    },
-   "v": "pickup"
+   "v": "pickup",
+   "val": [
+    [
+     "Vendita",
+     "circa 16.000 $"
+    ]
+   ],
+   "vsrc": "CodexHQ, GTAAddict"
   },
   {
    "t": "c",
@@ -981,7 +1009,14 @@
     "menzioni": 4,
     "conferme": {}
    },
-   "v": "muscle"
+   "v": "muscle",
+   "val": [
+    [
+     "Vendita",
+     "circa 8.300 $"
+    ]
+   ],
+   "vsrc": "GTA6.house, GTA6Heists"
   },
   {
    "t": "c",
@@ -997,7 +1032,7 @@
    ],
    "h1": "Un fuoristrada in un magazzino di armi.",
    "h2": "Si entra dal tetto; l'auto è nel garage sul retro.",
-   "pos": "Leonida Carrier Warehouse (sud di Balsero, bordo ovest dello scalo ferroviario), nel garage sul retro. Registrarla al Pay 'n' Spray costa circa 9.000 $.",
+   "pos": "Leonida Carrier Warehouse (sud di Balsero, bordo ovest dello scalo ferroviario), nel garage sul retro.",
    "codes": [],
    "vid": null,
    "src": "GTA Scoop, Skycoach, LeonidaPulse (coordinate di gioco)",
@@ -1008,7 +1043,14 @@
     "menzioni": 5,
     "conferme": {}
    },
-   "v": "pickup"
+   "v": "pickup",
+   "val": [
+    [
+     "Registrazione",
+     "circa 9.000 $"
+    ]
+   ],
+   "vsrc": "GTA Scoop, Skycoach"
   },
   {
    "t": "c",
@@ -1480,7 +1522,14 @@
     "L265",
     0,
     0
-   ]
+   ],
+   "val": [
+    [
+     "Bottino",
+     "di solito 10.700–15.500 $"
+    ]
+   ],
+   "vsrc": "Insider Gaming, CodexHQ"
   },
   {
    "t": "h",
@@ -1540,7 +1589,14 @@
     "conferme": {
      "0300": 11
     }
-   }
+   },
+   "val": [
+    [
+     "Bottino",
+     "di solito 21.000–29.500 $"
+    ]
+   ],
+   "vsrc": "Insider Gaming, CodexHQ"
   },
   {
    "t": "h",
@@ -1646,7 +1702,14 @@
    "auto": {
     "menzioni": 8,
     "conferme": {}
-   }
+   },
+   "val": [
+    [
+     "Bottino",
+     "di solito 9.800–12.400 $"
+    ]
+   ],
+   "vsrc": "Insider Gaming, CodexHQ"
   },
   {
    "t": "h",
@@ -1698,7 +1761,18 @@
    "auto": {
     "menzioni": 7,
     "conferme": {}
-   }
+   },
+   "val": [
+    [
+     "Bottino",
+     "di solito 2.200–2.400 $"
+    ],
+    [
+     "Cassaforte",
+     "circa 1.000 $"
+    ]
+   ],
+   "vsrc": "Insider Gaming, CodexHQ, GTAAddict"
   },
   {
    "t": "h",
@@ -2034,7 +2108,7 @@
    ],
    "h1": "Un deposito di materiali edili.",
    "h2": "Covo dei Final Chapter, a sud-ovest del Lake Leonida.",
-   "pos": "Irons Building Supply, nella parte ovest di Ambrosia accanto alla ferrovia: spesso più di 10.000 $.",
+   "pos": "Irons Building Supply, nella parte ovest di Ambrosia accanto alla ferrovia.",
    "codes": [],
    "vid": null,
    "src": "CodexHQ, Skycoach, LeonidaPulse (coordinate di gioco)",
@@ -2044,7 +2118,14 @@
    "auto": {
     "menzioni": 9,
     "conferme": {}
-   }
+   },
+   "val": [
+    [
+     "Bottino",
+     "spesso oltre 10.000 $"
+    ]
+   ],
+   "vsrc": "CodexHQ, Skycoach"
   },
   {
    "t": "h",
@@ -2297,7 +2378,14 @@
     "conferme": {
      "1965": 9
     }
-   }
+   },
+   "val": [
+    [
+     "Bottino",
+     "di solito 16.000–24.000 $"
+    ]
+   ],
+   "vsrc": "CodexHQ, GTA6 Nomanjawad"
   },
   {
    "t": "h",
@@ -2394,7 +2482,14 @@
    "auto": {
     "menzioni": 8,
     "conferme": {}
-   }
+   },
+   "val": [
+    [
+     "Soldi nella grata",
+     "circa 1.300 $"
+    ]
+   ],
+   "vsrc": "GTA6.house, Games.gg, CodexHQ"
   },
   {
    "t": "h",
@@ -2447,7 +2542,14 @@
    "auto": {
     "menzioni": 8,
     "conferme": {}
-   }
+   },
+   "val": [
+    [
+     "Bottino",
+     "di solito 15.000–28.500 $"
+    ]
+   ],
+   "vsrc": "Insider Gaming, CodexHQ"
   },
   {
    "t": "h",
@@ -2474,7 +2576,14 @@
    "auto": {
     "menzioni": 10,
     "conferme": {}
-   }
+   },
+   "val": [
+    [
+     "Cassaforte",
+     "circa 2.800 $"
+    ]
+   ],
+   "vsrc": "Showgamer, GTA6Heists"
   },
   {
    "t": "h",
@@ -2639,7 +2748,14 @@
    "auto": {
     "menzioni": 8,
     "conferme": {}
-   }
+   },
+   "val": [
+    [
+     "Casseforti",
+     "circa 9.000 $ in tutto"
+    ]
+   ],
+   "vsrc": "GTA6.house, GTAAddict"
   },
   {
    "t": "s",
@@ -3125,7 +3241,7 @@
    ],
    "h1": "Una grande cassaforte in un club esclusivo.",
    "h2": "Cerca negli uffici del club.",
-   "pos": "Mount Hailes Country Club (segnalata con circa 9.000 $).",
+   "pos": "Mount Hailes Country Club.",
    "codes": [
     [
      "Cassaforte",
@@ -3144,7 +3260,14 @@
     "conferme": {
      "1818": 2
     }
-   }
+   },
+   "val": [
+    [
+     "Cassaforte",
+     "circa 9.000 $"
+    ]
+   ],
+   "vsrc": "Op.gg, GTABase"
   },
   {
    "t": "c",

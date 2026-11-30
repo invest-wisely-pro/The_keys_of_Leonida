@@ -72,6 +72,13 @@ La mappa usa Leaflet (`leonida/lib/`), con due sfondi: **Dettagliata** (tasselli
 
 Nella scheda veloce della mappa c'è "L'hai trovato? Segna il punto esatto": il punto resta sul telefono (campo `fix` nel salvataggio) e con Filtri → "Copia le tue posizioni" diventa un testo `id | x,y | nome` in coordinate del poster. Per metterle nell'app per tutti: aggiorna `p` di quel luogo e togli `Zona indicativa`.
 
+## Valori stimati (bottino e prezzi)
+
+- In Impostazioni c'è "Mostra i valori stimati": è **spento di base**, così chi vuole la sorpresa non vede cifre.
+- Se lo accendi, nell'ultimo grado di aiuto di ogni scheda compaiono il bottino tipico di covi e casseforti e i prezzi delle auto (vendita o registrazione).
+- Una cifra entra nell'app solo se almeno **due guide** sono d'accordo, sempre arrotondata e con "circa" o "di solito". Se le guide non sono d'accordo, niente cifra.
+- Ogni notte il controllo confronta le nostre stime con le cifre delle guide: quelle che non tornano finiscono nel rapporto, alla voce "Valori stimati da ricontrollare". L'app non le cambia da sola.
+
 ## Regole sulle fonti (a norma di legge)
 
 - Dalle guide si prendono solo **fatti** (dove si trova un veicolo, un codice), riscritti con parole nostre, e ogni fonte è citata. Non si copiano testi, immagini o archivi di altri siti.

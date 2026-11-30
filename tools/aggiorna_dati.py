@@ -103,6 +103,19 @@ def numeri_codice(s):
     return out
 
 
+def cifre_dollari(s):
+    """Importi in dollari citati in un testo ($9,800 · $12400 · 9,800$)."""
+    out = []
+    for m in re.finditer(r'\$\s?(\d{1,3}(?:,\d{3})+|\d{3,7})(?![\d,])|(?<![\d,.])(\d{1,3}(?:,\d{3})+)\s?\$', s):
+        out.append(int((m.group(1) or m.group(2)).replace(',', '')))
+    return out
+
+
+def nostre_cifre(val):
+    """Le cifre delle nostre stime (es. 'di solito 21.000–29.500 $' → [21000, 29500])."""
+    return [int(x.replace('.', '')) for _, v in val for x in re.findall(r'\d{1,3}(?:\.\d{3})+|\d+', v)]
+
+
 def main():
     cartella = None
     if '--cartella' in sys.argv:
@@ -142,6 +155,7 @@ def main():
         return 0
 
     nuovi_conf, da_ricontrollare, risolti, noti = [], [], [], set()
+    valori_dubbi = []
     tutti_codici = Counter(c[1] for d in dati['luoghi'] for c in d['codes'])
     for d in dati['luoghi']:
         alias = [a.lower() for a in d.get('k', [])]
@@ -167,6 +181,20 @@ def main():
                     for n in numeri_codice(t[p:p + 160]):
                         if n not in nostri and n not in codici_altrui:
                             alternative[n].add(nome)
+        # Valori stimati: solo un controllo per il rapporto, l'app non viene modificata.
+        if d.get('val'):
+            noi = nostre_cifre(d['val'])
+            lo, hi = min(noi) * 0.7, max(noi) * 1.3
+            dentro, fuori = 0, {}
+            for nome, t in pagine.items():
+                pos = [p for a in alias for p in trova(a, t)]
+                importi = [c for p in pos for c in cifre_dollari(t[max(0, p - FINESTRA_PRIMA):p + FINESTRA_DOPO]) if c >= 100]
+                if any(lo <= c <= hi for c in importi):
+                    dentro += 1
+                elif importi:
+                    fuori[nome] = sorted(set(importi))[:4]
+            if not dentro and len(fuori) >= 2:
+                valori_dubbi.append((d['n'], d['val'], fuori))
         prima_ok = (d.get('auto') or {}).get('menzioni', 0) >= 2
         d['auto'] = {'menzioni': menzioni, 'conferme': {v: conferme[v] for v in nostri}}
         if menzioni >= 2 and not prima_ok:
@@ -220,6 +248,10 @@ def main():
               f'- Codici tornati confermati: {", ".join(risolti) or "nessuno"}', '']
     righe += ['## Codici da ricontrollare (nascosti nell\'app)', '']
     righe += [f'- **{n}**: nostro {", ".join(v)} · altre guide indicano {", ".join(a)}' for n, v, a in da_ricontrollare] or ['- nessuno']
+    righe += ['', '## Valori stimati da ricontrollare (restano nell\'app finché non li correggi)', '']
+    righe += [f'- **{n}**: nostro {"; ".join(k + " " + v for k, v in val)} · le guide di oggi citano ' +
+              '; '.join(f'{g}: ' + ', '.join(f'{c:,} $'.replace(',', '.') for c in cc) for g, cc in list(fu.items())[:4])
+              for n, val, fu in valori_dubbi] or ['- nessuno']
     righe += ['', '## Luoghi non citati dalle pagine raggiunte oggi (solo da controllare, restano nell\'app)', '']
     righe += [f'- {d["n"]}' for d in dati['luoghi'] if d['auto']['menzioni'] == 0] or ['- nessuno']
     righe += ['', '## Possibili novità da rileggere a mano (non sono nell\'app)', '',
