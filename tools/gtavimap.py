@@ -114,6 +114,17 @@ def nome(testi, m, g):
     return ''
 
 
+def foto(testi, g, m, full):
+    """Chiave per il link alla foto su GTAVIMap, solo se il punto ha una foto e il suo testo sul sito non ha parole vietate."""
+    if not m.get('screenshot'):
+        return ''
+    t = [full]
+    for k in (m.get('i18nKey'), m.get('descriptionI18nKey'), g.get('markerNameI18nKey'), g.get('markerDescriptionI18nKey'), g.get('key')):
+        if k:
+            t += [str(testi.get(f'base.{k}.name', '')), str(testi.get(f'base.{k}.desc', ''))]
+    return '' if VIETATE.search(' '.join(t).replace('_', ' ')) else full
+
+
 def codice_cassaforte(testi, m):
     """(tipo, codici, stimata, testo inglese in più da tradurre a mano)."""
     dk = m.get('descriptionI18nKey', '')
@@ -231,6 +242,10 @@ def main():
         g = full_gid.get(full)
         if full and full in src:
             x, y = poster(src[full][1]['x'], src[full][1]['y'])
+            while len(c) < 10:
+                c.append('')
+            c[8] = round(src[full][1].get('z', 0))
+            c[9] = foto(testi, gruppi[src[full][0]], src[full][1], full)
             if math.hypot(x - c[0], y - c[1]) > SPOSTA:
                 log['ex_spostati'].append(f'{EX["gruppi"][c[2]]["nome"]}: {c[4] or c[5]} ({c[0]},{c[1]} → {x},{y})')
                 c[0], c[1] = x, y
@@ -260,7 +275,12 @@ def main():
         while short in mx:
             short = full[-10:] + str(i)
             i += 1
-        EX['p'].append([x, y, gi, zona_vicina(EX['p'], x, y, 3), n, short])
+        z = zona_vicina(EX['p'], x, y, 3)
+        q, nm = quartiere_e_nome(lm, x, y, EX['zone'][z])
+        zq = Counter(c[3] for c in EX['p'] if len(c) > 6 and c[6] == q)
+        if zq and not q.startswith(('Campagna', 'Fuori')):
+            z = zq.most_common(1)[0][0]
+        EX['p'].append([x, y, gi, z, n, short, q, nm, round(m.get('z', 0)), foto(testi, gruppi[g], m, full)])
         mx[short] = full
         log['ex_nuovi'].append(f'{gnome}: {n or "senza nome"} ({EX["zone"][EX["p"][-1][3]].split(" (")[0]})')
     for gi, g in enumerate(EX['gruppi']):
@@ -284,6 +304,9 @@ def main():
                 log['sf_codici'].append(f'{c[9] or c[8]}: {c[4]} {c[5] or "-"} → {t} {cc or "-"}')
                 c[4], c[5] = t, cc
             c[6] = st
+            while len(c) < 11:
+                c.append('')
+            c[10] = round(m.get('z', 0))
         elif full and full_gid.get(full) not in blocc_sf:
             log['sf_tolte'].append(f'{c[9] or c[8]} ({SF["zone"][c[2]].split(" (")[0]})')
             ms.pop(c[3], None)
@@ -305,7 +328,7 @@ def main():
         if zona_q.get(q) and not q.startswith(('Campagna', 'Fuori')):
             z = zona_q[q].most_common(1)[0][0]
         short = full.replace('native_safe_', '')
-        SF['c'].append([x, y, z, short, t, cc, st, '', q, nm])
+        SF['c'].append([x, y, z, short, t, cc, st, '', q, nm, round(m.get('z', 0))])
         ms[short] = full
         log['sf_nuove'].append(f'{nm or q} ({SF["zone"][z].split(" (")[0]}), {t}{" " + cc if cc else ""}')
         if extra_en:
