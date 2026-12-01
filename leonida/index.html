@@ -435,7 +435,6 @@ function all(){controls();stats();marks();list();sfDraw();exDraw()}
 const PIANE=new Set([0,1,2,3]),QG=new Set(['Collezionabili','Scansioni WAiNK']);
 function quota(z,zi){if(z===''||z==null)return '';z=+z;if(z<=-2)return `Sott'acqua, circa ${-z} m di profondità`;if(z>=15)return PIANE.has(+zi)?`In alto, circa ${z} m sul livello del mare (tetto o piano alto)`:`Quota circa ${z} m sul livello del mare`;return ''}
 function quotaS(z){if(z===''||z==null)return '';z=+z;return z<=-2?`sott'acqua · ${-z} m`:z>=15?`in alto · ${z} m`:''}
-const JRL=k=>'https://jeanropke.github.io/GTAVIMap/?marker='+encodeURIComponent(k)+'&region=main';
 let EX=null,exLayer=null;const EXC={'Collezionabili':'#3a86ff','Scansioni WAiNK':'#8338ec','Attività':'#fb5607','Eventi casuali':'#2a9d8f'};
 function loadEX(){if(EX)return Promise.resolve(EX);return fetch('extra.json').then(r=>r.json()).then(j=>{EX=j;exLab(j);fpanel();xbar();return j}).catch(()=>null)}
 /* Nome di ogni punto: il suo nome, altrimenti "Vicino a <posto>", altrimenti "Punto N" contato da nord a sud nel quartiere. */
@@ -537,7 +536,7 @@ function exDraw(){xbar();exMk={};if(!map)return;if(!exLayer){map.createPane('ex'
  loadEX().then(j=>{if(!j||S.cg===''||S.t!=='k')return;exLayer.clearLayers();const gi=+S.cg,g=j.gruppi[gi];if(!g)return;const col=EXC[g.sez]||'#555';
   for(const c of j.p){if(c[2]!==gi)continue;if(S.cz!==''&&String(c[3])!==S.cz)continue;if(!exOk(c))continue;
    const m=L.marker(LL(c[0],c[1]),{pane:'ex',title:j.lab[c[5]],alt:j.lab[c[5]],icon:L.divIcon({className:'',iconSize:[16,16],iconAnchor:[8,8],popupAnchor:[0,-6],html:`<div class="exm${S.cd[c[5]]?' done':''}" style="--c:${col}"></div>`})});
-   m.bindPopup(()=>{const d=S.cd[c[5]],qt=QG.has(g.sez)?quota(c[8],c[3]):'';return `<div class="pp" style="--c:${col}"><div class="t"><div><b>${esc(j.lab[c[5]])}</b><small>${esc(g.nome)}${c[4]&&c[7]?' · vicino a '+esc(c[7]):''} · ${esc(c[6]||'')} · ${esc(j.zone[c[3]].split(' (')[0])}</small></div></div>${qt?`<p class="ph pq">${esc(qt)}</p>`:''}${g.nota?`<p class="ph">${esc(g.nota)}</p>`:''}<div class="ppb"><button data-act="exd" data-k="${c[5]}">${d?'Fatto ✓':'Segna fatto'}</button></div>${c[9]?`<a class="jrl" href="${JRL(c[9])}" target="_blank" rel="noopener">Foto del punto su GTAVIMap ↗</a>`:''}<p class="sfsrc">Posizione: GTAVIMap (jeanropke). Quartiere: gtadb.org. Alcuni potrebbero essere disponibili solo più avanti.</p></div>`},POP);exLayer.addLayer(m);exMk[c[5]]=m}if(kPend)kPend()})}
+   m.bindPopup(()=>{const d=S.cd[c[5]],qt=QG.has(g.sez)?quota(c[8],c[3]):'';return `<div class="pp" style="--c:${col}"><div class="t"><div><b>${esc(j.lab[c[5]])}</b><small>${esc(g.nome)}${c[4]&&c[7]?' · vicino a '+esc(c[7]):''} · ${esc(c[6]||'')} · ${esc(j.zone[c[3]].split(' (')[0])}</small></div></div>${qt?`<p class="ph pq">${esc(qt)}</p>`:''}${g.nota?`<p class="ph">${esc(g.nota)}</p>`:''}<div class="ppb"><button data-act="exd" data-k="${c[5]}">${d?'Fatto ✓':'Segna fatto'}</button></div><p class="sfsrc">Posizione: GTAVIMap (jeanropke). Quartiere: gtadb.org. Alcuni potrebbero essere disponibili solo più avanti.</p></div>`},POP);exLayer.addLayer(m);exMk[c[5]]=m}if(kPend)kPend()})}
 /* Casseforti a tastierino (dati GTAVIMap di jeanropke): livello separato, spento di partenza, filtrabile per zona. */
 let SF=null,sfLayer=null;
 function loadSF(){if(SF)return Promise.resolve(SF);return fetch('casseforti.json').then(r=>r.json()).then(j=>{SF=j;sfLab(j);fpanel();xbar();return j}).catch(()=>null)}
@@ -545,7 +544,8 @@ function loadSF(){if(SF)return Promise.resolve(SF);return fetch('casseforti.json
 function sfLab(j){const by={};for(const c of j.c){c[8]=c[8]||j.zone[c[2]];(by[c[8]]=by[c[8]]||[]).push(c)}
  j.lab={};for(const q in by){const a=by[q].sort((a,b)=>a[1]-b[1]||a[0]-b[0]),tot={},seen={};let u=0;a.forEach(c=>{if(c[9])tot[c[9]]=(tot[c[9]]||0)+1});
   a.forEach(c=>{if(c[9]){seen[c[9]]=(seen[c[9]]||0)+1;j.lab[c[3]]=tot[c[9]]>1?c[9]+' ('+seen[c[9]]+' di '+tot[c[9]]+')':c[9]}else j.lab[c[3]]='Cassaforte '+(++u)})}}
-const POP={maxWidth:Math.min(290,innerWidth-110),autoPanPaddingTopLeft:[10,70],autoPanPaddingBottomRight:[66,16]};
+/* Popup: mai sotto la colonna dei pulsanti a destra della mappa, anche sui telefoni piccoli. */
+const POP={maxWidth:Math.max(200,Math.min(290,innerWidth-140)),autoPanPaddingTopLeft:[10,70],autoPanPaddingBottomRight:[70,16]};
 const sfHas=c=>c[4]==='c'||c[4]==='p';
 function sfOk(c){return (S.sfk!=='c'||sfHas(c))&&(S.sfk!=='a'||!S.sfd[c[3]])&&(!S.hide||!S.sfd[c[3]])}
 function sfFit(a){if(!map||!a.length)return;const b=L.latLngBounds(a.map(c=>LL(c[0],c[1])));map.flyToBounds(b.pad(.25),{maxZoom:S.mm==='det'&&!tilesBad?3.5:2,duration:.7})}
@@ -585,7 +585,7 @@ const ONE={c:'Veicolo',h:'Covo',s:'Cassaforte',x:'Luogo segreto'};
 const glyph=d=>d.t==='c'?`<svg viewBox="0 0 48 24">${vGlyph(d.v)}</svg>`:`<svg viewBox="0 0 24 24">${GL[d.t]}</svg>`;
 let rebuilding=false,map=null,base,poster,lblLayer,areaLayer,markLayer,mk={},tilesBad=false,tOk=0,tErr=0;
 function initMap(){if(map||!window.L)return;
- map=L.map('lmap',{crs:L.CRS.Simple,zoomControl:false,minZoom:-1.5,maxZoom:6.5,zoomSnap:.25,zoomDelta:.5,wheelPxPerZoomLevel:100,maxBounds:PB.pad(.12),maxBoundsViscosity:.85,bounceAtZoomLimits:false});
+ map=L.map('lmap',{crs:L.CRS.Simple,zoomControl:false,minZoom:-1.5,maxZoom:6.5,zoomSnap:.25,zoomDelta:.5,wheelPxPerZoomLevel:100,maxBounds:PB.pad(.35),maxBoundsViscosity:.85,bounceAtZoomLimits:false});
  map.attributionControl.setPrefix(false);
  const TR={0:[0,0,2,3],1:[1,1,5,6],2:[2,2,10,12],3:[4,4,20,25],4:[8,8,41,51],5:[17,17,83,103]},BL='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
  const TL=L.TileLayer.extend({getTileUrl(c){const g=TR[c.z];return g&&c.x>=g[0]&&c.x<=g[2]&&c.y>=g[1]&&c.y<=g[3]?`tiles/${c.z}/${c.z},${c.y},${c.x}.jpg`:BL}});
@@ -628,7 +628,7 @@ function marks(reopen){if(!map)return;selArea=null;rebuilding=true;markLayer.cle
   if(!ex&&few&&d.id!==sel)areaLayer.addLayer(L.circle(ll,{radius:10.8,color:c,weight:2,opacity:.9,dashArray:'6 5',fillColor:c,fillOpacity:.1,interactive:false}));
   const m=L.marker(ll,{title:NM(d),alt:NM(d),riseOnHover:true,zIndexOffset:sel===d.id?1000:0,
    icon:L.divIcon({className:'',iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-12],html:`<div class="mk${ex?'':' ap'}${S.done[d.id]?' done':''}${sel===d.id?' sel':''}" style="--c:${c}">${glyph(d)}</div>`})});
-  m.bindPopup(()=>popHtml(d),{maxWidth:290,autoPanPaddingTopLeft:[10,70],autoPanPaddingBottomRight:[60,20]});
+  m.bindPopup(()=>popHtml(d),POP);
   m.on('click',()=>{if(fixId){fixId=null;map.getContainer().classList.remove('picking');toast('Annullato.')}sel=d.id;markSel();if(!ex)drawSelArea();drawWp()});mk[d.id]=m;markLayer.addLayer(m)}
  drawSelArea();drawWp();
  if(reopen&&sel&&mk[sel])mk[sel].openPopup()}

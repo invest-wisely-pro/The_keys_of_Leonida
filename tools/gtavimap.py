@@ -114,17 +114,6 @@ def nome(testi, m, g):
     return ''
 
 
-def foto(testi, g, m, full):
-    """Chiave per il link alla foto su GTAVIMap, solo se il punto ha una foto e il suo testo sul sito non ha parole vietate."""
-    if not m.get('screenshot'):
-        return ''
-    t = [full]
-    for k in (m.get('i18nKey'), m.get('descriptionI18nKey'), g.get('markerNameI18nKey'), g.get('markerDescriptionI18nKey'), g.get('key')):
-        if k:
-            t += [str(testi.get(f'base.{k}.name', '')), str(testi.get(f'base.{k}.desc', ''))]
-    return '' if VIETATE.search(' '.join(t).replace('_', ' ')) else full
-
-
 def codice_cassaforte(testi, m):
     """(tipo, codici, stimata, testo inglese in più da tradurre a mano)."""
     dk = m.get('descriptionI18nKey', '')
@@ -242,10 +231,10 @@ def main():
         g = full_gid.get(full)
         if full and full in src:
             x, y = poster(src[full][1]['x'], src[full][1]['y'])
-            while len(c) < 10:
+            while len(c) < 9:
                 c.append('')
+            del c[9:]
             c[8] = round(src[full][1].get('z', 0))
-            c[9] = foto(testi, gruppi[src[full][0]], src[full][1], full)
             if math.hypot(x - c[0], y - c[1]) > SPOSTA:
                 log['ex_spostati'].append(f'{EX["gruppi"][c[2]]["nome"]}: {c[4] or c[5]} ({c[0]},{c[1]} → {x},{y})')
                 c[0], c[1] = x, y
@@ -280,7 +269,7 @@ def main():
         zq = Counter(c[3] for c in EX['p'] if len(c) > 6 and c[6] == q)
         if zq and not q.startswith(('Campagna', 'Fuori')):
             z = zq.most_common(1)[0][0]
-        EX['p'].append([x, y, gi, z, n, short, q, nm, round(m.get('z', 0)), foto(testi, gruppi[g], m, full)])
+        EX['p'].append([x, y, gi, z, n, short, q, nm, round(m.get('z', 0))])
         mx[short] = full
         log['ex_nuovi'].append(f'{gnome}: {n or "senza nome"} ({EX["zone"][EX["p"][-1][3]].split(" (")[0]})')
     for gi, g in enumerate(EX['gruppi']):
