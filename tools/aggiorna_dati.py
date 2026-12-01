@@ -253,7 +253,8 @@ def main():
               '; '.join(f'{g}: ' + ', '.join(f'{c:,} $'.replace(',', '.') for c in cc) for g, cc in list(fu.items())[:4])
               for n, val, fu in valori_dubbi] or ['- nessuno']
     righe += ['', '## Luoghi non citati dalle pagine raggiunte oggi (solo da controllare, restano nell\'app)', '']
-    righe += [f'- {d["n"]}' for d in dati['luoghi'] if d['auto']['menzioni'] == 0] or ['- nessuno']
+    righe += [f'- {d["n"]}' + (' (punto dai dati di GTAVIMap: normale che le guide non lo citino)' if d.get('jr') else '')
+              for d in dati['luoghi'] if d['auto']['menzioni'] == 0] or ['- nessuno']
     righe += ['', '## Possibili novità da rileggere a mano (non sono nell\'app)', '',
               'Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo nell\'app senza controllo.', '']
     righe += [f'- "{f}" → codici {", ".join(c for c, _ in cod.most_common(3))} · {len(s)} guide' for f, s, cod in novita] or ['- nessuna']

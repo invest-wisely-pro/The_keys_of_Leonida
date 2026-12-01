@@ -58,7 +58,7 @@ def main():
     lm = json.loads(Path(sys.argv[1]).read_text(encoding='utf-8'))
     punti = {k: (v[0], poster(*v[1])) for k, v in lm.items() if isinstance(v, list) and len(v) > 1 and v[1] and len(v[1]) == 2}
     dati = json.loads(DATI.read_text(encoding='utf-8'))
-    spostati, persi, proposte = [], [], []
+    spostati, persi, proposte, fermi = [], [], [], []
     for d in dati['luoghi']:
         if d.get('lm'):
             i, dx, dy = (d['lm'] + [0, 0])[:3]
@@ -66,7 +66,10 @@ def main():
                 persi.append(f'{d["n"]} ({i})')
                 continue
             nuovo = [punti[i][1][0] + dx, punti[i][1][1] + dy]
-            if d.get('p') != nuovo:
+            if d.get('p') != nuovo and d.get('jr'):
+                # punto già controllato con i dati di gioco di GTAVIMap: non lo sposto da solo
+                fermi.append(f'{d["n"]}: resta {d.get("p")}, gtadb indicherebbe {nuovo} ({punti[i][0]})')
+            elif d.get('p') != nuovo:
                 spostati.append(f'{d["n"]}: {d.get("p")} → {nuovo} ({punti[i][0]})')
                 d['p'] = nuovo
         elif d.get('p') and 'Zona indicativa' in d.get('tags', []) and d.get('lk'):
@@ -85,6 +88,7 @@ def main():
              f'Luoghi gtadb letti: {len(punti)}. Luoghi dell\'app agganciati a un punto gtadb: {sum(1 for d in dati["luoghi"] if d.get("lm"))}.', '',
              '### Spostati perché gtadb.org ha corretto il punto', ''] + ([f'- {s}' for s in spostati] or ['- nessuno'])
     righe += ['', '### Punti gtadb spariti (controllare a mano)', ''] + ([f'- {s}' for s in persi] or ['- nessuno'])
+    righe += ['', '### Non spostati: punto controllato con i dati di GTAVIMap (decidere a mano)', ''] + ([f'- {s}' for s in fermi] or ['- nessuno'])
     righe += ['', '### Proposte per rendere precisa una "zona indicativa" (da controllare a mano)', ''] + (proposte or ['- nessuna'])
     with RAPPORTO.open('a', encoding='utf-8') as f:
         f.write('\n'.join(righe) + '\n')

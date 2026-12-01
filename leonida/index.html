@@ -49,7 +49,7 @@ button:focus-visible,input:focus-visible,a:focus-visible,.pin:focus-visible{outl
 .tab small{display:block;font:700 13px Archivo,sans-serif;margin-top:2px;opacity:.92}
 .tab[aria-pressed=true]{border-color:var(--c)}
 .tab.tk{background:linear-gradient(135deg,#3a86ff,#8338ec 55%,#fb5607)}.tab.tk::after{background:linear-gradient(180deg,#0000 0%,#0006 100%)}
-.kintro{background:var(--panel);border-radius:14px;padding:12px 14px;margin-bottom:10px;color:var(--mute);font-size:14.5px}
+.ksf{margin-top:18px}.kintro{background:var(--panel);border-radius:14px;padding:12px 14px;margin-bottom:10px;color:var(--mute);font-size:14.5px}
 .ksec{display:flex;align-items:center;gap:8px;margin:14px 2px 8px;font:400 17px "Archivo Black",sans-serif}.ksec i{width:12px;height:12px;border-radius:50%;background:var(--c)}
 .kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
 .ktile{position:relative;text-align:left;min-height:64px;padding:10px 12px 14px;border-radius:12px;border:2px solid transparent;background:var(--panel);color:inherit;cursor:pointer;overflow:hidden;box-shadow:0 1px 6px #0001}.ktile b{display:block;font:700 15px/1.25 system-ui,sans-serif}.ktile span{display:block;margin-top:3px;font-size:13px;color:var(--mute)}
@@ -332,7 +332,7 @@ function vGlyph(v){const t=VT[v];if(!t)return'';let g;
 function vIcon(v){const t=VT[v];if(!t)return'';return `<span class="vt" title="${t[0]}" aria-hidden="true"><svg viewBox="0 0 48 24">${vGlyph(v)}</svg></span>`}
 const CH=[1,2,3,4,5,6],chName=c=>c===6?'Finita':String(c);
 let flashId=null;
-let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0,x:0},fix:{},v:3,sf:0,sfz:'',sfd:{},cg:'',cz:'',cd:{},kv:''},sel=null,q='',zoom=1;
+let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0,x:0},fix:{},v:3,sf:0,sfz:'',sfd:{},cg:'',cz:'',cd:{}},sel=null,q='',zoom=1;
 try{const o=JSON.parse(localStorage.getItem('leonida2')||'{}');if(o.v!==3){o.done={};o.rev={};o.lv=0;o.v=3}Object.assign(S,o)}catch(e){}
 const save=()=>{try{localStorage.setItem('leonida2',JSON.stringify(S))}catch(e){}};
 if(/[?&]tv=1/.test(location.search)||/(AtlanteApp|LeonidaApp)\/.* TV/.test(navigator.userAgent))document.body.classList.add('tv');
@@ -399,34 +399,35 @@ function card(d){const r=rev(d),c=CAT[d.t].c,mx=top(d);let h='<div class="rv">';
  <div class="tags">${tags.map(t=>`<span class="tag${/tracker|Sorvegl|verificare|discuss|indicativo|variare|fonte|ricontrollare|clonatore|non torna|dati di gioco/i.test(t)&&!/Senza/.test(t)?' warn':''}">${esc(t)}</span>`).join('')}</div>
  ${h}<div class="foot"><span class="src">Fonti: ${esc(d.src)}</span>${d.p?`<button class="onmap" data-act="map" data-id="${d.id}">Sulla mappa</button>`:'<span class="src">Non segnato sulla mappa</span>'}</div></article>`}
 function list(){if(S.t==='k'){klist();return}const v=visible();
- $('list').innerHTML=v.length?v.map(card).join(''):'<div class="empty">Nessun risultato con questi filtri.</div>';
+ $('list').innerHTML=(v.length?v.map(card).join(''):'<div class="empty">Nessun risultato con questi filtri.</div>')+(S.t==='s'?sfSection():'');
  const lk=D.filter(d=>d.t===S.t&&!open(d)).length;
  $('locked').innerHTML=S.lock?(S.ch<6?'<div class="locked">Il resto si sblocca quando vai avanti nella storia.</div>':''):(lk?`<div class="locked">Altri ${lk} luoghi di questa categoria si sbloccano nei prossimi capitoli. Nomi e zone restano coperti.</div>`:'')}
 function all(){controls();stats();marks();list();sfDraw();exDraw()}
 /* Collezionabili, scansioni, attività ed eventi casuali (dati GTAVIMap): un gruppo alla volta, spento di partenza. */
 let EX=null,exLayer=null;const EXC={'Collezionabili':'#3a86ff','Scansioni WAiNK':'#8338ec','Attività':'#fb5607','Eventi casuali':'#2a9d8f'};
 function loadEX(){if(EX)return Promise.resolve(EX);return fetch('extra.json').then(r=>r.json()).then(j=>{EX=j;fpanel();xbar();return j}).catch(()=>null)}
-function kTot(){if(!EX)return null;let n=0,f=0;for(const c of EX.p){n++;if(S.cd[c[5]])f++}if(SF){for(const c of SF.c){n++;if(S.sfd[c[3]])f++}}return{n,f}}
+function kTot(){if(!EX)return null;let n=0,f=0;for(const c of EX.p){n++;if(S.cd[c[5]])f++}return{n,f}}
 function kTab(){const t=kTot();return `<button class="tab tk" data-t="k" style="--c:#3a86ff" aria-pressed="${S.t==='k'}"><span><em class="lg" style="font-style:normal">Collezionabili e attività</em><em class="sh" style="font-style:normal">Collezionabili</em><small>${t?`${t.f} di ${t.n} fatti`:'Carte, orologi, salti, eventi…'}</small></span></button>`}
 let kMore=0;
-function kRows(){const qq=q.toLowerCase();
- if(S.kv==='sf'){if(!SF)return null;return SF.c.filter(c=>(S.sfz===''||String(c[2])===S.sfz)&&(!S.hide||!S.sfd[c[3]])&&(!qq||(SF.zone[c[2]]+' cassaforte').toLowerCase().includes(qq))).map(c=>({k:c[3],n:'Cassaforte con tastierino',z:SF.zone[c[2]],x:c[0],y:c[1],d:!!S.sfd[c[3]],info:sfCode(c).v?(sfCode(c).t==='Codici possibili'?'Codici possibili nei dati':'Codice nei dati del gioco'):'Codice da trovare sul posto',sf:1}))}
- if(!EX||S.kv===''||S.kv==null)return null;const gi=+S.kv,g=EX.gruppi[gi];
+function kRows(kv){const qq=q.toLowerCase();
+ if(kv==='sf'){if(!SF)return null;return SF.c.filter(c=>(S.sfz===''||String(c[2])===S.sfz)&&(!S.hide||!S.sfd[c[3]])&&(!qq||(SF.zone[c[2]]+' cassaforte').toLowerCase().includes(qq))).map(c=>({k:c[3],n:'Cassaforte con tastierino',z:SF.zone[c[2]],x:c[0],y:c[1],d:!!S.sfd[c[3]],info:sfCode(c).v?(sfCode(c).t==='Codici possibili'?'Codici possibili nei dati':'Codice nei dati del gioco'):'Codice da trovare sul posto',sf:1}))}
+ if(!EX||kv===''||kv==null)return null;const gi=+kv,g=EX.gruppi[gi];
  return EX.p.filter(c=>c[2]===gi&&(S.cz===''||String(c[3])===S.cz)&&(!S.hide||!S.cd[c[5]])&&(!qq||((c[4]||g.nome)+' '+EX.zone[c[3]]).toLowerCase().includes(qq))).map(c=>({k:c[5],n:c[4]||g.nome,z:EX.zone[c[3]],x:c[0],y:c[1],d:!!S.cd[c[5]],info:''}))}
+function kPanel(kv,col){const isf=kv==='sf',rows=kRows(kv)||[],Z=(isf?SF:EX).zone,cur=isf?S.sfz:S.cz,g=isf?null:EX.gruppi[+kv],lim=60+kMore;
+ return `<div class="kpanel" style="--c:${col}"><div class="khead"><b>${esc(g?g.nome:'Casseforti con tastierino')}</b><span>${rows.length} ${S.hide?'da fare':'in elenco'}</span></div>${g&&g.nota?`<p class="knote">${esc(g.nota)}</p>`:''}${isf?'<p class="knote">Casseforti di negozi e attività, dai dati del gioco. Tocca «Sulla mappa» per vedere il codice, se c\'è.</p>':''}
+  <div class="kz"><button data-kz=""${cur===''?' class="on"':''} data-kk="${isf?'sf':'ex'}">Tutta la mappa</button>${Z.map((z,i)=>`<button data-kz="${i}" data-kk="${isf?'sf':'ex'}"${cur===String(i)?' class="on"':''}>${esc(z.split(' (')[0])}</button>`).join('')}</div>
+  <ul class="krows">${rows.slice(0,lim).map(r=>`<li class="${r.d?'done':''}"><span class="kn"><b>${esc(r.n)}</b><small>${esc(r.z.split(' (')[0])}${r.info?' · '+esc(r.info):''}</small></span><button class="kmap" data-kmap="${r.k}" data-sf="${r.sf?1:''}">Sulla mappa</button><button class="kchk" data-kchk="${r.k}" data-sf="${r.sf?1:''}" aria-pressed="${r.d}" aria-label="Segna fatto">${r.d?'✓':''}</button></li>`).join('')}</ul>
+  ${rows.length>lim?`<button class="kmore" data-kmore="1">Mostra altri ${Math.min(100,rows.length-lim)} (di ${rows.length-lim})</button>`:''}${!rows.length?'<div class="empty">Nessun punto con questi filtri.</div>':''}</div>`}
+function sfSection(){if(!SF){loadSF().then(()=>{if(S.t==='s')list()});return '<div class="ksf"><div class="empty">Carico le casseforti a tastierino…</div></div>'}
+ const n=SF.c.length,f=SF.c.filter(c=>S.sfd[c[3]]).length;
+ return `<div class="ksf"><h3 class="ksec" style="--c:#d9a400"><i></i>Altre casseforti a tastierino</h3><p class="kintro">Oltre alle casseforti qui sopra, con indizi e codici dalle guide, la mappa può mostrare anche ${n} casseforti di negozi e attività prese dai dati del gioco (GTAVIMap).</p>
+ <div class="kgrid"><button class="ktile${S.sf?' on':''}" data-sft2="1" style="--c:#d9a400"><b>${S.sf?'Nascondi':'Mostra'} sulla mappa e in elenco</b><span>${f} di ${n} aperte</span><em style="--p:${n?f/n*100:0}%"></em></button></div>${S.sf?kPanel('sf','#d9a400'):''}</div>`}
 function klist(){const L=$('list');$('locked').innerHTML='';
- if(!EX||!SF){L.innerHTML='<div class="empty">Carico collezionabili e attività…</div>';Promise.all([loadEX(),loadSF()]).then(()=>{if(S.t==='k'){controls();stats();klist()}});return}
- const secs=[['sf','Casseforti a tastierino','#d9a400'],...Object.entries(EXC).map(([k,c])=>[k,k,c])];
- let h='<div class="kintro">Scegli un gruppo: lo vedi sulla mappa e qui sotto ne trovi l\'elenco. Posizioni dai dati del gioco (GTAVIMap); alcuni potrebbero sbloccarsi solo più avanti.</div>';
- for(const [k,nm,col] of secs){h+=`<h3 class="ksec" style="--c:${col}"><i></i>${esc(nm)}</h3><div class="kgrid">`;
-  if(k==='sf'){const n=SF.c.length,f=SF.c.filter(c=>S.sfd[c[3]]).length,on=S.kv==='sf';h+=`<button class="ktile${on?' on':''}" data-kv="sf" style="--c:${col}"><b>Casseforti con tastierino</b><span>${f} di ${n} aperte</span><em style="--p:${n?f/n*100:0}%"></em></button>`}
-  else EX.gruppi.forEach((g,i)=>{if(g.sez!==k)return;const f=EX.p.filter(c=>c[2]===i&&S.cd[c[5]]).length,on=S.kv===String(i);h+=`<button class="ktile${on?' on':''}" data-kv="${i}" style="--c:${col}"><b>${esc(g.nome)}</b><span>${f} di ${g.n} fatti</span><em style="--p:${g.n?f/g.n*100:0}%"></em></button>`});
-  h+='</div>';
-  if(S.kv!=null&&S.kv!==''&&((k==='sf'&&S.kv==='sf')||(k!=='sf'&&EX.gruppi[+S.kv]&&EX.gruppi[+S.kv].sez===k&&S.kv!=='sf'))){
-   const rows=kRows()||[],Z=(S.kv==='sf'?SF:EX).zone,cur=S.kv==='sf'?S.sfz:S.cz,g=S.kv==='sf'?null:EX.gruppi[+S.kv],lim=60+kMore;
-   h+=`<div class="kpanel" style="--c:${col}"><div class="khead"><b>${esc(g?g.nome:'Casseforti con tastierino')}</b><span>${rows.length} ${S.hide?'da fare':'in elenco'}</span></div>${g&&g.nota?`<p class="knote">${esc(g.nota)}</p>`:''}
-    <div class="kz"><button data-kz=""${cur===''?' class="on"':''}>Tutta la mappa</button>${Z.map((z,i)=>`<button data-kz="${i}"${cur===String(i)?' class="on"':''}>${esc(z.split(' (')[0])}</button>`).join('')}</div>
-    <ul class="krows">${rows.slice(0,lim).map((r,i)=>`<li class="${r.d?'done':''}"><span class="kn"><b>${esc(r.n)}</b><small>${esc(r.z.split(' (')[0])}${r.info?' · '+esc(r.info):''}</small></span><button class="kmap" data-kmap="${r.k}" data-x="${r.x}" data-y="${r.y}" data-sf="${r.sf?1:''}">Sulla mappa</button><button class="kchk" data-kchk="${r.k}" data-sf="${r.sf?1:''}" aria-pressed="${r.d}" aria-label="Segna fatto">${r.d?'✓':''}</button></li>`).join('')}</ul>
-    ${rows.length>lim?`<button class="kmore" data-kmore="1">Mostra altri ${Math.min(100,rows.length-lim)} (di ${rows.length-lim})</button>`:''}${!rows.length?'<div class="empty">Nessun punto con questi filtri.</div>':''}</div>`}}
+ if(!EX){L.innerHTML='<div class="empty">Carico collezionabili e attività…</div>';loadEX().then(()=>{if(S.t==='k'){controls();stats();klist()}});return}
+ let h='<div class="kintro">Scegli un gruppo: lo vedi sulla mappa e qui sotto ne trovi l\'elenco. Posizioni dai dati del gioco (GTAVIMap); alcuni potrebbero sbloccarsi solo più avanti. Le casseforti a tastierino sono nella scheda Casseforti.</div>';
+ for(const [k,col] of Object.entries(EXC)){h+=`<h3 class="ksec" style="--c:${col}"><i></i>${esc(k)}</h3><div class="kgrid">`;
+  EX.gruppi.forEach((g,i)=>{if(g.sez!==k)return;const f=EX.p.filter(c=>c[2]===i&&S.cd[c[5]]).length,on=S.cg===String(i);h+=`<button class="ktile${on?' on':''}" data-kv="${i}" style="--c:${col}"><b>${esc(g.nome)}</b><span>${f} di ${g.n} fatti</span><em style="--p:${g.n?f/g.n*100:0}%"></em></button>`});
+  h+='</div>';if(S.cg!==''&&EX.gruppi[+S.cg]&&EX.gruppi[+S.cg].sez===k)h+=kPanel(S.cg,col)}
  L.innerHTML=h}
 const XS=[['sf','Casseforti a tastierino','#d9a400'],['Collezionabili','Collezionabili','#3a86ff'],['Scansioni WAiNK','Scansioni WAiNK','#8338ec'],['Attività','Attività','#fb5607'],['Eventi casuali','Eventi casuali','#2a9d8f']];
 let cpSez='';
@@ -614,17 +615,18 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.id==='dlgno'){closeDlg();return}
  if(b.id==='dlgok'){const f=dlgFn;closeDlg();if(f)f();return}
- if(b.dataset.kv!==undefined){const v=b.dataset.kv;kMore=0;if(S.kv===v){S.kv='';if(v==='sf')S.sf=0;else S.cg=''}else{S.kv=v;if(v==='sf')S.sf=1;else S.cg=v}save();sfDraw();exDraw();fpanel();klist();return}
- if(b.dataset.kz!==undefined){if(S.kv==='sf'){S.sfz=b.dataset.kz;sfDraw()}else{S.cz=b.dataset.kz;exDraw()}kMore=0;save();klist();return}
- if(b.dataset.kmore){kMore+=100;klist();return}
- if(b.dataset.kchk){const k=b.dataset.kchk,o=b.dataset.sf?S.sfd:S.cd;if(o[k])delete o[k];else o[k]=1;save();if(b.dataset.sf)sfDraw();else exDraw();controls();stats();klist();return}
- if(b.dataset.kmap){const k=b.dataset.kmap,isf=!!b.dataset.sf;if(isf&&!S.sf){S.sf=1;save()}const go=()=>{const m=(isf?sfMk:exMk)[k];kPend=null;if(!m)return;$('mapwrap').scrollIntoView({behavior:'smooth',block:'center'});map.flyTo(m.getLatLng(),Math.max(map.getZoom(),S.mm==='det'&&!tilesBad?3.5:2),{duration:.8});setTimeout(()=>m.openPopup(),900)};if((isf?sfMk:exMk)[k])go();else{kPend=go;isf?sfDraw():exDraw()}return}
+ if(b.dataset.kv!==undefined){const v=b.dataset.kv;kMore=0;S.cg=S.cg===v?'':v;save();exDraw();fpanel();klist();return}
+ if(b.dataset.sft2){S.sf=S.sf?0:1;kMore=0;save();sfDraw();fpanel();list();return}
+ if(b.dataset.kz!==undefined){if(b.dataset.kk==='sf'){S.sfz=b.dataset.kz;sfDraw()}else{S.cz=b.dataset.kz;exDraw()}kMore=0;save();list();return}
+ if(b.dataset.kmore){kMore+=100;list();return}
+ if(b.dataset.kchk){const k=b.dataset.kchk,o=b.dataset.sf?S.sfd:S.cd;if(o[k])delete o[k];else o[k]=1;save();if(b.dataset.sf)sfDraw();else exDraw();controls();stats();list();return}
+ if(b.dataset.kmap){const k=b.dataset.kmap,isf=!!b.dataset.sf;const go=()=>{const m=(isf?sfMk:exMk)[k];kPend=null;if(!m)return;$('mapwrap').scrollIntoView({behavior:'smooth',block:'center'});map.flyTo(m.getLatLng(),Math.max(map.getZoom(),S.mm==='det'&&!tilesBad?3.5:2),{duration:.8});setTimeout(()=>m.openPopup(),900)};if((isf?sfMk:exMk)[k])go();else{kPend=go;isf?sfDraw():exDraw()}return}
  if(b.dataset.x!==undefined){const k=b.dataset.x;if(cpSez===k&&!$('cpanel').hidden){cpanel('');return}cpanel(k);if(innerWidth<=960)$('mapwrap').scrollIntoView({behavior:'smooth',block:'start'});return}
  if(b.dataset.cp!==undefined){cpanel('');return}
- if(b.dataset.xoff){if(b.dataset.xoff==='sf')S.sf=0;else S.cg='';if((b.dataset.xoff==='sf')===(S.kv==='sf'))S.kv='';if(S.t==='k')klist();save();sfDraw();exDraw();fpanel();if(cpSez)cpanel(cpSez);return}
+ if(b.dataset.xoff){if(b.dataset.xoff==='sf')S.sf=0;else S.cg='';if(S.t==='k'||S.t==='s')list();save();sfDraw();exDraw();fpanel();if(cpSez)cpanel(cpSez);return}
  if(b.dataset.cz!==undefined){if(cpSez==='sf'){S.sfz=b.dataset.cz;sfDraw()}else{S.cz=b.dataset.cz;exDraw()}save();cpanel(cpSez);return}
- if(b.dataset.sft){S.sf=S.sf?0:1;if(S.t==='k'){S.kv=S.sf?'sf':'';klist()}save();sfDraw();fpanel();cpanel('');if(S.sf)toast('Casseforti a tastierino sulla mappa.');return}
- if(b.dataset.cg!==undefined){const i=b.dataset.cg;S.cg=S.cg===i?'':i;S.kv=S.cg;if(S.t==='k')klist();save();exDraw();cpanel('');if(S.cg!=='')toast(EX.gruppi[+i].nome+' sulla mappa.');return}
+ if(b.dataset.sft){S.sf=S.sf?0:1;if(S.t==='s')list();save();sfDraw();fpanel();cpanel('');if(S.sf)toast('Casseforti a tastierino sulla mappa.');return}
+ if(b.dataset.cg!==undefined){const i=b.dataset.cg;S.cg=S.cg===i?'':i;if(S.t==='k')klist();save();exDraw();cpanel('');if(S.cg!=='')toast(EX.gruppi[+i].nome+' sulla mappa.');return}
  if(b.dataset.c){const c=+b.dataset.c;if(S.lock&&c>S.ch)return;S.ch=c;save();all();return}
  if(b.dataset.next){const n=S.ch+1;ask(S.ch===5?'Hai finito la storia?':`Hai finito il capitolo ${S.ch}?`,
    S.ch===5?'Si sbloccano i luoghi riservati a chi ha finito il gioco.':`Passi al capitolo ${n}: si sbloccano i luoghi di quel capitolo. Puoi sempre tornare indietro, ma non saltare avanti.`,
@@ -632,7 +634,7 @@ document.addEventListener('click',e=>{
  if(b.id==='lockb'){if(!S.lock){S.lock=true;save();all();return}
    ask('Togliere il lucchetto?','Potrai scegliere qualsiasi capitolo, anche quelli che non hai ancora giocato, e vedere quanti luoghi restano.','Togli il lucchetto',()=>{S.lock=false;save();all()});return}
  if(b.dataset.l){const l=+b.dataset.l;if(l===4&&S.lv<4){ask('Mostrare tutti i codici?','Vedrai subito i codici di porte, garage e casseforti di tutti i luoghi sbloccati.','Sì, mostra tutto',()=>{S.lv=4;save();all()});return}S.lv=l;save();all();return}
- if(b.dataset.t){S.t=b.dataset.t;S.ml={c:0,h:0,s:0,x:0};if(S.t!=='k')S.ml[S.t]=1;else{loadEX();loadSF()}sel=null;save();all();return}
+ if(b.dataset.t){S.t=b.dataset.t;S.ml={c:0,h:0,s:0,x:0};if(S.t!=='k')S.ml[S.t]=1;else loadEX();kMore=0;sel=null;save();all();return}
  if(mapClick(b))return;
  const id=b.dataset.id,a=b.dataset.act;if(!a)return;
  const d=D.find(x=>x.id===id);

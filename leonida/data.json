@@ -909,13 +909,6 @@
     "conferme": {}
    },
    "v": "pickup",
-   "val": [
-    [
-     "Vendita",
-     "circa 16.000 $"
-    ]
-   ],
-   "vsrc": "CodexHQ, GTAAddict",
    "rv": "covo",
    "jr": "native_story_vehicle_57a00fa1"
   },
@@ -2720,13 +2713,6 @@
     "menzioni": 11,
     "conferme": {}
    },
-   "val": [
-    [
-     "Cassaforte",
-     "circa 2.800 $"
-    ]
-   ],
-   "vsrc": "Showgamer, GTA6Heists",
    "uv": [
     "Bloodbath Phoenix"
    ],
