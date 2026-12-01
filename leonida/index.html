@@ -56,6 +56,17 @@ button:focus-visible,input:focus-visible,a:focus-visible,.pin:focus-visible{outl
 .ktile em{position:absolute;left:0;bottom:0;height:5px;width:var(--p);background:var(--c)}.ktile.on{border-color:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 25%,transparent)}
 .kpanel{margin:10px 0 4px;background:var(--panel);border-radius:14px;padding:12px;border-left:5px solid var(--c)}.khead{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.khead b{font:400 17px "Archivo Black",sans-serif}.khead span{color:var(--mute);font-size:13px}.knote{margin:4px 0 6px;color:var(--mute);font-size:13.5px}
 .kz{display:flex;gap:6px;overflow-x:auto;padding:6px 0 8px}.kz button{flex:none;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 50%,transparent);background:none;color:inherit;font:600 13px system-ui,sans-serif;cursor:pointer}.kz button.on{background:var(--c);color:#fff;border-color:var(--c)}
+.sfbox{--c:#d9a400;background:var(--panel);border-radius:16px;padding:14px;box-shadow:0 1px 6px #0001;border-top:5px solid #d9a400}
+.sfhead{display:flex;align-items:center;gap:12px}.sfcount{flex:1;min-width:0;position:relative;padding-bottom:8px}.sfcount b{display:block;font:700 16px/1.25 system-ui,sans-serif}.sfcount span{font-size:13px;color:var(--mute)}.sfcount em{position:absolute;left:0;bottom:0;height:4px;border-radius:2px;width:var(--p);background:#d9a400}
+.sfsw{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 4px 0 12px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:700 14px system-ui,sans-serif;cursor:pointer}.sfsw i{position:relative;width:44px;height:26px;border-radius:13px;background:#9a93a8;transition:background .2s}.sfsw i::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}.sfsw[aria-checked=true] i{background:#d9a400}.sfsw[aria-checked=true] i::after{transform:translateX(18px)}
+.sfstep{display:flex;align-items:center;gap:8px;margin:16px 0 8px;font:700 14px system-ui,sans-serif}.sfstep b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#d9a400;color:#1d1830;font-size:12.5px}
+.sfzg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}@media(max-width:640px){.sfzg{grid-template-columns:repeat(2,1fr)}}
+.sfz{position:relative;text-align:left;padding:9px 11px 12px;border-radius:12px;border:2px solid var(--line);background:none;color:inherit;cursor:pointer;overflow:hidden}.sfz b{display:block;font:700 14.5px/1.2 system-ui,sans-serif}.sfz small{display:block;font-size:12px;color:var(--mute);min-height:1.2em}.sfz span{display:block;margin-top:4px;font-size:12.5px;color:var(--mute)}.sfz em{position:absolute;left:0;bottom:0;height:4px;width:var(--p);background:#d9a400}.sfz.on{border-color:#d9a400;background:color-mix(in srgb,#d9a400 12%,transparent)}
+.sfhint{margin:10px 2px 0;color:var(--mute);font-size:13.5px}
+.sfseg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:8px}.sfseg button{flex:1;min-height:40px;border:0;border-left:1px solid var(--line);background:none;color:inherit;font:600 13.5px system-ui,sans-serif;cursor:pointer}.sfseg button:first-child{border-left:0}.sfseg button small{color:var(--mute);font-weight:500}.sfseg button[aria-pressed=true]{background:#d9a400;color:#1d1830}.sfseg button[aria-pressed=true] small{color:#1d1830}
+.sfql{display:flex;flex-direction:column;gap:6px}.sfqb{border:1px solid var(--line);border-radius:12px;overflow:hidden}.sfqb.op{border-color:#d9a400}
+.sfq{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;padding:8px 12px;border:0;background:none;color:inherit;text-align:left;cursor:pointer}.sfq span{flex:1;min-width:0}.sfq b{display:block;font:700 15px system-ui,sans-serif}.sfq small{color:var(--mute);font-size:12.5px}.sfq i{font:700 22px/1 system-ui;font-style:normal;color:var(--mute);transition:transform .2s}.sfq[aria-expanded=true] i{transform:rotate(90deg);color:#d9a400}
+.krows.sfrows{padding:0 12px 4px}.sfrows .kchk{color:#1d1830}.sft{font-style:normal;font-weight:700}.sft.k{color:#8a6a00}.sft.p{color:#a05a00}@media(prefers-color-scheme:dark){.sft.k{color:#f0c419}.sft.p{color:#ffab5c}}:root[data-theme=dark] .sft.k{color:#f0c419}:root[data-theme=dark] .sft.p{color:#ffab5c}:root[data-theme=light] .sft.k{color:#8a6a00}:root[data-theme=light] .sft.p{color:#a05a00}
 .krows{list-style:none;margin:0;padding:0}.krows li{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid #8881}.krows li.done .kn b{text-decoration:line-through;opacity:.6}
 .kn{flex:1;min-width:0}.kn b{display:block;font-size:15px}.kn small{color:var(--mute);font-size:12.5px}
 .kmap{flex:none;min-height:40px;padding:0 12px;border-radius:10px;border:1px solid #8884;background:none;color:inherit;font:700 13px system-ui,sans-serif;cursor:pointer}
@@ -332,7 +343,7 @@ function vGlyph(v){const t=VT[v];if(!t)return'';let g;
 function vIcon(v){const t=VT[v];if(!t)return'';return `<span class="vt" title="${t[0]}" aria-hidden="true"><svg viewBox="0 0 48 24">${vGlyph(v)}</svg></span>`}
 const CH=[1,2,3,4,5,6],chName=c=>c===6?'Finita':String(c);
 let flashId=null;
-let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0,x:0},fix:{},v:3,sf:0,sfz:'',sfd:{},cg:'',cz:'',cd:{}},sel=null,q='',zoom=1;
+let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0,x:0},fix:{},v:3,sf:0,sfz:'',sfq:'',sfk:'',sfd:{},cg:'',cz:'',cd:{}},sel=null,q='',zoom=1;
 try{const o=JSON.parse(localStorage.getItem('leonida2')||'{}');if(o.v!==3){o.done={};o.rev={};o.lv=0;o.v=3}Object.assign(S,o)}catch(e){}
 const save=()=>{try{localStorage.setItem('leonida2',JSON.stringify(S))}catch(e){}};
 if(/[?&]tv=1/.test(location.search)||/(AtlanteApp|LeonidaApp)\/.* TV/.test(navigator.userAgent))document.body.classList.add('tv');
@@ -419,9 +430,27 @@ function kPanel(kv,col){const isf=kv==='sf',rows=kRows(kv)||[],Z=(isf?SF:EX).zon
   <ul class="krows">${rows.slice(0,lim).map(r=>`<li class="${r.d?'done':''}"><span class="kn"><b>${esc(r.n)}</b><small>${esc(r.z.split(' (')[0])}${r.info?' · '+esc(r.info):''}</small></span><button class="kmap" data-kmap="${r.k}" data-sf="${r.sf?1:''}">Sulla mappa</button><button class="kchk" data-kchk="${r.k}" data-sf="${r.sf?1:''}" aria-pressed="${r.d}" aria-label="Segna fatto">${r.d?'✓':''}</button></li>`).join('')}</ul>
   ${rows.length>lim?`<button class="kmore" data-kmore="1">Mostra altri ${Math.min(100,rows.length-lim)} (di ${rows.length-lim})</button>`:''}${!rows.length?'<div class="empty">Nessun punto con questi filtri.</div>':''}</div>`}
 function sfSection(){if(!SF){loadSF().then(()=>{if(S.t==='s')list()});return '<div class="ksf"><div class="empty">Carico le casseforti a tastierino…</div></div>'}
- const n=SF.c.length,f=SF.c.filter(c=>S.sfd[c[3]]).length;
- return `<div class="ksf"><h3 class="ksec" style="--c:#d9a400"><i></i>Altre casseforti a tastierino</h3><p class="kintro">Oltre alle casseforti qui sopra, con indizi e codici dalle guide, la mappa può mostrare anche ${n} casseforti di negozi e attività prese dai dati del gioco (GTAVIMap).</p>
- <div class="kgrid"><button class="ktile${S.sf?' on':''}" data-sft2="1" style="--c:#d9a400"><b>${S.sf?'Nascondi':'Mostra'} sulla mappa e in elenco</b><span>${f} di ${n} aperte</span><em style="--p:${n?f/n*100:0}%"></em></button></div>${S.sf?kPanel('sf','#d9a400'):''}</div>`}
+ const C=SF.c,n=C.length,f=C.filter(c=>S.sfd[c[3]]).length,qq=q.trim().toLowerCase(),Z=SF.zone;
+ let h=`<div class="ksf"><h3 class="ksec" style="--c:#d9a400"><i></i>Altre casseforti a tastierino</h3>
+ <div class="sfbox"><div class="sfhead"><div class="sfcount"><b>${n} casseforti di negozi e attività</b><span>${f} aperte · dai dati del gioco</span><em style="--p:${n?f/n*100:0}%"></em></div>
+ <button class="sfsw" data-sfsw="1" role="switch" aria-checked="${!!S.sf}"><span>Sulla mappa</span><i></i></button></div>
+ <p class="sfstep"><b>1</b> Scegli la zona</p><div class="sfzg">`;
+ Z.forEach((z,i)=>{const a=C.filter(c=>c[2]===i),fz=a.filter(c=>S.sfd[c[3]]).length,on=S.sfz===String(i),[nm,ct]=z.split(' (');
+  h+=`<button class="sfz${on?' on':''}" data-sfz="${i}" aria-pressed="${on}"><b>${esc(nm)}</b><small>${ct?esc(ct.replace(')','')):'&nbsp;'}</small><span>${a.length} casseforti${fz?' · '+fz+' aperte':''}</span><em style="--p:${a.length?fz/a.length*100:0}%"></em></button>`});
+ h+='</div>';
+ if(S.sfz===''&&!qq)return h+'<p class="sfhint">Tocca una zona: le sue casseforti compaiono sulla mappa e qui sotto, divise per quartiere.</p></div></div>';
+ const inZ=C.filter(c=>(qq||String(c[2])===S.sfz)),cnt=k=>inZ.filter(c=>k==='c'?sfHas(c):k==='a'?!S.sfd[c[3]]:1).length;
+ h+=`<p class="sfstep"><b>2</b> ${qq?'Risultati della ricerca':'Scegli il quartiere'}</p><div class="sfseg" role="group" aria-label="Quali casseforti">${[['','Tutte'],['c','Con codice'],['a','Da aprire']].map(([k,t])=>`<button data-sfk="${k}" aria-pressed="${S.sfk===k}">${t} <small>${cnt(k)}</small></button>`).join('')}</div>`;
+ const by={};for(const c of inZ){if(!sfOk(c))continue;if(qq&&!(SF.lab[c[3]]+' '+c[8]+' '+Z[c[2]]).toLowerCase().includes(qq))continue;(by[c[8]]=by[c[8]]||[]).push(c)}
+ const qs=Object.keys(by).sort((a,b)=>/^(Campagna|Fuori)/.test(a)-/^(Campagna|Fuori)/.test(b)||by[b].length-by[a].length||a.localeCompare(b));
+ if(!qs.length)return h+'<div class="empty">Nessuna cassaforte con questi filtri.</div></div></div>';
+ h+='<div class="sfql">';
+ for(const qn of qs){const a=by[qn].slice().sort((x,y)=>x[1]-y[1]||x[0]-y[0]),fo=a.filter(c=>S.sfd[c[3]]).length,op=!!qq||S.sfq===qn,wc=a.filter(sfHas).length;
+  h+=`<div class="sfqb${op?' op':''}"><button class="sfq" data-sfq="${esc(qn)}" aria-expanded="${op}"><span><b>${esc(qn)}</b><small>${a.length} ${a.length===1?'cassaforte':'casseforti'}${wc?` · ${wc} con codice`:''}${fo?` · ${fo} aperte`:''}${qq?' · '+esc(Z[a[0][2]].split(' (')[0]):''}</small></span><i aria-hidden="true">›</i></button>`;
+  if(op)h+='<ul class="krows sfrows">'+a.map(c=>{const d=!!S.sfd[c[3]],o=sfCode(c),tag=c[4]==='c'?'<em class="sft k">Codice</em>':c[4]==='p'?'<em class="sft p">Codici possibili</em>':'<em class="sft">Da trovare sul posto</em>';
+   return `<li class="${d?'done':''}"><span class="kn"><b>${esc(SF.lab[c[3]])}</b><small>${tag}${c[6]?' · punto stimato':''}${c[7]?' · '+esc(c[7]):''}</small></span><button class="kmap" data-kmap="${c[3]}" data-sf="1">Mappa</button><button class="kchk" data-kchk="${c[3]}" data-sf="1" aria-pressed="${d}" aria-label="Segna aperta">${d?'✓':''}</button></li>`}).join('')+'</ul>';
+  h+='</div>'}
+ return h+'</div><p class="sfsrc">Posizioni e codici: GTAVIMap (jeanropke). Quartieri e nomi dei posti: gtadb.org (CC BY 4.0). Il codice lo vedi toccando «Mappa».</p></div></div>'}
 function klist(){const L=$('list');$('locked').innerHTML='';
  if(!EX){L.innerHTML='<div class="empty">Carico collezionabili e attività…</div>';loadEX().then(()=>{if(S.t==='k'){controls();stats();klist()}});return}
  let h='<div class="kintro">Scegli un gruppo: lo vedi sulla mappa e qui sotto ne trovi l\'elenco. Posizioni dai dati del gioco (GTAVIMap); alcuni potrebbero sbloccarsi solo più avanti. Le casseforti a tastierino sono nella scheda Casseforti.</div>';
@@ -457,11 +486,18 @@ function exDraw(){xbar();exMk={};if(!map)return;if(!exLayer){map.createPane('ex'
    m.bindPopup(()=>{const d=S.cd[c[5]];return `<div class="pp" style="--c:${col}"><div class="t"><div><b>${esc(c[4]||g.nome)}</b><small>${esc(g.nome)} · ${esc(j.zone[c[3]])}</small></div></div>${g.nota?`<p class="ph">${esc(g.nota)}</p>`:''}<div class="ppb"><button data-act="exd" data-k="${c[5]}">${d?'Fatto ✓':'Segna fatto'}</button></div><p class="sfsrc">Posizione: GTAVIMap (jeanropke). Alcuni potrebbero essere disponibili solo più avanti.</p></div>`},{maxWidth:270,autoPanPaddingTopLeft:[10,70]});exLayer.addLayer(m);exMk[c[5]]=m}if(kPend)kPend()})}
 /* Casseforti a tastierino (dati GTAVIMap di jeanropke): livello separato, spento di partenza, filtrabile per zona. */
 let SF=null,sfLayer=null;
-function loadSF(){if(SF)return Promise.resolve(SF);return fetch('casseforti.json').then(r=>r.json()).then(j=>{SF=j;fpanel();xbar();return j}).catch(()=>null)}
+function loadSF(){if(SF)return Promise.resolve(SF);return fetch('casseforti.json').then(r=>r.json()).then(j=>{SF=j;sfLab(j);fpanel();xbar();return j}).catch(()=>null)}
+/* Nome da mostrare: il posto vicino (gtadb) oppure "Cassaforte N" numerata da nord a sud dentro il quartiere. */
+function sfLab(j){const by={};for(const c of j.c){c[8]=c[8]||j.zone[c[2]];(by[c[8]]=by[c[8]]||[]).push(c)}
+ j.lab={};for(const q in by){const a=by[q].sort((a,b)=>a[1]-b[1]||a[0]-b[0]),tot={},seen={};let u=0;a.forEach(c=>{if(c[9])tot[c[9]]=(tot[c[9]]||0)+1});
+  a.forEach(c=>{if(c[9]){seen[c[9]]=(seen[c[9]]||0)+1;j.lab[c[3]]=tot[c[9]]>1?c[9]+' ('+seen[c[9]]+')':c[9]}else j.lab[c[3]]='Cassaforte '+(++u)})}}
+const sfHas=c=>c[4]==='c'||c[4]==='p';
+function sfOk(c){return (S.sfk!=='c'||sfHas(c))&&(S.sfk!=='a'||!S.sfd[c[3]])&&(!S.hide||!S.sfd[c[3]])}
+function sfFit(a){if(!map||!a.length)return;const b=L.latLngBounds(a.map(c=>LL(c[0],c[1])));map.flyToBounds(b.pad(.25),{maxZoom:S.mm==='det'&&!tilesBad?3.5:2,duration:.7})}
 let sfMk={},exMk={},kPend=null;
 function sfDraw(){xbar();sfMk={};if(!map)return;if(!sfLayer){map.createPane('sf').style.zIndex=590;sfLayer=L.layerGroup().addTo(map)}sfLayer.clearLayers();if(!S.sf)return;
  loadSF().then(j=>{if(!j||!S.sf)return;sfLayer.clearLayers();const g={};
-  for(const c of j.c){if(S.sfz!==''&&String(c[2])!==S.sfz)continue;if(S.hide&&S.sfd[c[3]])continue;const k=c[0]+','+c[1];(g[k]=g[k]||[]).push(c)}
+  for(const c of j.c){if(S.sfz!==''&&String(c[2])!==S.sfz)continue;if(!sfOk(c))continue;const k=c[0]+','+c[1];(g[k]=g[k]||[]).push(c)}
   for(const k in g){const a=g[k],c=a[0],done=a.every(x=>S.sfd[x[3]]);
    const m=L.marker(LL(c[0],c[1]),{pane:'sf',title:'Cassaforte con tastierino',alt:'Cassaforte',icon:L.divIcon({className:'',iconSize:[20,20],iconAnchor:[10,10],popupAnchor:[0,-8],html:`<div class="sfm${done?' done':''}">${a.length>1?a.length:''}</div>`})});
    m.bindPopup(()=>sfPop(a,j),{maxWidth:270,autoPanPaddingTopLeft:[10,70]});sfLayer.addLayer(m);a.forEach(x=>sfMk[x[3]]=m)}if(kPend)kPend()})}
@@ -472,9 +508,9 @@ function sfCode(c){const k=c[5]?c[5].split('/'):[];
  return{t:'',v:'',h:'Nei dati del gioco non c\'è un codice fisso: cerca un indizio sul posto, fattelo dire da un dipendente o falla saltare (rumoroso).'}}
 function sfPop(a,j){const done=a.every(x=>S.sfd[x[3]]),st=a.some(x=>x[6]);
  const rows=a.map((c,i)=>{const o=sfCode(c),id='sfc'+c[3];return `<div class="sfr">${a.length>1?`<b>${i+1}.</b> `:''}${o.v?`${o.t}: ${S.lv>=4?`<b class="sfv">${esc(o.v)}</b>`:`<button class="sfshow" data-act="sfshow" data-v="${esc(o.v)}">Mostra codice</button>`} <small>${o.h}</small>`:`<small>${o.h}</small>`}${c[7]?` <small>${esc(c[7])}</small>`:''}</div>`}).join('');
- return `<div class="pp" style="--c:#d9a400"><div class="t"><div><b>${a.length>1?a.length+' casseforti':'Cassaforte'} con tastierino</b><small>${esc(j.zone[a[0][2]])} · ${st?'punto stimato':'punto dai dati del gioco'}</small></div></div>
+ return `<div class="pp" style="--c:#d9a400"><div class="t"><div><b>${a.length>1?a.length+' casseforti a tastierino':esc(j.lab[a[0][3]])}</b><small>${a.length>1&&a[0][9]?esc(a[0][9])+' · ':''}${esc(a[0][8])} · ${esc(j.zone[a[0][2]].split(' (')[0])}${st?' · punto stimato':''}</small></div></div>
  ${rows}
- <div class="ppb"><button data-act="sfd" data-k="${a.map(x=>x[3]).join(',')}">${done?'Aperta ✓':'Segna aperta'}</button></div><p class="sfsrc">Posizione e codici: GTAVIMap (jeanropke)</p></div>`}
+ <div class="ppb"><button data-act="sfd" data-k="${a.map(x=>x[3]).join(',')}">${done?'Aperta ✓':'Segna aperta'}</button></div><p class="sfsrc">Posizione e codici: GTAVIMap (jeanropke). Quartiere e nome del posto: gtadb.org (CC BY 4.0)</p></div>`}
 /* ---- Mappa interattiva (Leaflet). Coordinate dei luoghi: base del poster 1650x2270, convertite nei pixel
    della mappa a tasselli di gtadb.org (CC BY 4.0) con le costanti TS, ricavate confrontando le due mappe. */
 const TS={sx:1.16225579,sy:1.15610693,tx:637.894473,ty:635.266234};
@@ -616,7 +652,10 @@ document.addEventListener('click',e=>{
  if(b.id==='dlgno'){closeDlg();return}
  if(b.id==='dlgok'){const f=dlgFn;closeDlg();if(f)f();return}
  if(b.dataset.kv!==undefined){const v=b.dataset.kv;kMore=0;S.cg=S.cg===v?'':v;save();exDraw();fpanel();klist();return}
- if(b.dataset.sft2){S.sf=S.sf?0:1;kMore=0;save();sfDraw();fpanel();list();return}
+ if(b.dataset.sft2||b.dataset.sfsw){S.sf=S.sf?0:1;save();sfDraw();fpanel();list();if(S.sf){toast(S.sfz!==''?'Casseforti di '+SF.zone[+S.sfz].split(' (')[0]+' sulla mappa.':'Casseforti a tastierino sulla mappa.');if(S.sfz!=='')sfFit(SF.c.filter(c=>String(c[2])===S.sfz&&sfOk(c)))}return}
+ if(b.dataset.sfz!==undefined){const z=b.dataset.sfz;S.sfz=S.sfz===z?'':z;S.sfq='';if(S.sfz!==''){S.sf=1;sfFit(SF.c.filter(c=>String(c[2])===S.sfz&&sfOk(c)))}save();sfDraw();fpanel();list();return}
+ if(b.dataset.sfk!==undefined){S.sfk=b.dataset.sfk;save();sfDraw();list();return}
+ if(b.dataset.sfq!==undefined){const v=b.dataset.sfq;S.sfq=S.sfq===v?'':v;if(S.sfq){if(!S.sf){S.sf=1;sfDraw()}sfFit(SF.c.filter(c=>c[8]===v&&(q||String(c[2])===S.sfz)&&sfOk(c)))}save();list();if(S.sfq){const e=document.querySelector(`.sfq[data-sfq="${CSS.escape(v)}"]`);if(e)e.scrollIntoView({block:'nearest',behavior:'smooth'})}return}
  if(b.dataset.kz!==undefined){if(b.dataset.kk==='sf'){S.sfz=b.dataset.kz;sfDraw()}else{S.cz=b.dataset.kz;exDraw()}kMore=0;save();list();return}
  if(b.dataset.kmore){kMore+=100;list();return}
  if(b.dataset.kchk){const k=b.dataset.kchk,o=b.dataset.sf?S.sfd:S.cd;if(o[k])delete o[k];else o[k]=1;save();if(b.dataset.sf)sfDraw();else exDraw();controls();stats();list();return}
