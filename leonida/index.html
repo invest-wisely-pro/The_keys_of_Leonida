@@ -40,7 +40,7 @@ button:focus-visible,input:focus-visible,a:focus-visible,.pin:focus-visible{outl
 .seg button{min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:2px solid #ffffff55;background:#1d1830aa;color:#fff;font-weight:700;font-size:15px;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--coral);border-color:var(--coral)}
 .help{font-size:14px;color:#d9cce4;margin:0}
-.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:16px max(4vw,16px) 0;max-width:1400px;margin:0 auto}
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:16px max(4vw,16px) 0;max-width:1400px;margin:0 auto}
 .tab{position:relative;height:84px;border-radius:14px;overflow:hidden;border:3px solid transparent;cursor:pointer;padding:0;background:#000;color:#fff;text-align:start}
 .tab img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.7}
 .tab::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 15%,#000c 92%)}
@@ -48,6 +48,19 @@ button:focus-visible,input:focus-visible,a:focus-visible,.pin:focus-visible{outl
 .tab .sh{display:none}
 .tab small{display:block;font:700 13px Archivo,sans-serif;margin-top:2px;opacity:.92}
 .tab[aria-pressed=true]{border-color:var(--c)}
+.tab.tk{background:linear-gradient(135deg,#3a86ff,#8338ec 55%,#fb5607)}.tab.tk::after{background:linear-gradient(180deg,#0000 0%,#0006 100%)}
+.kintro{background:var(--panel);border-radius:14px;padding:12px 14px;margin-bottom:10px;color:var(--mute);font-size:14.5px}
+.ksec{display:flex;align-items:center;gap:8px;margin:14px 2px 8px;font:400 17px "Archivo Black",sans-serif}.ksec i{width:12px;height:12px;border-radius:50%;background:var(--c)}
+.kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.ktile{position:relative;text-align:left;min-height:64px;padding:10px 12px 14px;border-radius:12px;border:2px solid transparent;background:var(--panel);color:inherit;cursor:pointer;overflow:hidden;box-shadow:0 1px 6px #0001}.ktile b{display:block;font:700 15px/1.25 system-ui,sans-serif}.ktile span{display:block;margin-top:3px;font-size:13px;color:var(--mute)}
+.ktile em{position:absolute;left:0;bottom:0;height:5px;width:var(--p);background:var(--c)}.ktile.on{border-color:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 25%,transparent)}
+.kpanel{margin:10px 0 4px;background:var(--panel);border-radius:14px;padding:12px;border-left:5px solid var(--c)}.khead{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.khead b{font:400 17px "Archivo Black",sans-serif}.khead span{color:var(--mute);font-size:13px}.knote{margin:4px 0 6px;color:var(--mute);font-size:13.5px}
+.kz{display:flex;gap:6px;overflow-x:auto;padding:6px 0 8px}.kz button{flex:none;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 50%,transparent);background:none;color:inherit;font:600 13px system-ui,sans-serif;cursor:pointer}.kz button.on{background:var(--c);color:#fff;border-color:var(--c)}
+.krows{list-style:none;margin:0;padding:0}.krows li{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid #8881}.krows li.done .kn b{text-decoration:line-through;opacity:.6}
+.kn{flex:1;min-width:0}.kn b{display:block;font-size:15px}.kn small{color:var(--mute);font-size:12.5px}
+.kmap{flex:none;min-height:40px;padding:0 12px;border-radius:10px;border:1px solid #8884;background:none;color:inherit;font:700 13px system-ui,sans-serif;cursor:pointer}
+.kchk{flex:none;width:40px;height:40px;border-radius:10px;border:2px solid var(--c);background:none;color:#fff;font-weight:800;cursor:pointer}.kchk[aria-pressed=true]{background:var(--c)}
+.kmore{width:100%;min-height:44px;margin-top:8px;border-radius:10px;border:1px dashed #8886;background:none;color:inherit;font-weight:700;cursor:pointer}
 .tab[aria-pressed=true] img{opacity:.95}
 main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;padding:16px max(4vw,16px) 40px;max-width:1400px;margin:0 auto;align-items:start}
 .mapcol{position:sticky;top:12px}
@@ -119,7 +132,7 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .toast.on{opacity:1;transform:translate(-50%,0)}
 .mapbar{margin:8px 0 0;font-size:14px;color:var(--mute)}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--c);vertical-align:-1px;margin-inline-end:4px}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:12px}
 .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
 .stat b{display:block;font:400 26px "Archivo Black",sans-serif}
 .stat small{color:var(--mute);font-size:13px}
@@ -213,7 +226,7 @@ footer a{color:inherit}
  #lvl button{padding:4px 2px;min-height:48px;border-radius:12px;font-size:11.5px;line-height:1.15;display:flex;flex-direction:column;align-items:center;justify-content:center}
  #lvl button b{font-size:16px}
  .help{font-size:13px;line-height:1.4}
- .tabs{gap:8px;padding:12px 12px 0;grid-template-columns:repeat(2,minmax(0,1fr))}.tab{height:56px;border-radius:12px}
+ .tabs{gap:8px;padding:12px 12px 0;grid-template-columns:repeat(2,minmax(0,1fr))}.tab{height:56px;border-radius:12px}.tab.tk{grid-column:1/-1}
  .tab span{left:9px;bottom:6px;font-size:16px}.tab .lg{display:none}.tab .sh{display:inline}.tab small{font-size:12px}
  main{padding:12px 12px 32px;gap:14px}
  .mapbox{height:62vh;min-height:300px;border-radius:14px}
@@ -319,7 +332,7 @@ function vGlyph(v){const t=VT[v];if(!t)return'';let g;
 function vIcon(v){const t=VT[v];if(!t)return'';return `<span class="vt" title="${t[0]}" aria-hidden="true"><svg viewBox="0 0 48 24">${vGlyph(v)}</svg></span>`}
 const CH=[1,2,3,4,5,6],chName=c=>c===6?'Finita':String(c);
 let flashId=null;
-let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0,x:0},fix:{},v:3,sf:0,sfz:'',sfd:{},cg:'',cz:'',cd:{}},sel=null,q='',zoom=1;
+let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0,x:0},fix:{},v:3,sf:0,sfz:'',sfd:{},cg:'',cz:'',cd:{},kv:''},sel=null,q='',zoom=1;
 try{const o=JSON.parse(localStorage.getItem('leonida2')||'{}');if(o.v!==3){o.done={};o.rev={};o.lv=0;o.v=3}Object.assign(S,o)}catch(e){}
 const save=()=>{try{localStorage.setItem('leonida2',JSON.stringify(S))}catch(e){}};
 if(/[?&]tv=1/.test(location.search)||/(AtlanteApp|LeonidaApp)\/.* TV/.test(navigator.userAgent))document.body.classList.add('tv');
@@ -354,7 +367,7 @@ function controls(){
  $('lvl').innerHTML=LV.map((l,i)=>`<button data-l="${i}" aria-pressed="${S.lv===i}"><b>${i+1}</b> ${i?l.n:'Zona'}</button>`).join('');
  $('lvlhelp').textContent=LV[S.lv].d;
  $('tabs').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length;
-  return `<button class="tab" data-t="${k}" style="--c:${c.c}" aria-pressed="${S.t===k}"><img src="${c.img}" alt=""><span><em class="lg" style="font-style:normal">${c.n}</em><em class="sh" style="font-style:normal">${c.sh}</em><small>${f} di ${all.length} trovati</small></span></button>`}).join('');
+  return `<button class="tab" data-t="${k}" style="--c:${c.c}" aria-pressed="${S.t===k}"><img src="${c.img}" alt=""><span><em class="lg" style="font-style:normal">${c.n}</em><em class="sh" style="font-style:normal">${c.sh}</em><small>${f} di ${all.length} trovati</small></span></button>`}).join('')+kTab();
  $('hide').checked=S.hide;
  {const vs=Object.keys(VT).filter(k=>D.some(d=>d.t==='c'&&d.v===k&&open(d)));if(S.vt&&!vs.includes(S.vt))S.vt='';
   $('kf').hidden=S.t!=='c';$('kf').innerHTML='<option value="">Con e senza clonatore di chiavi</option>'+Object.entries(KF).map(([k,l])=>`<option value="${k}"${S.kf===k?' selected':''}>${l} (${D.filter(d=>d.t==='c'&&open(d)&&KEY(d)===k).length})</option>`).join('');
@@ -362,7 +375,7 @@ function controls(){
  document.querySelectorAll('[data-mm]').forEach(b=>b.setAttribute('aria-pressed',S.mm===b.dataset.mm));
  fpanel()}
 function stats(){$('stats').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length,p=all.length?Math.round(f/all.length*100):0;
- return `<div class="stat" style="--c:${c.c}"><b>${f}/${all.length}</b><small>${c.one}</small><div class="bar"><i style="width:${p}%"></i></div></div>`}).join('')}
+ return `<div class="stat" style="--c:${c.c}"><b>${f}/${all.length}</b><small>${c.one}</small><div class="bar"><i style="width:${p}%"></i></div></div>`}).join('')+(()=>{const t=kTot();return `<div class="stat" style="--c:#3a86ff"><b>${t?t.f+'/'+t.n:'…'}</b><small>collezionabili</small><div class="bar"><i style="width:${t&&t.n?Math.round(t.f/t.n*100):0}%"></i></div></div>`})()}
 function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&kOk(d)&&(S.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
 function valHtml(d){const v=d.val||[];if(!v.length&&d.t!=='h')return '';
  return `<div class="val"><span class="lbl">Valori stimati</span>${v.length?`<ul>${v.map(([k,t])=>`<li><b>${esc(k)}</b><span>${esc(t)}</span></li>`).join('')}</ul><small>Stime arrotondate, confermate da almeno due guide (${esc(d.vsrc||'')}). Cambiano da una partita all'altra e con gli aggiornamenti del gioco.</small>`:'<small>Le guide non danno cifre concordi, quindi non ne mostro.</small>'}${d.t==='h'?'<small>In gioco, il valore stimato del covo compare sulla sua icona nella mappa.</small>':''}</div>`}
@@ -385,7 +398,7 @@ function card(d){const r=rev(d),c=CAT[d.t].c,mx=top(d);let h='<div class="rv">';
  <button class="chk" data-act="done" data-id="${d.id}" aria-pressed="${!!S.done[d.id]}" aria-label="Segna come trovato">${S.done[d.id]?'✓':''}</button></div>
  <div class="tags">${tags.map(t=>`<span class="tag${/tracker|Sorvegl|verificare|discuss|indicativo|variare|fonte|ricontrollare|clonatore|non torna|dati di gioco/i.test(t)&&!/Senza/.test(t)?' warn':''}">${esc(t)}</span>`).join('')}</div>
  ${h}<div class="foot"><span class="src">Fonti: ${esc(d.src)}</span>${d.p?`<button class="onmap" data-act="map" data-id="${d.id}">Sulla mappa</button>`:'<span class="src">Non segnato sulla mappa</span>'}</div></article>`}
-function list(){const v=visible();
+function list(){if(S.t==='k'){klist();return}const v=visible();
  $('list').innerHTML=v.length?v.map(card).join(''):'<div class="empty">Nessun risultato con questi filtri.</div>';
  const lk=D.filter(d=>d.t===S.t&&!open(d)).length;
  $('locked').innerHTML=S.lock?(S.ch<6?'<div class="locked">Il resto si sblocca quando vai avanti nella storia.</div>':''):(lk?`<div class="locked">Altri ${lk} luoghi di questa categoria si sbloccano nei prossimi capitoli. Nomi e zone restano coperti.</div>`:'')}
@@ -393,6 +406,28 @@ function all(){controls();stats();marks();list();sfDraw();exDraw()}
 /* Collezionabili, scansioni, attività ed eventi casuali (dati GTAVIMap): un gruppo alla volta, spento di partenza. */
 let EX=null,exLayer=null;const EXC={'Collezionabili':'#3a86ff','Scansioni WAiNK':'#8338ec','Attività':'#fb5607','Eventi casuali':'#2a9d8f'};
 function loadEX(){if(EX)return Promise.resolve(EX);return fetch('extra.json').then(r=>r.json()).then(j=>{EX=j;fpanel();xbar();return j}).catch(()=>null)}
+function kTot(){if(!EX)return null;let n=0,f=0;for(const c of EX.p){n++;if(S.cd[c[5]])f++}if(SF){for(const c of SF.c){n++;if(S.sfd[c[3]])f++}}return{n,f}}
+function kTab(){const t=kTot();return `<button class="tab tk" data-t="k" style="--c:#3a86ff" aria-pressed="${S.t==='k'}"><span><em class="lg" style="font-style:normal">Collezionabili e attività</em><em class="sh" style="font-style:normal">Collezionabili</em><small>${t?`${t.f} di ${t.n} fatti`:'Carte, orologi, salti, eventi…'}</small></span></button>`}
+let kMore=0;
+function kRows(){const qq=q.toLowerCase();
+ if(S.kv==='sf'){if(!SF)return null;return SF.c.filter(c=>(S.sfz===''||String(c[2])===S.sfz)&&(!S.hide||!S.sfd[c[3]])&&(!qq||(SF.zone[c[2]]+' cassaforte').toLowerCase().includes(qq))).map(c=>({k:c[3],n:'Cassaforte con tastierino',z:SF.zone[c[2]],x:c[0],y:c[1],d:!!S.sfd[c[3]],info:sfCode(c).v?(sfCode(c).t==='Codici possibili'?'Codici possibili nei dati':'Codice nei dati del gioco'):'Codice da trovare sul posto',sf:1}))}
+ if(!EX||S.kv===''||S.kv==null)return null;const gi=+S.kv,g=EX.gruppi[gi];
+ return EX.p.filter(c=>c[2]===gi&&(S.cz===''||String(c[3])===S.cz)&&(!S.hide||!S.cd[c[5]])&&(!qq||((c[4]||g.nome)+' '+EX.zone[c[3]]).toLowerCase().includes(qq))).map(c=>({k:c[5],n:c[4]||g.nome,z:EX.zone[c[3]],x:c[0],y:c[1],d:!!S.cd[c[5]],info:''}))}
+function klist(){const L=$('list');$('locked').innerHTML='';
+ if(!EX||!SF){L.innerHTML='<div class="empty">Carico collezionabili e attività…</div>';Promise.all([loadEX(),loadSF()]).then(()=>{if(S.t==='k'){controls();stats();klist()}});return}
+ const secs=[['sf','Casseforti a tastierino','#d9a400'],...Object.entries(EXC).map(([k,c])=>[k,k,c])];
+ let h='<div class="kintro">Scegli un gruppo: lo vedi sulla mappa e qui sotto ne trovi l\'elenco. Posizioni dai dati del gioco (GTAVIMap); alcuni potrebbero sbloccarsi solo più avanti.</div>';
+ for(const [k,nm,col] of secs){h+=`<h3 class="ksec" style="--c:${col}"><i></i>${esc(nm)}</h3><div class="kgrid">`;
+  if(k==='sf'){const n=SF.c.length,f=SF.c.filter(c=>S.sfd[c[3]]).length,on=S.kv==='sf';h+=`<button class="ktile${on?' on':''}" data-kv="sf" style="--c:${col}"><b>Casseforti con tastierino</b><span>${f} di ${n} aperte</span><em style="--p:${n?f/n*100:0}%"></em></button>`}
+  else EX.gruppi.forEach((g,i)=>{if(g.sez!==k)return;const f=EX.p.filter(c=>c[2]===i&&S.cd[c[5]]).length,on=S.kv===String(i);h+=`<button class="ktile${on?' on':''}" data-kv="${i}" style="--c:${col}"><b>${esc(g.nome)}</b><span>${f} di ${g.n} fatti</span><em style="--p:${g.n?f/g.n*100:0}%"></em></button>`});
+  h+='</div>';
+  if(S.kv!=null&&S.kv!==''&&((k==='sf'&&S.kv==='sf')||(k!=='sf'&&EX.gruppi[+S.kv]&&EX.gruppi[+S.kv].sez===k&&S.kv!=='sf'))){
+   const rows=kRows()||[],Z=(S.kv==='sf'?SF:EX).zone,cur=S.kv==='sf'?S.sfz:S.cz,g=S.kv==='sf'?null:EX.gruppi[+S.kv],lim=60+kMore;
+   h+=`<div class="kpanel" style="--c:${col}"><div class="khead"><b>${esc(g?g.nome:'Casseforti con tastierino')}</b><span>${rows.length} ${S.hide?'da fare':'in elenco'}</span></div>${g&&g.nota?`<p class="knote">${esc(g.nota)}</p>`:''}
+    <div class="kz"><button data-kz=""${cur===''?' class="on"':''}>Tutta la mappa</button>${Z.map((z,i)=>`<button data-kz="${i}"${cur===String(i)?' class="on"':''}>${esc(z.split(' (')[0])}</button>`).join('')}</div>
+    <ul class="krows">${rows.slice(0,lim).map((r,i)=>`<li class="${r.d?'done':''}"><span class="kn"><b>${esc(r.n)}</b><small>${esc(r.z.split(' (')[0])}${r.info?' · '+esc(r.info):''}</small></span><button class="kmap" data-kmap="${r.k}" data-x="${r.x}" data-y="${r.y}" data-sf="${r.sf?1:''}">Sulla mappa</button><button class="kchk" data-kchk="${r.k}" data-sf="${r.sf?1:''}" aria-pressed="${r.d}" aria-label="Segna fatto">${r.d?'✓':''}</button></li>`).join('')}</ul>
+    ${rows.length>lim?`<button class="kmore" data-kmore="1">Mostra altri ${Math.min(100,rows.length-lim)} (di ${rows.length-lim})</button>`:''}${!rows.length?'<div class="empty">Nessun punto con questi filtri.</div>':''}</div>`}}
+ L.innerHTML=h}
 const XS=[['sf','Casseforti a tastierino','#d9a400'],['Collezionabili','Collezionabili','#3a86ff'],['Scansioni WAiNK','Scansioni WAiNK','#8338ec'],['Attività','Attività','#fb5607'],['Eventi casuali','Eventi casuali','#2a9d8f']];
 let cpSez='';
 function xbar(){const B=$('xbar');if(!B)return;const g=EX&&S.cg!==''?EX.gruppi[+S.cg]:null;
@@ -414,20 +449,21 @@ function cpanel(sez){const P=$('cpanel');cpSez=sez;if(!sez){P.hidden=true;return
    const g=EX.gruppi.find(g=>g.sez===sez&&g.nota);h+=`<p class="fnote">Tocca un gruppo per vederlo sulla mappa (uno alla volta), toccalo di nuovo per toglierlo. Sulla mappa tocca un punto per segnarlo fatto.</p>`}
   P.innerHTML=h+'<p class="sfsrc">Posizioni: GTAVIMap (jeanropke)</p>'};
  (sez==='sf'?loadSF():loadEX()).then(j=>{if(j&&cpSez===sez)go()})}
-function exDraw(){xbar();if(!map)return;if(!exLayer){map.createPane('ex').style.zIndex=585;exLayer=L.layerGroup().addTo(map)}exLayer.clearLayers();if(S.cg==='')return;
+function exDraw(){xbar();exMk={};if(!map)return;if(!exLayer){map.createPane('ex').style.zIndex=585;exLayer=L.layerGroup().addTo(map)}exLayer.clearLayers();if(S.cg==='')return;
  loadEX().then(j=>{if(!j||S.cg==='')return;exLayer.clearLayers();const gi=+S.cg,g=j.gruppi[gi];if(!g)return;const col=EXC[g.sez]||'#555';
   for(const c of j.p){if(c[2]!==gi)continue;if(S.cz!==''&&String(c[3])!==S.cz)continue;if(S.hide&&S.cd[c[5]])continue;
    const m=L.marker(LL(c[0],c[1]),{pane:'ex',title:c[4]||g.nome,alt:c[4]||g.nome,icon:L.divIcon({className:'',iconSize:[16,16],iconAnchor:[8,8],popupAnchor:[0,-6],html:`<div class="exm${S.cd[c[5]]?' done':''}" style="--c:${col}"></div>`})});
-   m.bindPopup(()=>{const d=S.cd[c[5]];return `<div class="pp" style="--c:${col}"><div class="t"><div><b>${esc(c[4]||g.nome)}</b><small>${esc(g.nome)} · ${esc(j.zone[c[3]])}</small></div></div>${g.nota?`<p class="ph">${esc(g.nota)}</p>`:''}<div class="ppb"><button data-act="exd" data-k="${c[5]}">${d?'Fatto ✓':'Segna fatto'}</button></div><p class="sfsrc">Posizione: GTAVIMap (jeanropke). Alcuni potrebbero essere disponibili solo più avanti.</p></div>`},{maxWidth:270,autoPanPaddingTopLeft:[10,70]});exLayer.addLayer(m)}})}
+   m.bindPopup(()=>{const d=S.cd[c[5]];return `<div class="pp" style="--c:${col}"><div class="t"><div><b>${esc(c[4]||g.nome)}</b><small>${esc(g.nome)} · ${esc(j.zone[c[3]])}</small></div></div>${g.nota?`<p class="ph">${esc(g.nota)}</p>`:''}<div class="ppb"><button data-act="exd" data-k="${c[5]}">${d?'Fatto ✓':'Segna fatto'}</button></div><p class="sfsrc">Posizione: GTAVIMap (jeanropke). Alcuni potrebbero essere disponibili solo più avanti.</p></div>`},{maxWidth:270,autoPanPaddingTopLeft:[10,70]});exLayer.addLayer(m);exMk[c[5]]=m}if(kPend)kPend()})}
 /* Casseforti a tastierino (dati GTAVIMap di jeanropke): livello separato, spento di partenza, filtrabile per zona. */
 let SF=null,sfLayer=null;
 function loadSF(){if(SF)return Promise.resolve(SF);return fetch('casseforti.json').then(r=>r.json()).then(j=>{SF=j;fpanel();xbar();return j}).catch(()=>null)}
-function sfDraw(){xbar();if(!map)return;if(!sfLayer){map.createPane('sf').style.zIndex=590;sfLayer=L.layerGroup().addTo(map)}sfLayer.clearLayers();if(!S.sf)return;
+let sfMk={},exMk={},kPend=null;
+function sfDraw(){xbar();sfMk={};if(!map)return;if(!sfLayer){map.createPane('sf').style.zIndex=590;sfLayer=L.layerGroup().addTo(map)}sfLayer.clearLayers();if(!S.sf)return;
  loadSF().then(j=>{if(!j||!S.sf)return;sfLayer.clearLayers();const g={};
   for(const c of j.c){if(S.sfz!==''&&String(c[2])!==S.sfz)continue;if(S.hide&&S.sfd[c[3]])continue;const k=c[0]+','+c[1];(g[k]=g[k]||[]).push(c)}
   for(const k in g){const a=g[k],c=a[0],done=a.every(x=>S.sfd[x[3]]);
    const m=L.marker(LL(c[0],c[1]),{pane:'sf',title:'Cassaforte con tastierino',alt:'Cassaforte',icon:L.divIcon({className:'',iconSize:[20,20],iconAnchor:[10,10],popupAnchor:[0,-8],html:`<div class="sfm${done?' done':''}">${a.length>1?a.length:''}</div>`})});
-   m.bindPopup(()=>sfPop(a,j),{maxWidth:270,autoPanPaddingTopLeft:[10,70]});sfLayer.addLayer(m)}})}
+   m.bindPopup(()=>sfPop(a,j),{maxWidth:270,autoPanPaddingTopLeft:[10,70]});sfLayer.addLayer(m);a.forEach(x=>sfMk[x[3]]=m)}if(kPend)kPend()})}
 function sfCode(c){const k=c[5]?c[5].split('/'):[];
  if(c[4]==='c')return{t:'Codice nei dati del gioco',v:k.join(' · '),h:'Di solito è fisso: se non funziona, cerca l\'indizio sul posto.'};
  if(c[4]==='p')return{t:'Codici possibili',v:k.join(' · '),h:'Il gioco ne usa uno di questi: provali in ordine.'};
@@ -578,12 +614,17 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.id==='dlgno'){closeDlg();return}
  if(b.id==='dlgok'){const f=dlgFn;closeDlg();if(f)f();return}
+ if(b.dataset.kv!==undefined){const v=b.dataset.kv;kMore=0;if(S.kv===v){S.kv='';if(v==='sf')S.sf=0;else S.cg=''}else{S.kv=v;if(v==='sf')S.sf=1;else S.cg=v}save();sfDraw();exDraw();fpanel();klist();return}
+ if(b.dataset.kz!==undefined){if(S.kv==='sf'){S.sfz=b.dataset.kz;sfDraw()}else{S.cz=b.dataset.kz;exDraw()}kMore=0;save();klist();return}
+ if(b.dataset.kmore){kMore+=100;klist();return}
+ if(b.dataset.kchk){const k=b.dataset.kchk,o=b.dataset.sf?S.sfd:S.cd;if(o[k])delete o[k];else o[k]=1;save();if(b.dataset.sf)sfDraw();else exDraw();controls();stats();klist();return}
+ if(b.dataset.kmap){const k=b.dataset.kmap,isf=!!b.dataset.sf;if(isf&&!S.sf){S.sf=1;save()}const go=()=>{const m=(isf?sfMk:exMk)[k];kPend=null;if(!m)return;$('mapwrap').scrollIntoView({behavior:'smooth',block:'center'});map.flyTo(m.getLatLng(),Math.max(map.getZoom(),S.mm==='det'&&!tilesBad?3.5:2),{duration:.8});setTimeout(()=>m.openPopup(),900)};if((isf?sfMk:exMk)[k])go();else{kPend=go;isf?sfDraw():exDraw()}return}
  if(b.dataset.x!==undefined){const k=b.dataset.x;if(cpSez===k&&!$('cpanel').hidden){cpanel('');return}cpanel(k);if(innerWidth<=960)$('mapwrap').scrollIntoView({behavior:'smooth',block:'start'});return}
  if(b.dataset.cp!==undefined){cpanel('');return}
- if(b.dataset.xoff){if(b.dataset.xoff==='sf')S.sf=0;else S.cg='';save();sfDraw();exDraw();fpanel();if(cpSez)cpanel(cpSez);return}
+ if(b.dataset.xoff){if(b.dataset.xoff==='sf')S.sf=0;else S.cg='';if((b.dataset.xoff==='sf')===(S.kv==='sf'))S.kv='';if(S.t==='k')klist();save();sfDraw();exDraw();fpanel();if(cpSez)cpanel(cpSez);return}
  if(b.dataset.cz!==undefined){if(cpSez==='sf'){S.sfz=b.dataset.cz;sfDraw()}else{S.cz=b.dataset.cz;exDraw()}save();cpanel(cpSez);return}
- if(b.dataset.sft){S.sf=S.sf?0:1;save();sfDraw();fpanel();cpanel('');if(S.sf)toast('Casseforti a tastierino sulla mappa.');return}
- if(b.dataset.cg!==undefined){const i=b.dataset.cg;S.cg=S.cg===i?'':i;save();exDraw();cpanel('');if(S.cg!=='')toast(EX.gruppi[+i].nome+' sulla mappa.');return}
+ if(b.dataset.sft){S.sf=S.sf?0:1;if(S.t==='k'){S.kv=S.sf?'sf':'';klist()}save();sfDraw();fpanel();cpanel('');if(S.sf)toast('Casseforti a tastierino sulla mappa.');return}
+ if(b.dataset.cg!==undefined){const i=b.dataset.cg;S.cg=S.cg===i?'':i;S.kv=S.cg;if(S.t==='k')klist();save();exDraw();cpanel('');if(S.cg!=='')toast(EX.gruppi[+i].nome+' sulla mappa.');return}
  if(b.dataset.c){const c=+b.dataset.c;if(S.lock&&c>S.ch)return;S.ch=c;save();all();return}
  if(b.dataset.next){const n=S.ch+1;ask(S.ch===5?'Hai finito la storia?':`Hai finito il capitolo ${S.ch}?`,
    S.ch===5?'Si sbloccano i luoghi riservati a chi ha finito il gioco.':`Passi al capitolo ${n}: si sbloccano i luoghi di quel capitolo. Puoi sempre tornare indietro, ma non saltare avanti.`,
@@ -591,7 +632,7 @@ document.addEventListener('click',e=>{
  if(b.id==='lockb'){if(!S.lock){S.lock=true;save();all();return}
    ask('Togliere il lucchetto?','Potrai scegliere qualsiasi capitolo, anche quelli che non hai ancora giocato, e vedere quanti luoghi restano.','Togli il lucchetto',()=>{S.lock=false;save();all()});return}
  if(b.dataset.l){const l=+b.dataset.l;if(l===4&&S.lv<4){ask('Mostrare tutti i codici?','Vedrai subito i codici di porte, garage e casseforti di tutti i luoghi sbloccati.','Sì, mostra tutto',()=>{S.lv=4;save();all()});return}S.lv=l;save();all();return}
- if(b.dataset.t){S.t=b.dataset.t;S.ml={c:0,h:0,s:0,x:0};S.ml[S.t]=1;sel=null;save();all();return}
+ if(b.dataset.t){S.t=b.dataset.t;S.ml={c:0,h:0,s:0,x:0};if(S.t!=='k')S.ml[S.t]=1;else{loadEX();loadSF()}sel=null;save();all();return}
  if(mapClick(b))return;
  const id=b.dataset.id,a=b.dataset.act;if(!a)return;
  const d=D.find(x=>x.id===id);
@@ -620,6 +661,7 @@ async function boot(){
  initMap();
  try{const r=await fetch('data.json',{cache:'no-store'});RAW=await r.text();useData(JSON.parse(RAW))}catch(e){$('list').innerHTML='<div class="empty">Non riesco a caricare i luoghi. Controlla la connessione e riapri l\'app.</div>';return}
  all();
+ setTimeout(()=>Promise.all([loadEX(),loadSF()]).then(()=>{controls();stats()}),2000);
  const h=decodeURIComponent(location.hash.slice(1));if(h&&D.some(d=>d.id===h))setTimeout(()=>focusPin(h),400)}
 let RAW='',SWR=null,lastCheck=Date.now(),hiddenAt=0;
 function useData(j){META=j;D=j.luoghi||[];
