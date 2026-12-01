@@ -3,6 +3,7 @@
 # Può solo: segnare un luogo come confermato, oppure nasconderlo con "Codice da ricontrollare".
 # Non scrive mai testi nuovi: le possibili novità finiscono in tools/rapporto_fonti.md.
 # Rispetta il robots.txt di ogni sito e si presenta come TaccuinoLeonidaBot. Allinea i punti ai luoghi di gtadb.org (CC BY 4.0).
+# Aggiorna da GTAVIMap (jeanropke) solo i livelli che vengono da lì (collezionabili, casseforti a tastierino); i luoghi verificati solo nel rapporto.
 # Si può avviare anche a mano: scheda "Actions" → "Verifica luoghi Leonida" → "Run workflow".
 name: Verifica luoghi Leonida
 on:
@@ -30,13 +31,15 @@ jobs:
           git clone -q --depth 1 --filter=blob:none --sparse https://github.com/rolux/gtadb.org /tmp/gtadb || exit 0
           git -C /tmp/gtadb sparse-checkout set --no-cone /map/data/6/landmarks.json /LICENSE-DATA || exit 0
           python tools/luoghi_gtadb.py /tmp/gtadb/map/data/6/landmarks.json
+      - name: Collezionabili e casseforti a tastierino da GTAVIMap (jeanropke, riuso dei dati consentito)
+        run: python tools/gtavimap.py --gtadb /tmp/gtadb/map/data/6/landmarks.json || echo "GTAVIMap saltato stanotte"
       - name: Controllo anti-spoiler e formato
         run: python tools/verifica_dati.py
       - name: Pubblica se è cambiato
         run: |
           git config user.name "verifica-leonida"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add leonida/data.json tools/rapporto_fonti.md
+          git add leonida/data.json leonida/extra.json leonida/casseforti.json tools/gtavimap_stato.json tools/rapporto_fonti.md
           if git diff --cached --quiet; then echo "Nessuna novità"; exit 0; fi
           git commit -m "Verifica luoghi Leonida: $(date -u +%Y-%m-%d)"
           # se nel frattempo hai caricato dei file, li unisce prima di pubblicare
