@@ -58,7 +58,7 @@ button:focus-visible,input:focus-visible,a:focus-visible,.pin:focus-visible{outl
 .kz{display:flex;gap:6px;overflow-x:auto;padding:6px 0 8px}.kz button{flex:none;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 50%,transparent);background:none;color:inherit;font:600 13px system-ui,sans-serif;cursor:pointer}.kz button.on{background:var(--c);color:#fff;border-color:var(--c)}
 .sview{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}.sview button{position:relative;text-align:left;padding:11px 13px 12px;border-radius:14px;border:2px solid var(--line);background:var(--panel);color:inherit;cursor:pointer;box-shadow:0 1px 6px #0001}.sview b{display:block;font:400 17px/1.2 "Archivo Black",sans-serif}.sview small{display:block;margin-top:2px;font:700 13px system-ui,sans-serif;color:#8a6a00}.sview span{display:block;margin-top:3px;font-size:12.5px;line-height:1.35;color:var(--mute)}.sview button[aria-selected=true]{border-color:#d9a400;background:color-mix(in srgb,#d9a400 16%,var(--panel));box-shadow:0 0 0 3px color-mix(in srgb,#d9a400 25%,transparent)}
 :root[data-theme=dark] .sview small{color:#f0c419}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sview small{color:#f0c419}}
-.sview+.ksf{margin-top:0}.tplus{font:inherit;font-style:normal}@media(max-width:640px){.tplus{display:none}}.sfall{margin-left:auto;min-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:600 13px system-ui,sans-serif;cursor:pointer}
+.sview+.ksf{margin-top:0}.lvx{display:block;margin-top:6px;opacity:.75;font-size:.9em}.tplus{font:inherit;font-style:normal}@media(max-width:640px){.tplus{display:none}}.sfall{margin-left:auto;min-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:600 13px system-ui,sans-serif;cursor:pointer}
 .sfbox{--c:#d9a400;background:var(--panel);border-radius:16px;padding:14px;box-shadow:0 1px 6px #0001;border-top:5px solid #d9a400}
 .sfhead{display:flex;align-items:center;gap:12px}.sfcount{flex:1;min-width:0;position:relative;padding-bottom:8px}.sfcount b{display:block;font:700 16px/1.25 system-ui,sans-serif}.sfcount span{font-size:13px;color:var(--mute)}.sfcount em{position:absolute;left:0;bottom:0;height:4px;border-radius:2px;width:var(--p);background:#d9a400}
 .sfsw{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 4px 0 12px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:700 14px system-ui,sans-serif;cursor:pointer}.sfsw i{position:relative;width:44px;height:26px;border-radius:13px;background:#9a93a8;transition:background .2s}.sfsw i::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}.sfsw[aria-checked=true] i{background:#d9a400}.sfsw[aria-checked=true] i::after{transform:translateX(18px)}
@@ -353,6 +353,8 @@ if(/[?&]tv=1/.test(location.search)||/(AtlanteApp|LeonidaApp)\/.* TV/.test(navig
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
 const open=d=>(!S.conf||d.ok)&&(d.ch==null?S.unk:d.ch<=S.ch);
+/* Luoghi segreti: al primo grado il nome resterebbe uno spoiler dell'easter egg, quindi compare dal grado Indizio. */
+const NM=d=>d.t==='x'&&rev(d)<1?'Luogo segreto':d.n;
 const top=d=>d.codes.length?4:3;
 const KEY=d=>d.tags.includes('Serve il clonatore di chiavi')?'clon':d.tags.includes('Forse serve il clonatore')?'forse':'ora';
 const KF={ora:'Prendibili ora',forse:'Forse serve il clonatore',clon:'Serve il clonatore di chiavi'};
@@ -379,7 +381,7 @@ function controls(){
  $('lockb').innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="${S.lock?'M8 11V7a4 4 0 0 1 8 0v4':'M8 11V7a4 4 0 0 1 7.5-2'}"/></svg><span class="lg">${S.lock?'Lucchetto attivo: niente dei capitoli successivi':'Lucchetto spento: puoi scegliere qualsiasi capitolo'}</span><span class="sh">${S.lock?'Lucchetto attivo':'Lucchetto spento'}</span>`;
  $('unk').checked=S.unk;$('conf').checked=S.conf;$('valc').checked=!!S.val;
  $('lvl').innerHTML=LV.map((l,i)=>`<button data-l="${i}" aria-pressed="${S.lv===i}"><b>${i+1}</b> ${i?l.n:'Zona'}</button>`).join('');
- $('lvlhelp').textContent=LV[S.lv].d;
+ $('lvlhelp').innerHTML=esc(LV[S.lv].d)+'<small class="lvx">Collezionabili e casseforti a tastierino, se li accendi, mostrano sempre il punto esatto: non seguono i gradi. I codici restano dietro «Mostra codice».</small>';
  $('tabs').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length;
   return `<button class="tab" data-t="${k}" style="--c:${c.c}" aria-pressed="${S.t===k}"><img src="${c.img}" alt=""><span><em class="lg" style="font-style:normal">${c.n}</em><em class="sh" style="font-style:normal">${c.sh}</em><small>${f} di ${all.length} trovati${k==='s'?`<i class="tplus"> · +${SF?SF.c.length:345} a tastierino</i>`:''}</small></span></button>`}).join('')+kTab();
  $('hide').checked=S.hide;
@@ -390,7 +392,7 @@ function controls(){
  fpanel()}
 function stats(){$('stats').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length,p=all.length?Math.round(f/all.length*100):0;
  return `<div class="stat" style="--c:${c.c}"><b>${f}/${all.length}</b><small>${c.one}</small><div class="bar"><i style="width:${p}%"></i></div></div>`}).join('')+(()=>{const t=kTot();return `<div class="stat" style="--c:#3a86ff"><b>${t?t.f+'/'+t.n:'…'}</b><small>collezionabili</small><div class="bar"><i style="width:${t&&t.n?Math.round(t.f/t.n*100):0}%"></i></div></div>`})()}
-function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&kOk(d)&&(S.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
+function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&kOk(d)&&(S.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(NM(d)+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
 function valHtml(d){const v=d.val||[];if(!v.length&&d.t!=='h')return '';
  return `<div class="val"><span class="lbl">Valori stimati</span>${v.length?`<ul>${v.map(([k,t])=>`<li><b>${esc(k)}</b><span>${esc(t)}</span></li>`).join('')}</ul><small>Stime arrotondate, confermate da almeno due guide (${esc(d.vsrc||'')}). Cambiano da una partita all'altra e con gli aggiornamenti del gioco.</small>`:'<small>Le guide non danno cifre concordi, quindi non ne mostro.</small>'}${d.t==='h'?'<small>In gioco, il valore stimato del covo compare sulla sua icona nella mappa.</small>':''}</div>`}
 function codesHtml(d){return `<div class="codes">${d.codes.map(([k,v,n])=>`<div><span class="lbl">${esc(k)}</span><span class="code">${esc(v)}</span>${n?`<small>${esc(n)}</small>`:''}</div>`).join('')}</div>`}
@@ -408,12 +410,12 @@ function card(d){const r=rev(d),c=CAT[d.t].c,mx=top(d);let h='<div class="rv">';
  h+='</div>';
  const tags=(d.ch?[`Dal cap. ${d.ch}`]:['Capitolo non confermato']).concat(r>=1?d.tags:d.tags.filter(t=>!/Gang|Banda/.test(t))).concat(d.rv==='covo'||d.rv==='premio'?['Se la vendi non torna']:[]).concat(d.codes.length&&r<4?['Ha dei codici']:[]).concat(d.ok?[]:['Una sola fonte o fonti in disaccordo']);
  return `<article class="card${S.done[d.id]?' done':''}${sel===d.id?' sel':''}" id="k-${d.id}" style="--c:${c}">
- <div class="head"><div class="ttl">${d.t==='c'?vIcon(d.v):''}<div><h3>${esc(d.n)}</h3><p class="where">${d.t==='c'&&VT[d.v]?VT[d.v][0]+' · ':''}${esc(d.a)}</p></div></div>
+ <div class="head"><div class="ttl">${d.t==='c'?vIcon(d.v):''}<div><h3>${esc(NM(d))}</h3><p class="where">${d.t==='c'&&VT[d.v]?VT[d.v][0]+' · ':''}${esc(d.a)}</p></div></div>
  <button class="chk" data-act="done" data-id="${d.id}" aria-pressed="${!!S.done[d.id]}" aria-label="Segna come trovato">${S.done[d.id]?'✓':''}</button></div>
  <div class="tags">${tags.map(t=>`<span class="tag${/tracker|Sorvegl|verificare|discuss|indicativo|variare|fonte|ricontrollare|clonatore|non torna|dati di gioco/i.test(t)&&!/Senza/.test(t)?' warn':''}">${esc(t)}</span>`).join('')}</div>
  ${h}<div class="foot"><span class="src">Fonti: ${esc(d.src)}</span>${d.p?`<button class="onmap" data-act="map" data-id="${d.id}">Sulla mappa</button>`:'<span class="src">Non segnato sulla mappa</span>'}</div></article>`}
 function sview(){const all=D.filter(d=>d.t==='s'&&open(d)),f=all.filter(d=>S.done[d.id]).length,n=SF?SF.c.length:345,fo=SF?SF.c.filter(c=>S.sfd[c[3]]).length:0,k=S.sv==='k';
- return `<div class="sview" role="tablist" aria-label="Quali casseforti"><button role="tab" data-sv="" aria-selected="${!k}"><b>Con indizi</b><small>${all.length} casseforti · ${f} trovate</small><span>Aiuti graduali e codici dalle guide</span></button><button role="tab" data-sv="k" aria-selected="${k}"><b>A tastierino</b><small>${n} casseforti · ${fo} aperte</small><span>Negozi e attività, divise per zona e quartiere</span></button></div>`}
+ return `<div class="sview" role="tablist" aria-label="Quali casseforti"><button role="tab" data-sv="" aria-selected="${!k}"><b>Con indizi</b><small>${all.length} casseforti · ${f} trovate</small><span>Aiuti graduali e codici dalle guide</span></button><button role="tab" data-sv="k" aria-selected="${k}"><b>A tastierino</b><small>${n} casseforti · ${fo} aperte</small><span>Negozi e attività, per zona e quartiere. Punto esatto</span></button></div>`}
 function list(){if(S.t==='k'){klist();return}
  if(S.t==='s'&&S.sv==='k'){$('list').innerHTML=sview()+sfSection();$('locked').innerHTML='';return}
  const v=visible();
@@ -558,9 +560,9 @@ function setMode(){if(!map)return;const det=S.mm==='det'&&!tilesBad;
  else{map.removeLayer(base);map.removeLayer(lblLayer);poster.addTo(map);map.setMaxZoom(3);if(map.getZoom()>3)map.setZoom(3)}
  map.getContainer().classList.toggle('poster',!det);
  document.querySelectorAll('[data-mm]').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.mm==='det')===det))}
-function mapVisible(){const qq=q.toLowerCase();return D.filter(d=>d.p&&S.ml[d.t]&&open(d)&&kOk(d)&&(d.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(d.n+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
+function mapVisible(){const qq=q.toLowerCase();return D.filter(d=>d.p&&S.ml[d.t]&&open(d)&&kOk(d)&&(d.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(NM(d)+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
 function popHtml(d){const r=rev(d),c=CAT[d.t].c;
- return `<div class="pp" style="--c:${c}"><div class="t">${d.t==='c'?vIcon(d.v):''}<div><b>${esc(d.n)}</b><small>${d.t==='c'&&VT[d.v]?VT[d.v][0]:ONE[d.t]} · ${esc(d.a)}${S.fix[d.id]?' · punto segnato da te':d.tags.includes('Zona indicativa')?' · zona approssimata':r<3?' · zona: il punto esatto si vede dal grado Posizione':' · punto esatto'}</small></div></div>
+ return `<div class="pp" style="--c:${c}"><div class="t">${d.t==='c'?vIcon(d.v):''}<div><b>${esc(NM(d))}</b><small>${d.t==='c'&&VT[d.v]?VT[d.v][0]:ONE[d.t]} · ${esc(d.a)}${S.fix[d.id]?' · punto segnato da te':d.tags.includes('Zona indicativa')?' · zona approssimata':r<3?' · zona: il punto esatto si vede dal grado Posizione':' · punto esatto'}</small></div></div>
  ${r>=1?`<p class="ph">${esc(d.h1)}</p>`:''}<div class="ppb"><button class="pr" data-act="card" data-id="${d.id}">Apri la scheda</button><button data-act="done" data-id="${d.id}">${S.done[d.id]?'Trovato ✓':'Segna trovato'}</button><button data-act="share" data-id="${d.id}" aria-label="Condividi il luogo">Condividi</button></div>
  ${r>=3&&d.vid?`<a class="ppvid" href="https://www.youtube.com/watch?v=${encodeURIComponent(d.vid)}" target="_blank" rel="noopener">Guarda il video del punto esatto</a>`:''}
  <button class="ppfix" data-act="fix" data-id="${d.id}">${S.fix[d.id]?'Posizione segnata da te · cambia o togli':'L\'hai trovato? Segna il punto esatto'}</button></div>`}
@@ -575,7 +577,7 @@ function marks(reopen){if(!map)return;selArea=null;rebuilding=true;markLayer.cle
  const few=solo.length<=6;
  for(const{d,ll,ex}of solo){const c=CAT[d.t].c;
   if(!ex&&few&&d.id!==sel)areaLayer.addLayer(L.circle(ll,{radius:10.8,color:c,weight:2,opacity:.9,dashArray:'6 5',fillColor:c,fillOpacity:.1,interactive:false}));
-  const m=L.marker(ll,{title:d.n,alt:d.n,riseOnHover:true,zIndexOffset:sel===d.id?1000:0,
+  const m=L.marker(ll,{title:NM(d),alt:NM(d),riseOnHover:true,zIndexOffset:sel===d.id?1000:0,
    icon:L.divIcon({className:'',iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-12],html:`<div class="mk${ex?'':' ap'}${S.done[d.id]?' done':''}${sel===d.id?' sel':''}" style="--c:${c}">${glyph(d)}</div>`})});
   m.bindPopup(()=>popHtml(d),{maxWidth:290,autoPanPaddingTopLeft:[10,70],autoPanPaddingBottomRight:[60,20]});
   m.on('click',()=>{if(fixId){fixId=null;map.getContainer().classList.remove('picking');toast('Annullato.')}sel=d.id;markSel();if(!ex)drawSelArea();drawWp()});mk[d.id]=m;markLayer.addLayer(m)}
@@ -601,7 +603,7 @@ function focusPin(id){const d=D.find(x=>x.id===id);if(!d||!d.p||!map)return;
 function showCard(id){const d=D.find(x=>x.id===id);if(!d)return;if($('mapwrap').classList.contains('fs'))fs(false);
  if(d.t!==S.t){S.t=d.t;save();controls();stats();list()}if(!$('k-'+id)){q='';$('q').value='';list()}sel=id;markSel();openCard(id)}
 function shareLoc(id){const d=D.find(x=>x.id===id);if(!d)return;const url=location.href.split('#')[0]+'#'+id;
- if(navigator.share)navigator.share({title:d.n+' · Taccuino di Leonida',url}).catch(()=>{});
+ if(navigator.share)navigator.share({title:NM(d)+' · Taccuino di Leonida',url}).catch(()=>{});
  else if(navigator.clipboard)navigator.clipboard.writeText(url).then(()=>toast('Link copiato: chi lo apre vede questo luogo solo se è già arrivato a quel capitolo.'),()=>toast(url,8000));
  else toast(url,8000)}
 let fixId=null;
