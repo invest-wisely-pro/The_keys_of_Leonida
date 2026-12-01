@@ -231,10 +231,6 @@ def main():
         g = full_gid.get(full)
         if full and full in src:
             x, y = poster(src[full][1]['x'], src[full][1]['y'])
-            while len(c) < 9:
-                c.append('')
-            del c[9:]
-            c[8] = round(src[full][1].get('z', 0))
             if math.hypot(x - c[0], y - c[1]) > SPOSTA:
                 log['ex_spostati'].append(f'{EX["gruppi"][c[2]]["nome"]}: {c[4] or c[5]} ({c[0]},{c[1]} → {x},{y})')
                 c[0], c[1] = x, y
@@ -264,12 +260,7 @@ def main():
         while short in mx:
             short = full[-10:] + str(i)
             i += 1
-        z = zona_vicina(EX['p'], x, y, 3)
-        q, nm = quartiere_e_nome(lm, x, y, EX['zone'][z])
-        zq = Counter(c[3] for c in EX['p'] if len(c) > 6 and c[6] == q)
-        if zq and not q.startswith(('Campagna', 'Fuori')):
-            z = zq.most_common(1)[0][0]
-        EX['p'].append([x, y, gi, z, n, short, q, nm, round(m.get('z', 0))])
+        EX['p'].append([x, y, gi, zona_vicina(EX['p'], x, y, 3), n, short])
         mx[short] = full
         log['ex_nuovi'].append(f'{gnome}: {n or "senza nome"} ({EX["zone"][EX["p"][-1][3]].split(" (")[0]})')
     for gi, g in enumerate(EX['gruppi']):
@@ -293,9 +284,6 @@ def main():
                 log['sf_codici'].append(f'{c[9] or c[8]}: {c[4]} {c[5] or "-"} → {t} {cc or "-"}')
                 c[4], c[5] = t, cc
             c[6] = st
-            while len(c) < 11:
-                c.append('')
-            c[10] = round(m.get('z', 0))
         elif full and full_gid.get(full) not in blocc_sf:
             log['sf_tolte'].append(f'{c[9] or c[8]} ({SF["zone"][c[2]].split(" (")[0]})')
             ms.pop(c[3], None)
@@ -317,7 +305,7 @@ def main():
         if zona_q.get(q) and not q.startswith(('Campagna', 'Fuori')):
             z = zona_q[q].most_common(1)[0][0]
         short = full.replace('native_safe_', '')
-        SF['c'].append([x, y, z, short, t, cc, st, '', q, nm, round(m.get('z', 0))])
+        SF['c'].append([x, y, z, short, t, cc, st, '', q, nm])
         ms[short] = full
         log['sf_nuove'].append(f'{nm or q} ({SF["zone"][z].split(" (")[0]}), {t}{" " + cc if cc else ""}')
         if extra_en:
