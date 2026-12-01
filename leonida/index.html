@@ -66,6 +66,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .kcat{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:12px}.kcat button{text-align:left;padding:9px 10px 10px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:inherit;cursor:pointer;box-shadow:0 1px 6px #0001;min-height:56px}.kcat b{display:block;font:700 14.5px/1.15 system-ui,sans-serif}.kcat small{display:block;margin-top:3px;font-size:12px;color:var(--mute)}.kcat button[aria-selected=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--panel));box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent)}
 @media(max-width:640px){.kcat{grid-template-columns:repeat(6,1fr)}.kcat button{grid-column:span 2}.kcat button:nth-child(4),.kcat button:nth-child(5){grid-column:span 3}}
 .kbox{margin-top:12px}.sfbox.kbox{border-top-color:var(--c)}.kbox .sfcount em{background:var(--c)}.kbox .sfstep b,.kbox .sfseg button[aria-pressed=true]{background:var(--c);color:#fff}.kbox .sfseg button[aria-pressed=true] small{color:#fff}.kbox .sfz em{background:var(--c)}.kbox .sfz.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}.kbox .sfqb.op{border-color:var(--c)}.kbox .sfq[aria-expanded=true] i{color:var(--c)}
+.zbox{margin:0 0 12px}.zq{display:flex;flex-wrap:wrap;gap:6px}.zq button{display:flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;border-radius:999px;border:2px solid var(--line);background:none;color:inherit;cursor:pointer;font:600 14px system-ui,sans-serif}.zq small{color:var(--mute);font-weight:500}.zq button[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent)}.sfz:disabled{opacity:.45;cursor:default}
 .kup{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:700 13.5px system-ui,sans-serif;cursor:pointer}
 .ktile.on{border-color:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent)}
 .kflat{padding:0 2px}.pq{font-weight:700}.jrl{display:block;margin:8px 0 2px;font-weight:700;font-size:13.5px}
@@ -301,6 +302,8 @@ footer a{color:inherit}
     <div class="stats" id="stats"></div>
     <div class="tools">
       <input type="search" id="q" placeholder="Cerca un nome o un quartiere" aria-label="Cerca">
+      <select id="zf" aria-label="Zona"></select>
+      <select id="qf" aria-label="Quartiere" hidden></select>
       <select id="vtf" aria-label="Tipo di veicolo"></select>
       <select id="kf" aria-label="Clonatore di chiavi"></select>
       <label><input type="checkbox" id="hide"> Nascondi già trovati</label>
@@ -360,7 +363,7 @@ function vGlyph(v){const t=VT[v];if(!t)return'';let g;
 function vIcon(v){const t=VT[v];if(!t)return'';return `<span class="vt" title="${t[0]}" aria-hidden="true"><svg viewBox="0 0 48 24">${vGlyph(v)}</svg></span>`}
 const CH=[1,2,3,4,5,6],chName=c=>c===6?'Finita':String(c);
 let flashId=null;
-let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0,x:0},fix:{},v:3,sf:0,sv:'',kc:'Collezionabili',cq:'',ck:'',sfz:'',sfq:'',sfk:'',sfd:{},cg:'',cz:'',cd:{}},sel=null,q='',zoom=1;
+let S={t:'c',ch:1,lv:0,hide:false,done:{},rev:{},lock:true,unk:true,conf:true,vid:false,vt:'',mm:'det',ml:{c:1,h:0,s:0,x:0},fix:{},v:3,sf:0,sv:'',zf:'',qf:'',kc:'Collezionabili',cq:'',ck:'',sfz:'',sfq:'',sfk:'',sfd:{},cg:'',cz:'',cd:{}},sel=null,q='',zoom=1;
 try{const o=JSON.parse(localStorage.getItem('leonida2')||'{}');if(o.v!==3){o.done={};o.rev={};o.lv=0;o.v=3}Object.assign(S,o)}catch(e){}
 const save=()=>{try{localStorage.setItem('leonida2',JSON.stringify(S))}catch(e){}};
 if(/[?&]tv=1/.test(location.search)||/(AtlanteApp|LeonidaApp)\/.* TV/.test(navigator.userAgent))document.body.classList.add('tv');
@@ -401,12 +404,34 @@ function controls(){
  $('hide').checked=S.hide;
  {const vs=Object.keys(VT).filter(k=>D.some(d=>d.t==='c'&&d.v===k&&open(d)));if(S.vt&&!vs.includes(S.vt))S.vt='';
   $('kf').hidden=S.t!=='c';$('kf').innerHTML='<option value="">Con e senza clonatore di chiavi</option>'+Object.entries(KF).map(([k,l])=>`<option value="${k}"${S.kf===k?' selected':''}>${l} (${D.filter(d=>d.t==='c'&&open(d)&&KEY(d)===k).length})</option>`).join('');
-  $('vtf').hidden=S.t!=='c';$('vtf').innerHTML='<option value="">Tutti i tipi di veicolo</option>'+vs.map(k=>`<option value="${k}"${S.vt===k?' selected':''}>${VT[k][0]} (${D.filter(d=>d.t==='c'&&d.v===k&&open(d)).length})</option>`).join('')}
+  zfill();$('vtf').hidden=S.t!=='c';$('vtf').innerHTML='<option value="">Tutti i tipi di veicolo</option>'+vs.map(k=>`<option value="${k}"${S.vt===k?' selected':''}>${VT[k][0]} (${D.filter(d=>d.t==='c'&&d.v===k&&open(d)).length})</option>`).join('')}
  document.querySelectorAll('[data-mm]').forEach(b=>b.setAttribute('aria-pressed',S.mm===b.dataset.mm));
  fpanel()}
 function stats(){$('stats').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length,p=all.length?Math.round(f/all.length*100):0;
  return `<div class="stat" style="--c:${c.c}"><b>${f}/${all.length}</b><small>${c.one}</small><div class="bar"><i style="width:${p}%"></i></div></div>`}).join('')+(()=>{const t=kTot();return `<div class="stat" style="--c:#3a86ff"><b>${t?t.f+'/'+t.n:'…'}</b><small>collezionabili</small><div class="bar"><i style="width:${t&&t.n?Math.round(t.f/t.n*100):0}%"></i></div></div>`})()}
-function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&kOk(d)&&(S.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(NM(d)+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
+/* Zona (con contea) e quartiere di ogni luogo: la zona dalla mappa delle zone (leonida/zone.json, stessa divisione di
+   casseforti a tastierino e collezionabili), il quartiere è quello scritto sulla scheda. */
+let ZM=null;
+function loadZM(){if(ZM)return Promise.resolve(ZM);return fetch('zone.json').then(r=>r.json()).then(j=>{const un=t=>{const o=[];for(const x of t.split(',')){const[v,n]=x.split('*');for(let i=0;i<(+n||1);i++)o.push(+v)}return o};
+ j.zc=un(j.z);j.qa={};j.quartieri.forEach((n,i)=>{if(j.qz[i]>=0)j.qa[n]=j.qz[i]});ZM=j;return j}).catch(()=>null)}
+function zOf(d){if(d._zm===ZM)return d._z;d._zm=ZM;if(!ZM||!d.p)return d._z=-1;
+ const j=ZM,i=Math.min(j.ny-1,Math.max(0,Math.floor(d.p[1]/j.passo)))*j.nx+Math.min(j.nx-1,Math.max(0,Math.floor(d.p[0]/j.passo)));return d._z=j.qa[d.a]!=null?j.qa[d.a]:j.zc[i]}
+const zOk=d=>!ZM||((S.zf===''||zOf(d)===+S.zf)&&(!S.qf||d.a===S.qf));
+function zfill(){const zf=$('zf'),qf=$('qf');if(!zf)return;const off=true;zf.hidden=off;if(off){qf.hidden=true;return}
+ const base=D.filter(d=>d.t===S.t&&open(d)&&kOk(d)&&(S.t!=='c'||!S.vt||d.v===S.vt)),cz=i=>base.filter(d=>zOf(d)===i).length;
+ zf.innerHTML=`<option value="">Tutte le zone (${base.length})</option>`+ZM.zone.map((z,i)=>{const[nm,ct]=z.split(' (');return `<option value="${i}"${S.zf===String(i)?' selected':''}>${esc(nm)}${ct?' · '+esc(ct.replace(')','')):''} (${cz(i)})</option>`}).join('');
+ qf.hidden=S.zf==='';if(qf.hidden)return;const by={};base.filter(d=>zOf(d)===+S.zf).forEach(d=>by[d.a]=(by[d.a]||0)+1);
+ qf.innerHTML=`<option value="">Tutti i quartieri (${Object.values(by).reduce((a,b)=>a+b,0)})</option>`+Object.keys(by).sort((a,b)=>by[b]-by[a]||a.localeCompare(b)).map(n=>`<option value="${esc(n)}"${S.qf===n?' selected':''}>${esc(n)} (${by[n]})</option>`).join('')}
+/* Riquadri Zona / Quartiere sopra le schede: uguali a quelli di collezionabili e casseforti a tastierino. */
+function zSection(){if(!ZM)return '';const col=CAT[S.t].c,one={c:'veicoli',h:'covi',s:'casseforti',x:'segreti'}[S.t]||'luoghi',base=D.filter(d=>d.t===S.t&&open(d)&&kOk(d)&&(S.t!=='c'||!S.vt||d.v===S.vt));
+ if(base.length<4)return '';
+ let h=`<div class="sfbox kbox zbox" style="--c:${col}"><p class="sfstep" style="margin-top:0"><b>1</b> Zona${S.zf!==''?` <button class="sfall" data-zf="">Tutte le zone</button>`:''}</p><div class="sfzg">`+ZM.zone.map((z,i)=>{const a=base.filter(d=>zOf(d)===i),f=a.filter(d=>S.done[d.id]).length,on=S.zf===String(i),[nm,ct]=z.split(' (');
+  return `<button class="sfz${on?' on':''}" data-zf="${i}" aria-pressed="${on}"${a.length?'':' disabled'}><b>${esc(nm)}</b><small>${ct?esc(ct.replace(')','')):'&nbsp;'}</small><span>${a.length} ${esc(one)}${f?' · '+f+' trovati':''}</span><em style="--p:${a.length?f/a.length*100:0}%"></em></button>`}).join('')+'</div>';
+ if(S.zf!==''){const by={};base.filter(d=>zOf(d)===+S.zf).forEach(d=>by[d.a]=(by[d.a]||0)+1);const qs=Object.keys(by).sort((a,b)=>by[b]-by[a]||a.localeCompare(b));
+  if(qs.length>1)h+=`<p class="sfstep"><b>2</b> Quartiere${S.qf?` <button class="sfall" data-qf="">Tutti i quartieri</button>`:''}</p><div class="zq">`+qs.map(n=>`<button data-qf="${esc(n)}" aria-pressed="${S.qf===n}"><b>${esc(n)}</b><small>${by[n]}</small></button>`).join('')+'</div>'}
+ return h+'</div>'}
+function zFit(){if(!map)return;const a=mapVisible();if(!a.length||S.zf==='')return;map.flyToBounds(L.latLngBounds(a.map(d=>{const[x,y]=pt(d);return LL(x*16.5,y*22.7)})).pad(.2),{maxZoom:S.mm==='det'&&!tilesBad?3.25:2,duration:.7})}
+function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&kOk(d)&&zOk(d)&&(S.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(NM(d)+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
 function valHtml(d){const v=d.val||[];if(!v.length&&d.t!=='h')return '';
  return `<div class="val"><span class="lbl">Valori stimati</span>${v.length?`<ul>${v.map(([k,t])=>`<li><b>${esc(k)}</b><span>${esc(t)}</span></li>`).join('')}</ul><small>Stime arrotondate, confermate da almeno due guide (${esc(d.vsrc||'')}). Cambiano da una partita all'altra e con gli aggiornamenti del gioco.</small>`:'<small>Le guide non danno cifre concordi, quindi non ne mostro.</small>'}${d.t==='h'?'<small>In gioco, il valore stimato del covo compare sulla sua icona nella mappa.</small>':''}</div>`}
 function codesHtml(d){return `<div class="codes">${d.codes.map(([k,v,n])=>`<div><span class="lbl">${esc(k)}</span><span class="code">${esc(v)}</span>${n?`<small>${esc(n)}</small>`:''}</div>`).join('')}</div>`}
@@ -433,7 +458,7 @@ function sview(){const all=D.filter(d=>d.t==='s'&&open(d)),f=all.filter(d=>S.don
 function list(){if(S.t==='k'){klist();return}
  if(S.t==='s'&&S.sv==='k'){$('list').innerHTML=sview()+sfSection();$('locked').innerHTML='';return}
  const v=visible();
- $('list').innerHTML=(S.t==='s'?sview():'')+(v.length?v.map(card).join(''):'<div class="empty">Nessun risultato con questi filtri.</div>');
+ $('list').innerHTML=(S.t==='s'?sview():'')+zSection()+(v.length?v.map(card).join(''):'<div class="empty">Nessun risultato con questi filtri.</div>');
  const lk=D.filter(d=>d.t===S.t&&!open(d)).length;
  $('locked').innerHTML=S.lock?(S.ch<6?'<div class="locked">Il resto si sblocca quando vai avanti nella storia.</div>':''):(lk?`<div class="locked">Altri ${lk} luoghi di questa categoria si sbloccano nei prossimi capitoli. Nomi e zone restano coperti.</div>`:'')}
 function all(){controls();stats();marks();list();sfDraw();exDraw()}
@@ -616,7 +641,7 @@ function setMode(){if(!map)return;const det=S.mm==='det'&&!tilesBad;
  else{map.removeLayer(base);map.removeLayer(lblLayer);poster.addTo(map);map.setMaxZoom(3);if(map.getZoom()>3)map.setZoom(3)}
  map.getContainer().classList.toggle('poster',!det);
  document.querySelectorAll('[data-mm]').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.mm==='det')===det))}
-function mapVisible(){const qq=q.toLowerCase();return D.filter(d=>d.p&&S.ml[d.t]&&open(d)&&kOk(d)&&(d.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(NM(d)+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
+function mapVisible(){const qq=q.toLowerCase();return D.filter(d=>d.p&&S.ml[d.t]&&open(d)&&kOk(d)&&zOk(d)&&(d.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(NM(d)+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
 function popHtml(d){const r=rev(d),c=CAT[d.t].c;
  return `<div class="pp" style="--c:${c}"><div class="t">${d.t==='c'?vIcon(d.v):''}<div><b>${esc(NM(d))}</b><small>${d.t==='c'&&VT[d.v]?VT[d.v][0]:ONE[d.t]} · ${esc(d.a)}${S.fix[d.id]?' · punto segnato da te':d.tags.includes('Zona indicativa')?' · zona approssimata':r<3?' · zona: il punto esatto si vede dal grado Posizione':' · punto esatto'}</small></div></div>
  ${r>=1?`<p class="ph">${esc(d.h1)}</p>`:''}<div class="ppb"><button class="pr" data-act="card" data-id="${d.id}">Apri la scheda</button><button data-act="done" data-id="${d.id}">${S.done[d.id]?'Trovato ✓':'Segna trovato'}</button><button data-act="share" data-id="${d.id}" aria-label="Condividi il luogo">Condividi</button></div>
@@ -713,18 +738,20 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.id==='dlgno'){closeDlg();return}
  if(b.id==='dlgok'){const f=dlgFn;closeDlg();if(f)f();return}
- if(b.dataset.kgo){const t=b.dataset.kgo,id=b.dataset.kid;if(S.sv==='k'){S.sv='';S.sf=0}S.t=t;S.ml={c:0,h:0,s:0,x:0};S.ml[t]=1;kMore=0;sel=null;save();all();$('tabs').scrollIntoView({behavior:'smooth',block:'start'});if(id)setTimeout(()=>openCard(id),450);return}
- if(b.dataset.kc!==undefined){const k=b.dataset.kc;if(S.kc===k)return;S.kc=k;S.cz='';S.cq='';const gs=EX?EX.gruppi.map((g,i)=>[g,i]).filter(([g])=>g.sez===k):[];S.cg=gs.length===1?String(gs[0][1]):'';save();exDraw();klist();if(S.cg!=='')exFit(EX.p.filter(c=>c[2]===+S.cg&&exOk(c)));return}
- if(b.dataset.kv!==undefined){const v=b.dataset.kv;S.cg=S.cg===v?'':v;S.cz='';S.cq='';save();exDraw();fpanel();klist();if(S.cg!==''){exFit(EX.p.filter(c=>c[2]===+S.cg&&exOk(c)));const e=document.querySelector('.kbox');if(e)e.scrollIntoView({behavior:'smooth',block:'nearest'})}return}
+ if(b.dataset.kgo){const t=b.dataset.kgo,id=b.dataset.kid;S.qf='';if(S.sv==='k'){S.sv='';S.sf=0}S.t=t;S.ml={c:0,h:0,s:0,x:0};S.ml[t]=1;kMore=0;sel=null;save();all();$('tabs').scrollIntoView({behavior:'smooth',block:'start'});if(id)setTimeout(()=>openCard(id),450);return}
+ if(b.dataset.zf!==undefined&&!b.closest('.kbox:not(.zbox)')){const z=b.dataset.zf;S.zf=S.zf===z?'':z;S.qf='';S.cz=S.sfz=S.zf;S.cq=S.sfq='';save();marks();exDraw();sfDraw();list();stats();zFit();return}
+ if(b.dataset.qf!==undefined){const v=b.dataset.qf;S.qf=S.qf===v?'':v;save();marks();list();zFit();return}
+ if(b.dataset.kc!==undefined){const k=b.dataset.kc;if(S.kc===k)return;S.kc=k;S.cz=S.zf;S.cq='';const gs=EX?EX.gruppi.map((g,i)=>[g,i]).filter(([g])=>g.sez===k):[];S.cg=gs.length===1?String(gs[0][1]):'';save();exDraw();klist();if(S.cg!=='')exFit(EX.p.filter(c=>c[2]===+S.cg&&exOk(c)));return}
+ if(b.dataset.kv!==undefined){const v=b.dataset.kv;S.cg=S.cg===v?'':v;S.cz=S.zf;S.cq='';save();exDraw();fpanel();klist();if(S.cg!==''){exFit(EX.p.filter(c=>c[2]===+S.cg&&exOk(c)));const e=document.querySelector('.kbox');if(e)e.scrollIntoView({behavior:'smooth',block:'nearest'})}return}
  if(b.dataset.kq!==undefined){const v=b.dataset.kq;S.cq=S.cq===v?'':v;save();klist();if(S.cq){exFit(EX.p.filter(c=>c[2]===+S.cg&&(c[6]||'')===v&&(S.cz===''||String(c[3])===S.cz)&&exOk(c)));const e=document.querySelector(`.sfq[data-kq="${CSS.escape(v)}"]`);if(e)e.scrollIntoView({block:'nearest',behavior:'smooth'})}return}
  if(b.dataset.ckf!==undefined){S.ck=b.dataset.ckf;save();exDraw();klist();return}
  if(b.dataset.kup){$('mapwrap').scrollIntoView({behavior:'smooth',block:'center'});return}
  if(b.dataset.sv!==undefined){const k=b.dataset.sv==='k';if((S.sv==='k')===k)return;S.sv=k?'k':'';S.sf=k?1:0;S.ml.s=k?0:1;if(k)loadSF().then(()=>{if(S.sv==='k'&&S.sfz!=='')sfFit(SF.c.filter(c=>String(c[2])===S.sfz&&sfOk(c)))});sel=null;save();marks();sfDraw();fpanel();list();return}
  if(b.dataset.sft2||b.dataset.sfsw){S.sf=S.sf?0:1;save();sfDraw();fpanel();list();if(S.sf){toast(S.sfz!==''?'Casseforti di '+SF.zone[+S.sfz].split(' (')[0]+' sulla mappa.':'Casseforti a tastierino sulla mappa.');if(S.sfz!=='')sfFit(SF.c.filter(c=>String(c[2])===S.sfz&&sfOk(c)))}return}
- if(b.dataset.sfz!==undefined){const z=b.dataset.sfz;S.sfz=S.sfz===z?'':z;S.sfq='';if(S.sfz!==''){S.sf=1;sfFit(SF.c.filter(c=>String(c[2])===S.sfz&&sfOk(c)))}save();sfDraw();fpanel();list();return}
+ if(b.dataset.sfz!==undefined){const z=b.dataset.sfz;S.sfz=S.sfz===z?'':z;S.sfq='';S.zf=S.cz=S.sfz;S.qf='';if(S.sfz!==''){S.sf=1;sfFit(SF.c.filter(c=>String(c[2])===S.sfz&&sfOk(c)))}save();sfDraw();fpanel();list();return}
  if(b.dataset.sfk!==undefined){S.sfk=b.dataset.sfk;save();sfDraw();list();return}
  if(b.dataset.sfq!==undefined){const v=b.dataset.sfq;S.sfq=S.sfq===v?'':v;if(S.sfq){if(!S.sf){S.sf=1;sfDraw()}sfFit(SF.c.filter(c=>c[8]===v&&(q||String(c[2])===S.sfz)&&sfOk(c)))}save();list();if(S.sfq){const e=document.querySelector(`.sfq[data-sfq="${CSS.escape(v)}"]`);if(e)e.scrollIntoView({block:'nearest',behavior:'smooth'})}return}
- if(b.dataset.kz!==undefined){if(b.dataset.kk==='sf'){S.sfz=b.dataset.kz;sfDraw()}else{const z=b.dataset.kz;S.cz=S.cz===z?'':z;S.cq='';exDraw();if(EX&&S.cg!=='')exFit(EX.p.filter(c=>c[2]===+S.cg&&(S.cz===''||String(c[3])===S.cz)&&exOk(c)))}kMore=0;save();list();return}
+ if(b.dataset.kz!==undefined){if(b.dataset.kk==='sf'){S.sfz=b.dataset.kz;S.zf=S.cz=S.sfz;S.qf='';sfDraw()}else{const z=b.dataset.kz;S.cz=S.cz===z?'':z;S.cq='';S.zf=S.sfz=S.cz;S.qf='';exDraw();if(EX&&S.cg!=='')exFit(EX.p.filter(c=>c[2]===+S.cg&&(S.cz===''||String(c[3])===S.cz)&&exOk(c)))}kMore=0;save();list();return}
  if(b.dataset.kmore){kMore+=100;list();return}
  if(b.dataset.kchk){const k=b.dataset.kchk,o=b.dataset.sf?S.sfd:S.cd;if(o[k])delete o[k];else o[k]=1;save();if(b.dataset.sf)sfDraw();else exDraw();controls();stats();list();return}
  if(b.dataset.kmap&&!b.dataset.sf&&EX){const c=EX.p.find(x=>x[5]===b.dataset.kmap);if(c&&S.cg!==String(c[2])){S.cg=String(c[2]);S.kc=EX.gruppi[c[2]].sez;S.cz='';save()}}
@@ -743,7 +770,7 @@ document.addEventListener('click',e=>{
  if(b.id==='lockb'){if(!S.lock){S.lock=true;save();all();return}
    ask('Togliere il lucchetto?','Potrai scegliere qualsiasi capitolo, anche quelli che non hai ancora giocato, e vedere quanti luoghi restano.','Togli il lucchetto',()=>{S.lock=false;save();all()});return}
  if(b.dataset.l){const l=+b.dataset.l;if(l===4&&S.lv<4){ask('Mostrare tutti i codici?','Vedrai subito i codici di porte, garage e casseforti di tutti i luoghi sbloccati.','Sì, mostra tutto',()=>{S.lv=4;save();all()});return}S.lv=l;save();all();return}
- if(b.dataset.t){if(S.sv==='k'){S.sv='';S.sf=0}S.t=b.dataset.t;S.ml={c:0,h:0,s:0,x:0};if(S.t!=='k')S.ml[S.t]=1;else loadEX();kMore=0;sel=null;save();all();return}
+ if(b.dataset.t){if(S.sv==='k'){S.sv='';S.sf=0}if(S.t!==b.dataset.t)S.qf='';S.cz=S.sfz=S.zf;S.t=b.dataset.t;S.ml={c:0,h:0,s:0,x:0};if(S.t!=='k')S.ml[S.t]=1;else loadEX();kMore=0;sel=null;save();all();return}
  if(mapClick(b))return;
  const id=b.dataset.id,a=b.dataset.act;if(!a)return;
  const d=D.find(x=>x.id===id);
@@ -761,7 +788,9 @@ document.addEventListener('click',e=>{
  save();controls();stats();marks(a==='done'&&sel===id);list();
  const k=$('k-'+id);if(k&&a!=='done'){const f=k.querySelector('.rv button');(f||k.querySelector('.chk')).focus({preventScroll:true})}});
 $('q').addEventListener('input',e=>{q=e.target.value;if($('fq'))$('fq').value=q;marks();list()});
-$('vtf').addEventListener('change',e=>{S.vt=e.target.value;save();marks();list()});
+$('vtf').addEventListener('change',e=>{S.vt=e.target.value;save();marks();list();zfill()});
+$('zf').addEventListener('change',e=>{S.zf=e.target.value;S.qf='';S.cz=S.sfz=S.zf;S.cq=S.sfq='';exDraw();sfDraw();save();marks();list();zfill();stats();zFit()});
+$('qf').addEventListener('change',e=>{S.qf=e.target.value;save();marks();list();zfill();zFit()});
 $('kf').addEventListener('change',e=>{S.kf=e.target.value;save();all()});
 $('hide').addEventListener('change',e=>{S.hide=e.target.checked;save();marks();list()});
 $('unk').addEventListener('change',e=>{S.unk=e.target.checked;save();all()});
@@ -769,7 +798,7 @@ $('conf').addEventListener('change',e=>{S.conf=e.target.checked;save();all()});
 $('valc').addEventListener('change',e=>{if(e.target.checked&&!S.val){e.target.checked=false;ask('Mostrare i valori stimati?','Nell\'ultimo grado di aiuto di ogni scheda compariranno, quando le guide sono d\'accordo, il bottino tipico di covi e casseforti e i prezzi delle auto (vendita o registrazione). Sono stime: in gioco possono cambiare. Se preferisci la sorpresa, lascia spento.','Sì, mostrali',()=>{S.val=true;save();all()});return}S.val=e.target.checked;save();all()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&$('dlg').classList.contains('on'))closeDlg()});
 async function boot(){
- initMap();
+ initMap();loadZM().then(()=>{if(D.length)all()});
  try{const r=await fetch('data.json',{cache:'no-store'});RAW=await r.text();useData(JSON.parse(RAW))}catch(e){$('list').innerHTML='<div class="empty">Non riesco a caricare i luoghi. Controlla la connessione e riapri l\'app.</div>';return}
  all();
  setTimeout(()=>Promise.all([loadEX(),loadSF()]).then(()=>{controls();stats()}),2000);

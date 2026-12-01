@@ -45,7 +45,7 @@ Pagine raggiunte: **34 su 35**
 ## Esito
 
 - Luoghi citati da almeno 2 guide: **300** su 329
-- Diventati confermati oggi: nessuno
+- Diventati confermati oggi: Piantagione nel nord
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
@@ -109,64 +109,4 @@ Luoghi gtadb letti: 5045. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ## Dati di GTAVIMap (jeanropke)
 
-Punti letti: 16327. Collezionabili nell'app: 2603. Casseforti a tastierino: 345.
-
-Aggiornati da soli (livelli presi da GTAVIMap):
-
-### Collezionabili e attività nuovi (0)
-
-- nessuno
-
-### Collezionabili spostati (0)
-
-- nessuno
-
-### Collezionabili tolti da GTAVIMap (0)
-
-- nessuno
-
-### Casseforti a tastierino nuove (0)
-
-- nessuno
-
-### Casseforti spostate (0)
-
-- nessuno
-
-### Codici delle casseforti cambiati (0)
-
-- nessuno
-
-### Casseforti tolte da GTAVIMap (0)
-
-- nessuno
-
-Da decidere a mano (l'app non è stata toccata):
-
-### Luoghi verificati che GTAVIMap ha spostato (0)
-
-- nessuno
-
-### Luoghi verificati spariti da GTAVIMap (0)
-
-- nessuno
-
-### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (0)
-
-- nessuno
-
-### Categorie nuove su GTAVIMap (0)
-
-- nessuno
-
-### Punti nuovi da sistemare a mano (0)
-
-- nessuno
-
-### Note in inglese da tradurre (0)
-
-- nessuno
-
-### Esclusi per parole vietate (0)
-
-- nessuno
+Non letti stanotte (HTTP Error 404: Not Found): nessuna modifica.

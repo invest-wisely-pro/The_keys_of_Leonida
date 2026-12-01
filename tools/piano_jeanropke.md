@@ -15,3 +15,5 @@ Fatto il 2026-11-30 (vedi registro, voce 13). Da ricordare:
   Freno: file non scaricato o gruppo con meno dell'80% dei punti → quel gruppo resta com'era.
   Stato in `tools/gtavimap_stato.json` (chiavi brevi ↔ chiavi GTAVIMap, punti esclusi apposta, gruppi già visti):
   per escludere a mano un punto, aggiungi la sua chiave GTAVIMap a "esclusi".
+- Zone e quartieri per veicoli, covi, casseforti e segreti: `leonida/zone.json` (quadretti di 10 unità con zona e quartiere),
+  creato da `tools/zone_mappa.py` con i luoghi di gtadb.org e le zone di extra.json/casseforti.json. Non serve rifarlo ogni notte.

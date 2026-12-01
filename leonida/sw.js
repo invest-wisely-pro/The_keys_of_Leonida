@@ -1,7 +1,7 @@
 /* Taccuino di Leonida — service worker: funziona anche senza rete dopo la prima apertura. */
-const VERSION = 'leonida-2.32';
+const VERSION = 'leonida-2.34';
 const FILES = ['./', 'index.html', 'data.json', 'manifest.webmanifest', 'img/map.jpg', 'img/art_beach.jpg', 'img/art_cal.jpg',
-  'casseforti.json', 'extra.json', 'img/art_dimez.jpg', 'img/art_raul.jpg', 'icons/icon-192.png', 'icons/icon-512.png', 'lib/leaflet.js', 'lib/leaflet.css'];
+  'casseforti.json', 'extra.json', 'zone.json', 'img/art_dimez.jpg', 'img/art_raul.jpg', 'icons/icon-192.png', 'icons/icon-512.png', 'lib/leaflet.js', 'lib/leaflet.css'];
 self.addEventListener('install', e => {
   // cache: 'reload' = scarica sempre i file nuovi dal sito, mai copie vecchie della memoria del telefono.
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
