@@ -1,5 +1,5 @@
 /* Taccuino di Leonida — service worker: funziona anche senza rete dopo la prima apertura. */
-const VERSION = 'leonida-2.26';
+const VERSION = 'leonida-2.28';
 const FILES = ['./', 'index.html', 'data.json', 'manifest.webmanifest', 'img/map.jpg', 'img/art_beach.jpg', 'img/art_cal.jpg',
   'casseforti.json', 'extra.json', 'img/art_dimez.jpg', 'img/art_raul.jpg', 'icons/icon-192.png', 'icons/icon-512.png', 'lib/leaflet.js', 'lib/leaflet.css'];
 self.addEventListener('install', e => {
@@ -14,10 +14,12 @@ self.addEventListener('fetch', e => {
   const r = e.request;
   if (r.method !== 'GET') return;
   const u = new URL(r.url);
-  // I luoghi: prima la rete (aggiornamento giornaliero), poi la copia salvata.
-  if (u.origin === location.origin && u.pathname.endsWith('/data.json')) {
-    e.respondWith(fetch(r.url, { cache: 'no-store' }).then(res => { const c = res.clone(); if (res.ok) caches.open(VERSION).then(x => x.put('data.json', c)); return res; })
-      .catch(() => caches.match('data.json')));
+  // I luoghi, le casseforti a tastierino e i collezionabili: prima la rete (aggiornamento giornaliero), poi la copia salvata.
+  const dati = u.origin === location.origin && (u.pathname.match(/\/(data|casseforti|extra)\.json$/) || [])[1];
+  if (dati) {
+    const f = dati + '.json';
+    e.respondWith(fetch(r.url, { cache: 'no-store' }).then(res => { const c = res.clone(); if (res.ok) caches.open(VERSION).then(x => x.put(f, c)); return res; })
+      .catch(() => caches.match(f)));
     return;
   }
   // La pagina: prima la rete (così arrivano gli aggiornamenti), poi la copia salvata.

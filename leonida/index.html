@@ -463,6 +463,11 @@ function klist(){const L=$('list');$('locked').innerHTML='';
  for(const [k,col] of Object.entries(EXC)){h+=`<h3 class="ksec" style="--c:${col}"><i></i>${esc(k)}</h3><div class="kgrid">`;
   EX.gruppi.forEach((g,i)=>{if(g.sez!==k)return;const f=EX.p.filter(c=>c[2]===i&&S.cd[c[5]]).length,on=S.cg===String(i);h+=`<button class="ktile${on?' on':''}" data-kv="${i}" style="--c:${col}"><b>${esc(g.nome)}</b><span>${f} di ${g.n} fatti</span><em style="--p:${g.n?f/g.n*100:0}%"></em></button>`});
   h+='</div>';if(S.cg!==''&&EX.gruppi[+S.cg]&&EX.gruppi[+S.cg].sez===k)h+=kPanel(S.cg,col)}
+ /* Easter egg: stanno nelle loro schede con gli aiuti per gradi (qui sarebbero spoiler con nome e punto esatto). */
+ const xs=D.filter(d=>d.t==='x'&&open(d)),xf=xs.filter(d=>S.done[d.id]).length,es=D.filter(d=>d.t==='s'&&open(d)&&/granchi|isoletta/i.test(d.n)),ef=es.filter(d=>S.done[d.id]).length,xc=CAT.x.c;
+ h+=`<h3 class="ksec" style="--c:${xc}"><i></i>Easter egg</h3><p class="knote" style="margin:-2px 2px 8px">Sono nelle loro schede, con gli aiuti per gradi: così il nome e il punto esatto non ti rovinano la sorpresa.</p><div class="kgrid">
+  <button class="ktile" data-kgo="x" style="--c:${xc}"><b>Luoghi segreti ›</b><span>${xs.length} easter egg e posti nascosti · ${xf} trovati</span><em style="--p:${xs.length?xf/xs.length*100:0}%"></em></button>
+  ${es.length?`<button class="ktile" data-kgo="s" data-kid="${es[0].id}" style="--c:${CAT.s.c}"><b>Easter egg con un codice ›</b><span>${es.length} nella scheda Casseforti · ${ef} trovati</span><em style="--p:${ef/es.length*100}%"></em></button>`:''}</div>`;
  L.innerHTML=h}
 const XS=[['sf','Casseforti a tastierino','#d9a400'],['Collezionabili','Collezionabili','#3a86ff'],['Scansioni WAiNK','Scansioni WAiNK','#8338ec'],['Attività','Attività','#fb5607'],['Eventi casuali','Eventi casuali','#2a9d8f']];
 let cpSez='';
@@ -657,6 +662,7 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.id==='dlgno'){closeDlg();return}
  if(b.id==='dlgok'){const f=dlgFn;closeDlg();if(f)f();return}
+ if(b.dataset.kgo){const t=b.dataset.kgo,id=b.dataset.kid;if(S.sv==='k'){S.sv='';S.sf=0}S.t=t;S.ml={c:0,h:0,s:0,x:0};S.ml[t]=1;kMore=0;sel=null;save();all();$('tabs').scrollIntoView({behavior:'smooth',block:'start'});if(id)setTimeout(()=>openCard(id),450);return}
  if(b.dataset.kv!==undefined){const v=b.dataset.kv;kMore=0;S.cg=S.cg===v?'':v;save();exDraw();fpanel();klist();return}
  if(b.dataset.sv!==undefined){const k=b.dataset.sv==='k';if((S.sv==='k')===k)return;S.sv=k?'k':'';S.sf=k?1:0;S.ml.s=k?0:1;if(k)loadSF().then(()=>{if(S.sv==='k'&&S.sfz!=='')sfFit(SF.c.filter(c=>String(c[2])===S.sfz&&sfOk(c)))});sel=null;save();marks();sfDraw();fpanel();list();return}
  if(b.dataset.sft2||b.dataset.sfsw){S.sf=S.sf?0:1;save();sfDraw();fpanel();list();if(S.sf){toast(S.sfz!==''?'Casseforti di '+SF.zone[+S.sfz].split(' (')[0]+' sulla mappa.':'Casseforti a tastierino sulla mappa.');if(S.sfz!=='')sfFit(SF.c.filter(c=>String(c[2])===S.sfz&&sfOk(c)))}return}

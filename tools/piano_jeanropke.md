@@ -7,3 +7,11 @@ Fatto il 2026-11-30 (vedi registro, voce 13). Da ricordare:
   I codici "Configured code" coincidono con le guide: buona prova di affidabilità.
 - Un punto solo di GTAVIMap = una fonte: tag "Una sola fonte". Coincide con le guide = spillo esatto.
 - Casseforti a tastierino: livello spento di partenza, diviso per zona (richiesta dell'utente).
+- Dal 2026-12-01 c'è il passaggio notturno `tools/gtavimap.py` (nel workflow "Verifica luoghi Leonida", dopo gtadb):
+  legge i file pubblici `data/gtavi/*.json` e `locales/en.json` (robots.txt rispettato, TaccuinoLeonidaBot) e
+  aggiorna da solo SOLO `leonida/extra.json` e `leonida/casseforti.json`: punti spostati, codici cambiati, punti tolti,
+  punti nuovi nei gruppi già mostrati (parole vietate escluse, zona dal punto più vicino, quartiere da gtadb).
+  `leonida/data.json` non lo tocca mai: luoghi spostati o spariti e categorie nuove vanno nel rapporto.
+  Freno: file non scaricato o gruppo con meno dell'80% dei punti → quel gruppo resta com'era.
+  Stato in `tools/gtavimap_stato.json` (chiavi brevi ↔ chiavi GTAVIMap, punti esclusi apposta, gruppi già visti):
+  per escludere a mano un punto, aggiungi la sua chiave GTAVIMap a "esclusi".
