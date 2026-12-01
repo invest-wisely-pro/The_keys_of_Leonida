@@ -65,6 +65,16 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .mmode button[aria-pressed=true]{background:#221a33;color:#fff}
 .mfil{display:flex;align-items:center;gap:6px;background:#221a33;color:#fff;box-shadow:0 2px 8px #0003;border-radius:12px;min-height:44px}
 .mfil svg{width:16px;height:16px}
+.cpanel{position:absolute;left:10px;right:10px;bottom:10px;z-index:7;max-height:calc(100% - 74px);overflow:auto;background:#1d1830f7;color:#fff;border-radius:16px;padding:12px 12px 8px;box-shadow:0 8px 24px #0007}
+.cphead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.cphead b{display:flex;align-items:center;gap:8px;font:400 17px "Archivo Black",sans-serif}.cphead i,.xchip i,.exon i{width:12px;height:12px;border-radius:50%;background:var(--c);display:inline-block;flex:none}
+.cpx{width:40px;height:40px;border-radius:10px;border:0;background:#ffffff1a;color:#fff;font-size:18px;cursor:pointer}
+.cpz{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:6px}.cpz button{flex:none;min-height:34px;padding:0 12px;border-radius:999px;border:1px solid #ffffff33;background:none;color:#fff;font:600 13px system-ui,sans-serif;cursor:pointer}.cpz button.on{background:#fff;color:#1d1830}
+.cpg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.cpt{position:relative;text-align:left;min-height:62px;padding:10px 12px 14px;border-radius:12px;border:2px solid transparent;background:#2a2342;color:#fff;cursor:pointer;overflow:hidden}.cpt b{display:block;font:700 14.5px/1.25 system-ui,sans-serif}.cpt span{display:block;margin-top:3px;font-size:12.5px;color:#cfc6dc}
+.cpt em{position:absolute;left:0;bottom:0;height:4px;width:var(--p);background:var(--c)}.cpt.on{border-color:var(--c);background:#3a3058}
+.xbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 0}.xlab{font-weight:700;font-size:14px;color:var(--mute);margin-right:2px}
+.xchip{display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:0 14px;border-radius:999px;border:2px solid var(--c);background:var(--panel);color:inherit;font:700 14px system-ui,sans-serif;cursor:pointer}.xchip small{font-weight:600;opacity:.7}.xchip.on{background:var(--c);color:#fff}.xchip.on i{background:#fff}
+.exon{position:absolute;left:10px;bottom:10px;z-index:5;display:flex;flex-direction:column;gap:6px;max-width:calc(100% - 80px)}.exon button{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 10px 0 12px;border-radius:999px;border:0;background:#1d1830ee;color:#fff;font:700 13px system-ui,sans-serif;box-shadow:0 2px 8px #0005;cursor:pointer;width:max-content;max-width:100%}.exon b{margin-left:4px;opacity:.8}
 .fpanel{position:absolute;left:10px;top:62px;z-index:6;width:min(290px,calc(100% - 20px));max-height:calc(100% - 74px);overflow:auto;background:#1d1830f5;color:#fff;border-radius:14px;padding:12px;box-shadow:0 8px 24px #0006}
 .fpanel h4{margin:4px 0 8px;font:400 14px "Archivo Black",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#e9dcf0}
 .fpanel label{display:flex;align-items:center;gap:10px;min-height:40px;font-size:15px;cursor:pointer;border-bottom:1px solid #ffffff14}
@@ -239,8 +249,11 @@ footer a{color:inherit}
       <div class="mtop"><div class="mmode" role="group" aria-label="Tipo di mappa"><button data-mm="det">Dettagliata</button><button data-mm="poster">Poster</button></div>
         <button class="mfil" id="mfil" aria-expanded="false" aria-controls="fpanel"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg>Filtri</button></div>
       <div class="fpanel" id="fpanel" hidden></div>
+      <div class="cpanel" id="cpanel" hidden></div>
+      <div class="exon" id="exon" hidden></div>
       <div class="zoomc"><button id="zin" aria-label="Ingrandisci">+</button><button id="zout" aria-label="Riduci">−</button><button id="zall" aria-label="Mostra tutta la mappa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button><button id="zfs" aria-label="Mappa a schermo intero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
     </div>
+    <nav class="xbar" id="xbar" aria-label="Collezionabili e attività sulla mappa"></nav>
     <p class="mapbar"><span class="legend" id="legend">Tocca un'icona per i dettagli. Icona piena = punto verificato sulla mappa; bordo tratteggiato = si conosce solo la zona (il cerchio compare quando la tocchi). Con <b>Filtri</b> scegli cosa vedere.</span></p>
   </section>
   <section aria-label="Schede">
@@ -379,16 +392,37 @@ function list(){const v=visible();
 function all(){controls();stats();marks();list();sfDraw();exDraw()}
 /* Collezionabili, scansioni, attività ed eventi casuali (dati GTAVIMap): un gruppo alla volta, spento di partenza. */
 let EX=null,exLayer=null;const EXC={'Collezionabili':'#3a86ff','Scansioni WAiNK':'#8338ec','Attività':'#fb5607','Eventi casuali':'#2a9d8f'};
-function loadEX(){if(EX)return Promise.resolve(EX);return fetch('extra.json').then(r=>r.json()).then(j=>{EX=j;fpanel();return j}).catch(()=>null)}
-function exDraw(){if(!map)return;if(!exLayer){map.createPane('ex').style.zIndex=585;exLayer=L.layerGroup().addTo(map)}exLayer.clearLayers();if(S.cg==='')return;
+function loadEX(){if(EX)return Promise.resolve(EX);return fetch('extra.json').then(r=>r.json()).then(j=>{EX=j;fpanel();xbar();return j}).catch(()=>null)}
+const XS=[['sf','Casseforti a tastierino','#d9a400'],['Collezionabili','Collezionabili','#3a86ff'],['Scansioni WAiNK','Scansioni WAiNK','#8338ec'],['Attività','Attività','#fb5607'],['Eventi casuali','Eventi casuali','#2a9d8f']];
+let cpSez='';
+function xbar(){const B=$('xbar');if(!B)return;const g=EX&&S.cg!==''?EX.gruppi[+S.cg]:null;
+ B.innerHTML=`<span class="xlab">Sulla mappa anche:</span>`+XS.map(([k,n,c])=>{const on=k==='sf'?!!S.sf:(g&&g.sez===k);return `<button class="xchip${on?' on':''}" data-x="${esc(k)}" style="--c:${c}" aria-pressed="${on}"><i></i>${esc(k==='sf'?n:(on?g.nome:n))}${k==='sf'?` <small>${SF?SF.c.length:345}</small>`:''}</button>`}).join('');
+ const E=$('exon');if(!E)return;const parts=[];
+ if(g)parts.push(`<button data-xoff="ex" style="--c:${EXC[g.sez]}"><i></i>${esc(g.nome)}${S.cz!==''?' · '+esc(EX.zone[+S.cz].split(' (')[0]):''} <b aria-label="Togli">✕</b></button>`);
+ if(S.sf)parts.push(`<button data-xoff="sf" style="--c:#d9a400"><i></i>Casseforti a tastierino <b aria-label="Togli">✕</b></button>`);
+ E.innerHTML=parts.join('');E.hidden=!parts.length}
+function cpanel(sez){const P=$('cpanel');cpSez=sez;if(!sez){P.hidden=true;return}
+ $('fpanel').hidden=true;$('mfil').setAttribute('aria-expanded','false');
+ P.hidden=false;P.innerHTML='<p class="fnote">Carico…</p>';
+ const go=()=>{const col=sez==='sf'?'#d9a400':EXC[sez];let h=`<div class="cphead"><b style="--c:${col}"><i></i>${esc(sez==='sf'?'Casseforti a tastierino':sez)}</b><button class="cpx" data-cp="" aria-label="Chiudi">✕</button></div>`;
+  const Z=(EX||SF).zone,cur=sez==='sf'?S.sfz:S.cz;
+  h+=`<div class="cpz"><button data-cz=""${cur===''?' class="on"':''}>Tutta la mappa</button>${Z.map((z,i)=>`<button data-cz="${i}"${cur===String(i)?' class="on"':''}>${esc(z.split(' (')[0])}</button>`).join('')}</div>`;
+  if(sez==='sf'){const n=SF.c.length,f=SF.c.filter(c=>S.sfd[c[3]]).length;
+   h+=`<div class="cpg"><button class="cpt${S.sf?' on':''}" data-sft="1" style="--c:${col}"><b>${S.sf?'Nascondi':'Mostra'} sulla mappa</b><span>${n} casseforti · aperte ${f}</span><em style="--p:${n?f/n*100:0}%"></em></button></div><p class="fnote">Tocca una cassaforte sulla mappa per il codice (se è nei dati del gioco) e per segnarla aperta.</p>`}
+  else{h+='<div class="cpg">'+EX.gruppi.map((g,i)=>{if(g.sez!==sez)return'';const f=EX.p.filter(c=>c[2]===i&&S.cd[c[5]]).length,on=S.cg===String(i);
+    return `<button class="cpt${on?' on':''}" data-cg="${i}" style="--c:${col}"><b>${esc(g.nome)}</b><span>${f} di ${g.n}${on?' · sulla mappa':''}</span><em style="--p:${g.n?f/g.n*100:0}%"></em></button>`}).join('')+'</div>';
+   const g=EX.gruppi.find(g=>g.sez===sez&&g.nota);h+=`<p class="fnote">Tocca un gruppo per vederlo sulla mappa (uno alla volta), toccalo di nuovo per toglierlo. Sulla mappa tocca un punto per segnarlo fatto.</p>`}
+  P.innerHTML=h+'<p class="sfsrc">Posizioni: GTAVIMap (jeanropke)</p>'};
+ (sez==='sf'?loadSF():loadEX()).then(j=>{if(j&&cpSez===sez)go()})}
+function exDraw(){xbar();if(!map)return;if(!exLayer){map.createPane('ex').style.zIndex=585;exLayer=L.layerGroup().addTo(map)}exLayer.clearLayers();if(S.cg==='')return;
  loadEX().then(j=>{if(!j||S.cg==='')return;exLayer.clearLayers();const gi=+S.cg,g=j.gruppi[gi];if(!g)return;const col=EXC[g.sez]||'#555';
   for(const c of j.p){if(c[2]!==gi)continue;if(S.cz!==''&&String(c[3])!==S.cz)continue;if(S.hide&&S.cd[c[5]])continue;
    const m=L.marker(LL(c[0],c[1]),{pane:'ex',title:c[4]||g.nome,alt:c[4]||g.nome,icon:L.divIcon({className:'',iconSize:[16,16],iconAnchor:[8,8],popupAnchor:[0,-6],html:`<div class="exm${S.cd[c[5]]?' done':''}" style="--c:${col}"></div>`})});
    m.bindPopup(()=>{const d=S.cd[c[5]];return `<div class="pp" style="--c:${col}"><div class="t"><div><b>${esc(c[4]||g.nome)}</b><small>${esc(g.nome)} · ${esc(j.zone[c[3]])}</small></div></div>${g.nota?`<p class="ph">${esc(g.nota)}</p>`:''}<div class="ppb"><button data-act="exd" data-k="${c[5]}">${d?'Fatto ✓':'Segna fatto'}</button></div><p class="sfsrc">Posizione: GTAVIMap (jeanropke). Alcuni potrebbero essere disponibili solo più avanti.</p></div>`},{maxWidth:270,autoPanPaddingTopLeft:[10,70]});exLayer.addLayer(m)}})}
 /* Casseforti a tastierino (dati GTAVIMap di jeanropke): livello separato, spento di partenza, filtrabile per zona. */
 let SF=null,sfLayer=null;
-function loadSF(){if(SF)return Promise.resolve(SF);return fetch('casseforti.json').then(r=>r.json()).then(j=>{SF=j;fpanel();return j}).catch(()=>null)}
-function sfDraw(){if(!map)return;if(!sfLayer){map.createPane('sf').style.zIndex=590;sfLayer=L.layerGroup().addTo(map)}sfLayer.clearLayers();if(!S.sf)return;
+function loadSF(){if(SF)return Promise.resolve(SF);return fetch('casseforti.json').then(r=>r.json()).then(j=>{SF=j;fpanel();xbar();return j}).catch(()=>null)}
+function sfDraw(){xbar();if(!map)return;if(!sfLayer){map.createPane('sf').style.zIndex=590;sfLayer=L.layerGroup().addTo(map)}sfLayer.clearLayers();if(!S.sf)return;
  loadSF().then(j=>{if(!j||!S.sf)return;sfLayer.clearLayers();const g={};
   for(const c of j.c){if(S.sfz!==''&&String(c[2])!==S.sfz)continue;if(S.hide&&S.sfd[c[3]])continue;const k=c[0]+','+c[1];(g[k]=g[k]||[]).push(c)}
   for(const k in g){const a=g[k],c=a[0],done=a.every(x=>S.sfd[x[3]]);
@@ -510,8 +544,7 @@ function fpanel(){const P=$('fpanel');if(!P)return;
  <h4>Categorie</h4>${Object.entries(CAT).map(([k,c])=>`<label style="--c:${c.c}"><i>${k==='c'?`<svg viewBox="0 0 48 24">${vGlyph('sport')}</svg>`:`<svg viewBox="0 0 24 24">${GL[k]}</svg>`}</i><span>${c.n}</span><small>${cnt(k)}</small><input type="checkbox" data-ml="${k}"${S.ml[k]?' checked':''}></label>`).join('')}
  <h4>Casseforti con tastierino</h4><label style="--c:#d9a400"><i><svg viewBox="0 0 24 24">${GL.s}</svg></i><span>Mostra sulla mappa</span><small>${SF?SF.c.length:''}</small><input type="checkbox" id="fsf"${S.sf?' checked':''}></label>
  ${S.sf?`<label class="fsel"><span>Zona</span><select id="fsfz"><option value="">Tutte</option>${(SF?SF.zone:[]).map((z,i)=>`<option value="${i}"${S.sfz===String(i)?' selected':''}>${esc(z)} (${SF.c.filter(c=>c[2]===i).length})</option>`).join('')}</select></label><p class="fnote">Posizioni dai dati del gioco (GTAVIMap). Aperte: ${Object.keys(S.sfd).length}.</p>`:''}
- <h4>Collezionabili e attività</h4><label class="fsel"><span>Mostra</span><select id="fcg"><option value="">Nessuno</option>${EX?Object.keys(EXC).map(z=>`<optgroup label="${esc(z)}">${EX.gruppi.map((g,i)=>g.sez===z?`<option value="${i}"${S.cg===String(i)?' selected':''}>${esc(g.nome)} (${g.n})</option>`:'').join('')}</optgroup>`).join(''):(S.cg!==''?'<option selected>…</option>':'<option value="load">Carica l\'elenco…</option>')}</select></label>
- ${S.cg!==''&&EX?`<label class="fsel"><span>Zona</span><select id="fcz"><option value="">Tutte</option>${EX.zone.map((z,i)=>`<option value="${i}"${S.cz===String(i)?' selected':''}>${esc(z)}</option>`).join('')}</select></label><p class="fnote">${esc(EX.gruppi[+S.cg].nota||'')} Posizioni dai dati del gioco (GTAVIMap). Fatti: ${EX.p.filter(c=>c[2]===+S.cg&&S.cd[c[5]]).length} su ${EX.gruppi[+S.cg].n}.</p>`:''}
+ <h4>Collezionabili e attività</h4><p class="fnote">Li trovi nella barra sotto la mappa: <b>Collezionabili</b>, <b>Scansioni WAiNK</b>, <b>Attività</b>, <b>Eventi casuali</b>.</p>
  ${S.ml.c?`<h4>Tipo di veicolo</h4><label style="--c:${CAT.c.c}"><i></i><span>Tutti</span><input type="radio" name="fvt" value=""${!S.vt?' checked':''}></label>${vs.map(k=>`<label style="--c:${CAT.c.c}"><i><svg viewBox="0 0 48 24">${vGlyph(k)}</svg></i><span>${VT[k][0]}</span><small>${D.filter(d=>d.t==='c'&&d.v===k&&d.p&&open(d)).length}</small><input type="radio" name="fvt" value="${k}"${S.vt===k?' checked':''}></label>`).join('')}
  <h4>Clonatore di chiavi</h4><label style="--c:${CAT.c.c}"><i></i><span>Tutti</span><input type="radio" name="fkf" value=""${!S.kf?' checked':''}></label>${Object.entries(KF).map(([k,l])=>`<label style="--c:${CAT.c.c}"><i></i><span>${l}</span><small>${D.filter(d=>d.t==='c'&&d.p&&open(d)&&KEY(d)===k).length}</small><input type="radio" name="fkf" value="${k}"${S.kf===k?' checked':''}></label>`).join('')}`:''}
  <h4>Progressi</h4><label><span>Nascondi già trovati</span><input type="checkbox" id="fhide"${S.hide?' checked':''}></label>
@@ -545,6 +578,12 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.id==='dlgno'){closeDlg();return}
  if(b.id==='dlgok'){const f=dlgFn;closeDlg();if(f)f();return}
+ if(b.dataset.x!==undefined){const k=b.dataset.x;if(cpSez===k&&!$('cpanel').hidden){cpanel('');return}cpanel(k);if(innerWidth<=960)$('mapwrap').scrollIntoView({behavior:'smooth',block:'start'});return}
+ if(b.dataset.cp!==undefined){cpanel('');return}
+ if(b.dataset.xoff){if(b.dataset.xoff==='sf')S.sf=0;else S.cg='';save();sfDraw();exDraw();fpanel();if(cpSez)cpanel(cpSez);return}
+ if(b.dataset.cz!==undefined){if(cpSez==='sf'){S.sfz=b.dataset.cz;sfDraw()}else{S.cz=b.dataset.cz;exDraw()}save();cpanel(cpSez);return}
+ if(b.dataset.sft){S.sf=S.sf?0:1;save();sfDraw();fpanel();cpanel('');if(S.sf)toast('Casseforti a tastierino sulla mappa.');return}
+ if(b.dataset.cg!==undefined){const i=b.dataset.cg;S.cg=S.cg===i?'':i;save();exDraw();cpanel('');if(S.cg!=='')toast(EX.gruppi[+i].nome+' sulla mappa.');return}
  if(b.dataset.c){const c=+b.dataset.c;if(S.lock&&c>S.ch)return;S.ch=c;save();all();return}
  if(b.dataset.next){const n=S.ch+1;ask(S.ch===5?'Hai finito la storia?':`Hai finito il capitolo ${S.ch}?`,
    S.ch===5?'Si sbloccano i luoghi riservati a chi ha finito il gioco.':`Passi al capitolo ${n}: si sbloccano i luoghi di quel capitolo. Puoi sempre tornare indietro, ma non saltare avanti.`,
