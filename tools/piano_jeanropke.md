@@ -17,3 +17,7 @@ Fatto il 2026-11-30 (vedi registro, voce 13). Da ricordare:
   per escludere a mano un punto, aggiungi la sua chiave GTAVIMap a "esclusi".
 - Zone e quartieri per veicoli, covi, casseforti e segreti: `leonida/zone.json` (quadretti di 10 unità con zona e quartiere),
   creato da `tools/zone_mappa.py` con i luoghi di gtadb.org e le zone di extra.json/casseforti.json. Non serve rifarlo ogni notte.
+- Foto indicative dei luoghi (dal 2026-12-02): `tools/foto_luoghi.py`, nel workflow dopo GTAVIMap. Foto di gioco di gtadb.org
+  (CC BY 4.0), solo posti con un nome certo, grandi, nitide, senza volti in primo piano; le 113 candidate sono state guardate
+  a mano e 38 escluse (`tools/foto_stato.json`, "esclusi_a_mano"). In `leonida/foto/` (640 px) e `leonida/foto.json`.
+  Schede: dal grado Percorso (segreti: Posizione), mai per "Zona indicativa". Casseforti a tastierino: solo la foto del negozio stesso.
