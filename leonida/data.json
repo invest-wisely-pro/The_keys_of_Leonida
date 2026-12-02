@@ -1628,9 +1628,9 @@
     "kingpin bowling"
    ],
    "auto": {
-    "menzioni": 22,
+    "menzioni": 23,
     "conferme": {
-     "0300": 16
+     "0300": 17
     }
    },
    "val": [
@@ -4149,7 +4149,7 @@
    "rv": "si",
    "jr": "native_story_vehicle_c174e22c",
    "auto": {
-    "menzioni": 6,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -10487,6 +10487,6 @@
    }
   }
  ],
- "verificato": "2026-12-01",
+ "verificato": "2026-12-02",
  "fonti_raggiunte": 34
 }

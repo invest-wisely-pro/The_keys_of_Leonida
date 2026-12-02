@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-01
+# Rapporto fonti – 2026-12-02
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -109,13 +109,39 @@ Luoghi gtadb letti: 5045. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ## Dati di GTAVIMap (jeanropke)
 
-Punti letti: 16327. Collezionabili nell'app: 2603. Casseforti a tastierino: 345.
+Punti letti: 16387. Collezionabili nell'app: 2630. Casseforti a tastierino: 345.
 
 Aggiornati da soli (livelli presi da GTAVIMap):
 
-### Collezionabili e attività nuovi (0)
+### Collezionabili e attività nuovi (27)
 
-- nessuno
+- Orologi di lusso: senza nome (Vice City e Vice Beach)
+- Orologi di lusso: senza nome (Port Gellhorn)
+- Orologi di lusso: senza nome (Vice City e Vice Beach)
+- Orologi di lusso: senza nome (Vice City e Vice Beach)
+- Orologi di lusso: senza nome (Port Gellhorn)
+- Orologi di lusso: senza nome (Vice City e Vice Beach)
+- Orologi di lusso: senza nome (Ambrosia)
+- Orologi di lusso: senza nome (Vice City e Vice Beach)
+- Orologi di lusso: senza nome (Ambrosia)
+- Orologi di lusso: senza nome (Port Gellhorn)
+- Orologi di lusso: senza nome (Port Gellhorn)
+- Orologi di lusso: senza nome (Leonida Keys)
+- Orologi di lusso: senza nome (Vice City e Vice Beach)
+- Orologi di lusso: senza nome (Port Gellhorn)
+- Orologi di lusso: senza nome (Vice City e Vice Beach)
+- Orologi di lusso: senza nome (Mount Kalaga)
+- Orologi di lusso: senza nome (Port Gellhorn)
+- Orologi di lusso: senza nome (Vice City e Vice Beach)
+- Orologi di lusso: senza nome (Vice City e Vice Beach)
+- Orologi di lusso: senza nome (Vice City e Vice Beach)
+- Orologi di lusso: senza nome (Vice City e Vice Beach)
+- Orologi di lusso: senza nome (Leonida Keys)
+- Orologi di lusso: senza nome (Vice City e Vice Beach)
+- Orologi di lusso: senza nome (Port Gellhorn)
+- Orologi di lusso: senza nome (Mount Kalaga)
+- Orologi di lusso: senza nome (Vice City e Vice Beach)
+- Orologi di lusso: senza nome (Vice City e Vice Beach)
 
 ### Collezionabili spostati (0)
 
@@ -151,13 +177,48 @@ Da decidere a mano (l'app non è stata toccata):
 
 - nessuno
 
-### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (0)
+### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (33)
 
-- nessuno
+- Misc: easter_egg_ambrosia_ufo_sighting
+- Misc: easter_egg_beached_whale
+- Misc: easter_egg_belville_house
+- Misc: easter_egg_bluegrass_radio_mast
+- Misc: easter_egg_capri_fountain
+- Misc: easter_egg_cat_farmhouse
+- Circles of Hell: easter_egg_circles_of_hell_camp
+- Dexter: easter_egg_dexter_garage
+- Dexter: easter_egg_dexter_rooftop
+- Misc: easter_egg_domestobot
+- Misc: easter_egg_flamingo_garage
+- Misc: easter_egg_frampton_bunker
+- Misc: easter_egg_garage_gta_themes
+- Ghost Ship: easter_egg_ghost_ship_journal
+- Ghost Ship: easter_egg_ghost_ship_lighthouse
+- Ghost Ship: easter_egg_ghost_ship_wreck
+- Circles of Hell: easter_egg_hellhouse
+- Misc: easter_egg_hyde_island_manhunt
+- Misc: easter_egg_kalaga_party_cave
+- Misc: easter_egg_key_lento_los_santos_gps
+- Misc: easter_egg_keyboard_demos
+- Misc: easter_egg_keys_viewing_scope
+- Misc: easter_egg_lawton_mario_block
+- Misc: easter_egg_narco_sub
+- Misc: easter_egg_prosthetic_leg
+- Misc: easter_egg_riquezas_bird_shrine
+- Misc: easter_egg_scarface_sunlite_motel
+- Skunk Ape: easter_egg_skunk_ape_camper
+- Misc: easter_egg_sos_island
+- Moreau Mysteries: easter_egg_stone_hills_logbook
+- Misc: easter_egg_vercetti_gnome
+- Grayson Mystery: grayson_mystery_interior
+- UFO Abduction: ufo_abduction_hamlet_bunker
 
-### Categorie nuove su GTAVIMap (0)
+### Categorie nuove su GTAVIMap (4)
 
-- nessuno
+- Circles of Hell – 2 punti (native-easter-eggs.json)
+- Dexter – 2 punti (native-easter-eggs.json)
+- Ghost Ship – 3 punti (native-easter-eggs.json)
+- Misc – 25 punti (native-easter-eggs.json)
 
 ### Punti nuovi da sistemare a mano (0)
 
