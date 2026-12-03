@@ -1,8 +1,8 @@
-# Rapporto fonti – 2026-12-02
+# Rapporto fonti – 2026-12-03
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
-Pagine raggiunte: **34 su 35**
+Pagine raggiunte: **32 su 35**
 
 | Fonte | Stato |
 |---|---|
@@ -28,8 +28,8 @@ Pagine raggiunte: **34 su 35**
 | Everything Edinburgh | raggiunta |
 | GTA Six Map casseforti | raggiunta |
 | GTA Six Map covi | raggiunta |
-| KeenGamer Kolt | raggiunta |
-| KeenGamer Polilla | raggiunta |
+| KeenGamer Kolt | non raggiunta (HTTPError) |
+| KeenGamer Polilla | non raggiunta (HTTPError) |
 | Sportskeeda covi | non raggiunta (HTTPError) |
 | TheBestMods codici | raggiunta |
 | GTA Scoop codici | raggiunta |
@@ -44,8 +44,8 @@ Pagine raggiunte: **34 su 35**
 
 ## Esito
 
-- Luoghi citati da almeno 2 guide: **300** su 329
-- Diventati confermati oggi: nessuno
+- Luoghi citati da almeno 2 guide: **301** su 329
+- Diventati confermati oggi: Relitto della nave spia, Barca abbandonata dei contrabbandieri
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
@@ -78,6 +78,7 @@ Pagine raggiunte: **34 su 35**
 - DriveShaft Gauntlet (punto dai dati di GTAVIMap: normale che le guide non lo citino)
 - Big Cat Furia (punto dai dati di GTAVIMap: normale che le guide non lo citino)
 - Dragon Gate Furia (punto dai dati di GTAVIMap: normale che le guide non lo citino)
+- Il portale di Vice City (punto dai dati di GTAVIMap: normale che le guide non lo citino)
 - Misteri di Moreau (punto dai dati di GTAVIMap: normale che le guide non lo citino)
 
 ## Possibili novità da rileggere a mano (non sono nell'app)
@@ -88,7 +89,7 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 5045. Luoghi dell'app agganciati a un punto gtadb: 27.
+Luoghi gtadb letti: 5178. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
@@ -109,39 +110,13 @@ Luoghi gtadb letti: 5045. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ## Dati di GTAVIMap (jeanropke)
 
-Punti letti: 16387. Collezionabili nell'app: 2630. Casseforti a tastierino: 345.
+Punti letti: 16422. Collezionabili nell'app: 2630. Casseforti a tastierino: 345.
 
 Aggiornati da soli (livelli presi da GTAVIMap):
 
-### Collezionabili e attività nuovi (27)
+### Collezionabili e attività nuovi (0)
 
-- Orologi di lusso: senza nome (Vice City e Vice Beach)
-- Orologi di lusso: senza nome (Port Gellhorn)
-- Orologi di lusso: senza nome (Vice City e Vice Beach)
-- Orologi di lusso: senza nome (Vice City e Vice Beach)
-- Orologi di lusso: senza nome (Port Gellhorn)
-- Orologi di lusso: senza nome (Vice City e Vice Beach)
-- Orologi di lusso: senza nome (Ambrosia)
-- Orologi di lusso: senza nome (Vice City e Vice Beach)
-- Orologi di lusso: senza nome (Ambrosia)
-- Orologi di lusso: senza nome (Port Gellhorn)
-- Orologi di lusso: senza nome (Port Gellhorn)
-- Orologi di lusso: senza nome (Leonida Keys)
-- Orologi di lusso: senza nome (Vice City e Vice Beach)
-- Orologi di lusso: senza nome (Port Gellhorn)
-- Orologi di lusso: senza nome (Vice City e Vice Beach)
-- Orologi di lusso: senza nome (Mount Kalaga)
-- Orologi di lusso: senza nome (Port Gellhorn)
-- Orologi di lusso: senza nome (Vice City e Vice Beach)
-- Orologi di lusso: senza nome (Vice City e Vice Beach)
-- Orologi di lusso: senza nome (Vice City e Vice Beach)
-- Orologi di lusso: senza nome (Vice City e Vice Beach)
-- Orologi di lusso: senza nome (Leonida Keys)
-- Orologi di lusso: senza nome (Vice City e Vice Beach)
-- Orologi di lusso: senza nome (Port Gellhorn)
-- Orologi di lusso: senza nome (Mount Kalaga)
-- Orologi di lusso: senza nome (Vice City e Vice Beach)
-- Orologi di lusso: senza nome (Vice City e Vice Beach)
+- nessuno
 
 ### Collezionabili spostati (0)
 
@@ -177,48 +152,13 @@ Da decidere a mano (l'app non è stata toccata):
 
 - nessuno
 
-### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (33)
+### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (0)
 
-- Misc: easter_egg_ambrosia_ufo_sighting
-- Misc: easter_egg_beached_whale
-- Misc: easter_egg_belville_house
-- Misc: easter_egg_bluegrass_radio_mast
-- Misc: easter_egg_capri_fountain
-- Misc: easter_egg_cat_farmhouse
-- Circles of Hell: easter_egg_circles_of_hell_camp
-- Dexter: easter_egg_dexter_garage
-- Dexter: easter_egg_dexter_rooftop
-- Misc: easter_egg_domestobot
-- Misc: easter_egg_flamingo_garage
-- Misc: easter_egg_frampton_bunker
-- Misc: easter_egg_garage_gta_themes
-- Ghost Ship: easter_egg_ghost_ship_journal
-- Ghost Ship: easter_egg_ghost_ship_lighthouse
-- Ghost Ship: easter_egg_ghost_ship_wreck
-- Circles of Hell: easter_egg_hellhouse
-- Misc: easter_egg_hyde_island_manhunt
-- Misc: easter_egg_kalaga_party_cave
-- Misc: easter_egg_key_lento_los_santos_gps
-- Misc: easter_egg_keyboard_demos
-- Misc: easter_egg_keys_viewing_scope
-- Misc: easter_egg_lawton_mario_block
-- Misc: easter_egg_narco_sub
-- Misc: easter_egg_prosthetic_leg
-- Misc: easter_egg_riquezas_bird_shrine
-- Misc: easter_egg_scarface_sunlite_motel
-- Skunk Ape: easter_egg_skunk_ape_camper
-- Misc: easter_egg_sos_island
-- Moreau Mysteries: easter_egg_stone_hills_logbook
-- Misc: easter_egg_vercetti_gnome
-- Grayson Mystery: grayson_mystery_interior
-- UFO Abduction: ufo_abduction_hamlet_bunker
+- nessuno
 
-### Categorie nuove su GTAVIMap (4)
+### Categorie nuove su GTAVIMap (1)
 
-- Circles of Hell – 2 punti (native-easter-eggs.json)
-- Dexter – 2 punti (native-easter-eggs.json)
-- Ghost Ship – 3 punti (native-easter-eggs.json)
-- Misc – 25 punti (native-easter-eggs.json)
+- (nome con parole vietate) – 20 punti (native-catalog-locations.json)
 
 ### Punti nuovi da sistemare a mano (0)
 

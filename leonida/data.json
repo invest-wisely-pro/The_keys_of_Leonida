@@ -100,7 +100,7 @@
     "firebug dominator"
    ],
    "auto": {
-    "menzioni": 12,
+    "menzioni": 11,
     "conferme": {}
    },
    "v": "muscle",
@@ -228,7 +228,7 @@
     "royal ruby emerus"
    ],
    "auto": {
-    "menzioni": 14,
+    "menzioni": 11,
     "conferme": {}
    },
    "v": "super",
@@ -259,7 +259,7 @@
     "purple drank emerus"
    ],
    "auto": {
-    "menzioni": 13,
+    "menzioni": 11,
     "conferme": {}
    },
    "v": "super",
@@ -449,7 +449,7 @@
     "hellfire"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {}
    },
    "v": "muscle"
@@ -905,7 +905,7 @@
     "vapid sandking"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {}
    },
    "v": "pickup",
@@ -1026,7 +1026,7 @@
     "bloodbath phoenix"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {}
    },
    "v": "muscle",
@@ -1162,7 +1162,7 @@
     "black moth kamacho"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 8,
     "conferme": {}
    },
    "v": "pickup",
@@ -1192,7 +1192,7 @@
     "truth and justice caracara"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 6,
     "conferme": {}
    },
    "v": "pickup",
@@ -1221,7 +1221,7 @@
     "smuggler caracara"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "pickup",
@@ -1286,9 +1286,9 @@
     "party house garage"
    ],
    "auto": {
-    "menzioni": 11,
+    "menzioni": 13,
     "conferme": {
-     "092319": 8
+     "092319": 9
     }
    },
    "v": "epoca",
@@ -1330,7 +1330,7 @@
     "rockledge"
    ],
    "auto": {
-    "menzioni": 12,
+    "menzioni": 10,
     "conferme": {
      "2727": 6
     }
@@ -1516,7 +1516,7 @@
     "fishing shacks"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 6,
     "conferme": {}
    },
    "uv": [
@@ -1628,9 +1628,9 @@
     "kingpin bowling"
    ],
    "auto": {
-    "menzioni": 23,
+    "menzioni": 21,
     "conferme": {
-     "0300": 17
+     "0300": 15
     }
    },
    "val": [
@@ -1680,9 +1680,9 @@
     "brooks boatworks"
    ],
    "auto": {
-    "menzioni": 23,
+    "menzioni": 22,
     "conferme": {
-     "6823": 17
+     "6823": 16
     }
    },
    "uv": [
@@ -1720,9 +1720,9 @@
     "la cascara"
    ],
    "auto": {
-    "menzioni": 28,
+    "menzioni": 27,
     "conferme": {
-     "6969": 17
+     "6969": 16
     }
    },
    "uv": [
@@ -1753,7 +1753,7 @@
     "june warehouse"
    ],
    "auto": {
-    "menzioni": 10,
+    "menzioni": 9,
     "conferme": {}
    },
    "val": [
@@ -1791,7 +1791,7 @@
     "stash house"
    ],
    "auto": {
-    "menzioni": 10,
+    "menzioni": 9,
     "conferme": {}
    },
    "uv": [
@@ -2023,9 +2023,9 @@
     "palmer fishing warehouse"
    ],
    "auto": {
-    "menzioni": 18,
+    "menzioni": 17,
     "conferme": {
-     "1886": 10
+     "1886": 9
     }
    },
    "uv": [
@@ -2063,9 +2063,9 @@
     "watson bay safe house"
    ],
    "auto": {
-    "menzioni": 22,
+    "menzioni": 20,
     "conferme": {
-     "1819": 11
+     "1819": 10
     }
    },
    "uv": [
@@ -2671,7 +2671,7 @@
     "industrial weed grow"
    ],
    "auto": {
-    "menzioni": 10,
+    "menzioni": 11,
     "conferme": {}
    },
    "val": [
@@ -2822,7 +2822,7 @@
     "chatfield storage"
    ],
    "auto": {
-    "menzioni": 25,
+    "menzioni": 23,
     "conferme": {
      "5800": 12
     }
@@ -2886,7 +2886,7 @@
     "vespucci mansion"
    ],
    "auto": {
-    "menzioni": 14,
+    "menzioni": 12,
     "conferme": {}
    },
    "val": [
@@ -3025,7 +3025,7 @@
     "black eagle"
    ],
    "auto": {
-    "menzioni": 13,
+    "menzioni": 11,
     "conferme": {
      "789987": 10,
      "031462": 9
@@ -3066,7 +3066,7 @@
     "marbelle hotel"
    ],
    "auto": {
-    "menzioni": 13,
+    "menzioni": 11,
     "conferme": {
      "955214": 11
     }
@@ -3468,7 +3468,7 @@
    "v": "super",
    "rv": "si",
    "auto": {
-    "menzioni": 11,
+    "menzioni": 9,
     "conferme": {}
    }
   },
@@ -8506,7 +8506,7 @@
    "v": "epoca",
    "rv": "si",
    "auto": {
-    "menzioni": 7,
+    "menzioni": 5,
     "conferme": {}
    }
   },
@@ -9347,7 +9347,7 @@
    ],
    "rt": "La casa resta lì, ma le guide non dicono se la cassaforte si ricarica.",
    "auto": {
-    "menzioni": 4,
+    "menzioni": 2,
     "conferme": {}
    }
   },
@@ -9412,7 +9412,7 @@
    ],
    "rt": "Il relitto resta lì, ma non c'è altro da prendere.",
    "auto": {
-    "menzioni": 1,
+    "menzioni": 2,
     "conferme": {}
    }
   },
@@ -9445,7 +9445,7 @@
    ],
    "rt": "La barca resta lì, ma non c'è altro da prendere.",
    "auto": {
-    "menzioni": 1,
+    "menzioni": 2,
     "conferme": {}
    }
   },
@@ -10116,7 +10116,7 @@
     ]
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -10369,7 +10369,7 @@
    ],
    "rt": "La sequenza va fatta tutta in una volta; i premi si sbloccano una volta sola.",
    "auto": {
-    "menzioni": 2,
+    "menzioni": 0,
     "conferme": {}
    }
   },
@@ -10487,6 +10487,6 @@
    }
   }
  ],
- "verificato": "2026-12-02",
- "fonti_raggiunte": 34
+ "verificato": "2026-12-03",
+ "fonti_raggiunte": 32
 }

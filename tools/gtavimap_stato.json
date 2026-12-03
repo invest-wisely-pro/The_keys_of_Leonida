@@ -1,6 +1,6 @@
 {
 "nota": "Stato del passaggio notturno tools/gtavimap.py: collega le chiavi brevi di extra.json e casseforti.json ai punti di GTAVIMap (jeanropke). \"esclusi\" = punti tolti apposta (trama, doppioni, già nelle schede): non vengono riproposti. Non modificare a mano se non serve.",
-"aggiornato": "2026-12-02",
+"aggiornato": "2026-12-03",
 "extra": {
 "pbell_gold": "card_jack_of_hearts_lexi_campbell_gold",
 "nessa_gold": "card_jack_of_hearts_vanessa_gold",
@@ -3061,6 +3061,7 @@
 "native-cafes-convenience.json|native_region_cafes_takeout",
 "native-cafes-convenience.json|native_region_convenience_stores",
 "native-catalog-locations.json|contacts",
+"native-catalog-locations.json|kitty_litter_labs",
 "native-catalog-locations.json|native_hair_beauty",
 "native-catalog-locations.json|native_kentons_treasures",
 "native-catalog-locations.json|native_meditations",
