@@ -259,7 +259,7 @@
     "purple drank emerus"
    ],
    "auto": {
-    "menzioni": 11,
+    "menzioni": 12,
     "conferme": {}
    },
    "v": "super",
@@ -358,7 +358,7 @@
     "vitello"
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "super",
@@ -1860,7 +1860,7 @@
     "walker farm"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 8,
     "conferme": {}
    },
    "uv": [],
@@ -2388,7 +2388,7 @@
     "parlor apartments"
    ],
    "auto": {
-    "menzioni": 10,
+    "menzioni": 9,
     "conferme": {}
    },
    "uv": [
@@ -3468,7 +3468,7 @@
    "v": "super",
    "rv": "si",
    "auto": {
-    "menzioni": 9,
+    "menzioni": 10,
     "conferme": {}
    }
   },
@@ -9412,7 +9412,7 @@
    ],
    "rt": "Il relitto resta lì, ma non c'è altro da prendere.",
    "auto": {
-    "menzioni": 2,
+    "menzioni": 1,
     "conferme": {}
    }
   },
@@ -9445,7 +9445,7 @@
    ],
    "rt": "La barca resta lì, ma non c'è altro da prendere.",
    "auto": {
-    "menzioni": 2,
+    "menzioni": 1,
     "conferme": {}
    }
   },
@@ -10116,7 +10116,7 @@
     ]
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 5,
     "conferme": {}
    }
   },

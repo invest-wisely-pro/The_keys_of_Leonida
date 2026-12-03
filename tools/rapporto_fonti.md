@@ -44,8 +44,8 @@ Pagine raggiunte: **32 su 35**
 
 ## Esito
 
-- Luoghi citati da almeno 2 guide: **301** su 329
-- Diventati confermati oggi: Relitto della nave spia, Barca abbandonata dei contrabbandieri
+- Luoghi citati da almeno 2 guide: **299** su 329
+- Diventati confermati oggi: nessuno
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
@@ -89,7 +89,7 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 5178. Luoghi dell'app agganciati a un punto gtadb: 27.
+Luoghi gtadb letti: 5629. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
@@ -101,16 +101,18 @@ Luoghi gtadb letti: 5178. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ### Non spostati: punto controllato con i dati di GTAVIMap (decidere a mano)
 
-- nessuno
+- Firebug Dominator: resta [475, 793], gtadb indicherebbe [475, 794] (La Cascara Motel, Gellhorn Ave, Port Gellhorn)
 
 ### Proposte per rendere precisa una "zona indicativa" (da controllare a mano)
 
 - **Ghost Cruiser** (memorial): Crossroad Park Minimall, Port Gellhorn [L615]
 - **Elven Queen Youga** (raceway): Turn 32, Gellhorn International Raceway [L1547]; Turn 28, Gellhorn International Raceway [L2693]; Turn 29, Gellhorn International Raceway [L2694]
+- **Beast Chino** (resort): Tallaloko Lakeside Resort [L5380]
 
 ## Dati di GTAVIMap (jeanropke)
 
-Punti letti: 16422. Collezionabili nell'app: 2630. Casseforti a tastierino: 345.
+Punti letti: 16427. Collezionabili nell'app: 3770. Casseforti a tastierino: 345.
+Gruppi con molti meno punti di prima, lasciati com'erano: native-random-encounters.json|random_encounter_skunk_ape_traces
 
 Aggiornati da soli (livelli presi da GTAVIMap):
 
@@ -158,11 +160,15 @@ Da decidere a mano (l'app non è stata toccata):
 
 ### Categorie nuove su GTAVIMap (1)
 
-- (nome con parole vietate) – 20 punti (native-catalog-locations.json)
+- Kirk's Effigies – 9 punti (native-catalog-locations.json)
 
 ### Punti nuovi da sistemare a mano (0)
 
 - nessuno
+
+### Dove trovo questo modello (1)
+
+- modelli: 273 modelli, 8703 punti
 
 ### Note in inglese da tradurre (0)
 
