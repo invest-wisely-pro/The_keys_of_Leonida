@@ -119,12 +119,99 @@ def main():
         if chiave in visti:
             errore(err, i, d, 'duplicato')
         visti.add(chiave)
+    err += controlla_livelli(pat)
     if err:
         print(f'CONTROLLO FALLITO ({len(err)} problemi):')
         print('\n'.join(err))
         return 1
     print(f'OK: {len(luoghi)} luoghi validi, nessuna parola vietata. Aggiornato al {dati["aggiornato"]}.')
     return 0
+
+
+def controlla_livelli(pat):
+    """Controlla anche i file aggiornati di notte (collezionabili, casseforti a tastierino, zone, foto): se uno è rotto,
+    il workflow si ferma prima di pubblicare e l'app resta com'era."""
+    err = []
+    base = Path(__file__).resolve().parent.parent / 'leonida'
+
+    def leggi(nome):
+        f = base / nome
+        if not f.exists():
+            return None
+        try:
+            return json.loads(f.read_text(encoding='utf-8'))
+        except Exception as e:
+            err.append(f'{nome}: non è un JSON valido ({e})')
+            return None
+
+    def dentro(x, y):
+        return isinstance(x, (int, float)) and isinstance(y, (int, float)) and -200 < x < MAP_W + 200 and -200 < y < MAP_H + 200
+
+    ex = leggi('extra.json')
+    if ex:
+        ng, nz, chiavi = len(ex.get('gruppi', [])), len(ex.get('zone', [])), set()
+        if ng == 0 or nz != 6 or len(ex.get('p', [])) < 100:
+            err.append(f'extra.json: struttura inattesa (gruppi {ng}, zone {nz}, punti {len(ex.get("p", []))})')
+        for c in ex.get('p', []):
+            if not (isinstance(c, list) and len(c) >= 6 and dentro(c[0], c[1]) and isinstance(c[2], int) and 0 <= c[2] < ng
+                    and isinstance(c[3], int) and 0 <= c[3] < nz and isinstance(c[5], str) and c[5]):
+                err.append(f'extra.json: punto non valido {str(c)[:80]}')
+                continue
+            if c[5] in chiavi:
+                err.append(f'extra.json: chiave doppia {c[5]}')
+            chiavi.add(c[5])
+            testo = ' '.join(str(v) for v in c[4:8] if isinstance(v, str))
+            if pat.search(testo):
+                err.append(f'extra.json: parole vietate in {testo[:60]}')
+        for g in ex.get('gruppi', []):
+            if pat.search(g.get('nome', '') + ' ' + g.get('nota', '')):
+                err.append(f'extra.json: parole vietate nel gruppo {g.get("nome")}')
+    mo = leggi('modelli.json')
+    if mo:
+        if not isinstance(mo.get('m'), list) or len(mo['m']) < 20:
+            err.append('modelli.json: struttura inattesa')
+        for r in mo.get('m', []):
+            if not (isinstance(r, list) and len(r) >= 3 and isinstance(r[0], str) and r[0] and isinstance(r[2], list)
+                    and len(r[2]) >= 2 and len(r[2]) % 2 == 0 and all(dentro(r[2][i], r[2][i + 1]) for i in range(0, len(r[2]), 2))):
+                err.append(f'modelli.json: modello non valido {str(r)[:80]}')
+                continue
+            if pat.search(r[0] + ' ' + str(r[1])):
+                err.append(f'modelli.json: parole vietate in {r[0]}')
+        if pat.search(str(mo.get('nota', ''))):
+            err.append('modelli.json: parole vietate nella nota')
+    sf = leggi('casseforti.json')
+    if sf:
+        chiavi = set()
+        if len(sf.get('zone', [])) != 6 or len(sf.get('c', [])) < 50:
+            err.append('casseforti.json: struttura inattesa')
+        for c in sf.get('c', []):
+            if not (isinstance(c, list) and len(c) >= 8 and dentro(c[0], c[1]) and isinstance(c[2], int) and 0 <= c[2] < 6
+                    and c[4] in ('c', 'p', 'r', 'n', 'u') and isinstance(c[3], str) and c[3]):
+                err.append(f'casseforti.json: cassaforte non valida {str(c)[:80]}')
+                continue
+            if c[4] in ('c', 'p') and not re.fullmatch(r'\d{3,6}(/\d{3,6})*', str(c[5])):
+                err.append(f'casseforti.json: codice non valido {c[3]}: {c[5]}')
+            if c[3] in chiavi:
+                err.append(f'casseforti.json: chiave doppia {c[3]}')
+            chiavi.add(c[3])
+            if pat.search(' '.join(str(v) for v in c[7:10] if isinstance(v, str))):
+                err.append(f'casseforti.json: parole vietate in {c[3]}')
+    zo = leggi('zone.json')
+    if zo and not (zo.get('nx', 0) * zo.get('ny', 0) > 0 and len(zo.get('zone', [])) == 6 and zo.get('quartieri')):
+        err.append('zone.json: struttura inattesa')
+    fo = leggi('foto.json')
+    if fo:
+        for r in fo.get('f', []):
+            if not (isinstance(r, list) and len(r) == 4 and re.fullmatch(r'L\d+', str(r[0])) and dentro(r[1], r[2])):
+                err.append(f'foto.json: voce non valida {str(r)[:60]}')
+            elif not (base / 'foto' / f'{r[0]}.jpg').exists():
+                err.append(f'foto.json: manca la foto {r[0]}.jpg')
+            elif pat.search(str(r[3])):
+                err.append(f'foto.json: parole vietate in {r[3]}')
+    if not err:
+        print(f'OK livelli: {len(ex["p"]) if ex else 0} collezionabili, {len(sf["c"]) if sf else 0} casseforti a tastierino, '
+              f'{len(fo["f"]) if fo else 0} foto.')
+    return err
 
 
 if __name__ == '__main__':

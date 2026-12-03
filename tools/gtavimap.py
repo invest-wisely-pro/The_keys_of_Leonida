@@ -34,6 +34,21 @@ EXTRA = BASE / 'leonida' / 'extra.json'
 CASSE = BASE / 'leonida' / 'casseforti.json'
 DATI = BASE / 'leonida' / 'data.json'
 RAPPORTO = BASE / 'tools' / 'rapporto_fonti.md'
+MODELLI = BASE / 'leonida' / 'modelli.json'
+# "Dove trovo questo modello": punti in cui compaiono i modelli comuni. Esclusi i veicoli unici (l'app li svela per gradi)
+# e i veicoli delle scene (legati alla storia).
+MODELLI_FILE = ('native-vehicle-spawns.json', 'native-additional-vehicle-spawns.json', 'native-vehicle-variants.json',
+                'native-excavator-spawns.json')
+TIPI = {'native_vehicle_cars_sedan': 'Berlina', 'native_vehicle_cars_pickup': 'Pick-up', 'native_vehicle_cars_suv': 'SUV',
+        'native_vehicle_motorbikes': 'Moto', 'native_vehicle_vans': 'Furgone', 'native_vehicle_trucks': 'Camion',
+        'native_vehicle_cars_muscle': 'Muscle car', 'native_vehicle_cars_coupe': 'Coupé', 'native_vehicle_cars_sport': 'Sportiva',
+        'native_vehicle_industrial': 'Mezzo da lavoro', 'native_vehicle_planes': 'Aereo', 'native_vehicle_bicycles': 'Bicicletta',
+        'native_vehicle_utility': 'Servizio', 'native_vehicle_cars_off_road': 'Fuoristrada', 'native_vehicle_helicopters': 'Elicottero',
+        'native_vehicle_cars_classic': 'Classica', 'native_vehicle_law': 'Forze dell\'ordine', 'native_vehicle_cars_sport_classic': 'Sportiva classica',
+        'native_vehicle_bus': 'Autobus', 'native_vehicle_cars_super': 'Supercar', 'native_vehicle_cars_convertible': 'Cabrio',
+        'native_vehicle_cars_luxury': 'Lusso', 'native_vehicle_cars_electric': 'Elettrica', 'native_vehicle_quadbikes': 'Quad',
+        'native_vehicle_cars_compact': 'Utilitaria', 'native_vehicle_cars_hyper': 'Hypercar', 'native_vehicle_cars_custom': 'Personalizzata',
+        'native_vehicle_boats': 'Barca', 'native_vehicle_trailers': 'Rimorchio', 'native_vehicle_drones': 'Drone', 'native_vehicle_other': 'Altro'}
 
 SPOSTA = 1.5        # unità del poster: sotto questa soglia è solo arrotondamento
 AVVISA_LUOGHI = 8   # per i luoghi verificati: segnala se GTAVIMap si è spostato di più
@@ -195,6 +210,40 @@ def quartiere_e_nome(lm, x, y, zona_nome):
         nm = n0
         break
     return q, nm
+
+
+def scrivi_modelli(src, gruppi, testi, falliti):
+    """Riscrive leonida/modelli.json da zero (niente stato da tenere). Se un file manca o i punti calano troppo, non tocca niente."""
+    if {f.split(' ')[0] for f in falliti} & set(MODELLI_FILE):
+        return 'file dei veicoli non scaricati: elenco dei modelli lasciato com\'era'
+    per = {}
+    for full, (g, m) in src.items():
+        f, gk = g.split('|', 1)
+        gr = gruppi[g]
+        if f not in MODELLI_FILE or gr.get('group') == 'native_vehicle_unique':
+            continue
+        n = testi.get(f'base.{gr.get("markerNameI18nKey", "")}.name') or testi.get(f'base.{m.get("i18nKey", "")}.name') or ''
+        if not n or VIETATE.search(n):
+            continue
+        x, y = poster(m['x'], m['y'])
+        e = per.setdefault(n, [TIPI.get(gr.get('group'), 'Altro'), []])
+        if not any(abs(x - a) < 2 and abs(y - b) < 2 for a, b in zip(e[1][::2], e[1][1::2])):
+            e[1] += [x, y]
+    nuovi = sorted(([n, t, pts] for n, (t, pts) in per.items()), key=lambda r: r[0].lstrip("'0123456789 ").lower())
+    tot = sum(len(r[2]) // 2 for r in nuovi)
+    try:
+        prima = sum(len(r[2]) // 2 for r in json.loads(MODELLI.read_text(encoding='utf-8'))['m'])
+    except Exception:
+        prima = 0
+    if prima and tot < FRENO * prima:
+        return f'modelli: {tot} punti contro {prima} di prima, elenco lasciato com\'era'
+    MODELLI.write_text(json.dumps({'fonte': 'GTAVIMap (jeanropke): punti in cui compaiono i modelli comuni, dai dati del gioco. '
+                                            'Esclusi i veicoli unici e quelli legati alla storia.',
+                                   'nota': 'Punto in cui il veicolo può comparire: presenza e accesso possono variare. '
+                                           'Scansionalo con WAiNK per vedere serratura e chiavi.',
+                                   'campi': ['modello', 'tipo', 'x1,y1,x2,y2… (coordinate del poster)'], 'm': nuovi},
+                                  ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    return f'modelli: {len(nuovi)} modelli, {tot} punti'
 
 
 def zona_vicina(punti, x, y, iz):
@@ -367,6 +416,7 @@ def main():
                 gn = testi.get(f'base.{gruppi[g].get("markerNameI18nKey", "")}.name') or testi.get(f'base.{gruppi[g]["key"]}.name') or g.split('|')[1]
                 log['ee_nuovi'].append('(nome con parole vietate)' if VIETATE.search(f'{gn} {n} {full}') else f'{gn}: {n}')
                 ee_noti.add(full)
+    log['modelli'].append(scrivi_modelli(src, gruppi, testi, falliti))
     noti = set(stato.get('gruppi_noti', []))
     for g in sorted(set(gruppi) - noti):
         n = (testi.get(f'base.{gruppi[g].get("markerNameI18nKey", "")}.name') or testi.get(f'base.{gruppi[g]["key"]}.name')
@@ -404,6 +454,7 @@ def main():
     righe += sez('Luoghi verificati che GTAVIMap ha spostato', 'luoghi_spostati') + sez('Luoghi verificati spariti da GTAVIMap', 'luoghi_spariti')
     righe += sez('Easter egg nuovi su GTAVIMap (da scrivere per gradi)', 'ee_nuovi')
     righe += sez('Categorie nuove su GTAVIMap', 'categorie_nuove') + sez('Punti nuovi da sistemare a mano', 'ex_a_mano')
+    righe += sez('Dove trovo questo modello', 'modelli')
     righe += sez('Note in inglese da tradurre', 'sf_testi') + sez('Esclusi per parole vietate', 'ex_vietati')
     with RAPPORTO.open('a', encoding='utf-8') as f:
         f.write('\n'.join(righe) + '\n')

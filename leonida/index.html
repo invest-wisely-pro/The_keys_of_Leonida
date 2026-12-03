@@ -43,7 +43,7 @@ button:focus-visible,input:focus-visible,a:focus-visible,.pin:focus-visible{outl
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .row>b{min-width:9.5em;font-size:15px}
 .seg button{min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:2px solid #ffffff55;background:#1d1830aa;color:#fff;font-weight:700;font-size:15px;cursor:pointer}
-.seg button[aria-pressed=true]{background:var(--coral);border-color:var(--coral)}
+.seg button[aria-pressed=true]{background:#c63d30;border-color:#c63d30}
 .help{font-size:14px;color:#d9cce4;margin:0}
 .tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:16px max(4vw,16px) 0;max-width:1400px;margin:0 auto}
 .tab{position:relative;height:84px;border-radius:14px;overflow:hidden;border:3px solid transparent;cursor:pointer;padding:0;background:#000;color:#fff;text-align:start}
@@ -63,8 +63,8 @@ button:focus-visible,input:focus-visible,a:focus-visible,.pin:focus-visible{outl
 .kz{display:flex;gap:6px;overflow-x:auto;padding:6px 0 8px}.kz button{flex:none;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 50%,transparent);background:none;color:inherit;font:600 13px system-ui,sans-serif;cursor:pointer}.kz button.on{background:var(--c);color:#fff;border-color:var(--c)}
 :where(button,a,label,summary,.leaflet-marker-icon){touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-.kcat{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:12px}.kcat button{text-align:left;padding:9px 10px 10px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:inherit;cursor:pointer;box-shadow:0 1px 6px #0001;min-height:56px}.kcat b{display:block;font:700 14.5px/1.15 system-ui,sans-serif}.kcat small{display:block;margin-top:3px;font-size:12px;color:var(--mute)}.kcat button[aria-selected=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--panel));box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent)}
-@media(max-width:640px){.kcat{grid-template-columns:repeat(6,1fr)}.kcat button{grid-column:span 2}.kcat button:nth-child(4),.kcat button:nth-child(5){grid-column:span 3}}
+.kcat{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-bottom:12px}.kcat button{text-align:left;padding:9px 10px 10px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:inherit;cursor:pointer;box-shadow:0 1px 6px #0001;min-height:56px}.kcat b{display:block;font:700 14.5px/1.15 system-ui,sans-serif}.kcat small{display:block;margin-top:3px;font-size:12px;color:var(--mute)}.kcat button[aria-selected=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--panel));box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent)}
+@media(max-width:640px){.kcat{grid-template-columns:repeat(3,1fr)}}
 .kbox{margin-top:12px}.sfbox.kbox{border-top-color:var(--c)}.kbox .sfcount em{background:var(--c)}.kbox .sfstep b,.kbox .sfseg button[aria-pressed=true]{background:var(--c);color:#fff}.kbox .sfseg button[aria-pressed=true] small{color:#fff}.kbox .sfz em{background:var(--c)}.kbox .sfz.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}.kbox .sfqb.op{border-color:var(--c)}.kbox .sfq[aria-expanded=true] i{color:var(--c)}
 .zbox{margin:0 0 12px}.zq{display:flex;flex-wrap:wrap;gap:6px}.zq button{display:flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;border-radius:999px;border:2px solid var(--line);background:none;color:inherit;cursor:pointer;font:600 14px system-ui,sans-serif}.zq small{color:var(--mute);font-weight:500}.zq button[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent)}.sfz:disabled{opacity:.45;cursor:default}
 .foto{margin:10px 0 4px}.fotob{display:block;width:100%;padding:0;border:0;border-radius:10px;overflow:hidden;background:var(--soft);cursor:zoom-in}.foto img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}.foto figcaption{margin-top:4px;font-size:12.5px;color:var(--mute);line-height:1.35}.pp .foto{margin:6px 0 8px}.pp .foto img{aspect-ratio:2/1;max-height:130px}.foto figcaption strong{font:600 12.5px system-ui,sans-serif;color:var(--ink)}
@@ -84,11 +84,16 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .lgo{flex:1;display:flex;align-items:center;gap:10px;min-height:52px;padding:4px 6px;border:0;background:none;color:inherit;text-align:left;cursor:pointer}.lic{flex:none;display:grid;place-items:center;width:40px;height:34px;border-radius:10px;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c)}.lic svg{width:30px;height:20px;fill:currentColor}
 .ltx{flex:1;min-width:0}.ltx b{display:block;font:700 15px/1.25 system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ltx small{display:block;font-size:12.5px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lgo i{font:700 22px/1 system-ui;font-style:normal;color:var(--mute)}
 .lrow .chk{flex:none;width:40px;height:40px}
+.cl.cg{background:var(--c);color:#1d1830}
+.modbox{background:var(--panel);border:1px solid var(--line);border-inline-start:5px solid #7c3aed;border-radius:14px;padding:12px 14px;margin:0 0 12px}.modbox label b{display:block;font:700 15.5px system-ui,sans-serif}.modbox label span{display:block;margin-top:2px;font-size:13px;color:var(--mute)}
+.modrow{display:flex;gap:8px;margin-top:8px}.modrow input{flex:1;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:16px}
+.modres{margin:8px 0 0;font-size:14px}.modpick{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.modpick button{min-height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card,#fff);color:inherit;font:600 14px system-ui,sans-serif;cursor:pointer}
+.modnote{margin:4px 0 0;font-size:12.5px;color:var(--mute)}
 .kup{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:700 13.5px system-ui,sans-serif;cursor:pointer}
 .ktile.on{border-color:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent)}
 .kflat{padding:0 2px}.pq{font-weight:700}.jrl{display:block;margin:8px 0 2px;font-weight:700;font-size:13.5px}
 .sfk{display:inline-block;font-weight:700}.sfcode{display:block;margin-top:5px}.sfcode .sfshow{min-height:36px}.sfk.no{color:var(--mute)}.sfh{display:block;margin-top:3px}.sfhow{margin:8px 0 0;font-size:13.5px}.sfhow strong{font:700 13.5px system-ui,sans-serif}.sfhow ul{margin:4px 0 0;padding-left:18px}.sfhow li{margin:2px 0}
-.sview{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}.sview button{position:relative;text-align:left;padding:11px 13px 12px;border-radius:14px;border:2px solid var(--line);background:var(--panel);color:inherit;cursor:pointer;box-shadow:0 1px 6px #0001}.sview b{display:block;font:400 17px/1.2 "Archivo Black",sans-serif}.sview small{display:block;margin-top:2px;font:700 13px system-ui,sans-serif;color:#8a6a00}.sview span{display:block;margin-top:3px;font-size:12.5px;line-height:1.35;color:var(--mute)}.sview button[aria-selected=true]{border-color:#d9a400;background:color-mix(in srgb,#d9a400 16%,var(--panel));box-shadow:0 0 0 3px color-mix(in srgb,#d9a400 25%,transparent)}
+.sview{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}.sview button{position:relative;text-align:left;padding:11px 13px 12px;border-radius:14px;border:2px solid var(--line);background:var(--panel);color:inherit;cursor:pointer;box-shadow:0 1px 6px #0001}.sview b{display:block;font:400 17px/1.2 "Archivo Black",sans-serif}.sview small{display:block;margin-top:2px;font:700 13px system-ui,sans-serif;color:#755a00}.sview span{display:block;margin-top:3px;font-size:12.5px;line-height:1.35;color:var(--mute)}.sview button[aria-selected=true]{border-color:#d9a400;background:color-mix(in srgb,#d9a400 16%,var(--panel));box-shadow:0 0 0 3px color-mix(in srgb,#d9a400 25%,transparent)}
 :root[data-theme=dark] .sview small{color:#f0c419}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sview small{color:#f0c419}}
 .sview+.ksf{margin-top:0}.lvx{display:block;margin-top:6px;opacity:.75;font-size:.9em}.tplus{font:inherit;font-style:normal}@media(max-width:640px){.tplus{display:none}}.sfall{margin-left:auto;min-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:600 13px system-ui,sans-serif;cursor:pointer}
 .sfbox{--c:#d9a400;background:var(--panel);border-radius:16px;padding:14px;box-shadow:0 1px 6px #0001;border-top:5px solid #d9a400}
@@ -154,7 +159,7 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .mk.done{background:#5b5b66;opacity:.75}.mk.done::after{content:"✓";position:absolute;right:-6px;top:-6px;width:16px;height:16px;border-radius:50%;background:var(--ok);color:#fff;font:700 11px/16px Archivo;text-align:center}
 .mk.sel{transform:scale(1.35);box-shadow:0 0 0 4px #fff,0 0 0 7px var(--c),0 4px 12px #0009}
 .leaflet-container img.leaflet-tile{mix-blend-mode:normal;width:257px!important;height:257px!important}
-.cl{width:38px;height:38px;border-radius:50%;background:color-mix(in srgb,var(--c) 92%,#000);border:3px solid #fff;box-shadow:0 0 0 5px color-mix(in srgb,var(--c) 35%,transparent),0 3px 8px #0008;display:grid;place-items:center;color:#fff;font:700 14px Archivo,sans-serif;cursor:pointer}
+.cl{width:38px;height:38px;border-radius:50%;background:color-mix(in srgb,var(--c) 70%,#000);border:3px solid #fff;box-shadow:0 0 0 5px color-mix(in srgb,var(--c) 35%,transparent),0 3px 8px #0008;display:grid;place-items:center;color:#fff;font:700 14px Archivo,sans-serif;cursor:pointer}
 
 .zs .mk{width:22px;height:22px;border-width:2px}.zs .mk svg{width:14px;height:14px}
 .leaflet-marker-icon:focus-visible .mk{outline:3px solid var(--gold);outline-offset:2px}
@@ -232,7 +237,7 @@ footer{max-width:1400px;margin:0 auto;padding:0 max(4vw,16px) 40px;color:var(--m
 .tips ol{margin:4px 0 14px;padding-left:22px;display:grid;gap:12px}.tips li p{margin:2px 0}.tips li small{color:var(--mute);font-size:12.5px}
 footer a{color:inherit}
 .lock{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:2px solid #ffffff55;background:#1d1830aa;color:#fff;font-weight:700;font-size:15px;cursor:pointer}
-.lock[aria-pressed=true]{background:#2fb3a8;border-color:#2fb3a8}
+.lock[aria-pressed=true]{background:#1b7a72;border-color:#1b7a72}
 .lock svg{width:18px;height:18px;flex:none}
 .lock .sh{display:none}
 .seg button.next{border-style:dashed}
@@ -431,6 +436,25 @@ function stats(){$('stats').innerHTML=Object.entries(CAT).map(([k,c])=>{const al
    casseforti a tastierino e collezionabili), il quartiere è quello scritto sulla scheda. */
 /* Foto indicative dei luoghi: foto di gioco di gtadb.org (CC BY 4.0), scelte e ridotte da tools/foto_luoghi.py.
    Mostrano un posto vicino al punto, non l'oggetto da trovare: per questo arrivano con gli aiuti (dal grado Percorso). */
+/* "Dove trovo un modello?": punti in cui possono comparire i modelli comuni (GTAVIMap), scaricati solo quando servono. */
+let MOD=null,modSel='',modLayer=null;
+function loadMOD(){if(MOD)return Promise.resolve(MOD);return fetch('modelli.json').then(r=>r.json()).then(j=>{MOD=j;return j}).catch(()=>{MOD={m:[],nota:''};return MOD})}
+function zAt(x,y){if(!ZM)return -1;const j=ZM,i=Math.min(j.ny-1,Math.max(0,Math.floor(y/j.passo)))*j.nx+Math.min(j.nx-1,Math.max(0,Math.floor(x/j.passo)));return j.zc[i]}
+function modFind(t){if(!MOD||!t)return null;const v=t.trim().toLowerCase();if(!v)return null;let r=MOD.m.find(x=>x[0].toLowerCase()===v);if(r)return r;const a=MOD.m.filter(x=>x[0].toLowerCase().includes(v));return a.length===1?a[0]:null}
+function modSection(){if(S.t!=='c')return '';const r=modSel&&MOD?MOD.m.find(x=>x[0]===modSel):null;
+ let h=`<div class="modbox"><label for="modq"><b>Dove trovo un modello?</b><span>Auto comuni, moto, barche, aerei: i punti in cui possono comparire. I veicoli unici restano nelle schede, con gli aiuti per gradi.</span></label><div class="modrow"><input id="modq" list="modl" placeholder="Scrivi un modello, es. Buffalo" value="${esc(modSel)}" autocomplete="off" enterkeyhint="search"><datalist id="modl"></datalist>${modSel?'<button class="ltog" data-mod="">Togli</button>':''}</div><div id="modres">`;
+ if(r){const n=r[2].length/2,byz={};for(let i=0;i<r[2].length;i+=2){const z=zAt(r[2][i],r[2][i+1]);byz[z]=(byz[z]||0)+1}
+  h+=`<p class="modres"><b>${esc(r[0])}</b> · ${esc(r[1])} · compare in ${n} ${n===1?'punto':'punti'} (viola sulla mappa): ${Object.entries(byz).sort((a,b)=>b[1]-a[1]).map(([z,c])=>`${esc(ZM&&ZM.zone[z]?ZM.zone[z].split(' (')[0]:'?')} ${c}`).join(', ')}.</p><p class="modnote">${esc(MOD.nota||'')}</p>`}
+ return h+'</div></div>'}
+function modDraw(fit){if(!map)return;if(!modLayer){map.createPane('mod').style.zIndex=575;modLayer=L.layerGroup().addTo(map)}modLayer.clearLayers();if(!modSel||S.t!=='c'||!MOD)return;const r=MOD.m.find(x=>x[0]===modSel);if(!r)return;
+ const pts=[];for(let i=0;i<r[2].length;i+=2){const ll=LL(r[2][i],r[2][i+1]);pts.push(ll);
+  L.circleMarker(ll,{pane:'mod',radius:7,color:'#fff',weight:2,fillColor:'#7c3aed',fillOpacity:1}).bindPopup(()=>`<div class="pp" style="--c:#7c3aed"><div class="t"><div><b>${esc(r[0])}</b><small>${esc(r[1])} · punto in cui può comparire</small></div></div><p class="ph">${esc(MOD.nota||'')}</p><p class="sfsrc">Posizione: GTAVIMap (jeanropke).</p></div>`,POP).addTo(modLayer)}
+ if(fit&&pts.length)map.flyToBounds(L.latLngBounds(pts).pad(.2),{maxZoom:S.mm==='det'&&!tilesBad?3:1.75,duration:.7})}
+function modSet(v){const r=modFind(v);modSel=r?r[0]:'';list();modDraw(true);if(!r&&v.trim()){const q=v.trim().toLowerCase(),c=MOD.m.filter(x=>x[0].toLowerCase().includes(q)),o=$('modres');if(o)o.innerHTML=c.length?`<p class="modres">${c.length} modelli contengono «${esc(v.trim())}»: tocca quello che cerchi.</p><div class="modpick">${c.slice(0,12).map(x=>`<button data-modp="${esc(x[0])}">${esc(x[0])}</button>`).join('')}</div>`:'<p class="modres">Modello non trovato: scegli un nome dall\'elenco che compare mentre scrivi.</p>';const i=$('modq');if(i)i.value=v}
+ if(r)toast(r[0]+': '+(r[2].length/2)+' punti sulla mappa.')}
+document.addEventListener('focusin',e=>{if(e.target.id==='modq')loadMOD().then(()=>{const dl=$('modl');if(dl&&!dl.children.length)dl.innerHTML=MOD.m.map(x=>`<option value="${esc(x[0])}">${esc(x[1])}</option>`).join('')})});
+document.addEventListener('change',e=>{if(e.target.id==='modq')loadMOD().then(()=>modSet(e.target.value))});
+document.addEventListener('keydown',e=>{if(e.target.id==='modq'&&e.key==='Enter'){e.preventDefault();loadMOD().then(()=>modSet(e.target.value))}});
 let FO=null;
 function loadFO(){if(FO)return Promise.resolve(FO);return fetch('foto.json').then(r=>r.json()).then(j=>{FO=j.f||[];return FO}).catch(()=>{FO=[];return FO})}
 function fotoDi(x,y,r){if(!FO||!FO.length)return null;let b=null,bd=1e9;for(const f of FO){const dd=Math.hypot(f[1]-x,f[2]-y);if(dd<bd){bd=dd;b=f}}return bd<=r?b:null}
@@ -503,34 +527,27 @@ function list(){if(S.t==='k'){klist();sheetDraw();return}
  if(!v.length)lh='<div class="empty">Nessun risultato con questi filtri.</div>';
  else if(auto||fullList)lh=`<div class="lhead"><span>${v.length} ${one}${auto&&!fullList&&v.length>12?'':''}</span>${auto?'':'<button class="ltog" data-full="0">Chiudi l\'elenco</button>'}</div><ul class="lrows">${v.map(lrow).join('')}</ul>${auto||v.length<8?'':'<button class="ltog lbot" data-full="0">Chiudi l\'elenco</button>'}`;
  else lh=`<button class="lopen" data-full="1" style="--c:${CAT[S.t].c}"><b>Mostra l'elenco (${v.length})</b><span>Oppure tocca un'icona sulla mappa: si apre la sua scheda.</span></button>`;
- $('list').innerHTML=(S.t==='s'?sview():'')+zSection()+lh;sheetDraw();
+ $('list').innerHTML=(S.t==='s'?sview():'')+modSection()+zSection()+lh;sheetDraw();
  const lk=D.filter(d=>d.t===S.t&&!open(d)).length;
  $('locked').innerHTML=S.lock?(S.ch<6?'<div class="locked">Il resto si sblocca quando vai avanti nella storia.</div>':''):(lk?`<div class="locked">Altri ${lk} luoghi di questa categoria si sbloccano nei prossimi capitoli. Nomi e zone restano coperti.</div>`:'')}
-function all(){controls();stats();marks();list();sfDraw();exDraw()}
+function all(){controls();stats();marks();list();sfDraw();exDraw();modDraw()}
 /* Collezionabili, scansioni, attività ed eventi casuali (dati GTAVIMap): un gruppo alla volta, spento di partenza. */
 /* Quota dai dati del gioco (z, 0 = livello del mare). Nelle zone pianeggianti sopra i 15 m vuol dire tetto o piano alto. */
 const PIANE=new Set([0,1,2,3]),QG=new Set(['Collezionabili','Scansioni WAiNK']);
 function quota(z,zi){if(z===''||z==null)return '';z=+z;if(z<=-2)return `Sott'acqua, circa ${-z} m di profondità`;if(z>=15)return PIANE.has(+zi)?`In alto, circa ${z} m sul livello del mare (tetto o piano alto)`:`Quota circa ${z} m sul livello del mare`;return ''}
 function quotaS(z){if(z===''||z==null)return '';z=+z;return z<=-2?`sott'acqua · ${-z} m`:z>=15?`in alto · ${z} m`:''}
-let EX=null,exLayer=null;const EXC={'Collezionabili':'#3a86ff','Scansioni WAiNK':'#8338ec','Attività':'#fb5607','Eventi casuali':'#2a9d8f'};
-function loadEX(){if(EX)return Promise.resolve(EX);return fetch('extra.json').then(r=>r.json()).then(j=>{EX=j;exLab(j);fpanel();xbar();return j}).catch(()=>null)}
+let EX=null,exLayer=null;const EXC={'Collezionabili':'#3a86ff','Scansioni WAiNK':'#8338ec','Attività':'#fb5607','Eventi casuali':'#2a9d8f','Servizi':'#0e7490'};
+/* Servizi (armerie, Pay 'n' Spray, banche…): si mostrano come i collezionabili ma non si "fanno" e non contano nei progressi. */
+const SRV=g=>g&&g.sez==='Servizi';
+function loadEX(){if(EX)return Promise.resolve(EX);return fetch('extra.json').then(r=>r.json()).then(j=>{EX=j;exLab(j);{const nn=j.p.filter(c=>!SRV(j.gruppi[c[2]])).length;if(S.exN!==nn){S.exN=nn;save()}}fpanel();xbar();return j}).catch(()=>null)}
 /* Nome di ogni punto: il suo nome, altrimenti "Vicino a <posto>", altrimenti "Punto N" contato da nord a sud nel quartiere. */
 function exLab(j){j.lab={};const by={};for(const c of j.p){const k=c[2]+'|'+(c[6]||'');(by[k]=by[k]||[]).push(c)}
  for(const k in by){let u=0;by[k].sort((a,b)=>a[1]-b[1]||a[0]-b[0]).forEach(c=>{j.lab[c[5]]=c[4]||(c[7]?'Vicino a '+c[7]:'Punto '+(++u))})}}
 function exFit(a){if(!map||!a.length)return;map.flyToBounds(L.latLngBounds(a.map(c=>LL(c[0],c[1]))).pad(.2),{maxZoom:S.mm==='det'&&!tilesBad?3.5:2,duration:.7})}
-const exOk=c=>(S.ck!=='a'||!S.cd[c[5]])&&(!S.hide||!S.cd[c[5]]);
-function kTot(){if(!EX)return null;let n=0,f=0;for(const c of EX.p){n++;if(S.cd[c[5]])f++}return{n,f}}
+const exOk=c=>SRV(EX&&EX.gruppi[c[2]])||((S.ck!=='a'||!S.cd[c[5]])&&(!S.hide||!S.cd[c[5]]));
+function kTot(){if(!EX)return S.exN?{n:S.exN,f:Object.keys(S.cd||{}).length}:null;let n=0,f=0;for(const c of EX.p){if(SRV(EX.gruppi[c[2]]))continue;n++;if(S.cd[c[5]])f++}return{n,f}}
 function kTab(){const t=kTot();return `<button class="tab tk" data-t="k" style="--c:#3a86ff" aria-pressed="${S.t==='k'}"><span><em class="lg" style="font-style:normal">Collezionabili e attività</em><em class="sh" style="font-style:normal">Collezionabili</em><small>${t?`${t.f} di ${t.n} fatti`:'Carte, orologi, salti, eventi…'}</small></span></button>`}
 let kMore=0;
-function kRows(kv){const qq=q.toLowerCase();
- if(kv==='sf'){if(!SF)return null;return SF.c.filter(c=>(S.sfz===''||String(c[2])===S.sfz)&&(!S.hide||!S.sfd[c[3]])&&(!qq||(SF.zone[c[2]]+' cassaforte').toLowerCase().includes(qq))).map(c=>({k:c[3],n:'Cassaforte con tastierino',z:SF.zone[c[2]],x:c[0],y:c[1],d:!!S.sfd[c[3]],info:sfCode(c).v?(sfCode(c).t==='Codici possibili'?'Codici possibili nei dati':'Codice nei dati del gioco'):'Codice da trovare sul posto',sf:1}))}
- if(!EX||kv===''||kv==null)return null;const gi=+kv,g=EX.gruppi[gi];
- return EX.p.filter(c=>c[2]===gi&&(S.cz===''||String(c[3])===S.cz)&&(!S.hide||!S.cd[c[5]])&&(!qq||((c[4]||g.nome)+' '+EX.zone[c[3]]).toLowerCase().includes(qq))).map(c=>({k:c[5],n:c[4]||g.nome,z:EX.zone[c[3]],x:c[0],y:c[1],d:!!S.cd[c[5]],info:''}))}
-function kPanel(kv,col){const isf=kv==='sf',rows=kRows(kv)||[],Z=(isf?SF:EX).zone,cur=isf?S.sfz:S.cz,g=isf?null:EX.gruppi[+kv],lim=60+kMore;
- return `<div class="kpanel" style="--c:${col}"><div class="khead"><b>${esc(g?g.nome:'Casseforti con tastierino')}</b><span>${rows.length} ${S.hide?'da fare':'in elenco'}</span></div>${g&&g.nota?`<p class="knote">${esc(g.nota)}</p>`:''}${isf?'<p class="knote">Casseforti di negozi e attività, dai dati del gioco. Tocca «Sulla mappa» per vedere il codice, se c\'è.</p>':''}
-  <div class="kz"><button data-kz=""${cur===''?' class="on"':''} data-kk="${isf?'sf':'ex'}">Tutta la mappa</button>${Z.map((z,i)=>`<button data-kz="${i}" data-kk="${isf?'sf':'ex'}"${cur===String(i)?' class="on"':''}>${esc(z.split(' (')[0])}</button>`).join('')}</div>
-  <ul class="krows">${rows.slice(0,lim).map(r=>`<li class="${r.d?'done':''}"><span class="kn"><b>${esc(r.n)}</b><small>${esc(r.z.split(' (')[0])}${r.info?' · '+esc(r.info):''}</small></span><button class="kmap" data-kmap="${r.k}" data-sf="${r.sf?1:''}">Sulla mappa</button><button class="kchk" data-kchk="${r.k}" data-sf="${r.sf?1:''}" aria-pressed="${r.d}" aria-label="Segna fatto">${r.d?'✓':''}</button></li>`).join('')}</ul>
-  ${rows.length>lim?`<button class="kmore" data-kmore="1">Mostra altri ${Math.min(100,rows.length-lim)} (di ${rows.length-lim})</button>`:''}${!rows.length?'<div class="empty">Nessun punto con questi filtri.</div>':''}</div>`}
 function sfSection(){if(!SF){loadSF().then(()=>{if(S.t==='s')list()});return '<div class="ksf"><div class="empty">Carico le casseforti a tastierino…</div></div>'}
  const C=SF.c,n=C.length,f=C.filter(c=>S.sfd[c[3]]).length,qq=q.trim().toLowerCase(),Z=SF.zone;
  const scope=C.filter(c=>S.sfz===''||String(c[2])===S.sfz),cnt=k=>scope.filter(c=>k==='c'?sfHas(c):k==='a'?!S.sfd[c[3]]:1).length;
@@ -553,21 +570,21 @@ function sfSection(){if(!SF){loadSF().then(()=>{if(S.t==='s')list()});return '<d
    return `<li class="${d?'done':''}"><span class="kn"><b>${esc(SF.lab[c[3]])}</b><small>${tag}${c[6]?' · punto stimato':''}${c[7]?' · '+esc(c[7]):''}</small>${o.v?`<span class="sfcode">${S.lv>=4?`<b class="sfv">${esc(o.v)}</b>`:`<button class="sfshow" data-act="sfshow" data-v="${esc(o.v)}">Mostra codice</button>`}</span>`:''}</span><button class="kmap" data-kmap="${c[3]}" data-sf="1">Mappa</button><button class="kchk" data-kchk="${c[3]}" data-sf="1" aria-pressed="${d}" aria-label="Segna aperta">${d?'✓':''}</button></li>`}).join('')+'</ul>';
   h+='</div>'}
  return h+'</div><p class="sfsrc">Posizioni e codici: GTAVIMap (jeanropke). Quartieri e nomi dei posti: gtadb.org (CC BY 4.0). Il codice compare con «Mostra codice».</p></div></div>'}
-const KCAT=[['Collezionabili','Collezionabili'],['Scansioni WAiNK','Scansioni'],['Attività','Attività'],['Eventi casuali','Eventi'],['ee','Easter egg']];
+const KCAT=[['Collezionabili','Collezionabili'],['Scansioni WAiNK','Scansioni'],['Attività','Attività'],['Eventi casuali','Eventi'],['Servizi','Servizi'],['ee','Easter egg']];
 function kEE(){const xs=D.filter(d=>d.t==='x'&&open(d)),xf=xs.filter(d=>S.done[d.id]).length,es=D.filter(d=>d.t==='s'&&open(d)&&/granchi|isoletta/i.test(d.n)),ef=es.filter(d=>S.done[d.id]).length,xc=CAT.x.c;
  return `<p class="knote" style="margin:2px 2px 10px">Gli easter egg stanno nelle loro schede, con gli aiuti per gradi: così il nome e il punto esatto non ti rovinano la sorpresa.</p><div class="kgrid">
   <button class="ktile" data-kgo="x" style="--c:${xc}"><b>Luoghi segreti ›</b><span>${xs.length} easter egg e posti nascosti · ${xf} trovati</span><em style="--p:${xs.length?xf/xs.length*100:0}%"></em></button>
   ${es.length?`<button class="ktile" data-kgo="s" data-kid="${es[0].id}" style="--c:${CAT.s.c}"><b>Easter egg con un codice ›</b><span>${es.length} nella scheda Casseforti · ${ef} trovati</span><em style="--p:${ef/es.length*100}%"></em></button>`:''}</div>`}
 function kRow(c,g,showZ,inQ){const d=!!S.cd[c[5]],qt=QG.has(g.sez)?quotaS(c[8]):'',sub=[c[4]&&c[7]?'vicino a '+c[7]:'',inQ?'':c[6]||'',showZ?EX.zone[c[3]].split(' (')[0]:'',qt].filter(Boolean).join(' · ');
- return `<li class="${d?'done':''}"><span class="kn"><b>${esc(EX.lab[c[5]])}</b><small>${esc(sub)}</small></span><button class="kmap" data-kmap="${c[5]}">Mappa</button><button class="kchk" data-kchk="${c[5]}" aria-pressed="${d}" aria-label="Segna fatto">${d?'✓':''}</button></li>`}
+ return `<li class="${d?'done':''}"><span class="kn"><b>${esc(EX.lab[c[5]])}</b><small>${esc(sub)}</small></span><button class="kmap" data-kmap="${c[5]}">Mappa</button>${SRV(g)?'':`<button class="kchk" data-kchk="${c[5]}" aria-pressed="${d}" aria-label="Segna fatto">${d?'✓':''}</button>`}</li>`}
 function kAcc(rows,g,open1,showZ){const by={};for(const c of rows)(by[c[6]||'']=by[c[6]||'']||[]).push(c);
  const qs=Object.keys(by).sort((a,b)=>/^(Campagna|Fuori)/.test(a)-/^(Campagna|Fuori)/.test(b)||by[b].length-by[a].length||a.localeCompare(b));
  return '<div class="sfql">'+qs.map(qn=>{const a=by[qn].sort((x,y)=>x[1]-y[1]||x[0]-y[0]),fo=a.filter(c=>S.cd[c[5]]).length,op=open1||S.cq===qn;
   return `<div class="sfqb${op?' op':''}"><button class="sfq" data-kq="${esc(qn)}" aria-expanded="${op}"><span><b>${esc(qn||'Senza quartiere')}</b><small>${a.length} ${a.length===1?'punto':'punti'}${fo?` · ${fo} fatti`:''}${showZ?' · '+esc(EX.zone[a[0][3]].split(' (')[0]):''}</small></span><i aria-hidden="true">›</i></button>${op?'<ul class="krows sfrows">'+a.map(c=>kRow(c,g,false,true)).join('')+'</ul>':''}</div>`}).join('')+'</div>'}
 function kGroup(gi,col){const g=EX.gruppi[gi],all=EX.p.filter(c=>c[2]===gi),f=all.filter(c=>S.cd[c[5]]).length,qq=q.trim().toLowerCase(),big=all.length>20;
  const ok=c=>exOk(c)&&(!qq||(EX.lab[c[5]]+' '+(c[4]||'')+' '+(c[6]||'')+' '+(c[7]||'')+' '+EX.zone[c[3]]).toLowerCase().includes(qq));
- let h=`<div class="sfbox kbox" style="--c:${col}"><div class="sfhead"><div class="sfcount"><b>${esc(g.nome)}</b><span>${f} di ${all.length} fatti · posizioni dai dati del gioco</span><em style="--p:${all.length?f/all.length*100:0}%"></em></div><button class="kup" data-kup="1">Mappa ↑</button></div>${g.nota?`<p class="knote">${esc(g.nota)}</p>`:''}
- <div class="sfseg" role="group" aria-label="Quali punti">${[['','Tutti',all.length],['a','Da fare',all.length-f]].map(([k,t,n])=>`<button data-ckf="${k}" aria-pressed="${S.ck===k}">${t} <small>${n}</small></button>`).join('')}</div>`;
+ let h=`<div class="sfbox kbox" style="--c:${col}"><div class="sfhead"><div class="sfcount"><b>${esc(g.nome)}</b><span>${SRV(g)?all.length+(all.length===1?' posto':' posti'):f+' di '+all.length+' fatti'} · posizioni dai dati del gioco</span>${SRV(g)?'':`<em style="--p:${all.length?f/all.length*100:0}%"></em>`}</div><button class="kup" data-kup="1">Mappa ↑</button></div>${g.nota?`<p class="knote">${esc(g.nota)}</p>`:''}
+ ${SRV(g)?'':`<div class="sfseg" role="group" aria-label="Quali punti">${[['','Tutti',all.length],['a','Da fare',all.length-f]].map(([k,t,n])=>`<button data-ckf="${k}" aria-pressed="${S.ck===k}">${t} <small>${n}</small></button>`).join('')}</div>`}`;
  if(qq){const r=all.filter(ok);return h+(r.length?kAcc(r,g,true,true):'<div class="empty">Nessun punto con questa ricerca.</div>')+'</div>'}
  if(!big){const r=all.filter(ok).sort((x,y)=>x[3]-y[3]||(x[6]||'').localeCompare(y[6]||'')||x[1]-y[1]);return h+(r.length?'<ul class="krows sfrows kflat">'+r.map(c=>kRow(c,g,true)).join('')+'</ul>':'<div class="empty">Tutti fatti!</div>')+'</div>'}
  const zs=EX.zone.map((z,i)=>[z,i,all.filter(c=>c[3]===i)]).filter(x=>x[2].length);
@@ -581,14 +598,14 @@ function klist(){const L=$('list');$('locked').innerHTML='';
  const kc=KCAT.some(x=>x[0]===S.kc)?S.kc:'Collezionabili';
  let h='<div class="kcat" role="tablist" aria-label="Che cosa cerchi">'+KCAT.map(([k,t])=>{let f=0,n=0;
   if(k==='ee'){n=D.filter(d=>(d.t==='x'||(d.t==='s'&&/granchi|isoletta/i.test(d.n)))&&open(d)).length}else for(const c of EX.p)if(EX.gruppi[c[2]].sez===k){n++;if(S.cd[c[5]])f++}
-  const col=k==='ee'?CAT.x.c:EXC[k];return `<button role="tab" data-kc="${k}" aria-selected="${kc===k}" style="--c:${col}"><b>${t}</b><small>${k==='ee'?n+' luoghi':f+' di '+n}</small></button>`}).join('')+'</div>';
+  const col=k==='ee'?CAT.x.c:EXC[k];return `<button role="tab" data-kc="${k}" aria-selected="${kc===k}" style="--c:${col}"><b>${t}</b><small>${k==='ee'?n+' luoghi':k==='Servizi'?n+' posti':f+' di '+n}</small></button>`}).join('')+'</div>';
  const qq=q.trim().toLowerCase();
  if(qq&&!(S.cg!==''&&EX.gruppi[+S.cg]&&EX.gruppi[+S.cg].sez===kc)){const r=EX.p.filter(c=>exOk(c)&&(EX.lab[c[5]]+' '+(c[4]||'')+' '+(c[6]||'')+' '+(c[7]||'')+' '+EX.gruppi[c[2]].nome).toLowerCase().includes(qq));
   L.innerHTML=h+`<p class="sfstep"><b>?</b> Risultati per «${esc(q.trim())}» in tutti i gruppi: ${r.length}${r.length>80?' (i primi 80)':''}</p>`+(r.length?'<ul class="krows sfrows kflat">'+r.slice(0,80).map(c=>{const g=EX.gruppi[c[2]];return kRow(c,g,true).replace('<small>',`<small>${esc(g.nome)} · `)}).join('')+'</ul><p class="sfhint">Tocca «Mappa»: si apre il gruppo e il punto.</p>':'<div class="empty">Nessun collezionabile con questo nome.</div>');return}
  if(kc==='ee'){L.innerHTML=h+kEE();return}
  const col=EXC[kc],gs=EX.gruppi.map((g,i)=>[g,i]).filter(([g])=>g.sez===kc),sel=S.cg!==''&&EX.gruppi[+S.cg]&&EX.gruppi[+S.cg].sez===kc;
  if(gs.length>1){h+=`<p class="sfstep" style="--c:${col}"><b>1</b> Scegli il gruppo</p><div class="kgrid">`+gs.map(([g,i])=>{const a=EX.p.filter(c=>c[2]===i),f=a.filter(c=>S.cd[c[5]]).length,on=S.cg===String(i);
-  return `<button class="ktile${on?' on':''}" data-kv="${i}" aria-pressed="${on}" style="--c:${col}"><b>${esc(g.nome)}</b><span>${f} di ${a.length} fatti</span><em style="--p:${a.length?f/a.length*100:0}%"></em></button>`}).join('')+'</div>'}
+  return `<button class="ktile${on?' on':''}" data-kv="${i}" aria-pressed="${on}" style="--c:${col}"><b>${esc(g.nome)}</b><span>${SRV(g)?a.length+(a.length===1?' posto':' posti'):f+' di '+a.length+' fatti'}</span>${SRV(g)?'':`<em style="--p:${a.length?f/a.length*100:0}%"></em>`}</button>`}).join('')+'</div>'}
  h+=sel?kGroup(+S.cg,col):'<p class="sfhint" style="margin-top:12px">Tocca un gruppo: compare sulla mappa e qui sotto trovi l\'elenco, diviso per zona e quartiere.</p>';
  L.innerHTML=h}
 const XS=[['sf','Casseforti a tastierino','#d9a400'],['Collezionabili','Collezionabili','#3a86ff'],['Scansioni WAiNK','Scansioni WAiNK','#8338ec'],['Attività','Attività','#fb5607'],['Eventi casuali','Eventi casuali','#2a9d8f']];
@@ -616,7 +633,7 @@ function exDraw(){xbar();exMk={};if(!map)return;if(!exLayer){map.createPane('ex'
  loadEX().then(j=>{if(!j||S.cg===''||S.t!=='k')return;exLayer.clearLayers();const gi=+S.cg,g=j.gruppi[gi];if(!g)return;const col=EXC[g.sez]||'#555';
   for(const c of j.p){if(c[2]!==gi)continue;if(S.cz!==''&&String(c[3])!==S.cz)continue;if(!exOk(c))continue;
    const m=L.marker(LL(c[0],c[1]),{pane:'ex',title:j.lab[c[5]],alt:j.lab[c[5]],icon:L.divIcon({className:'',iconSize:[16,16],iconAnchor:[8,8],popupAnchor:[0,-6],html:`<div class="exm${S.cd[c[5]]?' done':''}" style="--c:${col}"></div>`})});
-   m.bindPopup(()=>{const d=S.cd[c[5]],qt=QG.has(g.sez)?quota(c[8],c[3]):'';return `<div class="pp" style="--c:${col}"><div class="t"><div><b>${esc(j.lab[c[5]])}</b><small>${esc(g.nome)}${c[4]&&c[7]?' · vicino a '+esc(c[7]):''} · ${esc(c[6]||'')} · ${esc(j.zone[c[3]].split(' (')[0])}</small></div></div>${qt?`<p class="ph pq">${esc(qt)}</p>`:''}${g.nota?`<p class="ph">${esc(g.nota)}</p>`:''}<div class="ppb"><button data-act="exd" data-k="${c[5]}">${d?'Fatto ✓':'Segna fatto'}</button></div><p class="sfsrc">Posizione: GTAVIMap (jeanropke). Quartiere: gtadb.org. Alcuni potrebbero essere disponibili solo più avanti.</p></div>`},POP);exLayer.addLayer(m);exMk[c[5]]=m}if(kPend)kPend()})}
+   m.bindPopup(()=>{const d=S.cd[c[5]],qt=QG.has(g.sez)?quota(c[8],c[3]):'';return `<div class="pp" style="--c:${col}"><div class="t"><div><b>${esc(j.lab[c[5]])}</b><small>${esc(g.nome)}${c[4]&&c[7]?' · vicino a '+esc(c[7]):''} · ${esc(c[6]||'')} · ${esc(j.zone[c[3]].split(' (')[0])}</small></div></div>${qt?`<p class="ph pq">${esc(qt)}</p>`:''}${g.nota?`<p class="ph">${esc(g.nota)}</p>`:''}${SRV(g)?'':`<div class="ppb"><button data-act="exd" data-k="${c[5]}">${d?'Fatto ✓':'Segna fatto'}</button></div>`}<p class="sfsrc">Posizione: GTAVIMap (jeanropke). Quartiere: gtadb.org.${SRV(g)?'':' Alcuni potrebbero essere disponibili solo più avanti.'}</p></div>`},POP);exLayer.addLayer(m);exMk[c[5]]=m}if(kPend)kPend()})}
 /* Casseforti a tastierino (dati GTAVIMap di jeanropke): livello separato, spento di partenza, filtrabile per zona. */
 let SF=null,sfLayer=null;
 function loadSF(){if(SF)return Promise.resolve(SF);return fetch('casseforti.json').then(r=>r.json()).then(j=>{SF=j;sfLab(j);fpanel();xbar();return j}).catch(()=>null)}
@@ -690,18 +707,13 @@ function setMode(){if(!map)return;const det=S.mm==='det'&&!tilesBad;
  map.getContainer().classList.toggle('poster',!det);
  document.querySelectorAll('[data-mm]').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.mm==='det')===det))}
 function mapVisible(){const qq=q.toLowerCase();return D.filter(d=>d.p&&S.ml[d.t]&&open(d)&&kOk(d)&&zOk(d)&&(d.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(NM(d)+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
-function popHtml(d){const r=rev(d),c=CAT[d.t].c;
- return `<div class="pp" style="--c:${c}"><div class="t">${d.t==='c'?vIcon(d.v):''}<div><b>${esc(NM(d))}</b><small>${d.t==='c'&&VT[d.v]?VT[d.v][0]:ONE[d.t]} · ${esc(d.a)}${S.fix[d.id]?' · punto segnato da te':d.tags.includes('Zona indicativa')?' · zona approssimata':r<3?' · zona: il punto esatto si vede dal grado Posizione':' · punto esatto'}</small></div></div>
- ${r>=1?`<p class="ph">${esc(d.h1)}</p>`:''}<div class="ppb"><button class="pr" data-act="card" data-id="${d.id}">Apri la scheda</button><button data-act="done" data-id="${d.id}">${S.done[d.id]?'Trovato ✓':'Segna trovato'}</button><button data-act="share" data-id="${d.id}" aria-label="Condividi il luogo">Condividi</button></div>
- ${r>=3&&d.vid?`<a class="ppvid" href="https://www.youtube.com/watch?v=${encodeURIComponent(d.vid)}" target="_blank" rel="noopener">Guarda il video del punto esatto</a>`:''}
- <button class="ppfix" data-act="fix" data-id="${d.id}">${S.fix[d.id]?'Posizione segnata da te · cambia o togli':'L\'hai trovato? Segna il punto esatto'}</button></div>`}
 function marks(reopen){if(!map)return;selArea=null;rebuilding=true;markLayer.clearLayers();areaLayer.clearLayers();mk={};rebuilding=false;
  const z=map.getZoom(),clu=z<(S.mm==='det'&&!tilesBad?2.75:1.25),cells={},solo=[];
  for(const d of mapVisible()){const[x,y,ex]=pt(d),ll=LL(x*16.5,y*22.7),it={d,ll,ex};
   if(!clu||d.id===sel){solo.push(it);continue}const P=map.project(ll,z),k=Math.floor(P.x/52)+','+Math.floor(P.y/52);(cells[k]=cells[k]||[]).push(it)}
  for(const k in cells){const g=cells[k];if(g.length<3){solo.push(...g);continue}
   const n={};g.forEach(i=>n[i.d.t]=(n[i.d.t]||0)+1);const top=Object.keys(n).sort((a,b)=>n[b]-n[a])[0],b=L.latLngBounds(g.map(i=>i.ll));
-  const m=L.marker(b.getCenter(),{title:g.length+' luoghi: tocca per ingrandire',alt:g.length+' luoghi',icon:L.divIcon({className:'',iconSize:[38,38],iconAnchor:[19,19],html:`<div class="cl" style="--c:${CAT[top].c}"><b>${g.length}</b></div>`})});
+  const m=L.marker(b.getCenter(),{title:g.length+' luoghi: tocca per ingrandire',alt:g.length+' luoghi',icon:L.divIcon({className:'',iconSize:[38,38],iconAnchor:[19,19],html:`<div class="cl${CAT[top].c.toLowerCase()==='#f2b632'?' cg':''}" style="--c:${CAT[top].c}"><b>${g.length}</b></div>`})});
   m.on('click',()=>map.flyToBounds(b.pad(.3),{maxZoom:Math.max(z+1.5,S.mm==='det'&&!tilesBad?3:1.5),duration:.6}));markLayer.addLayer(m)}
  const few=solo.length<=6;
  for(const{d,ll,ex}of solo){const c=CAT[d.t].c;
@@ -717,7 +729,7 @@ function drawSelArea(){if(selArea){areaLayer.removeLayer(selArea);selArea=null}c
  selArea=L.circle(mk[sel].getLatLng(),{radius:10.8,color:c,weight:2.5,opacity:.95,dashArray:'6 5',fillColor:c,fillOpacity:.18,interactive:false});areaLayer.addLayer(selArea)}
 function markSel(){for(const id in mk){const e=mk[id].getElement();if(e)e.querySelector('.mk').classList.toggle('sel',id===sel);mk[id].setZIndexOffset(id===sel?1000:0)}
  document.querySelectorAll('.card.sel').forEach(k=>k.classList.remove('sel'));if(sel&&$('k-'+sel))$('k-'+sel).classList.add('sel')}
-function fs(on){$('mapwrap').classList.toggle('fs',on);document.body.style.overflow=on?'hidden':'';$('zfs').setAttribute('aria-label',on?'Esci dallo schermo intero':'Mappa a schermo intero');setTimeout(()=>map.invalidateSize(),60)}
+function fs(on){$('mapwrap').classList.toggle('fs',on);$('mapwrap').parentElement.style.zIndex=on?'25':'';document.body.style.overflow=on?'hidden':'';$('zfs').setAttribute('aria-label',on?'Esci dallo schermo intero':'Mappa a schermo intero');setTimeout(()=>map.invalidateSize(),60)}
 function focusPin(id){const d=D.find(x=>x.id===id);if(!d||!d.p||!map)return;
  if(!open(d)){toast('Questo luogo è di un capitolo che non hai ancora raggiunto.');return}
  if(!S.ml[d.t]){S.ml[d.t]=1;save();fpanel()}if(d.t==='c'&&S.vt&&S.vt!==d.v){S.vt='';save();controls()}if(d.t==='c'&&S.kf&&KEY(d)!==S.kf){S.kf='';save();controls()}
@@ -783,6 +795,7 @@ function openCard(id){if(D.some(d=>d.id===id))openSheet(id)}
 document.addEventListener('click',e=>{
  if(e.target.closest('#lb')&&!e.target.closest('figcaption')){$('lb').hidden=true;$('lb').innerHTML='';return}
  const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.mod!==undefined){modSel='';list();modDraw();return}if(b.dataset.modp){modSet(b.dataset.modp);return}
  if(b.dataset.sh){if(b.dataset.sh==='x')closeSheet();else{sheetMini=!sheetMini;sheetDraw()}return}
  if(b.dataset.open){const id=b.dataset.open,d=D.find(x=>x.id===id);openSheet(id);if(d&&d.p&&map&&mk[id]){const[x,y]=pt(d);map.flyTo(LL(x*16.5,y*22.7),Math.max(map.getZoom(),S.mm==='det'&&!tilesBad?2.75:1.5),{duration:.6})}return}
  if(b.dataset.full!==undefined){fullList=b.dataset.full==='1';list();if(!fullList)$('list').scrollIntoView({behavior:'smooth',block:'start'});return}
@@ -852,7 +865,8 @@ async function boot(){
  initMap();Promise.all([loadZM(),loadFO()]).then(()=>{if(D.length)all()});
  try{const r=await fetch('data.json',{cache:'no-store'});RAW=await r.text();useData(JSON.parse(RAW))}catch(e){$('list').innerHTML='<div class="empty">Non riesco a caricare i luoghi. Controlla la connessione e riapri l\'app.</div>';return}
  all();
- setTimeout(()=>Promise.all([loadEX(),loadSF()]).then(()=>{controls();stats()}),2000);
+ /* all'avvio solo le casseforti a tastierino (24 KB): i collezionabili si scaricano quando apri la loro scheda */
+ setTimeout(()=>loadSF().then(()=>{controls();stats()}),2000);
  const h=decodeURIComponent(location.hash.slice(1));if(h&&D.some(d=>d.id===h))setTimeout(()=>focusPin(h),400)}
 let RAW='',SWR=null,lastCheck=Date.now(),hiddenAt=0;
 function useData(j){META=j;D=j.luoghi||[];
