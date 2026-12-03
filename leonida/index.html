@@ -69,6 +69,21 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .zbox{margin:0 0 12px}.zq{display:flex;flex-wrap:wrap;gap:6px}.zq button{display:flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;border-radius:999px;border:2px solid var(--line);background:none;color:inherit;cursor:pointer;font:600 14px system-ui,sans-serif}.zq small{color:var(--mute);font-weight:500}.zq button[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent)}.sfz:disabled{opacity:.45;cursor:default}
 .foto{margin:10px 0 4px}.fotob{display:block;width:100%;padding:0;border:0;border-radius:10px;overflow:hidden;background:var(--soft);cursor:zoom-in}.foto img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}.foto figcaption{margin-top:4px;font-size:12.5px;color:var(--mute);line-height:1.35}.pp .foto{margin:6px 0 8px}.pp .foto img{aspect-ratio:2/1;max-height:130px}.foto figcaption strong{font:600 12.5px system-ui,sans-serif;color:var(--ink)}
 #lb{position:fixed;inset:0;z-index:60;background:#000d;display:grid;place-items:center;padding:16px}#lb[hidden]{display:none}#lb figure{margin:0;max-width:min(960px,100%)}#lb img{display:block;width:100%;height:auto;border-radius:10px}#lb figcaption{color:#eee;font-size:13.5px;margin-top:8px;line-height:1.4}#lb .lbx{position:absolute;top:max(12px,env(safe-area-inset-top));right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#1d1830;font:700 20px system-ui;cursor:pointer}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--panel);color:var(--ink);border-radius:18px 18px 0 0;box-shadow:0 -8px 30px #0005;max-height:58vh;max-height:58svh;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom)}.sheet[hidden]{display:none}
+.shbar{display:flex;align-items:center;gap:8px;padding:6px 10px 4px;border-bottom:1px solid var(--line)}.sheet.mini .shbar{border-bottom:0}
+.shtog{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:46px;border:0;background:none;color:inherit;font:700 15px system-ui,sans-serif;cursor:pointer;text-align:left;padding:4px 6px}.shtog i{align-self:center;width:42px;height:5px;border-radius:3px;background:var(--line)}.shtog span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.shx{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;color:inherit;font:700 18px system-ui;cursor:pointer}
+.shbody{overflow:auto;padding:10px 12px 16px;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}.shbody .card{border-top:0;border-bottom:0;border-inline-end:0;border-radius:0 12px 12px 0;padding:4px 4px 4px 12px}
+@media(min-width:961px){.sheet{left:auto;right:24px;bottom:24px;width:460px;border-radius:18px;max-height:calc(100vh - 110px)}}
+@media(max-width:960px){body.sheet-on{padding-bottom:58vh}}
+.lopen{display:block;width:100%;text-align:left;padding:14px 16px;border-radius:14px;border:2px dashed var(--c);background:var(--panel);color:inherit;cursor:pointer}.lopen b{display:block;font:700 16px system-ui,sans-serif}.lopen span{display:block;margin-top:3px;font-size:13.5px;color:var(--mute)}
+.lhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 2px 8px;font:700 14px system-ui,sans-serif;color:var(--mute)}
+.ltog{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:inherit;font:700 13.5px system-ui,sans-serif;cursor:pointer}.ltog.lbot{display:block;margin:10px auto 0}
+.lrows{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.lrow{display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);border-inline-start:5px solid var(--c);border-radius:12px;padding:4px 8px 4px 4px}.lrow.on{box-shadow:0 0 0 3px var(--c)}.lrow.done{opacity:.6}
+.lgo{flex:1;display:flex;align-items:center;gap:10px;min-height:52px;padding:4px 6px;border:0;background:none;color:inherit;text-align:left;cursor:pointer}.lic{flex:none;display:grid;place-items:center;width:40px;height:34px;border-radius:10px;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c)}.lic svg{width:30px;height:20px;fill:currentColor}
+.ltx{flex:1;min-width:0}.ltx b{display:block;font:700 15px/1.25 system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ltx small{display:block;font-size:12.5px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lgo i{font:700 22px/1 system-ui;font-style:normal;color:var(--mute)}
+.lrow .chk{flex:none;width:40px;height:40px}
 .kup{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:700 13.5px system-ui,sans-serif;cursor:pointer}
 .ktile.on{border-color:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent)}
 .kflat{padding:0 2px}.pq{font-weight:700}.jrl{display:block;margin:8px 0 2px;font-weight:700;font-size:13.5px}
@@ -465,10 +480,30 @@ function card(d){const r=rev(d),c=CAT[d.t].c,mx=top(d);let h='<div class="rv">';
  ${h}<div class="foot"><span class="src">Fonti: ${esc(d.src)}</span>${d.p?`<button class="onmap" data-act="map" data-id="${d.id}">Sulla mappa</button>`:'<span class="src">Non segnato sulla mappa</span>'}</div></article>`}
 function sview(){const all=D.filter(d=>d.t==='s'&&open(d)),f=all.filter(d=>S.done[d.id]).length,n=SF?SF.c.length:345,fo=SF?SF.c.filter(c=>S.sfd[c[3]]).length:0,k=S.sv==='k';
  return `<div class="sview" role="tablist" aria-label="Quali casseforti"><button role="tab" data-sv="" aria-selected="${!k}"><b>Con indizi</b><small>${all.length} casseforti · ${f} trovate</small><span>Aiuti graduali e codici dalle guide</span></button><button role="tab" data-sv="k" aria-selected="${k}"><b>A tastierino</b><small>${n} casseforti · ${fo} aperte</small><span>Negozi e attività, per zona e quartiere. Punto esatto</span></button></div>`}
-function list(){if(S.t==='k'){klist();return}
- if(S.t==='s'&&S.sv==='k'){$('list').innerHTML=sview()+sfSection();$('locked').innerHTML='';return}
- const v=visible();
- $('list').innerHTML=(S.t==='s'?sview():'')+zSection()+(v.length?v.map(card).join(''):'<div class="empty">Nessun risultato con questi filtri.</div>');
+/* Scheda di un luogo in un pannello sopra la mappa (dal basso sul telefono, a destra sul PC): si apre toccando l'icona
+   o una riga dell'elenco, si chiude con ✕ o si abbassa a barretta. L'elenco resta chiuso finché non lo chiedi. */
+let sheetId=null,sheetMini=false,fullList=false;
+function sheetDraw(){const el=$('sheet');if(!el)return;const d=sheetId&&D.find(x=>x.id===sheetId);
+ if(!d||!open(d)){el.hidden=true;el.innerHTML='';sheetId=null;document.body.classList.remove('sheet-on');return}
+ const old=el.querySelector('.shbody'),top0=old&&old.dataset.id===d.id?old.scrollTop:0;
+ el.hidden=false;el.classList.toggle('mini',sheetMini);document.body.classList.add('sheet-on');
+ el.innerHTML=`<div class="shbar"><button class="shtog" data-sh="tog" aria-expanded="${!sheetMini}"><i aria-hidden="true"></i><span>${sheetMini?'▴ '+esc(NM(d)):'▾ Abbassa'}</span></button><button class="shx" data-sh="x" aria-label="Chiudi la scheda">✕</button></div>${sheetMini?'':`<div class="shbody" data-id="${d.id}">${card(d)}</div>`}`;
+ const nb=el.querySelector('.shbody');if(nb)nb.scrollTop=top0}
+function sheetPan(id){if(!map||!mk[id]||innerWidth>960)return;const fsOn=$('mapwrap').classList.contains('fs');let mr=map.getContainer().getBoundingClientRect();const sh=$('sheet').getBoundingClientRect();
+ if(!fsOn&&Math.min(sh.top,mr.bottom)-(Math.max(mr.top,0)+70)<160&&mr.bottom>0&&mr.top<sh.top){scrollBy({top:mr.top-8,behavior:'instant'});mr=map.getContainer().getBoundingClientRect()}
+ const top0=Math.max(mr.top,0)+70,bot=Math.min(sh.top,mr.bottom);if(bot-top0<90)return;const y=mr.top+map.latLngToContainerPoint(mk[id].getLatLng()).y;if(y<top0||y>bot-24)map.panBy([0,y-(top0+bot)/2],{animate:true,duration:.4})}
+function openSheet(id,mini){sheetId=id;sheetMini=!!mini;sel=id;markSel();drawSelArea();drawWp();sheetDraw();if(!mini){const b=$('sheet').querySelector('.shbody');if(b)b.scrollTop=0;setTimeout(()=>sheetPan(id),30)}document.querySelectorAll('.lrow.on').forEach(e=>e.classList.remove('on'));const r=document.querySelector(`.lrow[data-id="${CSS.escape(id)}"]`);if(r)r.classList.add('on')}
+function closeSheet(){sheetId=null;sheetDraw();sel=null;markSel();if(wpLayer)wpLayer.clearLayers();if(selArea){areaLayer.removeLayer(selArea);selArea=null}document.querySelectorAll('.lrow.on').forEach(e=>e.classList.remove('on'))}
+function lrow(d){const r=rev(d),mx=top(d),done=!!S.done[d.id];
+ return `<li class="lrow${done?' done':''}${sheetId===d.id?' on':''}" data-id="${d.id}" style="--c:${CAT[d.t].c}"><button class="lgo" data-open="${d.id}"><span class="lic" aria-hidden="true">${glyph(d)}</span><span class="ltx"><b>${esc(NM(d))}</b><small>${d.t==='c'&&VT[d.v]?VT[d.v][0]+' · ':''}${esc(d.a)} · aiuto ${r+1} di ${mx+1}</small></span><i aria-hidden="true">›</i></button><button class="chk" data-act="done" data-id="${d.id}" aria-pressed="${done}" aria-label="Segna come trovato">${done?'✓':''}</button></li>`}
+function list(){if(S.t==='k'){klist();sheetDraw();return}
+ if(S.t==='s'&&S.sv==='k'){$('list').innerHTML=sview()+sfSection();$('locked').innerHTML='';sheetDraw();return}
+ const v=visible(),one={c:'veicoli',h:'covi',s:'casseforti',x:'segreti'}[S.t]||'luoghi',auto=v.length<=12||!!q.trim()||!!S.qf;
+ let lh;
+ if(!v.length)lh='<div class="empty">Nessun risultato con questi filtri.</div>';
+ else if(auto||fullList)lh=`<div class="lhead"><span>${v.length} ${one}${auto&&!fullList&&v.length>12?'':''}</span>${auto?'':'<button class="ltog" data-full="0">Chiudi l\'elenco</button>'}</div><ul class="lrows">${v.map(lrow).join('')}</ul>${auto||v.length<8?'':'<button class="ltog lbot" data-full="0">Chiudi l\'elenco</button>'}`;
+ else lh=`<button class="lopen" data-full="1" style="--c:${CAT[S.t].c}"><b>Mostra l'elenco (${v.length})</b><span>Oppure tocca un'icona sulla mappa: si apre la sua scheda.</span></button>`;
+ $('list').innerHTML=(S.t==='s'?sview():'')+zSection()+lh;sheetDraw();
  const lk=D.filter(d=>d.t===S.t&&!open(d)).length;
  $('locked').innerHTML=S.lock?(S.ch<6?'<div class="locked">Il resto si sblocca quando vai avanti nella storia.</div>':''):(lk?`<div class="locked">Altri ${lk} luoghi di questa categoria si sbloccano nei prossimi capitoli. Nomi e zone restano coperti.</div>`:'')}
 function all(){controls();stats();marks();list();sfDraw();exDraw()}
@@ -642,7 +677,7 @@ function initMap(){if(map||!window.L)return;
  lblLayer=L.layerGroup(LBL.map(([n,x,y,b])=>L.marker(LL(x,y),{pane:'lbl',interactive:false,keyboard:false,icon:L.divIcon({className:'lbi',iconSize:[0,0],html:`<span class="lb${b?' big':''}">${n}</span>`})})));
  areaLayer=L.layerGroup().addTo(map);markLayer=L.layerGroup().addTo(map);
  map.on('click',onMapPick);
- map.on('zoomend',()=>{zcls();marks(!!(sel&&mk[sel]&&mk[sel].isPopupOpen&&mk[sel].isPopupOpen()))});map.on('popupclose',()=>{if(!rebuilding){sel=null;markSel();if(wpLayer)wpLayer.clearLayers();if(selArea){areaLayer.removeLayer(selArea);selArea=null}}});
+ map.on('zoomend',()=>{zcls();marks(!!(sel&&mk[sel]&&mk[sel].isPopupOpen&&mk[sel].isPopupOpen()))});map.on('popupclose',()=>{if(!rebuilding&&!sheetId){sel=null;markSel();if(wpLayer)wpLayer.clearLayers();if(selArea){areaLayer.removeLayer(selArea);selArea=null}}});
  setMode();map.fitBounds(ISL);zcls();
  addEventListener('resize',()=>map.invalidateSize())}
 function zcls(){const z=map.getZoom(),c=map.getContainer().classList;c.toggle('zs',z<.25);c.toggle('zf',z<1.25)}
@@ -670,10 +705,8 @@ function marks(reopen){if(!map)return;selArea=null;rebuilding=true;markLayer.cle
   if(!ex&&few&&d.id!==sel)areaLayer.addLayer(L.circle(ll,{radius:10.8,color:c,weight:2,opacity:.9,dashArray:'6 5',fillColor:c,fillOpacity:.1,interactive:false}));
   const m=L.marker(ll,{title:NM(d),alt:NM(d),riseOnHover:true,zIndexOffset:sel===d.id?1000:0,
    icon:L.divIcon({className:'',iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-12],html:`<div class="mk${ex?'':' ap'}${S.done[d.id]?' done':''}${sel===d.id?' sel':''}" style="--c:${c}">${glyph(d)}</div>`})});
-  m.bindPopup(()=>popHtml(d),POP);
-  m.on('click',()=>{if(fixId){fixId=null;map.getContainer().classList.remove('picking');toast('Annullato.')}sel=d.id;markSel();if(!ex)drawSelArea();drawWp()});mk[d.id]=m;markLayer.addLayer(m)}
- drawSelArea();drawWp();
- if(reopen&&sel&&mk[sel])mk[sel].openPopup()}
+  m.on('click',()=>{if(fixId){fixId=null;map.getContainer().classList.remove('picking');toast('Annullato.')}map.closePopup();openSheet(d.id)});mk[d.id]=m;markLayer.addLayer(m)}
+ drawSelArea();drawWp()}
 let selArea=null,wpLayer=null;
 function drawWp(){if(!map)return;if(!wpLayer)wpLayer=L.layerGroup().addTo(map);wpLayer.clearLayers();const d=sel&&D.find(x=>x.id===sel);if(!d||!d.wp||rev(d)<3)return;
  const c=CAT[d.t].c;d.wp.forEach(([x,y,l],i)=>wpLayer.addLayer(L.marker(LL(x,y),{title:l,alt:l,keyboard:false,zIndexOffset:900,icon:L.divIcon({className:'',iconSize:[24,24],iconAnchor:[12,12],html:`<div class="wpm" style="--c:${c}">${/^\d+/.test(l)?l.match(/^\d+/)[0]:/^Inizio/.test(l)?'▶':/^Fine/.test(l)?'★':i+1}</div>`})}).bindTooltip(esc(l),{direction:'top',offset:[0,-10]})))}
@@ -690,9 +723,9 @@ function focusPin(id){const d=D.find(x=>x.id===id);if(!d||!d.p||!map)return;
  if(innerWidth<=960&&!$('mapwrap').classList.contains('fs'))$('mapwrap').scrollIntoView({behavior:'smooth',block:'start'});
  if(d.wp&&rev(d)>=3)map.flyToBounds(L.latLngBounds([LL(x*16.5,y*22.7),...d.wp.map(w=>LL(w[0],w[1]))]).pad(.15),{duration:.9,maxZoom:S.mm==='det'&&!tilesBad?3.5:1.75});
  else map.flyTo(LL(x*16.5,y*22.7),Math.max(map.getZoom(),S.mm==='det'&&!tilesBad?3.5:1.75),{duration:.9});
- map.once('moveend',()=>{if(mk[id])mk[id].openPopup()})}
+ openSheet(id,true)}
 function showCard(id){const d=D.find(x=>x.id===id);if(!d)return;if($('mapwrap').classList.contains('fs'))fs(false);
- if(d.t!==S.t){S.t=d.t;save();controls();stats();list()}if(!$('k-'+id)){q='';$('q').value='';list()}sel=id;markSel();openCard(id)}
+ if(d.t!==S.t){if(S.sv==='k'){S.sv='';S.sf=0}S.t=d.t;S.ml={c:0,h:0,s:0,x:0};S.ml[d.t]=1;save();all()}openSheet(id)}
 function shareLoc(id){const d=D.find(x=>x.id===id);if(!d)return;const url=location.href.split('#')[0]+'#'+id;
  if(navigator.share)navigator.share({title:NM(d)+' · Taccuino di Leonida',url}).catch(()=>{});
  else if(navigator.clipboard)navigator.clipboard.writeText(url).then(()=>toast('Link copiato: chi lo apre vede questo luogo solo se è già arrivato a quel capitolo.'),()=>toast(url,8000));
@@ -743,10 +776,13 @@ document.addEventListener('change',e=>{const t=e.target;if(!t.closest('#fpanel')
 document.addEventListener('input',e=>{if(e.target.id!=='fq')return;q=e.target.value;$('q').value=q;marks();list()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&$('mapwrap').classList.contains('fs')&&!$('dlg').classList.contains('on'))fs(false)});
 
-function openCard(id){const k=$('k-'+id);if(!k)return;k.scrollIntoView({behavior:'smooth',block:'center'});k.classList.remove('blink');void k.offsetWidth;k.classList.add('blink')}
+function openCard(id){if(D.some(d=>d.id===id))openSheet(id)}
 document.addEventListener('click',e=>{
  if(e.target.closest('#lb')&&!e.target.closest('figcaption')){$('lb').hidden=true;$('lb').innerHTML='';return}
  const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.sh){if(b.dataset.sh==='x')closeSheet();else{sheetMini=!sheetMini;sheetDraw()}return}
+ if(b.dataset.open){const id=b.dataset.open,d=D.find(x=>x.id===id);openSheet(id);if(d&&d.p&&map&&mk[id]){const[x,y]=pt(d);map.flyTo(LL(x*16.5,y*22.7),Math.max(map.getZoom(),S.mm==='det'&&!tilesBad?2.75:1.5),{duration:.6})}return}
+ if(b.dataset.full!==undefined){fullList=b.dataset.full==='1';list();if(!fullList)$('list').scrollIntoView({behavior:'smooth',block:'start'});return}
  if(b.dataset.foto){const o=$('lb');o.innerHTML=`<figure><img src="foto/${b.dataset.foto}.jpg" alt="${esc(b.dataset.fn)}"><figcaption>${esc(b.dataset.fn)} · foto di gioco da gtadb.org, licenza CC BY 4.0. Mostra un posto vicino, non l'oggetto da trovare.</figcaption></figure><button class="lbx" aria-label="Chiudi la foto">✕</button>`;o.hidden=false;o.querySelector('.lbx').focus();return}
  if(b.id==='dlgno'){closeDlg();return}
  if(b.id==='dlgok'){const f=dlgFn;closeDlg();if(f)f();return}
@@ -782,7 +818,7 @@ document.addEventListener('click',e=>{
  if(b.id==='lockb'){if(!S.lock){S.lock=true;save();all();return}
    ask('Togliere il lucchetto?','Potrai scegliere qualsiasi capitolo, anche quelli che non hai ancora giocato, e vedere quanti luoghi restano.','Togli il lucchetto',()=>{S.lock=false;save();all()});return}
  if(b.dataset.l){const l=+b.dataset.l;if(l===4&&S.lv<4){ask('Mostrare tutti i codici?','Vedrai subito i codici di porte, garage e casseforti di tutti i luoghi sbloccati.','Sì, mostra tutto',()=>{S.lv=4;save();all()});return}S.lv=l;save();all();return}
- if(b.dataset.t){if(S.sv==='k'){S.sv='';S.sf=0}if(S.t!==b.dataset.t)S.qf='';S.cz=S.sfz=S.zf;S.t=b.dataset.t;S.ml={c:0,h:0,s:0,x:0};if(S.t!=='k')S.ml[S.t]=1;else loadEX();kMore=0;sel=null;save();all();return}
+ if(b.dataset.t){if(S.t!==b.dataset.t){fullList=false;if(sheetId)closeSheet()}if(S.sv==='k'){S.sv='';S.sf=0}if(S.t!==b.dataset.t)S.qf='';S.cz=S.sfz=S.zf;S.t=b.dataset.t;S.ml={c:0,h:0,s:0,x:0};if(S.t!=='k')S.ml[S.t]=1;else loadEX();kMore=0;sel=null;save();all();return}
  if(mapClick(b))return;
  const id=b.dataset.id,a=b.dataset.act;if(!a)return;
  const d=D.find(x=>x.id===id);
@@ -808,7 +844,7 @@ $('hide').addEventListener('change',e=>{S.hide=e.target.checked;save();marks();l
 $('unk').addEventListener('change',e=>{S.unk=e.target.checked;save();all()});
 $('conf').addEventListener('change',e=>{S.conf=e.target.checked;save();all()});
 $('valc').addEventListener('change',e=>{if(e.target.checked&&!S.val){e.target.checked=false;ask('Mostrare i valori stimati?','Nell\'ultimo grado di aiuto di ogni scheda compariranno, quando le guide sono d\'accordo, il bottino tipico di covi e casseforti e i prezzi delle auto (vendita o registrazione). Sono stime: in gioco possono cambiare. Se preferisci la sorpresa, lascia spento.','Sì, mostrali',()=>{S.val=true;save();all()});return}S.val=e.target.checked;save();all()});
-addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('lb').hidden){$('lb').hidden=true;$('lb').innerHTML=''}if(e.key==='Escape'&&$('dlg').classList.contains('on'))closeDlg()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('lb').hidden){$('lb').hidden=true;$('lb').innerHTML='';return}if(e.key==='Escape'&&sheetId&&!$('dlg').classList.contains('on')){closeSheet();return}if(e.key==='Escape'&&$('dlg').classList.contains('on'))closeDlg()});
 async function boot(){
  initMap();Promise.all([loadZM(),loadFO()]).then(()=>{if(D.length)all()});
  try{const r=await fetch('data.json',{cache:'no-store'});RAW=await r.text();useData(JSON.parse(RAW))}catch(e){$('list').innerHTML='<div class="empty">Non riesco a caricare i luoghi. Controlla la connessione e riapri l\'app.</div>';return}
@@ -840,6 +876,7 @@ if('serviceWorker' in navigator&&location.protocol==='https:'){
  navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{SWR=r;r.update().catch(()=>{})}).catch(()=>{})}
 }
 </script>
+<div id="sheet" class="sheet" hidden role="region" aria-label="Scheda del luogo"></div>
 <div id="lb" hidden role="dialog" aria-modal="true" aria-label="Foto del posto"></div>
 </body>
 </html>
