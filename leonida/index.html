@@ -58,12 +58,13 @@ button:focus-visible,input:focus-visible,a:focus-visible,.pin:focus-visible{outl
 .ksec{display:flex;align-items:center;gap:8px;margin:14px 2px 8px;font:400 17px "Archivo Black",sans-serif}.ksec i{width:12px;height:12px;border-radius:50%;background:var(--c)}
 .kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
 .ktile{position:relative;text-align:left;min-height:64px;padding:10px 12px 14px;border-radius:12px;border:2px solid transparent;background:var(--panel);color:inherit;cursor:pointer;overflow:hidden;box-shadow:0 1px 6px #0001}.ktile b{display:block;font:700 15px/1.25 system-ui,sans-serif}.ktile span{display:block;margin-top:3px;font-size:13px;color:var(--mute)}
+.kchips{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}.kchips .ktile{min-height:44px;padding:7px 10px;display:flex;align-items:center;gap:6px}.kchips .ktile b{display:inline;font-size:14px}.kchips .ktile span{margin:0 0 0 auto;font-size:12.5px;font-weight:600}
 .ktile em{position:absolute;left:0;bottom:0;height:5px;width:var(--p);background:var(--c)}.ktile.on{border-color:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 25%,transparent)}
 .kpanel{margin:10px 0 4px;background:var(--panel);border-radius:14px;padding:12px;border-left:5px solid var(--c)}.khead{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.khead b{font:400 17px "Archivo Black",sans-serif}.khead span{color:var(--mute);font-size:13px}.knote{margin:4px 0 6px;color:var(--mute);font-size:13.5px}
 .kz{display:flex;gap:6px;overflow-x:auto;padding:6px 0 8px}.kz button{flex:none;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 50%,transparent);background:none;color:inherit;font:600 13px system-ui,sans-serif;cursor:pointer}.kz button.on{background:var(--c);color:#fff;border-color:var(--c)}
 :where(button,a,label,summary,.leaflet-marker-icon){touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-.kcat{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-bottom:12px}.kcat button{text-align:left;padding:9px 10px 10px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:inherit;cursor:pointer;box-shadow:0 1px 6px #0001;min-height:56px}.kcat b{display:block;font:700 14.5px/1.15 system-ui,sans-serif}.kcat small{display:block;margin-top:3px;font-size:12px;color:var(--mute)}.kcat button[aria-selected=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--panel));box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent)}
+.kcat{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px}.kcat button{text-align:left;padding:9px 10px 10px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:inherit;cursor:pointer;box-shadow:0 1px 6px #0001;min-height:56px}.kcat b{display:block;font:700 14.5px/1.15 system-ui,sans-serif}.kcat small{display:block;margin-top:3px;font-size:12px;color:var(--mute)}.kcat button[aria-selected=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--panel));box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent)}
 @media(max-width:640px){.kcat{grid-template-columns:repeat(3,1fr)}}
 .kbox{margin-top:12px}.sfbox.kbox{border-top-color:var(--c)}.kbox .sfcount em{background:var(--c)}.kbox .sfstep b,.kbox .sfseg button[aria-pressed=true]{background:var(--c);color:#fff}.kbox .sfseg button[aria-pressed=true] small{color:#fff}.kbox .sfz em{background:var(--c)}.kbox .sfz.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}.kbox .sfqb.op{border-color:var(--c)}.kbox .sfq[aria-expanded=true] i{color:var(--c)}
 .zbox{margin:0 0 12px}.zq{display:flex;flex-wrap:wrap;gap:6px}.zq button{display:flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;border-radius:999px;border:2px solid var(--line);background:none;color:inherit;cursor:pointer;font:600 14px system-ui,sans-serif}.zq small{color:var(--mute);font-weight:500}.zq button[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent)}.sfz:disabled{opacity:.45;cursor:default}
@@ -183,7 +184,7 @@ main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;
 .toast.on{opacity:1;transform:translate(-50%,0)}
 .mapbar{margin:8px 0 0;font-size:14px;color:var(--mute)}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--c);vertical-align:-1px;margin-inline-end:4px}
-.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.stats{display:none}
 .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
 .stat b{display:block;font:400 26px "Archivo Black",sans-serif}
 .stat small{color:var(--mute);font-size:13px}
@@ -419,7 +420,7 @@ function controls(){
   (S.lock&&S.ch<6?`<button class="next" data-next="1">${S.ch===5?'Ho finito la storia':'Ho finito il cap. '+S.ch}</button>`:'');
  $('lockb').setAttribute('aria-pressed',S.lock);
  $('lockb').innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="${S.lock?'M8 11V7a4 4 0 0 1 8 0v4':'M8 11V7a4 4 0 0 1 7.5-2'}"/></svg><span class="lg">${S.lock?'Lucchetto attivo: niente dei capitoli successivi':'Lucchetto spento: puoi scegliere qualsiasi capitolo'}</span><span class="sh">${S.lock?'Lucchetto attivo':'Lucchetto spento'}</span>`;
- $('unk').checked=S.unk;$('conf').checked=S.conf;$('valc').checked=!!S.val;
+ $('unk').checked=S.unk;$('conf').checked=S.conf;$('valc').checked=!!S.val;for(const i of ['unk','conf','valc'])$(i).closest('label').style.display=S.t==='k'?'none':'';
  $('lvl').innerHTML=LV.map((l,i)=>`<button data-l="${i}" aria-pressed="${S.lv===i}"><b>${i+1}</b> ${i?l.n:'Zona'}</button>`).join('');
  $('lvlhelp').innerHTML=esc(LV[S.lv].d)+'<small class="lvx">Collezionabili e casseforti a tastierino, se li accendi, mostrano sempre il punto esatto: non seguono i gradi. I codici restano dietro «Mostra codice».</small>';
  $('tabs').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length;
@@ -604,8 +605,8 @@ function klist(){const L=$('list');$('locked').innerHTML='';
   L.innerHTML=h+`<p class="sfstep"><b>?</b> Risultati per «${esc(q.trim())}» in tutti i gruppi: ${r.length}${r.length>80?' (i primi 80)':''}</p>`+(r.length?'<ul class="krows sfrows kflat">'+r.slice(0,80).map(c=>{const g=EX.gruppi[c[2]];return kRow(c,g,true).replace('<small>',`<small>${esc(g.nome)} · `)}).join('')+'</ul><p class="sfhint">Tocca «Mappa»: si apre il gruppo e il punto.</p>':'<div class="empty">Nessun collezionabile con questo nome.</div>');return}
  if(kc==='ee'){L.innerHTML=h+kEE();return}
  const col=EXC[kc],gs=EX.gruppi.map((g,i)=>[g,i]).filter(([g])=>g.sez===kc),sel=S.cg!==''&&EX.gruppi[+S.cg]&&EX.gruppi[+S.cg].sez===kc;
- if(gs.length>1){h+=`<p class="sfstep" style="--c:${col}"><b>1</b> Scegli il gruppo</p><div class="kgrid">`+gs.map(([g,i])=>{const a=EX.p.filter(c=>c[2]===i),f=a.filter(c=>S.cd[c[5]]).length,on=S.cg===String(i);
-  return `<button class="ktile${on?' on':''}" data-kv="${i}" aria-pressed="${on}" style="--c:${col}"><b>${esc(g.nome)}</b><span>${SRV(g)?a.length+(a.length===1?' posto':' posti'):f+' di '+a.length+' fatti'}</span>${SRV(g)?'':`<em style="--p:${a.length?f/a.length*100:0}%"></em>`}</button>`}).join('')+'</div>'}
+ if(gs.length>1){h+=`<p class="sfstep" style="--c:${col}"><b>1</b> Scegli il gruppo</p><div class="kgrid${kc==='Servizi'?' kchips':''}">`+gs.map(([g,i])=>{const a=EX.p.filter(c=>c[2]===i),f=a.filter(c=>S.cd[c[5]]).length,on=S.cg===String(i);
+  return `<button class="ktile${on?' on':''}" data-kv="${i}" aria-pressed="${on}" style="--c:${col}"><b>${esc(g.nome)}</b><span>${SRV(g)?a.length:f+' di '+a.length+' fatti'}</span>${SRV(g)?'':`<em style="--p:${a.length?f/a.length*100:0}%"></em>`}</button>`}).join('')+'</div>'}
  h+=sel?kGroup(+S.cg,col):'<p class="sfhint" style="margin-top:12px">Tocca un gruppo: compare sulla mappa e qui sotto trovi l\'elenco, diviso per zona e quartiere.</p>';
  L.innerHTML=h}
 const XS=[['sf','Casseforti a tastierino','#d9a400'],['Collezionabili','Collezionabili','#3a86ff'],['Scansioni WAiNK','Scansioni WAiNK','#8338ec'],['Attività','Attività','#fb5607'],['Eventi casuali','Eventi casuali','#2a9d8f']];
