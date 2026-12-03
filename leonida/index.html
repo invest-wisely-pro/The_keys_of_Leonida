@@ -45,7 +45,7 @@ button:focus-visible,input:focus-visible,a:focus-visible,.pin:focus-visible{outl
 .seg button{min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:2px solid #ffffff55;background:#1d1830aa;color:#fff;font-weight:700;font-size:15px;cursor:pointer}
 .seg button[aria-pressed=true]{background:#c63d30;border-color:#c63d30}
 .help{font-size:14px;color:#d9cce4;margin:0}
-.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:16px max(4vw,16px) 0;max-width:1400px;margin:0 auto}
+.tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;padding:16px max(4vw,16px) 0;max-width:1400px;margin:0 auto}
 .tab{position:relative;height:84px;border-radius:14px;overflow:hidden;border:3px solid transparent;cursor:pointer;padding:0;background:#000;color:#fff;text-align:start}
 .tab img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.7}
 .tab::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 15%,#000c 92%)}
@@ -53,7 +53,7 @@ button:focus-visible,input:focus-visible,a:focus-visible,.pin:focus-visible{outl
 .tab .sh{display:none}
 .tab small{display:block;font:700 13px Archivo,sans-serif;margin-top:2px;opacity:.92}
 .tab[aria-pressed=true]{border-color:var(--c)}
-.tab.tk{background:linear-gradient(135deg,#3a86ff,#8338ec 55%,#fb5607)}.tab.tk::after{background:linear-gradient(180deg,#0000 0%,#0006 100%)}
+.tab.tk{background:linear-gradient(135deg,#3a86ff,#8338ec 55%,#fb5607)}.tab.tk::after,.tab.tv::after{background:linear-gradient(180deg,#0000 0%,#0006 100%)}.tab.tv{background:linear-gradient(135deg,#0e7490,#0f9f8f 55%,#d97706)}
 .ksf{margin-top:18px}.kintro{background:var(--panel);border-radius:14px;padding:12px 14px;margin-bottom:10px;color:var(--mute);font-size:14.5px}
 .ksec{display:flex;align-items:center;gap:8px;margin:14px 2px 8px;font:400 17px "Archivo Black",sans-serif}.ksec i{width:12px;height:12px;border-radius:50%;background:var(--c)}
 .kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
@@ -285,7 +285,7 @@ footer a{color:inherit}
  #lvl button{padding:4px 2px;min-height:48px;border-radius:12px;font-size:11.5px;line-height:1.15;display:flex;flex-direction:column;align-items:center;justify-content:center}
  #lvl button b{font-size:16px}
  .help{font-size:13px;line-height:1.4}
- .tabs{gap:8px;padding:12px 12px 0;grid-template-columns:repeat(2,minmax(0,1fr))}.tab{height:56px;border-radius:12px}.tab.tk{grid-column:1/-1}
+ .tabs{gap:8px;padding:12px 12px 0;grid-template-columns:repeat(2,minmax(0,1fr))}.tab{height:56px;border-radius:12px}.tab.tk{grid-column:auto}
  .tab span{left:9px;bottom:6px;font-size:16px}.tab .lg{display:none}.tab .sh{display:inline}.tab small{font-size:12px}
  main{padding:12px 12px 32px;gap:14px}
  .mapbox{height:62vh;min-height:300px;border-radius:14px}
@@ -430,11 +430,11 @@ function controls(){
   (S.lock&&S.ch<6?`<button class="next" data-next="1">${S.ch===5?'Ho finito la storia':'Ho finito il cap. '+S.ch}</button>`:'');
  $('lockb').setAttribute('aria-pressed',S.lock);
  $('lockb').innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="${S.lock?'M8 11V7a4 4 0 0 1 8 0v4':'M8 11V7a4 4 0 0 1 7.5-2'}"/></svg><span class="lg">${S.lock?'Lucchetto attivo: niente dei capitoli successivi':'Lucchetto spento: puoi scegliere qualsiasi capitolo'}</span><span class="sh">${S.lock?'Lucchetto attivo':'Lucchetto spento'}</span>`;
- $('unk').checked=S.unk;$('conf').checked=S.conf;$('valc').checked=!!S.val;$('topt').style.display=S.t==='k'?'none':'';document.querySelector('.tools').style.display=VM()?'none':'';
+ $('unk').checked=S.unk;$('conf').checked=S.conf;$('valc').checked=!!S.val;$('topt').style.display=KT()?'none':'';$('hide').closest('label').style.display=S.t==='v'?'none':'';document.querySelector('.tools').style.display=VM()?'none':'';
  $('lvl').innerHTML=LV.map((l,i)=>`<button data-l="${i}" aria-pressed="${S.lv===i}"><b>${i+1}</b> ${i?l.n:'Zona'}</button>`).join('');
  $('lvlhelp').innerHTML=esc(LV[S.lv].d)+'<small class="lvx">Collezionabili e casseforti a tastierino, se li accendi, mostrano sempre il punto esatto: non seguono i gradi. I codici restano dietro «Mostra codice».</small>';
  $('tabs').innerHTML=Object.entries(CAT).map(([k,c])=>{const all=D.filter(d=>d.t===k&&open(d)),f=all.filter(d=>S.done[d.id]).length;
-  return `<button class="tab" data-t="${k}" style="--c:${c.c}" aria-pressed="${S.t===k}"><img src="${c.img}" alt=""><span><em class="lg" style="font-style:normal">${c.n}</em><em class="sh" style="font-style:normal">${c.sh}</em><small>${f} di ${all.length} trovati${k==='s'?`<i class="tplus"> · +${SF?SF.c.length:345} a tastierino</i>`:''}</small></span></button>`}).join('')+kTab();
+  return `<button class="tab" data-t="${k}" style="--c:${c.c}" aria-pressed="${S.t===k}"><img src="${c.img}" alt=""><span><em class="lg" style="font-style:normal">${c.n}</em><em class="sh" style="font-style:normal">${c.sh}</em><small>${f} di ${all.length} trovati${k==='s'?`<i class="tplus"> · +${SF?SF.c.length:345} a tastierino</i>`:''}</small></span></button>`}).join('')+vTab()+kTab();
  $('hide').checked=S.hide;
  {const vs=Object.keys(VT).filter(k=>D.some(d=>d.t==='c'&&d.v===k&&open(d)));if(S.vt&&!vs.includes(S.vt))S.vt='';
   $('kf').hidden=S.t!=='c';$('kf').innerHTML='<option value="">Con e senza clonatore di chiavi</option>'+Object.entries(KF).map(([k,l])=>`<option value="${k}"${S.kf===k?' selected':''}>${l} (${D.filter(d=>d.t==='c'&&open(d)&&KEY(d)===k).length})</option>`).join('');
@@ -453,6 +453,9 @@ function loadMOD(){if(MOD)return Promise.resolve(MOD);return fetch('modelli.json
 function zAt(x,y){if(!ZM)return -1;const j=ZM,i=Math.min(j.ny-1,Math.max(0,Math.floor(y/j.passo)))*j.nx+Math.min(j.nx-1,Math.max(0,Math.floor(x/j.passo)));return j.zc[i]}
 function modFind(t){if(!MOD||!t)return null;const v=t.trim().toLowerCase();if(!v)return null;let r=MOD.m.find(x=>x[0].toLowerCase()===v);if(r)return r;const a=MOD.m.filter(x=>x[0].toLowerCase().includes(v));return a.length===1?a[0]:null}
 const VM=()=>S.t==='c'&&S.vm==='m';
+const KT=()=>S.t==='k'||S.t==='v';
+/* Servizi e Collezionabili tengono ciascuno il proprio gruppo scelto. */
+function tabSwap(t){if(S.t==='v'&&t!=='v'){S.cgv=S.cg;S.cg=S.cgk||''}else if(S.t!=='v'&&t==='v'){S.cgk=S.cg;S.cg=S.cgv||''}}
 const MCAT=[['Auto',['Berlina','Coupé','Muscle car','Sportiva','Sportiva classica','Supercar','Hypercar','Lusso','Cabrio','Classica','Utilitaria','Elettrica','Personalizzata']],['SUV e pick-up',['SUV','Fuoristrada','Pick-up','Quad']],['Moto e bici',['Moto','Bicicletta']],['Furgoni e camion',['Furgone','Camion','Mezzo da lavoro','Autobus','Servizio','Rimorchio']],['Barche',['Barca']],['Aerei ed elicotteri',['Aereo','Elicottero','Drone']],["Forze dell'ordine",["Forze dell'ordine"]]];
 let modCat='';
 const mcOf=t=>{for(const[c,ts]of MCAT)if(ts.includes(t))return c;return 'Furgoni e camion'};
@@ -566,7 +569,7 @@ function openSheet(id,mini){sheetId=id;sheetMini=!!mini;sel=id;markSel();drawSel
 function closeSheet(){sheetId=null;sheetDraw();sel=null;markSel();if(wpLayer)wpLayer.clearLayers();if(selArea){areaLayer.removeLayer(selArea);selArea=null}document.querySelectorAll('.lrow.on').forEach(e=>e.classList.remove('on'))}
 function lrow(d){const r=rev(d),mx=top(d),done=!!S.done[d.id];
  return `<li class="lrow${done?' done':''}${sheetId===d.id?' on':''}" data-id="${d.id}" style="--c:${CAT[d.t].c}"><button class="lgo" data-open="${d.id}"><span class="lic" aria-hidden="true">${glyph(d)}</span><span class="ltx"><b>${esc(NM(d))}</b><small>${d.t==='c'&&VT[d.v]?VT[d.v][0]+' · ':''}${esc(d.a)} · aiuto ${r+1} di ${mx+1}</small></span><i aria-hidden="true">›</i></button><button class="chk" data-act="done" data-id="${d.id}" aria-pressed="${done}" aria-label="Segna come trovato">${done?'✓':''}</button></li>`}
-function list(){if(S.t==='k'){$('modes').innerHTML='';klist();sheetDraw();return}
+function list(){if(KT()){$('modes').innerHTML='';klist();sheetDraw();return}
  $('modes').innerHTML=S.t==='c'?vview():S.t==='s'?sview():'';
  if(VM()){$('list').innerHTML=zSection()+modSection();$('locked').innerHTML='';sheetDraw();return}
  if(S.t==='s'&&S.sv==='k'){$('list').innerHTML=sfSection();$('locked').innerHTML='';sheetDraw();return}
@@ -594,6 +597,7 @@ function exLab(j){j.lab={};const by={};for(const c of j.p){const k=c[2]+'|'+(c[6
 function exFit(a){if(!map||!a.length)return;map.flyToBounds(L.latLngBounds(a.map(c=>LL(c[0],c[1]))).pad(.2),{maxZoom:S.mm==='det'&&!tilesBad?3.5:2,duration:.7})}
 const exOk=c=>SRV(EX&&EX.gruppi[c[2]])||((S.ck!=='a'||!S.cd[c[5]])&&(!S.hide||!S.cd[c[5]]));
 function kTot(){if(!EX)return S.exN?{n:S.exN,f:Object.keys(S.cd||{}).length}:null;let n=0,f=0;for(const c of EX.p){if(SRV(EX.gruppi[c[2]]))continue;n++;if(S.cd[c[5]])f++}return{n,f}}
+function vTab(){const n=EX?EX.p.filter(c=>SRV(EX.gruppi[c[2]])).length:0;return `<button class="tab tv" data-t="v" style="--c:#0e7490" aria-pressed="${S.t==='v'}"><span><em class="lg" style="font-style:normal">Servizi e negozi</em><em class="sh" style="font-style:normal">Servizi</em><small>${n?n+' posti':'Armerie, officine, negozi…'}</small></span></button>`}
 function kTab(){const t=kTot();return `<button class="tab tk" data-t="k" style="--c:#3a86ff" aria-pressed="${S.t==='k'}"><span><em class="lg" style="font-style:normal">Collezionabili e attività</em><em class="sh" style="font-style:normal">Collezionabili</em><small>${t?`${t.f} di ${t.n} fatti`:'Carte, orologi, salti, eventi…'}</small></span></button>`}
 let kMore=0;
 function sfSection(){if(!SF){loadSF().then(()=>{if(S.t==='s')list()});return '<div class="ksf"><div class="empty">Carico le casseforti a tastierino…</div></div>'}
@@ -642,14 +646,14 @@ function kGroup(gi,col){const g=EX.gruppi[gi],all=EX.p.filter(c=>c[2]===gi),f=al
  const r=all.filter(c=>String(c[3])===S.cz&&ok(c));
  return h+`<p class="sfstep"><b>3</b> Scegli il quartiere</p>`+(r.length?kAcc(r,g,false,false):'<div class="empty">Tutti fatti in questa zona!</div>')+'</div>'}
 function klist(){const L=$('list');$('locked').innerHTML='';
- if(!EX){L.innerHTML='<div class="empty">Carico collezionabili e attività…</div>';loadEX().then(()=>{if(S.t==='k'){controls();stats();klist()}});return}
- const kc=KCAT.some(x=>x[0]===S.kc)?S.kc:'Collezionabili';
- let h='<div class="kcat" role="tablist" aria-label="Che cosa cerchi">'+KCAT.map(([k,t])=>{let f=0,n=0;
+ if(!EX){L.innerHTML='<div class="empty">Carico collezionabili e attività…</div>';loadEX().then(()=>{if(KT()){controls();stats();klist()}});return}
+ const KC=KCAT.filter(x=>x[0]!=='Servizi'),kc=S.t==='v'?'Servizi':KC.some(x=>x[0]===S.kc)?S.kc:'Collezionabili';
+ let h=S.t==='v'?'':'<div class="kcat" role="tablist" aria-label="Che cosa cerchi">'+KC.map(([k,t])=>{let f=0,n=0;
   if(k==='ee'){n=D.filter(d=>(d.t==='x'||(d.t==='s'&&/granchi|isoletta/i.test(d.n)))&&open(d)).length}else for(const c of EX.p)if(EX.gruppi[c[2]].sez===k){n++;if(S.cd[c[5]])f++}
   const col=k==='ee'?CAT.x.c:EXC[k];return `<button role="tab" data-kc="${k}" aria-selected="${kc===k}" style="--c:${col}"><b>${t}</b><small>${k==='ee'?n+' luoghi':k==='Servizi'?n+' posti':f+' di '+n}</small></button>`}).join('')+'</div>';
  const qq=q.trim().toLowerCase();
- if(qq&&!(S.cg!==''&&EX.gruppi[+S.cg]&&EX.gruppi[+S.cg].sez===kc)){const r=EX.p.filter(c=>exOk(c)&&(EX.lab[c[5]]+' '+(c[4]||'')+' '+(c[6]||'')+' '+(c[7]||'')+' '+EX.gruppi[c[2]].nome).toLowerCase().includes(qq));
-  L.innerHTML=h+`<p class="sfstep"><b>?</b> Risultati per «${esc(q.trim())}» in tutti i gruppi: ${r.length}${r.length>80?' (i primi 80)':''}</p>`+(r.length?'<ul class="krows sfrows kflat">'+r.slice(0,80).map(c=>{const g=EX.gruppi[c[2]];return kRow(c,g,true).replace('<small>',`<small>${esc(g.nome)} · `)}).join('')+'</ul><p class="sfhint">Tocca «Mappa»: si apre il gruppo e il punto.</p>':'<div class="empty">Nessun collezionabile con questo nome.</div>');return}
+ if(qq&&!(S.cg!==''&&EX.gruppi[+S.cg]&&EX.gruppi[+S.cg].sez===kc)){const r=EX.p.filter(c=>exOk(c)&&(S.t==='v')===SRV(EX.gruppi[c[2]])&&(EX.lab[c[5]]+' '+(c[4]||'')+' '+(c[6]||'')+' '+(c[7]||'')+' '+EX.gruppi[c[2]].nome).toLowerCase().includes(qq));
+  L.innerHTML=h+`<p class="sfstep"><b>?</b> Risultati per «${esc(q.trim())}» in tutti i gruppi: ${r.length}${r.length>80?' (i primi 80)':''}</p>`+(r.length?'<ul class="krows sfrows kflat">'+r.slice(0,80).map(c=>{const g=EX.gruppi[c[2]];return kRow(c,g,true).replace('<small>',`<small>${esc(g.nome)} · `)}).join('')+'</ul><p class="sfhint">Tocca «Mappa»: si apre il gruppo e il punto.</p>':'<div class="empty">Nessun '+(S.t==='v'?'servizio':'collezionabile')+' con questo nome.</div>');return}
  if(kc==='ee'){L.innerHTML=h+kEE();return}
  const col=EXC[kc],gs=EX.gruppi.map((g,i)=>[g,i]).filter(([g])=>g.sez===kc),sel=S.cg!==''&&EX.gruppi[+S.cg]&&EX.gruppi[+S.cg].sez===kc;
  if(gs.length>1){h+=`<p class="sfstep" style="--c:${col}"><b>1</b> Scegli il gruppo</p><div class="kgrid${kc==='Servizi'?' kchips':''}">`+gs.map(([g,i])=>{const a=EX.p.filter(c=>c[2]===i),f=a.filter(c=>S.cd[c[5]]).length,on=S.cg===String(i);
@@ -658,7 +662,7 @@ function klist(){const L=$('list');$('locked').innerHTML='';
  L.innerHTML=h}
 const XS=[['sf','Casseforti a tastierino','#d9a400'],['Collezionabili','Collezionabili','#3a86ff'],['Scansioni WAiNK','Scansioni WAiNK','#8338ec'],['Attività','Attività','#fb5607'],['Eventi casuali','Eventi casuali','#2a9d8f']];
 let cpSez='';
-function xbar(){const B=$('xbar');if(!B)return;const g=EX&&S.cg!==''&&S.t==='k'?EX.gruppi[+S.cg]:null;
+function xbar(){const B=$('xbar');if(!B)return;const g=EX&&S.cg!==''&&KT()?EX.gruppi[+S.cg]:null;
  B.hidden=true;B.innerHTML='';if(0)XS.map(([k,n,c])=>{const on=k==='sf'?!!S.sf:(g&&g.sez===k);return `<button class="xchip${on?' on':''}" data-x="${esc(k)}" style="--c:${c}" aria-pressed="${on}"><i></i>${esc(k==='sf'?n:(on?g.nome:n))}${k==='sf'?` <small>${SF?SF.c.length:345}</small>`:''}</button>`}).join('');
  const E=$('exon');if(!E)return;const parts=[];
  if(g)parts.push(`<button data-xoff="ex" style="--c:${EXC[g.sez]}"><i></i>${esc(g.nome)}${S.cz!==''?' · '+esc(EX.zone[+S.cz].split(' (')[0]):''} <b aria-label="Togli">✕</b></button>`);
@@ -677,8 +681,8 @@ function cpanel(sez){const P=$('cpanel');cpSez=sez;if(!sez){P.hidden=true;return
    const g=EX.gruppi.find(g=>g.sez===sez&&g.nota);h+=`<p class="fnote">Tocca un gruppo per vederlo sulla mappa (uno alla volta), toccalo di nuovo per toglierlo. Sulla mappa tocca un punto per segnarlo fatto.</p>`}
   P.innerHTML=h+'<p class="sfsrc">Posizioni: GTAVIMap (jeanropke)</p>'};
  (sez==='sf'?loadSF():loadEX()).then(j=>{if(j&&cpSez===sez)go()})}
-function exDraw(){xbar();exMk={};if(!map)return;if(!exLayer){map.createPane('ex').style.zIndex=585;exLayer=L.layerGroup().addTo(map)}exLayer.clearLayers();if(S.cg===''||S.t!=='k')return;
- loadEX().then(j=>{if(!j||S.cg===''||S.t!=='k')return;exLayer.clearLayers();const gi=+S.cg,g=j.gruppi[gi];if(!g)return;const col=EXC[g.sez]||'#555';
+function exDraw(){xbar();exMk={};if(!map)return;if(!exLayer){map.createPane('ex').style.zIndex=585;exLayer=L.layerGroup().addTo(map)}exLayer.clearLayers();if(S.cg===''||!KT())return;
+ loadEX().then(j=>{if(!j||S.cg===''||!KT())return;exLayer.clearLayers();const gi=+S.cg,g=j.gruppi[gi];if(!g)return;const col=EXC[g.sez]||'#555';
   for(const c of j.p){if(c[2]!==gi)continue;if(S.cz!==''&&String(c[3])!==S.cz)continue;if(!exOk(c))continue;
    const m=L.marker(LL(c[0],c[1]),{pane:'ex',title:j.lab[c[5]],alt:j.lab[c[5]],icon:L.divIcon({className:'',iconSize:[16,16],iconAnchor:[8,8],popupAnchor:[0,-6],html:`<div class="exm${S.cd[c[5]]?' done':''}" style="--c:${col}"></div>`})});
    m.bindPopup(()=>{const d=S.cd[c[5]],qt=QG.has(g.sez)?quota(c[8],c[3]):'';return `<div class="pp" style="--c:${col}"><div class="t"><div><b>${esc(j.lab[c[5]])}</b><small>${esc(g.nome)}${c[4]&&c[7]?' · vicino a '+esc(c[7]):''} · ${esc(c[6]||'')} · ${esc(j.zone[c[3]].split(' (')[0])}</small></div></div>${qt?`<p class="ph pq">${esc(qt)}</p>`:''}${g.nota?`<p class="ph">${esc(g.nota)}</p>`:''}${SRV(g)?'':`<div class="ppb"><button data-act="exd" data-k="${c[5]}">${d?'Fatto ✓':'Segna fatto'}</button></div>`}<p class="sfsrc">Posizione: GTAVIMap (jeanropke). Quartiere: gtadb.org.${SRV(g)?'':' Alcuni potrebbero essere disponibili solo più avanti.'}</p></div>`},POP);exLayer.addLayer(m);exMk[c[5]]=m}if(kPend)kPend()})}
@@ -788,7 +792,7 @@ function focusPin(id){const d=D.find(x=>x.id===id);if(!d||!d.p||!map)return;
  else map.flyTo(LL(x*16.5,y*22.7),Math.max(map.getZoom(),S.mm==='det'&&!tilesBad?3.5:1.75),{duration:.9});
  openSheet(id,true)}
 function showCard(id){const d=D.find(x=>x.id===id);if(!d)return;if($('mapwrap').classList.contains('fs'))fs(false);
- if(d.t!==S.t){if(S.sv==='k'){S.sv='';S.sf=0}S.t=d.t;S.ml={c:0,h:0,s:0,x:0};S.ml[d.t]=1;save();all()}openSheet(id)}
+ if(d.t!==S.t){if(S.sv==='k'){S.sv='';S.sf=0}tabSwap(d.t);S.t=d.t;S.ml={c:0,h:0,s:0,x:0};S.ml[d.t]=1;save();all()}openSheet(id)}
 function shareLoc(id){const d=D.find(x=>x.id===id);if(!d)return;const url=location.href.split('#')[0]+'#'+id;
  if(navigator.share)navigator.share({title:NM(d)+' · Taccuino di Leonida',url}).catch(()=>{});
  else if(navigator.clipboard)navigator.clipboard.writeText(url).then(()=>toast('Link copiato: chi lo apre vede questo luogo solo se è già arrivato a quel capitolo.'),()=>toast(url,8000));
@@ -850,7 +854,7 @@ document.addEventListener('click',e=>{
  if(b.dataset.foto){const o=$('lb');o.innerHTML=`<figure><img src="foto/${b.dataset.foto}.jpg" alt="${esc(b.dataset.fn)}"><figcaption>${esc(b.dataset.fn)} · foto di gioco da gtadb.org, licenza CC BY 4.0. Mostra un posto vicino, non l'oggetto da trovare.</figcaption></figure><button class="lbx" aria-label="Chiudi la foto">✕</button>`;o.hidden=false;o.querySelector('.lbx').focus();return}
  if(b.id==='dlgno'){closeDlg();return}
  if(b.id==='dlgok'){const f=dlgFn;closeDlg();if(f)f();return}
- if(b.dataset.kgo){const t=b.dataset.kgo,id=b.dataset.kid;S.qf='';if(S.sv==='k'){S.sv='';S.sf=0}S.t=t;S.ml={c:0,h:0,s:0,x:0};S.ml[t]=1;kMore=0;sel=null;save();all();$('tabs').scrollIntoView({behavior:'smooth',block:'start'});if(id)setTimeout(()=>openCard(id),450);return}
+ if(b.dataset.kgo){const t=b.dataset.kgo,id=b.dataset.kid;S.qf='';if(S.sv==='k'){S.sv='';S.sf=0}tabSwap(t);S.t=t;S.ml={c:0,h:0,s:0,x:0};S.ml[t]=1;kMore=0;sel=null;save();all();$('tabs').scrollIntoView({behavior:'smooth',block:'start'});if(id)setTimeout(()=>openCard(id),450);return}
  if(b.dataset.zf!==undefined&&!b.closest('.kbox:not(.zbox)')){const z=b.dataset.zf;S.zf=S.zf===z?'':z;S.qf='';S.cz=S.sfz=S.zf;S.cq=S.sfq='';save();marks();exDraw();sfDraw();list();stats();zFit();return}
  if(b.dataset.qf!==undefined){const v=b.dataset.qf;S.qf=S.qf===v?'':v;save();marks();list();zFit();return}
  if(b.dataset.kc!==undefined){const k=b.dataset.kc;if(S.kc===k)return;S.kc=k;S.cz=S.zf;S.cq='';const gs=EX?EX.gruppi.map((g,i)=>[g,i]).filter(([g])=>g.sez===k):[];S.cg=gs.length===1?String(gs[0][1]):'';save();exDraw();klist();if(S.cg!=='')exFit(EX.p.filter(c=>c[2]===+S.cg&&exOk(c)));return}
@@ -872,10 +876,10 @@ document.addEventListener('click',e=>{
  if(b.dataset.x==='sf'){S.t='s';S.sv='k';S.sf=1;S.ml={c:0,h:0,s:0,x:0};sel=null;cpanel('');save();all();$('list').scrollIntoView({behavior:'smooth',block:'start'});return}
  if(b.dataset.x!==undefined){const k=b.dataset.x;if(cpSez===k&&!$('cpanel').hidden){cpanel('');return}cpanel(k);if(innerWidth<=960)$('mapwrap').scrollIntoView({behavior:'smooth',block:'start'});return}
  if(b.dataset.cp!==undefined){cpanel('');return}
- if(b.dataset.xoff){if(b.dataset.xoff==='sf'){S.sf=0;if(S.sv==='k'){S.sv='';S.ml.s=S.t==='s'?1:S.ml.s;marks()}}else S.cg='';if(S.t==='k'||S.t==='s')list();save();sfDraw();exDraw();fpanel();if(cpSez)cpanel(cpSez);return}
+ if(b.dataset.xoff){if(b.dataset.xoff==='sf'){S.sf=0;if(S.sv==='k'){S.sv='';S.ml.s=S.t==='s'?1:S.ml.s;marks()}}else S.cg='';if(KT()||S.t==='s')list();save();sfDraw();exDraw();fpanel();if(cpSez)cpanel(cpSez);return}
  if(b.dataset.cz!==undefined){if(cpSez==='sf'){S.sfz=b.dataset.cz;sfDraw()}else{S.cz=b.dataset.cz;exDraw()}save();cpanel(cpSez);return}
  if(b.dataset.sft){S.sf=S.sf?0:1;if(S.t==='s')list();save();sfDraw();fpanel();cpanel('');if(S.sf)toast('Casseforti a tastierino sulla mappa.');return}
- if(b.dataset.cg!==undefined){const i=b.dataset.cg;S.cg=S.cg===i?'':i;if(S.t==='k')klist();save();exDraw();cpanel('');if(S.cg!=='')toast(EX.gruppi[+i].nome+' sulla mappa.');return}
+ if(b.dataset.cg!==undefined){const i=b.dataset.cg;S.cg=S.cg===i?'':i;if(KT())klist();save();exDraw();cpanel('');if(S.cg!=='')toast(EX.gruppi[+i].nome+' sulla mappa.');return}
  if(b.dataset.c){const c=+b.dataset.c;if(S.lock&&c>S.ch)return;S.ch=c;save();all();return}
  if(b.dataset.next){const n=S.ch+1;ask(S.ch===5?'Hai finito la storia?':`Hai finito il capitolo ${S.ch}?`,
    S.ch===5?'Si sbloccano i luoghi riservati a chi ha finito il gioco.':`Passi al capitolo ${n}: si sbloccano i luoghi di quel capitolo. Puoi sempre tornare indietro, ma non saltare avanti.`,
@@ -883,7 +887,7 @@ document.addEventListener('click',e=>{
  if(b.id==='lockb'){if(!S.lock){S.lock=true;save();all();return}
    ask('Togliere il lucchetto?','Potrai scegliere qualsiasi capitolo, anche quelli che non hai ancora giocato, e vedere quanti luoghi restano.','Togli il lucchetto',()=>{S.lock=false;save();all()});return}
  if(b.dataset.l){const l=+b.dataset.l;if(l===4&&S.lv<4){ask('Mostrare tutti i codici?','Vedrai subito i codici di porte, garage e casseforti di tutti i luoghi sbloccati.','Sì, mostra tutto',()=>{S.lv=4;save();all()});return}S.lv=l;save();all();return}
- if(b.dataset.t){if(S.t!==b.dataset.t){fullList=false;if(sheetId)closeSheet()}if(S.sv==='k'){S.sv='';S.sf=0}if(S.t!==b.dataset.t)S.qf='';S.cz=S.sfz=S.zf;S.t=b.dataset.t;S.ml={c:0,h:0,s:0,x:0};if(S.t!=='k')S.ml[S.t]=1;else loadEX();kMore=0;sel=null;save();all();return}
+ if(b.dataset.t){if(S.t!==b.dataset.t){fullList=false;if(sheetId)closeSheet()}if(S.sv==='k'){S.sv='';S.sf=0}if(S.t!==b.dataset.t)S.qf='';S.cz=S.sfz=S.zf;tabSwap(b.dataset.t);S.t=b.dataset.t;S.ml={c:0,h:0,s:0,x:0};if(!KT())S.ml[S.t]=1;else loadEX();kMore=0;sel=null;save();all();return}
  if(mapClick(b))return;
  const id=b.dataset.id,a=b.dataset.act;if(!a)return;
  const d=D.find(x=>x.id===id);
@@ -892,7 +896,7 @@ document.addEventListener('click',e=>{
  if(a==='share')return shareLoc(id);
  if(a==='fix')return startFix(id);
  if(a==='sfshow'){const v=b.dataset.v;b.outerHTML=`<b class="sfv">${esc(v)}</b>`;return}
- if(a==='exd'){const k=b.dataset.k;if(S.cd[k])delete S.cd[k];else S.cd[k]=1;save();map.closePopup();exDraw();controls();stats();if(S.t==='k')list();toast(S.cd[k]?'Segnato come fatto.':'Tolto il segno.');return}
+ if(a==='exd'){const k=b.dataset.k;if(S.cd[k])delete S.cd[k];else S.cd[k]=1;save();map.closePopup();exDraw();controls();stats();if(KT())list();toast(S.cd[k]?'Segnato come fatto.':'Tolto il segno.');return}
  if(a==='sfd'){const ks=b.dataset.k.split(','),on=!ks.every(k=>S.sfd[k]);ks.forEach(k=>{if(on)S.sfd[k]=1;else delete S.sfd[k]});save();map.closePopup();sfDraw();if(S.t==='s'&&S.sv==='k')list();toast(on?'Segnata come aperta.':'Tolto il segno.');return}
  if(a==='done'){if(S.done[id])delete S.done[id];else S.done[id]=1}
  if(a==='next'){const r=rev(d);if(STEP[r+1].ask)pending[id]=1;else S.rev[id]=r+1}
