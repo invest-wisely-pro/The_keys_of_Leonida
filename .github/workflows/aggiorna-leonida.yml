@@ -5,6 +5,7 @@
 # Rispetta il robots.txt di ogni sito e si presenta come TaccuinoLeonidaBot. Allinea i punti ai luoghi di gtadb.org (CC BY 4.0).
 # Aggiorna da GTAVIMap (jeanropke) solo i livelli che vengono da lì (collezionabili, casseforti a tastierino); i luoghi verificati solo nel rapporto.
 # Foto indicative dei luoghi: foto di gioco di gtadb.org (CC BY 4.0), scelte, controllate e ridotte da tools/foto_luoghi.py.
+# Auto vere a cui si ispirano i veicoli: foto libere da Wikipedia/Wikimedia Commons, con autore e licenza (tools/foto_auto_reali.py).
 # Si può avviare anche a mano: scheda "Actions" → "Verifica luoghi Leonida" → "Run workflow".
 name: Verifica luoghi Leonida
 on:
@@ -19,7 +20,7 @@ concurrency:
 jobs:
   verifica:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,6 +39,8 @@ jobs:
         run: |
           pip install -q pillow numpy "opencv-python-headless<5" || exit 0
           python tools/foto_luoghi.py /tmp/gtadb || echo "Foto saltate stanotte"
+      - name: Foto delle auto vere da Wikimedia Commons (solo licenze libere)
+        run: python tools/foto_auto_reali.py || echo "Foto delle auto saltate stanotte"
       - name: Controllo anti-spoiler e formato
         run: python tools/verifica_dati.py
       - name: Pubblica se è cambiato
