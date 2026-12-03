@@ -68,7 +68,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media(max-width:640px){.kcat{grid-template-columns:repeat(3,1fr)}}
 .kbox{margin-top:12px}.sfbox.kbox{border-top-color:var(--c)}.kbox .sfcount em{background:var(--c)}.kbox .sfstep b,.kbox .sfseg button[aria-pressed=true]{background:var(--c);color:#fff}.kbox .sfseg button[aria-pressed=true] small{color:#fff}.kbox .sfz em{background:var(--c)}.kbox .sfz.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}.kbox .sfqb.op{border-color:var(--c)}.kbox .sfq[aria-expanded=true] i{color:var(--c)}
 .zbox{margin:0 0 12px}.zq{display:flex;flex-wrap:wrap;gap:6px}.zq button{display:flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;border-radius:999px;border:2px solid var(--line);background:none;color:inherit;cursor:pointer;font:600 14px system-ui,sans-serif}.zq small{color:var(--mute);font-weight:500}.zq button[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent)}.sfz:disabled{opacity:.45;cursor:default}
-.foto{margin:10px 0 4px}.fotob{display:block;width:100%;padding:0;border:0;border-radius:10px;overflow:hidden;background:var(--soft);cursor:zoom-in}.foto img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}.foto figcaption{margin-top:4px;font-size:12.5px;color:var(--mute);line-height:1.35}.pp .foto{margin:6px 0 8px}.pp .foto img{aspect-ratio:2/1;max-height:130px}.foto figcaption strong{font:600 12.5px system-ui,sans-serif;color:var(--ink)}
+.foto{margin:10px 0 4px}
+.real{margin:2px 0 10px}.real p small{color:var(--mute);font-size:12.5px}.real{margin:10px 0}.real .foto img{aspect-ratio:2/1;max-height:140px;object-fit:cover}.fotob{display:block;width:100%;padding:0;border:0;border-radius:10px;overflow:hidden;background:var(--soft);cursor:zoom-in}.foto img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}.foto figcaption{margin-top:4px;font-size:12.5px;color:var(--mute);line-height:1.35}.pp .foto{margin:6px 0 8px}.pp .foto img{aspect-ratio:2/1;max-height:130px}.foto figcaption strong{font:600 12.5px system-ui,sans-serif;color:var(--ink)}
 #lb{position:fixed;inset:0;z-index:60;background:#000d;display:grid;place-items:center;padding:16px}#lb[hidden]{display:none}#lb figure{margin:0;max-width:min(960px,100%)}#lb img{display:block;width:100%;height:auto;border-radius:10px}#lb figcaption{color:#eee;font-size:13.5px;margin-top:8px;line-height:1.4}#lb .lbx{position:absolute;top:max(12px,env(safe-area-inset-top));right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#1d1830;font:700 20px system-ui;cursor:pointer}
 .sheet{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--panel);color:var(--ink);border-radius:18px 18px 0 0;box-shadow:0 -8px 30px #0005;max-height:58vh;max-height:58svh;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom)}.sheet[hidden]{display:none}
 .shbar{display:flex;align-items:center;gap:8px;padding:6px 10px 4px;border-bottom:1px solid var(--line)}.sheet.mini .shbar{border-bottom:0}
@@ -483,6 +484,7 @@ function modSection(){if(!VM())return '';
  const area=modArea();
  let h=`<div class="modbox" id="modbox"><label for="modq"><b><i class="stepn">${S.zf===''?2:S.qf||!ZM?3:3}</i> Tipo di veicolo${area?' a '+esc(area):' su tutta la mappa'}</b><span>Tocca un tipo: compaiono i modelli che trovi qui, con quanti punti. Tocca un modello per vederlo sulla mappa in viola.</span></label>`;
  if(!MOD){loadMOD().then(()=>{if(S.t==='c')list()});return h+'<p class="modres">Carico i veicoli comuni…</p></div>'}
+ if(!AU)loadAU().then(()=>{if(VM())list()});
  if(!MOD.m.length)return h+'<p class="modres">Elenco dei veicoli comuni non disponibile ora (serve la connessione la prima volta).</p></div>';
  const cnt={};for(const r of MOD.m){const n=modN(r);if(n){const c=mcOf(r[1]);(cnt[c]=cnt[c]||[]).push([r,n])}}
  h+='<div class="modcats">'+MCAT.map(([c])=>{const a=cnt[c]||[];return a.length?`<button data-mc="${esc(c)}" aria-pressed="${modCat===c}">${esc(c)} <small>${a.length}</small></button>`:''}).join('')+'</div>';
@@ -493,7 +495,7 @@ function modSection(){if(!VM())return '';
  const r=modSel?MOD.m.find(x=>x[0]===modSel):null;
  h+=`<details class="modfind"${r?' open':''}><summary>Cerchi un modello preciso? Scrivi il nome</summary><div class="modrow"><input id="modq" list="modl" placeholder="es. Buffalo, Vitello" value="${esc(modSel)}" autocomplete="off" enterkeyhint="search"><datalist id="modl"></datalist></div></details><div id="modres">`;
  if(r){const n=r[2].length/2,byz={};for(let i=0;i<r[2].length;i+=2){const z=zAt(r[2][i],r[2][i+1]);byz[z]=(byz[z]||0)+1}const qn=modN(r);
-  h+=`<div class="modsel"><p class="modres"><b>${esc(r[0])}</b> · ${esc(r[1])} · ${area?`${qn} ${qn===1?'punto':'punti'} a ${esc(area)}, `:''}${n} in tutto (viola sulla mappa): ${Object.entries(byz).sort((a,b)=>b[1]-a[1]).map(([z,c])=>`${esc(ZM&&ZM.zone[z]?ZM.zone[z].split(' (')[0]:'?')} ${c}`).join(', ')}.</p><button class="ltog" data-mod="">Togli dalla mappa</button></div><p class="modnote">${esc(MOD.nota||'')}</p>`}
+  h+=`<div class="modsel"><p class="modres"><b>${esc(r[0])}</b> · ${esc(r[1])} · ${area?`${qn} ${qn===1?'punto':'punti'} a ${esc(area)}, `:''}${n} in tutto (viola sulla mappa): ${Object.entries(byz).sort((a,b)=>b[1]-a[1]).map(([z,c])=>`${esc(ZM&&ZM.zone[z]?ZM.zone[z].split(' (')[0]:'?')} ${c}`).join(', ')}.</p><button class="ltog" data-mod="">Togli dalla mappa</button></div>${AU?realHtml(AU.m[r[0]]):''}<p class="modnote">${esc(MOD.nota||'')}</p>`}
  return h+'</div></div>'}
 function modDraw(fit){if(!map)return;if(!modLayer){map.createPane('mod').style.zIndex=575;modLayer=L.layerGroup().addTo(map)}modLayer.clearLayers();if(!modSel||!VM()||!MOD)return;const r=MOD.m.find(x=>x[0]===modSel);if(!r)return;
  const pts=[];for(let i=0;i<r[2].length;i+=2){const ll=LL(r[2][i],r[2][i+1]);pts.push(ll);
@@ -508,6 +510,11 @@ document.addEventListener('keydown',e=>{if(e.target.id==='modq'&&e.key==='Enter'
 let FO=null;
 function loadFO(){if(FO)return Promise.resolve(FO);return fetch('foto.json').then(r=>r.json()).then(j=>{FO=j.f||[];return FO}).catch(()=>{FO=[];return FO})}
 function fotoDi(x,y,r){if(!FO||!FO.length)return null;let b=null,bd=1e9;for(const f of FO){const dd=Math.hypot(f[1]-x,f[2]-y);if(dd<bd){bd=dd;b=f}}return bd<=r?b:null}
+/* Auto vera a cui si ispira un veicolo (dalla comunità) e sua foto libera (Wikimedia Commons). */
+let AU=null;
+function loadAU(){if(AU)return Promise.resolve(AU);return fetch('auto.json').then(r=>r.json()).then(j=>{AU={m:j.m||{},u:j.u||{},foto:j.foto||{}};return AU}).catch(()=>{AU={m:{},u:{},foto:{}};return AU})}
+function realHtml(r){if(!r||!AU)return '';const[nome,f]=r,ph=AU.foto[nome];
+ return `<div class="real">${ph?`<figure class="foto"><button class="fotob" data-auto="${esc(ph[0])}" data-fn="${esc(nome)}" data-cr="${esc(ph[1]+' · '+ph[2])}" aria-label="Ingrandisci la foto: ${esc(nome)}"><img src="auto/${esc(ph[0])}" alt="${esc(nome)}" loading="lazy" width="480" height="300"></button><figcaption>Foto dell'auto vera, non del gioco · ${esc(ph[1])} · ${esc(ph[2])} · Wikimedia Commons</figcaption></figure>`:''}<p><span class="lbl">Auto vera</span>Assomiglia a: <b>${esc(nome)}</b> <small>(${f===2?'almeno due fonti concordano':'una sola fonte'}; Rockstar non lo dice)</small></p></div>`}
 function fotoHtml(f,proprio){return f?`<figure class="foto"><button class="fotob" data-foto="${f[0]}" data-fn="${esc(f[3])}" aria-label="Ingrandisci la foto di ${esc(f[3])}"><img src="foto/${f[0]}.jpg" alt="${esc(f[3])}" loading="lazy" width="640" height="400"></button><figcaption>${proprio?'Foto del posto':'Foto indicativa del posto qui vicino'}: <strong>${esc(f[3])}</strong> · gtadb.org</figcaption></figure>`:''}
 let ZM=null;
 function loadZM(){if(ZM)return Promise.resolve(ZM);return fetch('zone.json').then(r=>r.json()).then(j=>{const un=t=>{const o=[];for(const x of t.split(',')){const[v,n]=x.split('*');for(let i=0;i<(+n||1);i++)o.push(+v)}return o};
@@ -542,6 +549,7 @@ function card(d){const r=rev(d),c=CAT[d.t].c,mx=top(d);let h='<div class="rv">';
   if(i===3&&(d.t==='h'||d.t==='s'||d.t==='x'))h+=`<p class="rvn"><span class="lbl">Se ci torni</span>${backTxt(d)}</p>`;
   if(i===3&&d.rv)h+=`<p class="rvn"><span class="lbl">Se la vendi</span>${RV[d.rv]}</p>`;
   if(i===3&&d.vid)h+=`<p class="vid"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(d.vid)}" target="_blank" rel="noopener">Guarda il video su YouTube</a><small>Video della community: conferma il punto esatto, a volte mostra anche i codici. Attenzione ai video suggeriti accanto: possono contenere spoiler della storia.</small></p>`}
+ if(d.t==='c')h+=realHtml(AU&&AU.u[d.id]);
  if(r<mx){const nx=STEP[r+1];
   h+=pending[d.id]?`<div class="confirm"><span>${nx.ask}</span><button data-act="go" data-id="${d.id}">Sì, mostra</button><button data-act="no" data-id="${d.id}">Non ancora</button></div>`
    :`<div class="steps"><span class="dots" aria-label="Grado ${r+1} di ${mx+1}">${Array.from({length:mx+1},(_,i)=>`<i class="${i<=r?'on':''}"></i>`).join('')}</span><button class="g${r+1>=3?' s':''}" data-act="next" data-id="${d.id}">${nx.b}</button></div>`}
@@ -860,6 +868,7 @@ document.addEventListener('click',e=>{
  if(b.dataset.sh){if(b.dataset.sh==='x')closeSheet();else{sheetMini=!sheetMini;sheetDraw()}return}
  if(b.dataset.open){const id=b.dataset.open,d=D.find(x=>x.id===id);openSheet(id);if(d&&d.p&&map&&mk[id]){const[x,y]=pt(d);map.flyTo(LL(x*16.5,y*22.7),Math.max(map.getZoom(),S.mm==='det'&&!tilesBad?2.75:1.5),{duration:.6})}return}
  if(b.dataset.full!==undefined){fullList=b.dataset.full==='1';list();if(!fullList)$('list').scrollIntoView({behavior:'smooth',block:'start'});return}
+ if(b.dataset.auto){const o=$('lb');o.innerHTML=`<figure><img src="auto/${esc(b.dataset.auto)}" alt="${esc(b.dataset.fn)}"><figcaption>${esc(b.dataset.fn)} · foto dell'auto vera, non del gioco: ${esc(b.dataset.cr)}, da Wikimedia Commons.</figcaption></figure><button class="lbx" aria-label="Chiudi la foto">×</button>`;o.hidden=false;o.querySelector('.lbx').focus();return}
  if(b.dataset.foto){const o=$('lb');o.innerHTML=`<figure><img src="foto/${b.dataset.foto}.jpg" alt="${esc(b.dataset.fn)}"><figcaption>${esc(b.dataset.fn)} · foto di gioco da gtadb.org, licenza CC BY 4.0. Mostra un posto vicino, non l'oggetto da trovare.</figcaption></figure><button class="lbx" aria-label="Chiudi la foto">✕</button>`;o.hidden=false;o.querySelector('.lbx').focus();return}
  if(b.id==='dlgno'){closeDlg();return}
  if(b.id==='dlgok'){const f=dlgFn;closeDlg();if(f)f();return}
@@ -924,7 +933,7 @@ $('conf').addEventListener('change',e=>{S.conf=e.target.checked;save();all()});
 $('valc').addEventListener('change',e=>{if(e.target.checked&&!S.val){e.target.checked=false;ask('Mostrare i valori stimati?','Nell\'ultimo grado di aiuto di ogni scheda compariranno, quando le guide sono d\'accordo, il bottino tipico di covi e casseforti e i prezzi delle auto (vendita o registrazione). Sono stime: in gioco possono cambiare. Se preferisci la sorpresa, lascia spento.','Sì, mostrali',()=>{S.val=true;save();all()});return}S.val=e.target.checked;save();all()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('lb').hidden){$('lb').hidden=true;$('lb').innerHTML='';return}if(e.key==='Escape'&&sheetId&&!$('dlg').classList.contains('on')){closeSheet();return}if(e.key==='Escape'&&$('dlg').classList.contains('on'))closeDlg()});
 async function boot(){
- initMap();Promise.all([loadZM(),loadFO()]).then(()=>{if(D.length)all()});
+ initMap();loadAU().then(()=>{if(sheetId)sheetDraw()});Promise.all([loadZM(),loadFO()]).then(()=>{if(D.length)all()});
  try{const r=await fetch('data.json',{cache:'no-store'});RAW=await r.text();useData(JSON.parse(RAW))}catch(e){$('list').innerHTML='<div class="empty">Non riesco a caricare i luoghi. Controlla la connessione e riapri l\'app.</div>';return}
  all();
  /* all'avvio solo le casseforti a tastierino (24 KB): i collezionabili si scaricano quando apri la loro scheda */
