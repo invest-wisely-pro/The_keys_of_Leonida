@@ -42,13 +42,13 @@
  "Azimut 85": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Azimut Atlantis 45": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "BMW M2 (F87)": {
@@ -198,7 +198,7 @@
  "Can-Am Maverick X3": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Caterpillar 789C": {
@@ -212,13 +212,13 @@
  "Caterpillar 963D": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Cessna 172 Skyhawk": {
   "ok": false,
   "perche": "licenza non libera (GFDL 1.2)",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Cessna Citation X": {
@@ -384,7 +384,7 @@
  "Chevrolet Sonic": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Chevrolet Suburban": {
@@ -430,7 +430,7 @@
  "Cigarette 38 Top Gun": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Club Car": {
@@ -444,7 +444,7 @@
  "Club Car DS": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Club Car Precedent": {
@@ -482,7 +482,7 @@
  "Dodge Ram (2ª serie)": {
   "ok": false,
   "perche": "voce non pertinente (Ram pickup)",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Dodge Ram Quad Cab (4ª serie)": {
@@ -584,13 +584,13 @@
  "Fleetwood Pace Arrow": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Fleetwood Southwind (1985)": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Ford Coupé (1932)": {
@@ -772,7 +772,7 @@
  "Freightliner FLA": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "GMC General (1984)": {
@@ -922,13 +922,13 @@
  "John Deere 7810": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "KTM 500": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Kenworth T800": {
@@ -1118,7 +1118,7 @@
  "Orange County Choppers T-Rex": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Peterbilt 359": {
@@ -1132,19 +1132,19 @@
  "Pierce Arrow XT (2012)": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Polaris Ranger": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Polaris Sportsman": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Pontiac Firebird (2ª serie)": {
@@ -1198,7 +1198,7 @@
  "Pride Maxima": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": "Pride Mobility"
  },
  "Ram 1500 (DT)": {
@@ -1236,7 +1236,7 @@
  "Riva 86 Domino": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Rolls-Royce Cullinan": {
@@ -1266,7 +1266,7 @@
  "Sea-Doo RXT-X": {
   "ok": false,
   "perche": "nessuna foto libera trovata",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Sea-Doo Spark": {
@@ -1288,7 +1288,7 @@
  "Sikorsky S-300": {
   "ok": false,
   "perche": "voce non pertinente (Schweizer S300)",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "Stearman Model 75": {
@@ -1350,7 +1350,7 @@
  "Volkswagen Baja Bug": {
   "ok": false,
   "perche": "voce non pertinente (Baja Bug)",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": "Baja Bug"
  },
  "Volkswagen Jetta": {
@@ -1388,13 +1388,13 @@
  "de Havilland Canada DHC-2 Beaver": {
   "ok": false,
   "perche": "licenza non libera (GFDL)",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  },
  "de Havilland Canada DHC-6 Twin Otter": {
   "ok": false,
   "perche": "licenza non libera (GFDL 1.2)",
-  "tentativi": 1,
+  "tentativi": 2,
   "wiki_provata": null
  }
 }

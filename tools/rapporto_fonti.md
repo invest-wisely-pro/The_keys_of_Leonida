@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-03
+# Rapporto fonti – 2026-12-04
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -111,7 +111,7 @@ Luoghi gtadb letti: 5629. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ## Dati di GTAVIMap (jeanropke)
 
-Punti letti: 16427. Collezionabili nell'app: 3770. Casseforti a tastierino: 345.
+Punti letti: 16437. Collezionabili nell'app: 3770. Casseforti a tastierino: 345.
 Gruppi con molti meno punti di prima, lasciati com'erano: native-random-encounters.json|random_encounter_skunk_ape_traces
 
 Aggiornati da soli (livelli presi da GTAVIMap):
@@ -160,7 +160,7 @@ Da decidere a mano (l'app non è stata toccata):
 
 ### Categorie nuove su GTAVIMap (1)
 
-- Kirk's Effigies – 9 punti (native-catalog-locations.json)
+- Keypad doors – 10 punti (native-keypad-doors.json)
 
 ### Punti nuovi da sistemare a mano (0)
 

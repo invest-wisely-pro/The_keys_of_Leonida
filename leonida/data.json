@@ -259,7 +259,7 @@
     "purple drank emerus"
    ],
    "auto": {
-    "menzioni": 12,
+    "menzioni": 11,
     "conferme": {}
    },
    "v": "super",
@@ -358,7 +358,7 @@
     "vitello"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 6,
     "conferme": {}
    },
    "v": "super",
@@ -449,7 +449,7 @@
     "hellfire"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "muscle"
@@ -905,7 +905,7 @@
     "vapid sandking"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "pickup",
@@ -1026,7 +1026,7 @@
     "bloodbath phoenix"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "muscle",
@@ -1250,7 +1250,7 @@
     "verdant buccaneer"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {}
    },
    "v": "muscle",
@@ -1791,7 +1791,7 @@
     "stash house"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 10,
     "conferme": {}
    },
    "uv": [
@@ -1986,7 +1986,7 @@
     "m7 robbery opportunity"
    ],
    "auto": {
-    "menzioni": 2,
+    "menzioni": 3,
     "conferme": {}
    },
    "uv": [
@@ -2418,7 +2418,7 @@
     "southside trap house"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 6,
     "conferme": {}
    },
    "uv": [
@@ -2641,7 +2641,7 @@
     "mill station radar base"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 9,
     "conferme": {}
    },
    "uv": [
@@ -2671,7 +2671,7 @@
     "industrial weed grow"
    ],
    "auto": {
-    "menzioni": 11,
+    "menzioni": 10,
     "conferme": {}
    },
    "val": [
@@ -10116,7 +10116,7 @@
     ]
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -10487,6 +10487,6 @@
    }
   }
  ],
- "verificato": "2026-12-03",
+ "verificato": "2026-12-04",
  "fonti_raggiunte": 32
 }
