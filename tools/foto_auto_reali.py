@@ -112,12 +112,15 @@ def trova_foto(nome, wiki):
     if not trovata:
         t = cerca_voce(pulito)
         time.sleep(PAUSA)
-        if t and marca and marca in t.lower():
+        parole = [w.lower() for w in pulito.split()[1:] if len(w) > 2]
+        if t and marca and marca in t.lower() and (not parole or any(w in t.lower() for w in parole)):
             trovata = immagine_della_voce(t)
             time.sleep(PAUSA)
     if not trovata:
         return None, 'nessuna foto libera trovata'
     voce, file = trovata
+    if file.lower().endswith('.svg') or re.search(r'logo|wordmark|emblem|badge', file, re.I):
+        return None, f'è un logo ({file})'
     if marca and marca not in voce.lower() and marca not in file.lower():
         return None, f'voce non pertinente ({voce})'
     inf = info_file(file)
@@ -137,12 +140,17 @@ def salva_jpg(dati, dest):
         im = im.resize((LARGO, round(im.height * LARGO / im.width)), Image.LANCZOS)
     if im.width < 200 or im.height < 120:
         raise ValueError('foto troppo piccola')
+    from PIL import ImageStat
+    if max(ImageStat.Stat(im).stddev) < 18:
+        raise ValueError('foto vuota o di un solo colore')
     im.save(dest, 'JPEG', quality=78, optimize=True, progressive=True)
 
 
 def scrivi_app(src, stato):
     foto = {}
     for nome, s in stato.items():
+        if src['wiki'].get(nome, False) is False:
+            continue
         if s.get('ok') and (DIR / s['jpg']).exists():
             foto[nome] = [s['jpg'], s['autore'], s['licenza'], s['voce']]
     out = {'fonte': src['fonte'], 'f': src['f'], 'm': src['m'], 'u': src['u'], 'foto': foto,

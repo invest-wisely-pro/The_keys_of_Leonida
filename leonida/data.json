@@ -616,13 +616,16 @@
     914
    ],
    "ch": null,
-   "tags": [],
-   "h1": "Vicino a una megavilla sul campo da golf.",
-   "h2": "Gira attorno alle ville più grandi di Leaf Links.",
-   "pos": "Accanto a una megavilla a Leaf Links. Punto esatto: posizione nei dati del gioco (GTAVIMap), nella zona indicata dalle guide.",
+   "tags": [
+    "Serve il clonatore di chiavi",
+    "Sorvegliata"
+   ],
+   "h1": "Un SUV di lusso chiuso nel garage di una megavilla sul campo da golf: da fuori non si vede.",
+   "h2": "C'è un cane di guardia (con i bocconcini per cani lo calmi senza farti scoprire). Per aprire l'auto serve l'attrezzo per clonare le chiavi, che arriva più avanti.",
+   "pos": "Dentro il garage di una megavilla a Leaf Links: il punto è quello dei dati del gioco (GTAVIMap). Le auto parcheggiate fuori, nei dintorni, sono altre. Secondo alcuni giocatori il garage si apre solo più avanti nella storia: se lo trovi chiuso, riprova più avanti.",
    "codes": [],
    "vid": null,
-   "src": "AlcastHQ, GTAVIMap (jeanropke)",
+   "src": "AlcastHQ, Beebom, TechNerdiness, GTAVIMap (jeanropke)",
    "k": [
     "diamond jubilee"
    ],
@@ -630,7 +633,7 @@
     "menzioni": 3,
     "conferme": {}
    },
-   "v": "berlina",
+   "v": "suv",
    "rv": "si",
    "jr": "native_vehicle_828c7d83d249a48b"
   },
