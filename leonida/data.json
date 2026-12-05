@@ -198,7 +198,7 @@
     "paul walker penumbra"
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "sport",
@@ -850,7 +850,7 @@
     "royal sanchez"
    ],
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    },
    "v": "moto",
@@ -879,7 +879,7 @@
     "caliente picador"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 6,
     "conferme": {}
    },
    "v": "pickup",
@@ -1224,7 +1224,7 @@
     "smuggler caracara"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {}
    },
    "v": "pickup",
@@ -1253,7 +1253,7 @@
     "verdant buccaneer"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "muscle",
@@ -1291,7 +1291,7 @@
    "auto": {
     "menzioni": 13,
     "conferme": {
-     "092319": 9
+     "092319": 10
     }
    },
    "v": "epoca",
@@ -1333,9 +1333,9 @@
     "rockledge"
    ],
    "auto": {
-    "menzioni": 10,
+    "menzioni": 11,
     "conferme": {
-     "2727": 6
+     "2727": 7
     }
    },
    "v": "muscle",
@@ -1794,7 +1794,7 @@
     "stash house"
    ],
    "auto": {
-    "menzioni": 10,
+    "menzioni": 9,
     "conferme": {}
    },
    "uv": [
@@ -1989,7 +1989,7 @@
     "m7 robbery opportunity"
    ],
    "auto": {
-    "menzioni": 3,
+    "menzioni": 2,
     "conferme": {}
    },
    "uv": [
@@ -2028,7 +2028,7 @@
    "auto": {
     "menzioni": 17,
     "conferme": {
-     "1886": 9
+     "1886": 10
     }
    },
    "uv": [
@@ -2148,9 +2148,9 @@
     "biker hideout"
    ],
    "auto": {
-    "menzioni": 21,
+    "menzioni": 22,
     "conferme": {
-     "1982": 12
+     "1982": 13
     }
    },
    "uv": [
@@ -2421,7 +2421,7 @@
     "southside trap house"
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 5,
     "conferme": {}
    },
    "uv": [
@@ -2644,7 +2644,7 @@
     "mill station radar base"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 8,
     "conferme": {}
    },
    "uv": [
@@ -2749,9 +2749,9 @@
     "leonida carrier warehouse"
    ],
    "auto": {
-    "menzioni": 22,
+    "menzioni": 23,
     "conferme": {
-     "9256": 12
+     "9256": 13
     }
    },
    "uv": [
@@ -2789,9 +2789,9 @@
     "cigar import front"
    ],
    "auto": {
-    "menzioni": 13,
+    "menzioni": 14,
     "conferme": {
-     "1426": 5
+     "1426": 6
     }
    },
    "uv": [],
@@ -2933,9 +2933,9 @@
     "abandoned trailer"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 10,
     "conferme": {
-     "44017": 9
+     "44017": 10
     }
    },
    "jr": "native_safe_29d11c936ab12c1a"
@@ -3028,10 +3028,10 @@
     "black eagle"
    ],
    "auto": {
-    "menzioni": 11,
+    "menzioni": 12,
     "conferme": {
-     "789987": 10,
-     "031462": 9
+     "789987": 11,
+     "031462": 10
     }
    },
    "uv": [
@@ -3253,7 +3253,7 @@
     "underwater facility"
    ],
    "auto": {
-    "menzioni": 2,
+    "menzioni": 3,
     "conferme": {
      "80085": 2
     }
@@ -3325,9 +3325,9 @@
     "hole in the roof"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {
-     "23554": 4
+     "23554": 5
     }
    },
    "jr": "native_safe_5b827637e81ee3d9"
@@ -3361,9 +3361,9 @@
     "shipwreck safe"
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 7,
     "conferme": {
-     "4242": 3
+     "4242": 4
     }
    },
    "jr": "native_safe_7fcb05465548fef4"
@@ -3431,9 +3431,9 @@
     "country club"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 6,
     "conferme": {
-     "1818": 3
+     "1818": 4
     }
    },
    "val": [
@@ -3471,7 +3471,7 @@
    "v": "super",
    "rv": "si",
    "auto": {
-    "menzioni": 10,
+    "menzioni": 13,
     "conferme": {}
    }
   },
@@ -4035,7 +4035,7 @@
    "rv": "si",
    "jr": "native_vehicle_e45737853655c60c",
    "auto": {
-    "menzioni": 2,
+    "menzioni": 3,
     "conferme": {}
    }
   },
@@ -4179,7 +4179,7 @@
    "rv": "si",
    "jr": "native_vehicle_be45ccf40af7ae2a",
    "auto": {
-    "menzioni": 2,
+    "menzioni": 3,
     "conferme": {}
    }
   },
@@ -4206,7 +4206,7 @@
    "rv": "si",
    "jr": "native_vehicle_e5284c4a6688fdad",
    "auto": {
-    "menzioni": 2,
+    "menzioni": 3,
     "conferme": {}
    }
   },
@@ -4346,7 +4346,7 @@
    "rv": "si",
    "jr": "native_vehicle_efbf8cc30d642db7",
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -4436,7 +4436,7 @@
    "rv": "si",
    "jr": "native_vehicle_a032c355c763c6a9",
    "auto": {
-    "menzioni": 2,
+    "menzioni": 3,
     "conferme": {}
    }
   },
@@ -4705,7 +4705,7 @@
    "v": "sport",
    "rv": "si",
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -5470,7 +5470,7 @@
    "rv": "si",
    "jr": "native_vehicle_014c0436acb1e2be",
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -5861,7 +5861,7 @@
    ],
    "rv": "si",
    "auto": {
-    "menzioni": 2,
+    "menzioni": 3,
     "conferme": {}
    }
   },
@@ -6153,7 +6153,7 @@
    "rv": "si",
    "jr": "native_vehicle_e2ff7d5db386b0bf",
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -6213,7 +6213,7 @@
    "v": "berlina",
    "rv": "si",
    "auto": {
-    "menzioni": 2,
+    "menzioni": 3,
     "conferme": {}
    }
   },
@@ -8567,7 +8567,7 @@
    "rv": "si",
    "jr": "native_vehicle_ef331fe55d1d5603",
    "auto": {
-    "menzioni": 2,
+    "menzioni": 3,
     "conferme": {}
    }
   },
@@ -8984,7 +8984,7 @@
    "rv": "si",
    "jr": "native_vehicle_d4fda83143ccbfed",
    "auto": {
-    "menzioni": 2,
+    "menzioni": 3,
     "conferme": {}
    }
   },
@@ -9073,7 +9073,7 @@
    "rv": "si",
    "jr": "native_vehicle_6fe46f6745ae2244",
    "auto": {
-    "menzioni": 2,
+    "menzioni": 3,
     "conferme": {}
    }
   },
@@ -9560,7 +9560,7 @@
     ]
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -9674,7 +9674,7 @@
     ]
    ],
    "auto": {
-    "menzioni": 0,
+    "menzioni": 1,
     "conferme": {}
    }
   },
@@ -10490,6 +10490,6 @@
    }
   }
  ],
- "verificato": "2026-12-04",
+ "verificato": "2026-12-05",
  "fonti_raggiunte": 32
 }

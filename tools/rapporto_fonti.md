@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-04
+# Rapporto fonti – 2026-12-05
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -60,7 +60,6 @@ Pagine raggiunte: **32 su 35**
 
 - Truffade Thrax
 - Dundreary Chino 1965
-- Il cane sulla moto d'acqua
 - La casa della vecchia foto
 - '77 BF Bandito (punto dai dati di GTAVIMap: normale che le guide non lo citino)
 - Berserker Sanchez (punto dai dati di GTAVIMap: normale che le guide non lo citino)
@@ -85,11 +84,12 @@ Pagine raggiunte: **32 su 35**
 
 Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo nell'app senza controllo.
 
+- "waxman island" → codici 2404 · 2 guide
 - "w h" → codici 1200, 1600 · 2 guide
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 5629. Luoghi dell'app agganciati a un punto gtadb: 27.
+Luoghi gtadb letti: 5648. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
@@ -136,9 +136,9 @@ Aggiornati da soli (livelli presi da GTAVIMap):
 
 - nessuno
 
-### Codici delle casseforti cambiati (0)
+### Codici delle casseforti cambiati (1)
 
-- nessuno
+- La Perle: c 0695 → u -
 
 ### Casseforti tolte da GTAVIMap (0)
 
@@ -160,7 +160,7 @@ Da decidere a mano (l'app non è stata toccata):
 
 ### Categorie nuove su GTAVIMap (1)
 
-- Keypad doors – 10 punti (native-keypad-doors.json)
+- Additional sites – 0 punti (native-criminal-compounds.json)
 
 ### Punti nuovi da sistemare a mano (0)
 
@@ -168,7 +168,7 @@ Da decidere a mano (l'app non è stata toccata):
 
 ### Dove trovo questo modello (1)
 
-- modelli: 273 modelli, 8703 punti
+- modelli: 0 punti contro 8703 di prima, elenco lasciato com'era
 
 ### Note in inglese da tradurre (0)
 

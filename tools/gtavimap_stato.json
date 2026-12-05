@@ -1,6 +1,6 @@
 {
 "nota": "Stato del passaggio notturno tools/gtavimap.py: collega le chiavi brevi di extra.json e casseforti.json ai punti di GTAVIMap (jeanropke). \"esclusi\" = punti tolti apposta (trama, doppioni, già nelle schede): non vengono riproposti. Non modificare a mano se non serve.",
-"aggiornato": "2026-12-04",
+"aggiornato": "2026-12-05",
 "extra": {
 "pbell_gold": "card_jack_of_hearts_lexi_campbell_gold",
 "nessa_gold": "card_jack_of_hearts_vanessa_gold",
@@ -4275,6 +4275,7 @@
 "native-collectible-cards.json|native_cards_wrath",
 "native-contact-vehicles.json|moses_vehicles",
 "native-contact-vehicles.json|randy_vehicles",
+"native-criminal-compounds.json|additional_illegal_operations",
 "native-criminal-compounds.json|criminals",
 "native-doubloons.json|native_doubloons",
 "native-easter-eggs.json|easter_eggs_circles_of_hell",
