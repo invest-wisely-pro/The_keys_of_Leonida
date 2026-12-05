@@ -136,9 +136,9 @@ Aggiornati da soli (livelli presi da GTAVIMap):
 
 - nessuno
 
-### Codici delle casseforti cambiati (1)
+### Codici delle casseforti cambiati (0)
 
-- La Perle: c 0695 → u -
+- nessuno
 
 ### Casseforti tolte da GTAVIMap (0)
 
@@ -158,9 +158,9 @@ Da decidere a mano (l'app non è stata toccata):
 
 - nessuno
 
-### Categorie nuove su GTAVIMap (1)
+### Categorie nuove su GTAVIMap (0)
 
-- Additional sites – 0 punti (native-criminal-compounds.json)
+- nessuno
 
 ### Punti nuovi da sistemare a mano (0)
 
