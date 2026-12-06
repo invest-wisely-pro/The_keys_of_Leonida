@@ -1224,7 +1224,7 @@
     "smuggler caracara"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 7,
     "conferme": {}
    },
    "v": "pickup",
@@ -2713,7 +2713,7 @@
     "slater towing"
    ],
    "auto": {
-    "menzioni": 12,
+    "menzioni": 13,
     "conferme": {}
    },
    "uv": [
@@ -3255,7 +3255,7 @@
    "auto": {
     "menzioni": 3,
     "conferme": {
-     "80085": 2
+     "80085": 3
     }
    },
    "jr": "native_safe_76b33dcd8119e419"
@@ -3509,9 +3509,9 @@
    "v": "super",
    "rv": "premio",
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {
-     "1010": 7
+     "1010": 8
     }
    }
   },
@@ -9517,7 +9517,7 @@
    ],
    "rt": "Le guide non dicono ogni quanto il carro e il caccia ricompaiono dopo che li porti via.",
    "auto": {
-    "menzioni": 4,
+    "menzioni": 5,
     "conferme": {}
    }
   },
@@ -10490,6 +10490,6 @@
    }
   }
  ],
- "verificato": "2026-12-05",
+ "verificato": "2026-12-06",
  "fonti_raggiunte": 32
 }
