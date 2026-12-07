@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-06
+# Rapporto fonti – 2026-12-07
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -116,9 +116,9 @@ Gruppi con molti meno punti di prima, lasciati com'erano: native-random-encounte
 
 Aggiornati da soli (livelli presi da GTAVIMap):
 
-### Collezionabili e attività nuovi (1)
+### Collezionabili e attività nuovi (0)
 
-- Carte collezionabili: senza nome (Vice City e Vice Beach)
+- nessuno
 
 ### Collezionabili spostati (0)
 
