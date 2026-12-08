@@ -1101,7 +1101,7 @@
     "monarch avarus"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 10,
     "conferme": {}
    },
    "v": "moto",
@@ -9381,7 +9381,7 @@
    "rt": "Il fucile e la carta li prendi una volta: dopo restano tuoi e non serve tornarci.",
    "jr": "native_vice_city_portal_tower",
    "auto": {
-    "menzioni": 1,
+    "menzioni": 2,
     "conferme": {}
    }
   },
@@ -10119,7 +10119,7 @@
     ]
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 5,
     "conferme": {}
    }
   },
@@ -10490,6 +10490,6 @@
    }
   }
  ],
- "verificato": "2026-12-07",
+ "verificato": "2026-12-08",
  "fonti_raggiunte": 32
 }

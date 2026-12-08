@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-07
+# Rapporto fonti – 2026-12-08
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -44,8 +44,8 @@ Pagine raggiunte: **32 su 35**
 
 ## Esito
 
-- Luoghi citati da almeno 2 guide: **299** su 329
-- Diventati confermati oggi: nessuno
+- Luoghi citati da almeno 2 guide: **300** su 329
+- Diventati confermati oggi: Torre radio sopra il negozio
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
@@ -89,7 +89,7 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 5648. Luoghi dell'app agganciati a un punto gtadb: 27.
+Luoghi gtadb letti: 5755. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
@@ -111,14 +111,20 @@ Luoghi gtadb letti: 5648. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ## Dati di GTAVIMap (jeanropke)
 
-Punti letti: 16418. Collezionabili nell'app: 3771. Casseforti a tastierino: 345.
-Gruppi con molti meno punti di prima, lasciati com'erano: native-random-encounters.json|random_encounter_skunk_ape_traces
+Punti letti: 16444. Collezionabili nell'app: 3778. Casseforti a tastierino: 345.
+Gruppi con molti meno punti di prima, lasciati com'erano: native-races.json|top_fun_drones, native-random-encounters.json|random_encounter_skunk_ape_traces
 
 Aggiornati da soli (livelli presi da GTAVIMap):
 
-### Collezionabili e attività nuovi (0)
+### Collezionabili e attività nuovi (7)
 
-- nessuno
+- Meteoriti: senza nome (Port Gellhorn)
+- Meteoriti: senza nome (Mount Kalaga)
+- Meteoriti: senza nome (Ambrosia)
+- Meteoriti: senza nome (Port Gellhorn)
+- Meteoriti: senza nome (Ambrosia)
+- Meteoriti: senza nome (Ambrosia)
+- Meteoriti: senza nome (Grassrivers)
 
 ### Collezionabili spostati (0)
 
@@ -154,13 +160,16 @@ Da decidere a mano (l'app non è stata toccata):
 
 - nessuno
 
-### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (0)
+### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (4)
 
-- nessuno
+- Misc: easter_egg_bridge_fireworks
+- Misc: easter_egg_halloween_house
+- Misc: easter_egg_radio_tower_prosthetic_leg
+- Misc: easter_egg_wishing_well
 
-### Categorie nuove su GTAVIMap (0)
+### Categorie nuove su GTAVIMap (1)
 
-- nessuno
+- Kenton's Relics – 41 punti (native-kenton-relics.json)
 
 ### Punti nuovi da sistemare a mano (0)
 
