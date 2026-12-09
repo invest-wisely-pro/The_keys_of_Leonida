@@ -1747,5 +1747,249 @@
   "de Havilland Canada DHC-6 Twin Otter": null,
   "peschereccio Custom Shrimp 82": false,
   "scooter tipo Yamaha Zuma 125": false
+ },
+ "commons": {
+  "Audi A7 / RS7 (2ª serie)": [
+   "Audi A7 (C8)",
+   "Audi RS7 (C8)"
+  ],
+  "Audi RS5 Coupé (2018)": [
+   "Audi RS5 (F5)",
+   "Audi RS 5 Coupé (F5)",
+   "Audi A5 (F5)"
+  ],
+  "BMW M2 (F87)": [
+   "BMW M2 (F87)"
+  ],
+  "BMW M3 (E30)": [
+   "BMW M3 (E30)"
+  ],
+  "BMW X5 (4ª serie)": [
+   "BMW X5 (G05)"
+  ],
+  "Bentley Continental GT (2018)": [
+   "Bentley Continental GT (third generation)",
+   "Bentley Continental GT III"
+  ],
+  "Buick Estate Wagon (1971-76)": [
+   "1971 Buick Estate Wagon",
+   "1972 Buick Estate Wagon",
+   "1973 Buick Estate Wagon",
+   "Buick Estate (1971–1976)"
+  ],
+  "Buick Regal (6ª serie)": [
+   "Buick Regal (sixth generation)",
+   "Buick Regal Sportback"
+  ],
+  "Buick Skylark (6ª serie)": [
+   "1992 Buick Skylark",
+   "1993 Buick Skylark",
+   "Buick Skylark (1992–1998)"
+  ],
+  "Cadillac CTS-V (2019)": [
+   "Cadillac CTS-V (third generation)",
+   "2016 Cadillac CTS-V",
+   "2019 Cadillac CTS-V"
+  ],
+  "Cadillac Coupe de Ville (1959)": [
+   "1959 Cadillac Coupe de Ville",
+   "1959 Cadillac Series 62"
+  ],
+  "Cadillac Escalade-V (2023)": [
+   "Cadillac Escalade-V",
+   "Cadillac Escalade (fifth generation)"
+  ],
+  "Chevrolet Chevelle Malibu (1972)": [
+   "1972 Chevrolet Chevelle",
+   "1972 Chevrolet Chevelle Malibu"
+  ],
+  "Chevrolet Express (1996-2002)": [
+   "Chevrolet Express (first generation)",
+   "1996 Chevrolet Express",
+   "Chevrolet Express (1996–2002)"
+  ],
+  "Chevrolet Express 3500 ambulanza": [
+   "Chevrolet Express ambulances",
+   "Chevrolet Express"
+  ],
+  "Chevrolet Impala (10ª serie)": [
+   "Chevrolet Impala (tenth generation)",
+   "2014 Chevrolet Impala",
+   "2016 Chevrolet Impala"
+  ],
+  "Chevrolet Impala (6ª serie)": [
+   "Chevrolet Impala (sixth generation)",
+   "1980 Chevrolet Impala",
+   "1979 Chevrolet Impala"
+  ],
+  "Chevrolet Impala SS (1994-96)": [
+   "Chevrolet Impala SS (1994–1996)",
+   "1995 Chevrolet Impala SS",
+   "1996 Chevrolet Impala SS",
+   "1994 Chevrolet Impala SS"
+  ],
+  "Chevrolet Malibu (4ª serie)": [
+   "1978 Chevrolet Malibu",
+   "1979 Chevrolet Malibu",
+   "1980 Chevrolet Malibu"
+  ],
+  "Chevrolet Task Force 3100 (1955)": [
+   "1955 Chevrolet Task Force",
+   "Chevrolet Task Force",
+   "1956 Chevrolet Task Force"
+  ],
+  "Chrysler 300 (2ª serie)": [
+   "Chrysler 300 (second generation)",
+   "2011 Chrysler 300",
+   "2015 Chrysler 300"
+  ],
+  "Dodge Durango (3ª serie)": [
+   "Dodge Durango (WD)",
+   "2011 Dodge Durango"
+  ],
+  "Dodge Ram Quad Cab (4ª serie)": [
+   "Ram 1500 (DS)",
+   "Dodge Ram 1500 (fourth generation)",
+   "2009 Dodge Ram 1500"
+  ],
+  "Dodge Ram Van (2ª serie)": [
+   "Dodge Ram Van (1979–1993)",
+   "Dodge B-series (second generation)",
+   "Dodge Ram Van"
+  ],
+  "Ford Crown Victoria (2ª serie)": [
+   "Ford Crown Victoria (second generation)",
+   "2003 Ford Crown Victoria",
+   "Ford Crown Victoria (EN114)"
+  ],
+  "Ford Econoline (2ª serie)": [
+   "Ford Econoline (second generation)",
+   "1970 Ford Econoline",
+   "1972 Ford Econoline"
+  ],
+  "Ford Expedition (4ª serie)": [
+   "Ford Expedition (U553)",
+   "2018 Ford Expedition"
+  ],
+  "Ford Explorer (2ª serie)": [
+   "Ford Explorer (second generation)",
+   "1995 Ford Explorer",
+   "1997 Ford Explorer"
+  ],
+  "Ford Explorer (6ª serie)": [
+   "Ford Explorer (U625)",
+   "2020 Ford Explorer"
+  ],
+  "Ford F-150 Raptor (2ª serie)": [
+   "Ford F-150 Raptor (second generation)",
+   "2017 Ford F-150 Raptor",
+   "Ford F-150 Raptor"
+  ],
+  "Ford F-350 Super Duty Dually (3ª serie)": [
+   "Ford Super Duty (third generation)",
+   "2011 Ford F-350 Super Duty",
+   "Ford F-350 (2011)"
+  ],
+  "Ford Ranchero (1970)": [
+   "1970 Ford Ranchero",
+   "1971 Ford Ranchero"
+  ],
+  "Ford Ranger (2019-2023)": [
+   "Ford Ranger (2019)",
+   "2019 Ford Ranger",
+   "Ford Ranger (T6) (North America)"
+  ],
+  "Ford Super Duty (4ª serie)": [
+   "Ford Super Duty (fourth generation)",
+   "2017 Ford F-250 Super Duty",
+   "2017 Ford F-350 Super Duty"
+  ],
+  "Ford Super Duty (4ª serie) monster truck": [
+   "Ford Super Duty (fourth generation)",
+   "2017 Ford F-250 Super Duty"
+  ],
+  "Ford Taurus (2013-2019)": [
+   "2013 Ford Taurus",
+   "Ford Taurus (sixth generation, facelift)",
+   "2016 Ford Taurus"
+  ],
+  "Ford Transit (4ª serie)": [
+   "Ford Transit (fourth generation)",
+   "2015 Ford Transit (North America)",
+   "Ford Transit (2014)"
+  ],
+  "Honda Accord (10ª serie)": [
+   "Honda Accord (tenth generation)",
+   "2018 Honda Accord"
+  ],
+  "Honda CRX (1ª serie)": [
+   "Honda CR-X (first generation)",
+   "1984 Honda CRX",
+   "1985 Honda CRX"
+  ],
+  "Honda Civic Type R (FK8)": [
+   "Honda Civic Type R (FK8)"
+  ],
+  "Jeep Scrambler (CJ-8)": [
+   "Jeep CJ-8",
+   "Jeep CJ-8 Scrambler"
+  ],
+  "Lexus GS 300 (1ª serie)": [
+   "Lexus GS (S140)",
+   "Lexus GS 300 (first generation)",
+   "1993 Lexus GS 300"
+  ],
+  "Lincoln Continental (1965)": [
+   "1965 Lincoln Continental",
+   "1964 Lincoln Continental"
+  ],
+  "Mercedes-Benz Sprinter (2ª serie)": [
+   "Mercedes-Benz Sprinter (W906)",
+   "Mercedes-Benz Sprinter (NCV3)"
+  ],
+  "Mercury Comet (1960-61)": [
+   "1960 Mercury Comet",
+   "1961 Mercury Comet"
+  ],
+  "Mercury Eight (1949)": [
+   "1949 Mercury Eight",
+   "1949 Mercury",
+   "1950 Mercury Eight"
+  ],
+  "Mitsubishi Eclipse (2ª serie) / Eagle Talon": [
+   "Mitsubishi Eclipse (second generation)",
+   "1997 Mitsubishi Eclipse",
+   "1995 Mitsubishi Eclipse"
+  ],
+  "Ram 1500 (DT)": [
+   "Ram 1500 (DT)"
+  ],
+  "Ram 3500": [
+   "Ram 3500 (2019)",
+   "Ram 3500 (fifth generation)",
+   "Ram 3500"
+  ],
+  "Toyota AE86 (Corolla Levin)": [
+   "Toyota Corolla Levin (AE86)",
+   "Toyota AE86"
+  ],
+  "Toyota RAV4 (5ª serie)": [
+   "Toyota RAV4 (XA50)"
+  ],
+  "Toyota Sienna (XL40)": [
+   "Toyota Sienna (XL40)"
+  ],
+  "Yamaha YZF-R1 (2022)": [
+   "Yamaha YZF-R1 (2020)",
+   "Yamaha YZF-R1 (2015)"
+  ],
+  "Ford Super Duty (cassone)": [
+   "Ford Super Duty (fourth generation)"
+  ],
+  "Ford Coupé (1932)": [
+   "1932 Ford Model 18",
+   "1932 Ford coupes",
+   "1932 Ford"
+  ]
  }
 }

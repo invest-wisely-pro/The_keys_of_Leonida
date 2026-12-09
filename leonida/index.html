@@ -69,7 +69,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .kbox{margin-top:12px}.sfbox.kbox{border-top-color:var(--c)}.kbox .sfcount em{background:var(--c)}.kbox .sfstep b,.kbox .sfseg button[aria-pressed=true]{background:var(--c);color:#fff}.kbox .sfseg button[aria-pressed=true] small{color:#fff}.kbox .sfz em{background:var(--c)}.kbox .sfz.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}.kbox .sfqb.op{border-color:var(--c)}.kbox .sfq[aria-expanded=true] i{color:var(--c)}
 .zbox{margin:0 0 12px}.zq{display:flex;flex-wrap:wrap;gap:6px}.zq button{display:flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;border-radius:999px;border:2px solid var(--line);background:none;color:inherit;cursor:pointer;font:600 14px system-ui,sans-serif}.zq small{color:var(--mute);font-weight:500}.zq button[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent)}.sfz:disabled{opacity:.45;cursor:default}
 .foto{margin:10px 0 4px}
-.real{margin:2px 0 10px}.real p small{color:var(--mute);font-size:12.5px}.real{margin:10px 0}.real .foto img{aspect-ratio:2/1;max-height:140px;object-fit:cover}.fotob{display:block;width:100%;padding:0;border:0;border-radius:10px;overflow:hidden;background:var(--soft);cursor:zoom-in}.foto img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}.foto figcaption{margin-top:4px;font-size:12.5px;color:var(--mute);line-height:1.35}.pp .foto{margin:6px 0 8px}.pp .foto img{aspect-ratio:2/1;max-height:130px}.foto figcaption strong{font:600 12.5px system-ui,sans-serif;color:var(--ink)}
+.real{margin:2px 0 10px}.real p small{color:var(--mute);font-size:12.5px}.gio{margin:10px 0}.gio .foto img{aspect-ratio:16/9;max-height:170px;object-fit:cover}
+.real{margin:10px 0}.real .foto img{aspect-ratio:2/1;max-height:140px;object-fit:cover}.fotob{display:block;width:100%;padding:0;border:0;border-radius:10px;overflow:hidden;background:var(--soft);cursor:zoom-in}.foto img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}.foto figcaption{margin-top:4px;font-size:12.5px;color:var(--mute);line-height:1.35}.pp .foto{margin:6px 0 8px}.pp .foto img{aspect-ratio:2/1;max-height:130px}.foto figcaption strong{font:600 12.5px system-ui,sans-serif;color:var(--ink)}
 #lb{position:fixed;inset:0;z-index:60;background:#000d;display:grid;place-items:center;padding:16px}#lb[hidden]{display:none}#lb figure{margin:0;max-width:min(960px,100%)}#lb img{display:block;width:100%;height:auto;border-radius:10px}#lb figcaption{color:#eee;font-size:13.5px;margin-top:8px;line-height:1.4}#lb .lbx{position:absolute;top:max(12px,env(safe-area-inset-top));right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#1d1830;font:700 20px system-ui;cursor:pointer}
 .sheet{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--panel);color:var(--ink);border-radius:18px 18px 0 0;box-shadow:0 -8px 30px #0005;max-height:58vh;max-height:58svh;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom)}.sheet[hidden]{display:none}
 .shbar{display:flex;align-items:center;gap:8px;padding:6px 10px 4px;border-bottom:1px solid var(--line)}.sheet.mini .shbar{border-bottom:0}
@@ -426,7 +427,25 @@ function ask(t,p,ok,fn){$('dlgta').hidden=true;dlgFn=fn;dlgBack=document.activeE
 function askText(t,p,ok,val,fn){ask(t,p,ok,()=>fn($('dlgta').value));const a=$('dlgta');a.hidden=false;a.value=val||'';setTimeout(()=>{a.focus();if(val)a.select()},50)}
 function closeDlg(){setTimeout(()=>{const n=$('dlgno');n.textContent='Annulla';n.onclick=null},0);$('dlg').classList.remove('on');dlgFn=null;if(dlgBack&&dlgBack.isConnected)dlgBack.focus()}
 const off=(id,k)=>{let h=7+k*131;for(const ch of id)h=(h*31+ch.charCodeAt(0))%9973;return (h%100/100-.5)*2.8};
-const pt=d=>{const f=S.fix&&S.fix[d.id];if(f)return[f[0]/MW*100,f[1]/MH*100,true];const zi=d.tags.includes('Zona indicativa'),ex=rev(d)>=3&&!zi,j=!ex&&!zi;return[d.p[0]/MW*100+(j?off(d.id,0):0),d.p[1]/MH*100+(j?off(d.id,1)*MW/MH:0),ex]};
+/* Maschera terra/mare (terra.png, 1 pixel = 4 unità del poster): lo spostamento dei punti non verificati non li porta mai in mare. */
+let TM=null,TMP=null;
+function loadTM(){if(TMP)return TMP;return TMP=new Promise(ok=>{const im=new Image();im.onload=()=>{try{const w=im.width,h=im.height,c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(im,0,0);const q=x.getImageData(0,0,w,h).data,a=new Uint8Array(w*h),L=new Uint8Array(w*h),M=new Uint8Array(w*h);for(let i=0;i<a.length;i++)a[i]=q[i*4]>127?1:0;
+ /* "sicuro" = la casella e le 4 vicine sono dello stesso tipo: così i punti spostati non finiscono sulla riva */
+ for(let j=1;j<h-1;j++)for(let i=1;i<w-1;i++){const k=j*w+i,s=a[k]+a[k-1]+a[k+1]+a[k-w]+a[k+w];L[k]=s===5?1:0;M[k]=s===0?1:0}
+ TM={w,h,a,L,M}}catch(e){TM=null}ok()};im.onerror=()=>ok();im.src='terra.png'})}
+const land=(x,y)=>{const i=Math.floor(x/4),j=Math.floor(y/4);return i<0||j<0||i>=TM.w||j>=TM.h?0:TM.a[j*TM.w+i]};
+const safe=(x,y,w)=>{const i=Math.floor(x/4),j=Math.floor(y/4);return i>=0&&j>=0&&i<TM.w&&j<TM.h&&(w?TM.L:TM.M)[j*TM.w+i]===1};
+function jit(d){const T=!!TM;if(d._jt===T)return d._j;d._jt=T;const dx=off(d.id,0)*16.5,dy=off(d.id,1)*16.5;if(!T)return d._j=[dx,dy];
+ const w=land(d.p[0],d.p[1]);
+ for(const k of[1,.75,.5,.3,.15])for(const r of[0,.6,-.6,1.2,-1.2,3.14159]){const c=Math.cos(r),s=Math.sin(r),ox=(dx*c-dy*s)*k,oy=(dx*s+dy*c)*k;if(safe(d.p[0]+ox,d.p[1]+oy,w))return d._j=[ox,oy]}
+ return d._j=[0,0]}
+/* Veicoli di terra con zona solo indicativa e centro in mare: il centro passa alla terraferma più vicina (entro 40 unità, dentro la zona). */
+function snap(d){const T=!!TM;if(d._st===T)return d._s;d._st=T;d._s=null;
+ if(T&&d.t==='c'&&!['barca','aereo','elicottero'].includes(d.v)&&!land(d.p[0],d.p[1])){const ci=Math.floor(d.p[0]/4),cj=Math.floor(d.p[1]/4);let b=null,bd=1e9;
+  for(let dj=-10;dj<=10;dj++)for(let di=-10;di<=10;di++){const i=ci+di,j=cj+dj,q=di*di+dj*dj;if(q<bd&&q<=100&&i>=0&&j>=0&&i<TM.w&&j<TM.h&&TM.L[j*TM.w+i]){bd=q;b=[i*4+2,j*4+2]}}
+  d._s=b}
+ return d._s}
+const pt=d=>{const f=S.fix&&S.fix[d.id];if(f)return[f[0]/MW*100,f[1]/MH*100,true];const zi=d.tags.includes('Zona indicativa'),ex=rev(d)>=3&&!zi,j=!ex&&!zi,o=j?jit(d):[0,0],sn=zi?snap(d):null,bx=sn?sn[0]:d.p[0],by=sn?sn[1]:d.p[1];return[(bx+o[0])/MW*100,(by+o[1])/MH*100,ex]};
 function controls(){
  $('chap').innerHTML=CH.filter(c=>!S.lock||c<=S.ch).map(c=>`<button data-c="${c}" aria-pressed="${S.ch===c}">${chName(c)}</button>`).join('')+
   (S.lock&&S.ch<6?`<button class="next" data-next="1">${S.ch===5?'Ho finito la storia':'Ho finito il cap. '+S.ch}</button>`:'');
@@ -513,6 +532,11 @@ function fotoDi(x,y,r){if(!FO||!FO.length)return null;let b=null,bd=1e9;for(cons
 /* Auto vera a cui si ispira un veicolo (dalla comunità) e sua foto libera (Wikimedia Commons). */
 let AU=null;
 function loadAU(){if(AU)return Promise.resolve(AU);return fetch('auto.json').then(r=>r.json()).then(j=>{AU={m:j.m||{},u:j.u||{},foto:j.foto||{}};return AU}).catch(()=>{AU={m:{},u:{},foto:{}};return AU})}
+/* Foto dal gioco: screenshot fatti dai giocatori del Taccuino (leonida/gioco/, elenco in gioco.json). */
+let GI=null;
+function loadGI(){if(GI)return Promise.resolve(GI);return fetch('gioco.json').then(r=>r.json()).then(j=>{GI=j.f||{};return GI}).catch(()=>{GI={};return GI})}
+function gameHtml(d){const a=GI&&GI[d.id];if(!a||!a.length)return '';
+ return '<div class="gio">'+a.map(([f,cr])=>`<figure class="foto"><button class="fotob" data-gio="${esc(f)}" data-fn="${esc(d.n)}" data-cr="${esc(cr)}" aria-label="Ingrandisci la foto dal gioco: ${esc(d.n)}"><img src="gioco/${esc(f)}" alt="${esc(d.n)} nel gioco" loading="lazy" width="480" height="290"></button><figcaption>Foto dal gioco · ${esc(cr)}</figcaption></figure>`).join('')+'</div>'}
 function realHtml(r){if(!r||!AU)return '';const[nome,f]=r,ph=AU.foto[nome];
  return `<div class="real">${ph?`<figure class="foto"><button class="fotob" data-auto="${esc(ph[0])}" data-fn="${esc(nome)}" data-cr="${esc(ph[1]+' · '+ph[2])}" aria-label="Ingrandisci la foto: ${esc(nome)}"><img src="auto/${esc(ph[0])}" alt="${esc(nome)}" loading="lazy" width="480" height="300"></button><figcaption>Foto dell'auto vera, non del gioco · ${esc(ph[1])} · ${esc(ph[2])} · Wikimedia Commons</figcaption></figure>`:''}<p><span class="lbl">Auto vera</span>Assomiglia a: <b>${esc(nome)}</b> <small>(${f===2?'almeno due fonti concordano':'una sola fonte'}; Rockstar non lo dice)</small></p></div>`}
 function fotoHtml(f,proprio){return f?`<figure class="foto"><button class="fotob" data-foto="${f[0]}" data-fn="${esc(f[3])}" aria-label="Ingrandisci la foto di ${esc(f[3])}"><img src="foto/${f[0]}.jpg" alt="${esc(f[3])}" loading="lazy" width="640" height="400"></button><figcaption>${proprio?'Foto del posto':'Foto indicativa del posto qui vicino'}: <strong>${esc(f[3])}</strong> · gtadb.org</figcaption></figure>`:''}
@@ -549,7 +573,7 @@ function card(d){const r=rev(d),c=CAT[d.t].c,mx=top(d);let h='<div class="rv">';
   if(i===3&&(d.t==='h'||d.t==='s'||d.t==='x'))h+=`<p class="rvn"><span class="lbl">Se ci torni</span>${backTxt(d)}</p>`;
   if(i===3&&d.rv)h+=`<p class="rvn"><span class="lbl">Se la vendi</span>${RV[d.rv]}</p>`;
   if(i===3&&d.vid)h+=`<p class="vid"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(d.vid)}" target="_blank" rel="noopener">Guarda il video su YouTube</a><small>Video della community: conferma il punto esatto, a volte mostra anche i codici. Attenzione ai video suggeriti accanto: possono contenere spoiler della storia.</small></p>`}
- if(d.t==='c')h+=realHtml(AU&&AU.u[d.id]);
+ if(d.t==='c')h+=gameHtml(d)+realHtml(AU&&AU.u[d.id]);
  if(r<mx){const nx=STEP[r+1];
   h+=pending[d.id]?`<div class="confirm"><span>${nx.ask}</span><button data-act="go" data-id="${d.id}">Sì, mostra</button><button data-act="no" data-id="${d.id}">Non ancora</button></div>`
    :`<div class="steps"><span class="dots" aria-label="Grado ${r+1} di ${mx+1}">${Array.from({length:mx+1},(_,i)=>`<i class="${i<=r?'on':''}"></i>`).join('')}</span><button class="g${r+1>=3?' s':''}" data-act="next" data-id="${d.id}">${nx.b}</button></div>`}
@@ -868,6 +892,7 @@ document.addEventListener('click',e=>{
  if(b.dataset.sh){if(b.dataset.sh==='x')closeSheet();else{sheetMini=!sheetMini;sheetDraw()}return}
  if(b.dataset.open){const id=b.dataset.open,d=D.find(x=>x.id===id);openSheet(id);if(d&&d.p&&map&&mk[id]){const[x,y]=pt(d);map.flyTo(LL(x*16.5,y*22.7),Math.max(map.getZoom(),S.mm==='det'&&!tilesBad?2.75:1.5),{duration:.6})}return}
  if(b.dataset.full!==undefined){fullList=b.dataset.full==='1';list();if(!fullList)$('list').scrollIntoView({behavior:'smooth',block:'start'});return}
+ if(b.dataset.gio){const o=$('lb');o.innerHTML=`<figure><img src="gioco/${esc(b.dataset.gio)}" alt="${esc(b.dataset.fn)} nel gioco"><figcaption>${esc(b.dataset.fn)} · foto dal gioco: ${esc(b.dataset.cr)}.</figcaption></figure><button class="lbx" aria-label="Chiudi la foto">×</button>`;o.hidden=false;o.querySelector('.lbx').focus();return}
  if(b.dataset.auto){const o=$('lb');o.innerHTML=`<figure><img src="auto/${esc(b.dataset.auto)}" alt="${esc(b.dataset.fn)}"><figcaption>${esc(b.dataset.fn)} · foto dell'auto vera, non del gioco: ${esc(b.dataset.cr)}, da Wikimedia Commons.</figcaption></figure><button class="lbx" aria-label="Chiudi la foto">×</button>`;o.hidden=false;o.querySelector('.lbx').focus();return}
  if(b.dataset.foto){const o=$('lb');o.innerHTML=`<figure><img src="foto/${b.dataset.foto}.jpg" alt="${esc(b.dataset.fn)}"><figcaption>${esc(b.dataset.fn)} · foto di gioco da gtadb.org, licenza CC BY 4.0. Mostra un posto vicino, non l'oggetto da trovare.</figcaption></figure><button class="lbx" aria-label="Chiudi la foto">✕</button>`;o.hidden=false;o.querySelector('.lbx').focus();return}
  if(b.id==='dlgno'){closeDlg();return}
@@ -933,7 +958,7 @@ $('conf').addEventListener('change',e=>{S.conf=e.target.checked;save();all()});
 $('valc').addEventListener('change',e=>{if(e.target.checked&&!S.val){e.target.checked=false;ask('Mostrare i valori stimati?','Nell\'ultimo grado di aiuto di ogni scheda compariranno, quando le guide sono d\'accordo, il bottino tipico di covi e casseforti e i prezzi delle auto (vendita o registrazione). Sono stime: in gioco possono cambiare. Se preferisci la sorpresa, lascia spento.','Sì, mostrali',()=>{S.val=true;save();all()});return}S.val=e.target.checked;save();all()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('lb').hidden){$('lb').hidden=true;$('lb').innerHTML='';return}if(e.key==='Escape'&&sheetId&&!$('dlg').classList.contains('on')){closeSheet();return}if(e.key==='Escape'&&$('dlg').classList.contains('on'))closeDlg()});
 async function boot(){
- initMap();loadAU().then(()=>{if(sheetId)sheetDraw()});Promise.all([loadZM(),loadFO()]).then(()=>{if(D.length)all()});
+ initMap();Promise.all([loadAU(),loadGI()]).then(()=>{if(sheetId)sheetDraw()});Promise.all([loadZM(),loadFO(),loadTM()]).then(()=>{if(D.length)all()});
  try{const r=await fetch('data.json',{cache:'no-store'});RAW=await r.text();useData(JSON.parse(RAW))}catch(e){$('list').innerHTML='<div class="empty">Non riesco a caricare i luoghi. Controlla la connessione e riapri l\'app.</div>';return}
  all();
  /* all'avvio solo le casseforti a tastierino (24 KB): i collezionabili si scaricano quando apri la loro scheda */

@@ -29,6 +29,7 @@ STATO = ROOT / 'tools' / 'auto_foto_stato.json'
 OUT = ROOT / 'leonida' / 'auto.json'
 DIR = ROOT / 'leonida' / 'auto'
 API = 'https://en.wikipedia.org/w/api.php'
+COMMONS = 'https://commons.wikimedia.org/w/api.php'
 UA = ('TaccuinoDiLeonida/1.0 (https://github.com/invest-wisely-pro/the_keys_of_leonida; '
       'guida non commerciale per GTA VI)')
 LARGO = 480
@@ -43,9 +44,9 @@ def slug(s):
     return re.sub(r'[^a-z0-9]+', '-', s).strip('-')[:60]
 
 
-def chiedi(params):
+def chiedi(params, api=API):
     params = {**params, 'format': 'json', 'formatversion': '2'}
-    req = urllib.request.Request(API + '?' + urllib.parse.urlencode(params), headers={'User-Agent': UA})
+    req = urllib.request.Request(api + '?' + urllib.parse.urlencode(params), headers={'User-Agent': UA})
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
 
@@ -88,15 +89,64 @@ def testo_semplice(h):
     return re.sub(r'\s+', ' ', t)[:80]
 
 
-def info_file(nome_file):
+def info_file(nome_file, api=API):
     j = chiedi({'action': 'query', 'titles': 'File:' + nome_file, 'prop': 'imageinfo',
-                'iiprop': 'url|extmetadata', 'iiurlwidth': LARGO})
+                'iiprop': 'url|size|extmetadata', 'iiurlwidth': LARGO}, api)
     for p in j.get('query', {}).get('pages', []):
         for ii in p.get('imageinfo', []):
             md = ii.get('extmetadata', {})
             lic = testo_semplice(md.get('LicenseShortName', {}).get('value'))
             autore = testo_semplice(md.get('Artist', {}).get('value')) or 'autore non indicato'
-            return {'url': ii.get('thumburl') or ii.get('url'), 'licenza': lic, 'autore': autore}
+            return {'url': ii.get('thumburl') or ii.get('url'), 'licenza': lic, 'autore': autore,
+                    'w': ii.get('width', 0), 'h': ii.get('height', 0)}
+    return None
+
+
+NO_FILE = re.compile(r'rear|\bback\b|heck|interior|innen|dashboard|cockpit|engine|motor\b|badge|emblem|logo|wheel|\brims?\b|detail|'
+                     r'\bseats?\b|trunk|\bboot\b|tail|lights?\b|grille|steering|gauge|brochure|advert|\bad\b|\btoy|diecast|scale model|'
+                     r'crash|wreck|damaged|rust|junk|\.svg$|\.gif$|\.tif', re.I)
+
+
+def file_dalla_categoria(cat):
+    """Sceglie in una categoria di Commons la foto migliore dell'auto (di fronte o di tre quarti)."""
+    j = chiedi({'action': 'query', 'list': 'categorymembers', 'cmtitle': 'Category:' + cat,
+                'cmtype': 'file', 'cmlimit': 60}, COMMONS)
+    files = [m['title'][5:] for m in j.get('query', {}).get('categorymembers', [])]
+    time.sleep(PAUSA)
+    if not files:                                   # a volte le foto sono nelle sottocategorie
+        j = chiedi({'action': 'query', 'list': 'categorymembers', 'cmtitle': 'Category:' + cat,
+                    'cmtype': 'subcat', 'cmlimit': 5}, COMMONS)
+        time.sleep(PAUSA)
+        for sc in j.get('query', {}).get('categorymembers', [])[:3]:
+            jj = chiedi({'action': 'query', 'list': 'categorymembers', 'cmtitle': sc['title'],
+                         'cmtype': 'file', 'cmlimit': 40}, COMMONS)
+            files += [m['title'][5:] for m in jj.get('query', {}).get('categorymembers', [])]
+            time.sleep(PAUSA)
+    def voto(f):
+        v = 0
+        if re.search(r'front|fl\b|3/4|three.quarter|vorne|avant', f, re.I):
+            v += 3
+        if re.search(r'\b(19|20)\d\d\b', f):
+            v += 1
+        return v
+    buoni = sorted((f for f in files if f.lower().endswith(('.jpg', '.jpeg')) and not NO_FILE.search(f)),
+                   key=lambda f: -voto(f))
+    for f in buoni[:6]:
+        inf = info_file(f, COMMONS)
+        time.sleep(PAUSA)
+        if not inf or not inf['url'] or not LICENZE_OK.search(inf['licenza']):
+            continue
+        if inf['w'] < 800 or not (1.15 <= inf['w'] / max(inf['h'], 1) <= 2.4):
+            continue                                # foto piccole o verticali: meglio un'altra
+        return {'voce': 'Commons: ' + cat, 'file': f, **inf}
+    return None
+
+
+def trova_da_commons(cats):
+    for c in cats:
+        r = file_dalla_categoria(c)
+        if r:
+            return r
     return None
 
 
@@ -167,13 +217,39 @@ def main():
     nuove, fallite, errori_rete = [], [], 0
     if '--senza-rete' not in sys.argv:
         for nome, wiki in sorted(src['wiki'].items()):
-            if wiki is False or (stato.get(nome, {}).get('ok') and (DIR / stato[nome]['jpg']).exists()):
+            cats = src.get('commons', {}).get(nome)
+            vecchia = stato.get(nome, {})
+            gia_ok = vecchia.get('ok') and (DIR / vecchia['jpg']).exists()
+            if wiki is not False and cats and gia_ok and not vecchia.get('voce', '').startswith('Commons:') \
+                    and vecchia.get('commons_tentativi', 0) < 3:
+                try:                                    # c'è una foto più precisa (anno o serie giusti)?
+                    r = trova_da_commons(cats)
+                    errori_rete = 0
+                    if r:
+                        jpg = slug(nome) + '.jpg'
+                        salva_jpg(scarica(r['url']), DIR / jpg)
+                        time.sleep(PAUSA)
+                        stato[nome] = {'ok': True, 'jpg': jpg, 'autore': r['autore'], 'licenza': r['licenza'],
+                                       'voce': r['voce'], 'file': r['file']}
+                        nuove.append(f'{nome} → {r["voce"]} ({r["licenza"]}) [più precisa]')
+                    else:
+                        vecchia['commons_tentativi'] = vecchia.get('commons_tentativi', 0) + 1
+                        fallite.append(f'{nome}: nessuna foto precisa su Commons, resta quella di prima')
+                except Exception as e:
+                    errori_rete += 1
+                    fallite.append(f'{nome}: errore {type(e).__name__} (Commons)')
+                    if errori_rete >= 5:
+                        print('Wikimedia non risponde: mi fermo e lascio tutto com\'era.')
+                        break
+                continue
+            if wiki is False or gia_ok:
                 continue
             v = stato.get(nome)
             if v and not v.get('ok') and v.get('wiki_provata') == wiki and v.get('tentativi', 0) >= 3:
                 continue                                   # ritenta al massimo 3 notti
             try:
-                r, perche = trova_foto(nome, wiki)
+                r = trova_da_commons(cats) if cats else None
+                r, perche = (r, '') if r else trova_foto(nome, wiki)
                 errori_rete = 0
                 if r:
                     jpg = slug(nome) + '.jpg'

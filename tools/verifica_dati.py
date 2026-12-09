@@ -166,6 +166,20 @@ def controlla_livelli(pat):
         for g in ex.get('gruppi', []):
             if pat.search(g.get('nome', '') + ' ' + g.get('nota', '')):
                 err.append(f'extra.json: parole vietate nel gruppo {g.get("nome")}')
+    gi = leggi('gioco.json')
+    if gi:
+        if not isinstance(gi.get('f'), dict):
+            err.append('gioco.json: struttura inattesa')
+        else:
+            for k, v in gi['f'].items():
+                if not (isinstance(v, list) and v and all(isinstance(x, list) and len(x) == 2 and all(isinstance(y, str) and y for y in x) for x in v)):
+                    err.append(f'gioco.json: voce non valida {k}')
+                    continue
+                for f, cr in v:
+                    if not re.fullmatch(r'[a-z0-9-]+\.jpg', f) or not (base / 'gioco' / f).exists():
+                        err.append(f'gioco.json: manca la foto {f}')
+                    if pat.search(cr):
+                        err.append(f'gioco.json: parole vietate in {k}')
     au = leggi('auto.json')
     if au:
         if not all(isinstance(au.get(k), dict) for k in ('m', 'u', 'foto')):
