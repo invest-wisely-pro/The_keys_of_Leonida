@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-08
+# Rapporto fonti – 2026-12-09
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -44,8 +44,8 @@ Pagine raggiunte: **32 su 35**
 
 ## Esito
 
-- Luoghi citati da almeno 2 guide: **300** su 329
-- Diventati confermati oggi: Torre radio sopra il negozio
+- Luoghi citati da almeno 2 guide: **299** su 329
+- Diventati confermati oggi: nessuno
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
@@ -73,7 +73,6 @@ Pagine raggiunte: **32 su 35**
 - Love Fist Shamal (punto dai dati di GTAVIMap: normale che le guide non lo citino)
 - Love Fist Youga (punto dai dati di GTAVIMap: normale che le guide non lo citino)
 - Seashell Boomazoom (punto dai dati di GTAVIMap: normale che le guide non lo citino)
-- Il cappello del cowboy (punto dai dati di GTAVIMap: normale che le guide non lo citino)
 - DriveShaft Gauntlet (punto dai dati di GTAVIMap: normale che le guide non lo citino)
 - Big Cat Furia (punto dai dati di GTAVIMap: normale che le guide non lo citino)
 - Dragon Gate Furia (punto dai dati di GTAVIMap: normale che le guide non lo citino)
@@ -89,7 +88,7 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 5755. Luoghi dell'app agganciati a un punto gtadb: 27.
+Luoghi gtadb letti: 5951. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
@@ -107,32 +106,30 @@ Luoghi gtadb letti: 5755. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 - **Ghost Cruiser** (memorial): Crossroad Park Minimall, Port Gellhorn [L615]
 - **Elven Queen Youga** (raceway): Turn 32, Gellhorn International Raceway [L1547]; Turn 28, Gellhorn International Raceway [L2693]; Turn 29, Gellhorn International Raceway [L2694]
-- **Beast Chino** (resort): Tallaloko Lakeside Resort [L5380]
+- **Beast Chino** (resort): Tallaloko Lakeside Resort, Lummox County [L5380]
 
 ## Dati di GTAVIMap (jeanropke)
 
-Punti letti: 16444. Collezionabili nell'app: 3778. Casseforti a tastierino: 345.
-Gruppi con molti meno punti di prima, lasciati com'erano: native-races.json|top_fun_drones, native-random-encounters.json|random_encounter_skunk_ape_traces
+Punti letti: 16434. Collezionabili nell'app: 3780. Casseforti a tastierino: 345.
+Gruppi con molti meno punti di prima, lasciati com'erano: native-races.json|animal_crackers, native-races.json|hit_n_run_vc, native-races.json|native_racing_venue_ambrosia_raceway, native-races.json|native_racing_venue_thrillbilly_mud_club, native-races.json|top_fun_drones, native-random-encounters.json|random_encounter_skunk_ape_traces
 
 Aggiornati da soli (livelli presi da GTAVIMap):
 
-### Collezionabili e attività nuovi (7)
+### Collezionabili e attività nuovi (4)
 
-- Meteoriti: senza nome (Port Gellhorn)
-- Meteoriti: senza nome (Mount Kalaga)
-- Meteoriti: senza nome (Ambrosia)
-- Meteoriti: senza nome (Port Gellhorn)
-- Meteoriti: senza nome (Ambrosia)
-- Meteoriti: senza nome (Ambrosia)
-- Meteoriti: senza nome (Grassrivers)
+- Gare: senza nome (Port Gellhorn)
+- Gare: senza nome (Port Gellhorn)
+- Gare: senza nome (Port Gellhorn)
+- Gare: senza nome (Port Gellhorn)
 
 ### Collezionabili spostati (0)
 
 - nessuno
 
-### Collezionabili tolti da GTAVIMap (0)
+### Collezionabili tolti da GTAVIMap (2)
 
-- nessuno
+- Gare: Gellhorn Raceway – Rallycross Loop
+- Gare: Gellhorn Raceway
 
 ### Casseforti a tastierino nuove (0)
 
@@ -160,16 +157,13 @@ Da decidere a mano (l'app non è stata toccata):
 
 - nessuno
 
-### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (4)
+### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (1)
 
-- Misc: easter_egg_bridge_fireworks
-- Misc: easter_egg_halloween_house
-- Misc: easter_egg_radio_tower_prosthetic_leg
-- Misc: easter_egg_wishing_well
+- Presidential Bunkers: native_presidential_bunkers_apartment
 
 ### Categorie nuove su GTAVIMap (1)
 
-- Kenton's Relics – 41 punti (native-kenton-relics.json)
+- Boone Speedway – 1 punti (native-races.json)
 
 ### Punti nuovi da sistemare a mano (0)
 

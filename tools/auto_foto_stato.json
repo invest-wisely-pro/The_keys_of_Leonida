@@ -17,6 +17,7 @@
  },
  "Audi A7 / RS7 (2ª serie)": {
   "autore": "Vauxford",
+  "commons_tentativi": 1,
   "file": "2018_Audi_A7_S_Line_40_TDi_S-A_2.0.jpg",
   "jpg": "audi-a7-rs7-2a-serie.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -33,6 +34,7 @@
  },
  "Audi RS5 Coupé (2018)": {
   "autore": "Alexander Migl",
+  "commons_tentativi": 1,
   "file": "Audi_A5_B10_DSC_7314.jpg",
   "jpg": "audi-rs5-coupe-2018.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -52,20 +54,20 @@
   "wiki_provata": null
  },
  "BMW M2 (F87)": {
-  "autore": "Alexander-93",
-  "file": "BMW_G87_M2_1X7A1838.jpg",
+  "autore": "Steinfeld-feld",
+  "file": "2017 BMW M2 (F22) front (white) 1.jpg",
   "jpg": "bmw-m2-f87.jpg",
   "licenza": "CC BY-SA 4.0",
   "ok": true,
-  "voce": "BMW M2"
+  "voce": "Commons: BMW M2 (F87)"
  },
  "BMW M3 (E30)": {
-  "autore": "Alexander Migl",
-  "file": "BMW_M3_Competition_(G80)_IMG_4041.jpg",
+  "autore": "Mr.choppers",
+  "file": "1988 BMW M3 in Greenpoint, front right.jpg",
   "jpg": "bmw-m3-e30.jpg",
-  "licenza": "CC BY-SA 4.0",
+  "licenza": "CC BY-SA 3.0",
   "ok": true,
-  "voce": "BMW M3"
+  "voce": "Commons: BMW M3 (E30)"
  },
  "BMW R100": {
   "autore": "JanH015",
@@ -85,6 +87,7 @@
  },
  "BMW X5 (4ª serie)": {
   "autore": "Vauxford",
+  "commons_tentativi": 1,
   "file": "2019_BMW_X5_M50d_Automatic_3.0.jpg",
   "jpg": "bmw-x5-4a-serie.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -109,6 +112,7 @@
  },
  "Bentley Continental GT (2018)": {
   "autore": "Alexandre Prevot from Nancy, France",
+  "commons_tentativi": 1,
   "file": "Bentley_Continental_GT_First_Edition_(49919050697)_(cropped)_(cropped).jpg",
   "jpg": "bentley-continental-gt-2018.jpg",
   "licenza": "CC BY-SA 2.0",
@@ -132,12 +136,12 @@
   "voce": "Brabus"
  },
  "Buick Estate Wagon (1971-76)": {
-  "autore": "CZmarlin — Christopher Ziemnowicz would appreciate a photo credit if this image ",
-  "file": "1987_Buick_Electra_Estate_a_station_wagon_at_2019_AACA_Hershey_meet_1of3.jpg",
+  "autore": "That Hartford Guy from Hartford, Connecticut, USA, cropped, levels adjusted, and",
+  "file": "1971 Buick Estate wagon front.jpg",
   "jpg": "buick-estate-wagon-1971-76.jpg",
-  "licenza": "CC BY-SA 4.0",
+  "licenza": "CC BY-SA 2.0",
   "ok": true,
-  "voce": "Buick Estate"
+  "voce": "Commons: 1971 Buick Estate Wagon"
  },
  "Buick Reatta Convertible": {
   "autore": "Mr.choppers",
@@ -149,6 +153,7 @@
  },
  "Buick Regal (6ª serie)": {
   "autore": "AJM STUDIOS",
+  "commons_tentativi": 1,
   "file": "2020_Buick_Regal_Sportback_(United_States)_front_view_(cropped).jpg",
   "jpg": "buick-regal-6a-serie.jpg",
   "licenza": "CC BY-SA 2.0",
@@ -157,6 +162,7 @@
  },
  "Buick Skylark (6ª serie)": {
   "autore": "Bejara70",
+  "commons_tentativi": 1,
   "file": "1972_Buick_Skylark_Front.jpg",
   "jpg": "buick-skylark-6a-serie.jpg",
   "licenza": "CC0",
@@ -165,6 +171,7 @@
  },
  "Cadillac CTS-V (2019)": {
   "autore": "IFCAR",
+  "commons_tentativi": 1,
   "file": "2nd_Cadillac_CTS_.jpg",
   "jpg": "cadillac-cts-v-2019.jpg",
   "licenza": "Public domain",
@@ -172,12 +179,12 @@
   "voce": "Cadillac CTS"
  },
  "Cadillac Coupe de Ville (1959)": {
-  "autore": "U.S. National Highway Traffic Safety Administration",
-  "file": "2004_Cadillac_Deville_DHS_--_NHTSA.jpg",
+  "autore": "MercurySable99",
+  "file": "1959 Cadillac Sixty-Two coupe, front left, 08-02-2024.jpg",
   "jpg": "cadillac-coupe-de-ville-1959.jpg",
-  "licenza": "Public domain",
+  "licenza": "CC BY-SA 4.0",
   "ok": true,
-  "voce": "Cadillac de Ville series"
+  "voce": "Commons: 1959 Cadillac Series 62"
  },
  "Cadillac Eldorado / Buick LeSabre": {
   "autore": "Greg Gjerdingen from Willmar, USA",
@@ -188,12 +195,12 @@
   "voce": "Cadillac Eldorado"
  },
  "Cadillac Escalade-V (2023)": {
-  "autore": "BuickCentury04",
-  "file": "2026_Cadillac_Escalade_ESV.jpg",
+  "autore": "Bull-Doser",
+  "file": "2023 Cadillac Escalade V au SIAM 2023.JPG",
   "jpg": "cadillac-escalade-v-2023.jpg",
-  "licenza": "CC BY-SA 4.0",
+  "licenza": "Public domain",
   "ok": true,
-  "voce": "Cadillac Escalade"
+  "voce": "Commons: Cadillac Escalade-V"
  },
  "Can-Am Maverick X3": {
   "ok": false,
@@ -254,12 +261,12 @@
   "voce": "Chevrolet Camaro (sixth generation)"
  },
  "Chevrolet Chevelle Malibu (1972)": {
-  "autore": "MercurySable99",
-  "file": "1970_Chevrolet_Chevelle_SS_396_Sport_Coupe,_front_left,_06-08-2024.jpg",
+  "autore": "Xnatedawgx",
+  "file": "1972 Chevrolet Chevelle Malibu, silver, front right side, Golden Super Cruise 2026-08-01.jpg",
   "jpg": "chevrolet-chevelle-malibu-1972.jpg",
   "licenza": "CC BY-SA 4.0",
   "ok": true,
-  "voce": "Chevrolet Chevelle"
+  "voce": "Commons: 1972 Chevrolet Chevelle"
  },
  "Chevrolet Corvette": {
   "autore": "Calreyn88",
@@ -310,23 +317,24 @@
   "voce": "Chevrolet Express"
  },
  "Chevrolet Express (1996-2002)": {
-  "autore": "Elise240SX",
-  "file": "2021_Chevrolet_Express_2500_WT_Cargo_in_Summit_White,_Front_Left,_05-22-2022.jpg",
+  "autore": "Carnageman",
+  "file": "1998 Chevy Explorer front.jpg",
   "jpg": "chevrolet-express-1996-2002.jpg",
-  "licenza": "CC BY-SA 4.0",
+  "licenza": "CC BY-SA 3.0",
   "ok": true,
-  "voce": "Chevrolet Express"
+  "voce": "Commons: Chevrolet Express (1996–2002)"
  },
  "Chevrolet Express 3500 ambulanza": {
-  "autore": "Elise240SX",
-  "file": "2021_Chevrolet_Express_2500_WT_Cargo_in_Summit_White,_Front_Left,_05-22-2022.jpg",
+  "autore": "Michael Gil from Toronto, ON, Canada",
+  "file": "Ambulance Toronto March 2010 (1).jpg",
   "jpg": "chevrolet-express-3500-ambulanza.jpg",
-  "licenza": "CC BY-SA 4.0",
+  "licenza": "CC BY 2.0",
   "ok": true,
-  "voce": "Chevrolet Express"
+  "voce": "Commons: Chevrolet Express ambulances"
  },
  "Chevrolet Impala (10ª serie)": {
   "autore": "Dennis Elzinga",
+  "commons_tentativi": 1,
   "file": "Chevrolet_Impala_(14373209694)_(cropped).jpg",
   "jpg": "chevrolet-impala-10a-serie.jpg",
   "licenza": "CC BY 2.0",
@@ -334,20 +342,20 @@
   "voce": "Chevrolet Impala"
  },
  "Chevrolet Impala (6ª serie)": {
-  "autore": "Dennis Elzinga",
-  "file": "Chevrolet_Impala_(14373209694)_(cropped).jpg",
+  "autore": "Lawrence Jinx",
+  "file": "1980 Chevrolet Impala (cropped).jpg",
   "jpg": "chevrolet-impala-6a-serie.jpg",
-  "licenza": "CC BY 2.0",
+  "licenza": "CC BY-SA 4.0",
   "ok": true,
-  "voce": "Chevrolet Impala"
+  "voce": "Commons: 1980 Chevrolet Impala"
  },
  "Chevrolet Impala SS (1994-96)": {
-  "autore": "Dennis Elzinga",
-  "file": "Chevrolet_Impala_(14373209694)_(cropped).jpg",
+  "autore": "Elise240SX",
+  "file": "1996 Chevrolet Impala SS in Dark Cherry Metallic, Front Right (St. Ignace 2023).jpg",
   "jpg": "chevrolet-impala-ss-1994-96.jpg",
-  "licenza": "CC BY 2.0",
+  "licenza": "CC BY-SA 4.0",
   "ok": true,
-  "voce": "Chevrolet Impala"
+  "voce": "Commons: Chevrolet Impala SS (1994–1996)"
  },
  "Chevrolet Kodiak / GMC TopKick": {
   "autore": "MobiusDaXter",
@@ -358,12 +366,12 @@
   "voce": "Chevrolet Kodiak"
  },
  "Chevrolet Malibu (4ª serie)": {
-  "autore": "© M 93",
-  "file": "Chevrolet_Malibu_LT_(IX,_Facelift)_–_f_02112024.jpg",
+  "autore": "Niels de Wit from Lunteren, The Netherlands",
+  "file": "1978 Chevrolet Malibu Classic Coupe (5634615695).jpg",
   "jpg": "chevrolet-malibu-4a-serie.jpg",
-  "licenza": "CC BY-SA 3.0 de",
+  "licenza": "CC BY 2.0",
   "ok": true,
-  "voce": "Chevrolet Malibu"
+  "voce": "Commons: 1978 Chevrolet Malibu"
  },
  "Chevrolet Nova": {
   "autore": "MercurySable99",
@@ -396,15 +404,16 @@
   "voce": "Chevrolet Suburban"
  },
  "Chevrolet Task Force 3100 (1955)": {
-  "autore": "Tony Hisgett from Birmingham, UK",
-  "file": "Old_Pick-up_Truck_(6234934912)_(cropped).jpg",
+  "autore": "dave_7 from Lethbridge, Canada",
+  "file": "1955 Chevrolet Truck (2778820491).jpg",
   "jpg": "chevrolet-task-force-3100-1955.jpg",
-  "licenza": "CC BY 2.0",
+  "licenza": "CC BY-SA 2.0",
   "ok": true,
-  "voce": "Chevrolet Task Force"
+  "voce": "Commons: Chevrolet Task Force"
  },
  "Chrysler 300 (2ª serie)": {
   "autore": "Kevauto",
+  "commons_tentativi": 1,
   "file": "2016_Chrysler_300_Limited_AWD_front_4.22.19.jpg",
   "jpg": "chrysler-300-2a-serie.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -465,6 +474,7 @@
  },
  "Dodge Durango (3ª serie)": {
   "autore": "Kevauto",
+  "commons_tentativi": 1,
   "file": "2021_Dodge_Durango_GT_(facelift),_front_6.21.22.jpg",
   "jpg": "dodge-durango-3a-serie.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -486,20 +496,20 @@
   "wiki_provata": null
  },
  "Dodge Ram Quad Cab (4ª serie)": {
-  "autore": "Steve",
-  "file": "Dodge_Ram_SRT-10_(cropped).jpg",
+  "autore": "Adam Weston",
+  "file": "2014 Ram 1500 Hemi 5.7 Front.jpg",
   "jpg": "dodge-ram-quad-cab-4a-serie.jpg",
-  "licenza": "CC BY 2.0",
+  "licenza": "CC BY-SA 4.0",
   "ok": true,
-  "voce": "Dodge Ram SRT-10"
+  "voce": "Commons: Ram 1500 (DS)"
  },
  "Dodge Ram Van (2ª serie)": {
-  "autore": "Mr.choppers",
-  "file": "1990_Dodge_Ram_350_Maxi,_front_right.jpg",
+  "autore": "Kevin Galvin",
+  "file": "FEMA - 1433 - Photograph by Kevin Galvin taken on 03-04-2001 in Washington.jpg",
   "jpg": "dodge-ram-van-2a-serie.jpg",
-  "licenza": "CC BY-SA 3.0",
+  "licenza": "Public domain",
   "ok": true,
-  "voce": "Dodge Ram Van"
+  "voce": "Commons: Dodge Ram Van"
  },
  "Dodge Viper": {
   "autore": "Patrick Corcoran",
@@ -595,6 +605,7 @@
  },
  "Ford Coupé (1932)": {
   "autore": "Lars-Göran Lindgren Sweden",
+  "commons_tentativi": 1,
   "file": "1932_Ford_Model_B_55_Standard_Tudor_Sedan_CXXXX7.jpg",
   "jpg": "ford-coupe-1932.jpg",
   "licenza": "CC BY-SA 3.0",
@@ -611,6 +622,7 @@
  },
  "Ford Crown Victoria (2ª serie)": {
   "autore": "IFCAR",
+  "commons_tentativi": 1,
   "file": "Ford_Crown_Victoria_LX.jpg",
   "jpg": "ford-crown-victoria-2a-serie.jpg",
   "licenza": "Public domain",
@@ -627,6 +639,7 @@
  },
  "Ford Econoline (2ª serie)": {
   "autore": "IFCAR",
+  "commons_tentativi": 1,
   "file": "Ford_E-Series_wagon.jpg",
   "jpg": "ford-econoline-2a-serie.jpg",
   "licenza": "Public domain",
@@ -635,6 +648,7 @@
  },
  "Ford Expedition (4ª serie)": {
   "autore": "Kevauto",
+  "commons_tentativi": 1,
   "file": "2022_Ford_Expedition_Platinum_unmarked_unit,_front_4.14.23.jpg",
   "jpg": "ford-expedition-4a-serie.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -642,15 +656,16 @@
   "voce": "Ford Expedition"
  },
  "Ford Explorer (2ª serie)": {
-  "autore": "Alexander Migl",
-  "file": "Ford_Explorer_(sixth_generation)_IMG_6063.jpg",
+  "autore": "Cutlass",
+  "file": "1998 Ford Explorer XLT 4.0L in Pacific Green Metallic, front right, 4-24-2021.jpg",
   "jpg": "ford-explorer-2a-serie.jpg",
-  "licenza": "CC BY-SA 4.0",
+  "licenza": "CC0",
   "ok": true,
-  "voce": "Ford Explorer"
+  "voce": "Commons: Ford Explorer (second generation)"
  },
  "Ford Explorer (6ª serie)": {
   "autore": "Alexander Migl",
+  "commons_tentativi": 1,
   "file": "Ford_Explorer_(sixth_generation)_IMG_6063.jpg",
   "jpg": "ford-explorer-6a-serie.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -666,15 +681,16 @@
   "voce": "Ford Explorer Sport Trac"
  },
  "Ford F-150 Raptor (2ª serie)": {
-  "autore": "Kevauto",
-  "file": "2018_Ford_F-150_XLT_Crew_Cab,_front_11.10.19.jpg",
+  "autore": "Mbajoras",
+  "file": "2010 Ford F-150 Raptor - Front View.jpg",
   "jpg": "ford-f-150-raptor-2a-serie.jpg",
-  "licenza": "CC BY-SA 4.0",
+  "licenza": "CC BY-SA 3.0",
   "ok": true,
-  "voce": "Ford F-Series"
+  "voce": "Commons: Ford F-150 Raptor"
  },
  "Ford F-350 Super Duty Dually (3ª serie)": {
   "autore": "Rjs2004isawesome",
+  "commons_tentativi": 1,
   "file": "Liberty_Public_Schools_Ford_F250,_MY2025.jpg",
   "jpg": "ford-f-350-super-duty-dually-3a-serie.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -714,15 +730,16 @@
   "voce": "Ford Mustang SVT Cobra"
  },
  "Ford Ranchero (1970)": {
-  "autore": "Tobias ToMar Maier",
-  "file": "Austrian_500_US-CAR_DAYS_2019_45.jpg",
+  "autore": "https://www.flickr.com/photos/nickmix01/",
+  "file": "Ford Ranchero GT 1970 front.jpg",
   "jpg": "ford-ranchero-1970.jpg",
-  "licenza": "CC BY-SA 3.0",
+  "licenza": "CC BY 2.0",
   "ok": true,
-  "voce": "Ford Ranchero"
+  "voce": "Commons: 1970 Ford Ranchero"
  },
  "Ford Ranger (2019-2023)": {
   "autore": "Alexander-93",
+  "commons_tentativi": 1,
   "file": "Ford_Ranger_(T6,_P703)_Wildtrak_IMG_7320.jpg",
   "jpg": "ford-ranger-2019-2023.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -731,6 +748,7 @@
  },
  "Ford Super Duty (4ª serie)": {
   "autore": "Rjs2004isawesome",
+  "commons_tentativi": 1,
   "file": "Liberty_Public_Schools_Ford_F250,_MY2025.jpg",
   "jpg": "ford-super-duty-4a-serie.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -739,6 +757,7 @@
  },
  "Ford Super Duty (4ª serie) monster truck": {
   "autore": "Rjs2004isawesome",
+  "commons_tentativi": 1,
   "file": "Liberty_Public_Schools_Ford_F250,_MY2025.jpg",
   "jpg": "ford-super-duty-4a-serie-monster-truck.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -747,6 +766,7 @@
  },
  "Ford Super Duty (cassone)": {
   "autore": "Rjs2004isawesome",
+  "commons_tentativi": 1,
   "file": "Liberty_Public_Schools_Ford_F250,_MY2025.jpg",
   "jpg": "ford-super-duty-cassone.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -755,6 +775,7 @@
  },
  "Ford Taurus (2013-2019)": {
   "autore": "IFCAR",
+  "commons_tentativi": 1,
   "file": "2010_Ford_Taurus_Limited_2_--_10-31-2009.jpg",
   "jpg": "ford-taurus-2013-2019.jpg",
   "licenza": "Public domain",
@@ -763,6 +784,7 @@
  },
  "Ford Transit (4ª serie)": {
   "autore": "Vauxford",
+  "commons_tentativi": 1,
   "file": "2016_Ford_Transit_350_2.2.jpg",
   "jpg": "ford-transit-4a-serie.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -809,6 +831,7 @@
  },
  "Honda Accord (10ª serie)": {
   "autore": "MercurySable99",
+  "commons_tentativi": 1,
   "file": "2023_Honda_Accord_LX,_front_left,_07-13-2023.jpg",
   "jpg": "honda-accord-10a-serie.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -825,6 +848,7 @@
  },
  "Honda CRX (1ª serie)": {
   "autore": "韋駄天狗",
+  "commons_tentativi": 1,
   "file": "Honda_CR-X_1987.jpg",
   "jpg": "honda-crx-1a-serie.jpg",
   "licenza": "CC BY-SA 3.0",
@@ -833,6 +857,7 @@
  },
  "Honda Civic Type R (FK8)": {
   "autore": "MercurySable99",
+  "commons_tentativi": 1,
   "file": "2024_Honda_Civic_Type_R,_front_right,_06-15-2024.jpg",
   "jpg": "honda-civic-type-r-fk8.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -904,12 +929,12 @@
   "voce": "Jaguar XE"
  },
  "Jeep Scrambler (CJ-8)": {
-  "autore": "David Berry from Rohnert Park CA, USA",
-  "file": "1945-49_Willys_CJ-2A_(8516773565).jpg",
+  "autore": "Mr.choppers",
+  "file": "Jeep CJ-8 Scrambler, front right.jpg",
   "jpg": "jeep-scrambler-cj-8.jpg",
-  "licenza": "CC BY 2.0",
+  "licenza": "CC BY-SA 3.0",
   "ok": true,
-  "voce": "Jeep CJ"
+  "voce": "Commons: Jeep CJ-8"
  },
  "Jeep Wrangler": {
   "autore": "Vauxford",
@@ -972,12 +997,12 @@
   "voce": "Learjet 45"
  },
  "Lexus GS 300 (1ª serie)": {
-  "autore": "Lexus_GS_450h_F_Sport_(IV)_–_Frontansicht,_17._Juni_2012,_Düsseldorf.jpg: M 93 d",
-  "file": "Lexus_GS_450h_F_Sport_–_Frontansicht,_17._Juni_2012,_Düsseldorf.jpg",
+  "autore": "Rutger van der Maar",
+  "file": "Lexus GS 300 front.jpg",
   "jpg": "lexus-gs-300-1a-serie.jpg",
-  "licenza": "CC BY-SA 3.0 de",
+  "licenza": "CC BY 2.0",
   "ok": true,
-  "voce": "Lexus GS"
+  "voce": "Commons: Lexus GS (S140)"
  },
  "Lexus RC F": {
   "autore": "Vauxford",
@@ -988,12 +1013,12 @@
   "voce": "Lexus RC"
  },
  "Lincoln Continental (1965)": {
-  "autore": "Kevauto",
-  "file": "2019_Lincoln_Continental_\"Select\",_front_10.29.19.jpg",
+  "autore": "FaceMePLS from The Hague, The Netherlands",
+  "file": "Lincoln Continental (1965) - Flickr - FaceMePLS.jpg",
   "jpg": "lincoln-continental-1965.jpg",
-  "licenza": "CC BY-SA 4.0",
+  "licenza": "CC BY 2.0",
   "ok": true,
-  "voce": "Lincoln Continental"
+  "voce": "Commons: 1965 Lincoln Continental"
  },
  "Lincoln Mark VIII": {
   "autore": "Mr.choppers",
@@ -1045,6 +1070,7 @@
  },
  "Mercedes-Benz Sprinter (2ª serie)": {
   "autore": "Vauxford",
+  "commons_tentativi": 1,
   "file": "2019_Mercedes-Benz_Sprinter_314_CDi_2.1.jpg",
   "jpg": "mercedes-benz-sprinter-2a-serie.jpg",
   "licenza": "CC BY-SA 4.0",
@@ -1053,6 +1079,7 @@
  },
  "Mercury Comet (1960-61)": {
   "autore": "Sicnag",
+  "commons_tentativi": 1,
   "file": "1964_Mercury_Comet_Caliente_Coupe_(9321170381).jpg",
   "jpg": "mercury-comet-1960-61.jpg",
   "licenza": "CC BY 2.0",
@@ -1061,6 +1088,7 @@
  },
  "Mercury Eight (1949)": {
   "autore": "Michael Spiller from Bradford, UK",
+  "commons_tentativi": 1,
   "file": "Green_1939_Ford_Mercury_(cropped).jpg",
   "jpg": "mercury-eight-1949.jpg",
   "licenza": "CC BY-SA 2.0",
@@ -1077,6 +1105,7 @@
  },
  "Mitsubishi Eclipse (2ª serie) / Eagle Talon": {
   "autore": "IFCAR",
+  "commons_tentativi": 1,
   "file": "Mitsubishi_Eclipse_--_09-08-2009.jpg",
   "jpg": "mitsubishi-eclipse-2a-serie-eagle-talon.jpg",
   "licenza": "Public domain",
@@ -1202,20 +1231,20 @@
   "wiki_provata": "Pride Mobility"
  },
  "Ram 1500 (DT)": {
-  "autore": "MercurySable99",
-  "file": "2017_Ram_1500_Express_Crew_Cab,_front_left,_09-02-2022.jpg",
+  "autore": "Kevauto",
+  "file": "2019 Ram 1500 Bighorn, front 3.11.20.jpg",
   "jpg": "ram-1500-dt.jpg",
   "licenza": "CC BY-SA 4.0",
   "ok": true,
-  "voce": "Ram pickup"
+  "voce": "Commons: Ram 1500 (DT)"
  },
  "Ram 3500": {
   "autore": "MercurySable99",
-  "file": "2017_Ram_1500_Express_Crew_Cab,_front_left,_09-02-2022.jpg",
+  "file": "2018 Ram 3500 Laramie Crew Cab 4x4 with 8' Box, front left, 12-08-2022.jpg",
   "jpg": "ram-3500.jpg",
   "licenza": "CC BY-SA 4.0",
   "ok": true,
-  "voce": "Ram pickup"
+  "voce": "Commons: Ram 3500"
  },
  "Range Rover (L460)": {
   "autore": "Vauxford",
@@ -1309,6 +1338,7 @@
  },
  "Toyota AE86 (Corolla Levin)": {
   "autore": "TTTNIS",
+  "commons_tentativi": 1,
   "file": "1983_Toyota_Corolla_Levin.jpg",
   "jpg": "toyota-ae86-corolla-levin.jpg",
   "licenza": "Public domain",
@@ -1324,20 +1354,20 @@
   "voce": "Toyota Hilux"
  },
  "Toyota RAV4 (5ª serie)": {
-  "autore": "Mr.choppers",
-  "file": "2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof,_front_left.jpg",
+  "autore": "Elise240SX",
+  "file": "2015 Peterbilt 388 car hauler in Black, Front Left, 09-26-2022.jpg",
   "jpg": "toyota-rav4-5a-serie.jpg",
   "licenza": "CC BY-SA 4.0",
   "ok": true,
-  "voce": "Toyota RAV4"
+  "voce": "Commons: Toyota RAV4 (XA50)"
  },
  "Toyota Sienna (XL40)": {
-  "autore": "Kevauto",
-  "file": "2021_Toyota_Sienna_XLE_Hybrid,_front_12.21.21.jpg",
+  "autore": "YikyuenG",
+  "file": "Guangqi Robotaxi Sienna Front Right side,.jpg",
   "jpg": "toyota-sienna-xl40.jpg",
   "licenza": "CC BY-SA 4.0",
   "ok": true,
-  "voce": "Toyota Sienna"
+  "voce": "Commons: Toyota Sienna (XL40)"
  },
  "Vespa GTS": {
   "autore": "AVMOTO",
@@ -1379,6 +1409,7 @@
  },
  "Yamaha YZF-R1 (2022)": {
   "autore": "Rainmaker47",
+  "commons_tentativi": 1,
   "file": "2015_Yamaha_YZF-R1_crop.JPG",
   "jpg": "yamaha-yzf-r1-2022.jpg",
   "licenza": "CC BY-SA 4.0",

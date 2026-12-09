@@ -2391,7 +2391,7 @@
     "parlor apartments"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 10,
     "conferme": {}
    },
    "uv": [
@@ -5714,7 +5714,7 @@
    "rv": "si",
    "jr": "native_vehicle_6538fd3aeae336d0",
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -6093,7 +6093,7 @@
    "rv": "si",
    "jr": "native_vehicle_6da2af05ad316010",
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -6489,7 +6489,7 @@
    "rv": "si",
    "jr": "native_vehicle_5cfb40d75335507b",
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -6547,7 +6547,7 @@
    ],
    "rv": "si",
    "auto": {
-    "menzioni": 4,
+    "menzioni": 5,
     "conferme": {}
    }
   },
@@ -6602,7 +6602,7 @@
    "v": "furgone",
    "rv": "si",
    "auto": {
-    "menzioni": 4,
+    "menzioni": 5,
     "conferme": {}
    }
   },
@@ -6832,7 +6832,7 @@
    ],
    "rv": "si",
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -6889,7 +6889,7 @@
    "rv": "si",
    "jr": "native_vehicle_f6f3e5fbb1517787",
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -8954,7 +8954,7 @@
    "rv": "si",
    "jr": "native_vehicle_374b9c21ff7f8d10",
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -9381,7 +9381,7 @@
    "rt": "Il fucile e la carta li prendi una volta: dopo restano tuoi e non serve tornarci.",
    "jr": "native_vice_city_portal_tower",
    "auto": {
-    "menzioni": 2,
+    "menzioni": 1,
     "conferme": {}
    }
   },
@@ -10076,7 +10076,7 @@
    "jr": "native_arthur_morgan_hat_yard_sale",
    "rt": "Una volta comprato il cappello è tuo: non serve tornarci.",
    "auto": {
-    "menzioni": 0,
+    "menzioni": 1,
     "conferme": {}
    }
   },
@@ -10119,7 +10119,7 @@
     ]
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -10490,6 +10490,6 @@
    }
   }
  ],
- "verificato": "2026-12-08",
+ "verificato": "2026-12-09",
  "fonti_raggiunte": 32
 }
