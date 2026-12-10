@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-09
+# Rapporto fonti – 2026-12-10
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -110,26 +110,23 @@ Luoghi gtadb letti: 5951. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ## Dati di GTAVIMap (jeanropke)
 
-Punti letti: 16434. Collezionabili nell'app: 3780. Casseforti a tastierino: 345.
-Gruppi con molti meno punti di prima, lasciati com'erano: native-races.json|animal_crackers, native-races.json|hit_n_run_vc, native-races.json|native_racing_venue_ambrosia_raceway, native-races.json|native_racing_venue_thrillbilly_mud_club, native-races.json|top_fun_drones, native-random-encounters.json|random_encounter_skunk_ape_traces
+Punti letti: 16429. Collezionabili nell'app: 3781. Casseforti a tastierino: 345.
+Gruppi con molti meno punti di prima, lasciati com'erano: native-races.json|animal_crackers, native-races.json|hit_n_run_vc, native-races.json|native_racing_venue_ambrosia_raceway, native-races.json|native_racing_venue_thrillbilly_mud_club, native-races.json|top_fun_drones, native-random-encounters.json|random_encounter_skunk_ape_traces, native-shop-regions.json|native_region_pawn_shops
 
 Aggiornati da soli (livelli presi da GTAVIMap):
 
-### Collezionabili e attività nuovi (4)
+### Collezionabili e attività nuovi (2)
 
-- Gare: senza nome (Port Gellhorn)
-- Gare: senza nome (Port Gellhorn)
-- Gare: senza nome (Port Gellhorn)
-- Gare: senza nome (Port Gellhorn)
+- Banche: senza nome (Port Gellhorn)
+- Banche: senza nome (Ambrosia)
 
 ### Collezionabili spostati (0)
 
 - nessuno
 
-### Collezionabili tolti da GTAVIMap (2)
+### Collezionabili tolti da GTAVIMap (1)
 
-- Gare: Gellhorn Raceway – Rallycross Loop
-- Gare: Gellhorn Raceway
+- Banche: Sinfrontera National Bank
 
 ### Casseforti a tastierino nuove (0)
 
@@ -157,13 +154,19 @@ Da decidere a mano (l'app non è stata toccata):
 
 - nessuno
 
-### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (1)
+### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (0)
 
-- Presidential Bunkers: native_presidential_bunkers_apartment
+- nessuno
 
-### Categorie nuove su GTAVIMap (1)
+### Categorie nuove su GTAVIMap (7)
 
-- Boone Speedway – 1 punti (native-races.json)
+- (nome con parole vietate) – 1 punti (native-transport-garages.json)
+- (nome con parole vietate) – 1 punti (native-transport-garages.json)
+- dunk dropoff – 1 punti (native-transport-garages.json)
+- (nome con parole vietate) – 1 punti (native-transport-garages.json)
+- (nome con parole vietate) – 1 punti (native-transport-garages.json)
+- tyrone dropoff – 1 punti (native-transport-garages.json)
+- (nome con parole vietate) – 1 punti (native-transport-garages.json)
 
 ### Punti nuovi da sistemare a mano (0)
 

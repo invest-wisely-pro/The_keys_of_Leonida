@@ -1919,7 +1919,7 @@
     "carter mining boathouse"
    ],
    "auto": {
-    "menzioni": 11,
+    "menzioni": 12,
     "conferme": {}
    },
    "uv": [],
@@ -2391,7 +2391,7 @@
     "parlor apartments"
    ],
    "auto": {
-    "menzioni": 10,
+    "menzioni": 9,
     "conferme": {}
    },
    "uv": [
@@ -2749,7 +2749,7 @@
     "leonida carrier warehouse"
    ],
    "auto": {
-    "menzioni": 23,
+    "menzioni": 24,
     "conferme": {
      "9256": 13
     }
@@ -3471,7 +3471,7 @@
    "v": "super",
    "rv": "si",
    "auto": {
-    "menzioni": 13,
+    "menzioni": 15,
     "conferme": {}
    }
   },
@@ -7549,7 +7549,7 @@
    "rv": "si",
    "jr": "native_vehicle_66c6a5d1817d8923",
    "auto": {
-    "menzioni": 4,
+    "menzioni": 5,
     "conferme": {}
    }
   },
@@ -10490,6 +10490,6 @@
    }
   }
  ],
- "verificato": "2026-12-09",
+ "verificato": "2026-12-10",
  "fonti_raggiunte": 32
 }
