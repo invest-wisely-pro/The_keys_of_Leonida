@@ -1,8 +1,8 @@
-# Rapporto fonti – 2026-12-10
+# Rapporto fonti – 2026-12-11
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
-Pagine raggiunte: **32 su 35**
+Pagine raggiunte: **31 su 35**
 
 | Fonte | Stato |
 |---|---|
@@ -40,11 +40,11 @@ Pagine raggiunte: **32 su 35**
 | Metaforge codici | raggiunta |
 | AllThings (veicoli unici) | raggiunta |
 | Gameta (veicoli unici) | raggiunta |
-| GTA6Info (veicoli unici) | raggiunta |
+| GTA6Info (veicoli unici) | non raggiunta (HTTPError) |
 
 ## Esito
 
-- Luoghi citati da almeno 2 guide: **299** su 329
+- Luoghi citati da almeno 2 guide: **297** su 329
 - Diventati confermati oggi: nessuno
 - Codici tornati confermati: nessuno
 
@@ -88,7 +88,7 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 5951. Luoghi dell'app agganciati a un punto gtadb: 27.
+Luoghi gtadb letti: 6177. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
@@ -115,18 +115,17 @@ Gruppi con molti meno punti di prima, lasciati com'erano: native-races.json|anim
 
 Aggiornati da soli (livelli presi da GTAVIMap):
 
-### Collezionabili e attività nuovi (2)
+### Collezionabili e attività nuovi (0)
 
-- Banche: senza nome (Port Gellhorn)
-- Banche: senza nome (Ambrosia)
+- nessuno
 
 ### Collezionabili spostati (0)
 
 - nessuno
 
-### Collezionabili tolti da GTAVIMap (1)
+### Collezionabili tolti da GTAVIMap (0)
 
-- Banche: Sinfrontera National Bank
+- nessuno
 
 ### Casseforti a tastierino nuove (0)
 
@@ -158,15 +157,9 @@ Da decidere a mano (l'app non è stata toccata):
 
 - nessuno
 
-### Categorie nuove su GTAVIMap (7)
+### Categorie nuove su GTAVIMap (0)
 
-- (nome con parole vietate) – 1 punti (native-transport-garages.json)
-- (nome con parole vietate) – 1 punti (native-transport-garages.json)
-- dunk dropoff – 1 punti (native-transport-garages.json)
-- (nome con parole vietate) – 1 punti (native-transport-garages.json)
-- (nome con parole vietate) – 1 punti (native-transport-garages.json)
-- tyrone dropoff – 1 punti (native-transport-garages.json)
-- (nome con parole vietate) – 1 punti (native-transport-garages.json)
+- nessuno
 
 ### Punti nuovi da sistemare a mano (0)
 
