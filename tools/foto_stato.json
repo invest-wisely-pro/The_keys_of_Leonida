@@ -2886,6 +2886,7 @@
 "L4824": "senza nome",
 "L4825": "senza nome",
 "L4826": "ok",
+"L4833": "ok",
 "L4941": "ok",
 "L4942": "ok",
 "L4943": "ok",
@@ -2896,6 +2897,11 @@
 "L5111": "ok",
 "L5113": "ok",
 "L5114": "volto",
+"L5157": "ok",
+"L5161": "ok",
+"L5189": "ok",
+"L5190": "ok",
+"L5203": "ok",
 "L5220": "ok",
 "L5221": "senza nome",
 "L5224": "ok",
@@ -3062,7 +3068,9 @@
 "L6236": "senza nome",
 "L6237": "senza nome",
 "L6243": "senza nome",
-"L6244": "senza nome"
+"L6244": "senza nome",
+"L6283": "ok",
+"L6354": "senza nome"
 },
 "esclusi_a_mano": [
 "L1303",

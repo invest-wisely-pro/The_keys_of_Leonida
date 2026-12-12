@@ -1,8 +1,8 @@
-# Rapporto fonti – 2026-12-11
+# Rapporto fonti – 2026-12-12
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
-Pagine raggiunte: **31 su 35**
+Pagine raggiunte: **32 su 35**
 
 | Fonte | Stato |
 |---|---|
@@ -40,12 +40,12 @@ Pagine raggiunte: **31 su 35**
 | Metaforge codici | raggiunta |
 | AllThings (veicoli unici) | raggiunta |
 | Gameta (veicoli unici) | raggiunta |
-| GTA6Info (veicoli unici) | non raggiunta (HTTPError) |
+| GTA6Info (veicoli unici) | raggiunta |
 
 ## Esito
 
-- Luoghi citati da almeno 2 guide: **297** su 329
-- Diventati confermati oggi: nessuno
+- Luoghi citati da almeno 2 guide: **299** su 329
+- Diventati confermati oggi: Piantagione nel nord, Aliante impigliato nell'albero
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
@@ -88,11 +88,11 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 6177. Luoghi dell'app agganciati a un punto gtadb: 27.
+Luoghi gtadb letti: 6279. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
-- nessuno
+- Avalanche Supervolito: [1120, 1310] → [1117, 1312] (Neo Paloma Apartments, Tequesta, Vice City)
 
 ### Punti gtadb spariti (controllare a mano)
 
