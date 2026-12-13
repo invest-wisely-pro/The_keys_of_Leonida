@@ -1558,7 +1558,7 @@
    "auto": {
     "menzioni": 21,
     "conferme": {
-     "6769": 16
+     "6769": 18
     }
    },
    "val": [
@@ -1595,7 +1595,7 @@
     "manatee motel"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {}
    },
    "uv": [
@@ -1633,7 +1633,7 @@
    "auto": {
     "menzioni": 21,
     "conferme": {
-     "0300": 15
+     "0300": 17
     }
    },
    "val": [
@@ -1683,9 +1683,9 @@
     "brooks boatworks"
    ],
    "auto": {
-    "menzioni": 23,
+    "menzioni": 22,
     "conferme": {
-     "6823": 16
+     "6823": 17
     }
    },
    "uv": [
@@ -1725,7 +1725,7 @@
    "auto": {
     "menzioni": 27,
     "conferme": {
-     "6969": 16
+     "6969": 18
     }
    },
    "uv": [
@@ -1955,7 +1955,7 @@
    "auto": {
     "menzioni": 22,
     "conferme": {
-     "7777": 17
+     "7777": 19
     }
    },
    "uv": [
@@ -2028,7 +2028,7 @@
    "auto": {
     "menzioni": 17,
     "conferme": {
-     "1886": 10
+     "1886": 12
     }
    },
    "uv": [
@@ -2068,7 +2068,7 @@
    "auto": {
     "menzioni": 20,
     "conferme": {
-     "1819": 10
+     "1819": 12
     }
    },
    "uv": [
@@ -2107,9 +2107,9 @@
     "farm fix"
    ],
    "auto": {
-    "menzioni": 22,
+    "menzioni": 23,
     "conferme": {
-     "2121": 15
+     "2121": 17
     }
    },
    "uv": [
@@ -2150,7 +2150,7 @@
    "auto": {
     "menzioni": 23,
     "conferme": {
-     "1982": 13
+     "1982": 15
     }
    },
    "uv": [
@@ -2323,7 +2323,7 @@
    "auto": {
     "menzioni": 21,
     "conferme": {
-     "4124": 15
+     "4124": 16
     }
    },
    "uv": [],
@@ -2360,7 +2360,7 @@
    "auto": {
     "menzioni": 24,
     "conferme": {
-     "4444": 17
+     "4444": 19
     }
    },
    "uv": [
@@ -2491,7 +2491,7 @@
    "auto": {
     "menzioni": 23,
     "conferme": {
-     "1965": 14
+     "1965": 16
     }
    },
    "val": [
@@ -2577,7 +2577,7 @@
    "auto": {
     "menzioni": 18,
     "conferme": {
-     "1122": 12
+     "1122": 14
     }
    },
    "uv": [
@@ -2751,7 +2751,7 @@
    "auto": {
     "menzioni": 23,
     "conferme": {
-     "9256": 13
+     "9256": 15
     }
    },
    "uv": [
@@ -2827,7 +2827,7 @@
    "auto": {
     "menzioni": 23,
     "conferme": {
-     "5800": 12
+     "5800": 14
     }
    },
    "uv": [
@@ -3028,10 +3028,10 @@
     "black eagle"
    ],
    "auto": {
-    "menzioni": 12,
+    "menzioni": 13,
     "conferme": {
      "789987": 11,
-     "031462": 10
+     "031462": 11
     }
    },
    "uv": [
@@ -3069,9 +3069,9 @@
     "marbelle hotel"
    ],
    "auto": {
-    "menzioni": 12,
+    "menzioni": 13,
     "conferme": {
-     "955214": 12
+     "955214": 13
     }
    },
    "lm": [
@@ -3112,9 +3112,9 @@
     "abandoned laundry"
    ],
    "auto": {
-    "menzioni": 10,
+    "menzioni": 11,
     "conferme": {
-     "62412": 10
+     "62412": 11
     }
    },
    "jr": "native_safe_2047a881a2e91afa"
@@ -3194,11 +3194,11 @@
     "president's bunker"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 10,
     "conferme": {
-     "010317": 8,
-     "2975": 5,
-     "085355": 5
+     "010317": 9,
+     "2975": 7,
+     "085355": 6
     }
    },
    "uv": [
@@ -3253,9 +3253,9 @@
     "underwater facility"
    ],
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {
-     "80085": 3
+     "80085": 4
     }
    },
    "jr": "native_safe_76b33dcd8119e419"
@@ -3325,9 +3325,9 @@
     "hole in the roof"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 9,
     "conferme": {
-     "23554": 5
+     "23554": 6
     }
    },
    "jr": "native_safe_5b827637e81ee3d9"
@@ -3361,7 +3361,7 @@
     "shipwreck safe"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {
      "4242": 4
     }
@@ -3431,9 +3431,9 @@
     "country club"
    ],
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {
-     "1818": 4
+     "1818": 5
     }
    },
    "val": [
@@ -3471,7 +3471,7 @@
    "v": "super",
    "rv": "si",
    "auto": {
-    "menzioni": 15,
+    "menzioni": 16,
     "conferme": {}
    }
   },
@@ -3509,9 +3509,9 @@
    "v": "super",
    "rv": "premio",
    "auto": {
-    "menzioni": 9,
+    "menzioni": 10,
     "conferme": {
-     "1010": 9
+     "1010": 10
     }
    }
   },
@@ -6956,8 +6956,8 @@
    "n": "Flower Powered Rancher",
    "a": "Mount Kalaga",
    "p": [
-    901,
-    495
+    903,
+    494
    ],
    "ch": null,
    "tags": [
@@ -7081,7 +7081,7 @@
    "a": "VCIA",
    "p": [
     944,
-    1237
+    1235
    ],
    "ch": null,
    "tags": [
@@ -10490,6 +10490,6 @@
    }
   }
  ],
- "verificato": "2026-12-12",
+ "verificato": "2026-12-13",
  "fonti_raggiunte": 32
 }

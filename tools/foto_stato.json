@@ -2802,6 +2802,7 @@
 "L4456": "ok",
 "L4457": "ok",
 "L4458": "senza nome",
+"L4481": "senza nome",
 "L4482": "ok",
 "L4484": "volto",
 "L4485": "ok",
@@ -3070,7 +3071,13 @@
 "L6243": "senza nome",
 "L6244": "senza nome",
 "L6283": "ok",
-"L6354": "senza nome"
+"L6354": "senza nome",
+"L6384": "ok",
+"L6385": "ok",
+"L6386": "ok",
+"L6387": "ok",
+"L6388": "ok",
+"L6389": "ok"
 },
 "esclusi_a_mano": [
 "L1303",

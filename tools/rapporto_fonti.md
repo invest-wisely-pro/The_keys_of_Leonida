@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-12
+# Rapporto fonti – 2026-12-13
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -45,7 +45,7 @@ Pagine raggiunte: **32 su 35**
 ## Esito
 
 - Luoghi citati da almeno 2 guide: **299** su 329
-- Diventati confermati oggi: Piantagione nel nord, Aliante impigliato nell'albero
+- Diventati confermati oggi: nessuno
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
@@ -84,15 +84,18 @@ Pagine raggiunte: **32 su 35**
 Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo nell'app senza controllo.
 
 - "waxman island" → codici 2404 · 2 guide
+- "waning sands" → codici 3718, 1282, 2407 · 2 guide
+- "dalton island" → codici 02605 · 2 guide
 - "w h" → codici 1200, 1600 · 2 guide
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 6279. Luoghi dell'app agganciati a un punto gtadb: 27.
+Luoghi gtadb letti: 6441. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
-- Avalanche Supervolito: [1120, 1310] → [1117, 1312] (Neo Paloma Apartments, Tequesta, Vice City)
+- Flower Powered Rancher: [901, 495] → [903, 494] (Kalaga Reservoir, Lummox County)
+- Booty Bang Nimbus: [944, 1237] → [944, 1235] (Autograph Aviation Hangar 1, Vice City International Airport)
 
 ### Punti gtadb spariti (controllare a mano)
 
@@ -104,20 +107,60 @@ Luoghi gtadb letti: 6279. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ### Proposte per rendere precisa una "zona indicativa" (da controllare a mano)
 
-- **Ghost Cruiser** (memorial): Crossroad Park Minimall, Port Gellhorn [L615]
+- **Ghost Cruiser** (memorial): Avery Pawn, Crossroads Park Minimall, I-404, Port Gellhorn [L1104]; Happy Nails, Crossroads Park Minimall, I-404, Port Gellhorn [L1105]; Uncle Jack's Liquor, Crossroads Park Minimall, I-404, Port Gellhorn [L313]
 - **Elven Queen Youga** (raceway): Turn 32, Gellhorn International Raceway [L1547]; Turn 28, Gellhorn International Raceway [L2693]; Turn 29, Gellhorn International Raceway [L2694]
 - **Beast Chino** (resort): Tallaloko Lakeside Resort, Lummox County [L5380]
 
 ## Dati di GTAVIMap (jeanropke)
 
-Punti letti: 16429. Collezionabili nell'app: 3781. Casseforti a tastierino: 345.
+Punti letti: 16526. Collezionabili nell'app: 3835. Casseforti a tastierino: 345.
 Gruppi con molti meno punti di prima, lasciati com'erano: native-races.json|animal_crackers, native-races.json|hit_n_run_vc, native-races.json|native_racing_venue_ambrosia_raceway, native-races.json|native_racing_venue_thrillbilly_mud_club, native-races.json|top_fun_drones, native-random-encounters.json|random_encounter_skunk_ape_traces, native-shop-regions.json|native_region_pawn_shops
 
 Aggiornati da soli (livelli presi da GTAVIMap):
 
-### Collezionabili e attività nuovi (0)
+### Collezionabili e attività nuovi (54)
 
-- nessuno
+- Eventi casuali: senza nome (Leonida Keys)
+- Eventi casuali: senza nome (Port Gellhorn)
+- Eventi casuali: senza nome (Leonida Keys)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Grassrivers)
+- Eventi casuali: senza nome (Grassrivers)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Grassrivers)
+- Eventi casuali: senza nome (Leonida Keys)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Leonida Keys)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Port Gellhorn)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Mount Kalaga)
+- Eventi casuali: senza nome (Mount Kalaga)
+- Eventi casuali: senza nome (Port Gellhorn)
+- Eventi casuali: senza nome (Port Gellhorn)
+- Eventi casuali: senza nome (Port Gellhorn)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Grassrivers)
+- Eventi casuali: senza nome (Port Gellhorn)
+- Eventi casuali: senza nome (Port Gellhorn)
+- Eventi casuali: senza nome (Grassrivers)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Mount Kalaga)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- Eventi casuali: senza nome (Grassrivers)
+- Eventi casuali: senza nome (Port Gellhorn)
+- Eventi casuali: senza nome (Grassrivers)
+- Eventi casuali: senza nome (Mount Kalaga)
+- Eventi casuali: senza nome (Vice City e Vice Beach)
+- … e altri 14
 
 ### Collezionabili spostati (0)
 
@@ -157,9 +200,19 @@ Da decidere a mano (l'app non è stata toccata):
 
 - nessuno
 
-### Categorie nuove su GTAVIMap (0)
+### Categorie nuove su GTAVIMap (11)
 
-- nessuno
+- Armored Truck Robbery – 4 punti (native-random-encounters.json)
+- ATM Theft – 2 punti (native-random-encounters.json)
+- Bulletproof Car Demonstration – 1 punti (native-random-encounters.json)
+- Emergency Landing – 1 punti (native-random-encounters.json)
+- Former CEO – 2 punti (native-random-encounters.json)
+- Gas Station Robbery – 5 punti (native-random-encounters.json)
+- Revenge on Kolt & Associates – 7 punti (native-random-encounters.json)
+- Robbed Naked Man – 10 punti (native-random-encounters.json)
+- Scarlet Sun – 3 punti (native-random-encounters.json)
+- Street Percussionist – 5 punti (native-random-encounters.json)
+- Capture Tootsie the Cow – 3 punti (native-random-encounters.json)
 
 ### Punti nuovi da sistemare a mano (0)
 
