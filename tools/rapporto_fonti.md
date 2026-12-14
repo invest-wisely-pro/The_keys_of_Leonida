@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-13
+# Rapporto fonti – 2026-12-14
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -94,8 +94,7 @@ Luoghi gtadb letti: 6441. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
-- Flower Powered Rancher: [901, 495] → [903, 494] (Kalaga Reservoir, Lummox County)
-- Booty Bang Nimbus: [944, 1237] → [944, 1235] (Autograph Aviation Hangar 1, Vice City International Airport)
+- nessuno
 
 ### Punti gtadb spariti (controllare a mano)
 
@@ -118,49 +117,9 @@ Gruppi con molti meno punti di prima, lasciati com'erano: native-races.json|anim
 
 Aggiornati da soli (livelli presi da GTAVIMap):
 
-### Collezionabili e attività nuovi (54)
+### Collezionabili e attività nuovi (0)
 
-- Eventi casuali: senza nome (Leonida Keys)
-- Eventi casuali: senza nome (Port Gellhorn)
-- Eventi casuali: senza nome (Leonida Keys)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Grassrivers)
-- Eventi casuali: senza nome (Grassrivers)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Grassrivers)
-- Eventi casuali: senza nome (Leonida Keys)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Leonida Keys)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Port Gellhorn)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Mount Kalaga)
-- Eventi casuali: senza nome (Mount Kalaga)
-- Eventi casuali: senza nome (Port Gellhorn)
-- Eventi casuali: senza nome (Port Gellhorn)
-- Eventi casuali: senza nome (Port Gellhorn)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Grassrivers)
-- Eventi casuali: senza nome (Port Gellhorn)
-- Eventi casuali: senza nome (Port Gellhorn)
-- Eventi casuali: senza nome (Grassrivers)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Mount Kalaga)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- Eventi casuali: senza nome (Grassrivers)
-- Eventi casuali: senza nome (Port Gellhorn)
-- Eventi casuali: senza nome (Grassrivers)
-- Eventi casuali: senza nome (Mount Kalaga)
-- Eventi casuali: senza nome (Vice City e Vice Beach)
-- … e altri 14
+- nessuno
 
 ### Collezionabili spostati (0)
 
@@ -200,19 +159,9 @@ Da decidere a mano (l'app non è stata toccata):
 
 - nessuno
 
-### Categorie nuove su GTAVIMap (11)
+### Categorie nuove su GTAVIMap (0)
 
-- Armored Truck Robbery – 4 punti (native-random-encounters.json)
-- ATM Theft – 2 punti (native-random-encounters.json)
-- Bulletproof Car Demonstration – 1 punti (native-random-encounters.json)
-- Emergency Landing – 1 punti (native-random-encounters.json)
-- Former CEO – 2 punti (native-random-encounters.json)
-- Gas Station Robbery – 5 punti (native-random-encounters.json)
-- Revenge on Kolt & Associates – 7 punti (native-random-encounters.json)
-- Robbed Naked Man – 10 punti (native-random-encounters.json)
-- Scarlet Sun – 3 punti (native-random-encounters.json)
-- Street Percussionist – 5 punti (native-random-encounters.json)
-- Capture Tootsie the Cow – 3 punti (native-random-encounters.json)
+- nessuno
 
 ### Punti nuovi da sistemare a mano (0)
 
