@@ -1,6 +1,6 @@
 {
 "nota": "Stato del passaggio notturno tools/gtavimap.py: collega le chiavi brevi di extra.json e casseforti.json ai punti di GTAVIMap (jeanropke). \"esclusi\" = punti tolti apposta (trama, doppioni, già nelle schede): non vengono riproposti. Non modificare a mano se non serve.",
-"aggiornato": "2026-12-14",
+"aggiornato": "2026-12-16",
 "extra": {
 "pbell_gold": "card_jack_of_hearts_lexi_campbell_gold",
 "nessa_gold": "card_jack_of_hearts_vanessa_gold",
@@ -3834,7 +3834,8 @@
 "r_fc89ef47": "encounter_fc89ef47",
 "r_fe46e4db": "encounter_fe46e4db",
 "r_fea5571f": "encounter_fea5571f",
-"r_ff13397e": "encounter_ff13397e"
+"r_ff13397e": "encounter_ff13397e",
+"a_del_ocio2": "kenton_treasure_nuestra_senora_del_ocio"
 },
 "casseforti": {
 "7dcd239b5a61ebbe": "native_safe_7dcd239b5a61ebbe",
@@ -8733,6 +8734,7 @@
 "encounter_fe46e4db": "native-random-encounters.json|random_encounter_gasoline_bath",
 "encounter_fea5571f": "native-random-encounters.json|random_encounter_sobriety_test",
 "encounter_ff13397e": "native-random-encounters.json|random_encounter_drive_by",
+"kenton_treasure_nuestra_senora_del_ocio": "native-catalog-locations.json|native_kentons_treasures",
 "native_safe_7dcd239b5a61ebbe": "native-safes-vehicles.json|native_keypad_safes",
 "native_safe_dbb30594eb3a3410": "native-safes-vehicles.json|native_keypad_safes",
 "native_safe_c2833520a41dae62": "native-safes-vehicles.json|native_keypad_safes",

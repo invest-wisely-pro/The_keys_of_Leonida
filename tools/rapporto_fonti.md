@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-14
+# Rapporto fonti – 2026-12-16
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -112,14 +112,14 @@ Luoghi gtadb letti: 6441. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ## Dati di GTAVIMap (jeanropke)
 
-Punti letti: 16526. Collezionabili nell'app: 3835. Casseforti a tastierino: 345.
+Punti letti: 16528. Collezionabili nell'app: 3836. Casseforti a tastierino: 345.
 Gruppi con molti meno punti di prima, lasciati com'erano: native-races.json|animal_crackers, native-races.json|hit_n_run_vc, native-races.json|native_racing_venue_ambrosia_raceway, native-races.json|native_racing_venue_thrillbilly_mud_club, native-races.json|top_fun_drones, native-random-encounters.json|random_encounter_skunk_ape_traces, native-shop-regions.json|native_region_pawn_shops
 
 Aggiornati da soli (livelli presi da GTAVIMap):
 
-### Collezionabili e attività nuovi (0)
+### Collezionabili e attività nuovi (1)
 
-- nessuno
+- Scoperte subacquee: senza nome (Leonida Keys)
 
 ### Collezionabili spostati (0)
 

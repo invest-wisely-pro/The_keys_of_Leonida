@@ -1333,9 +1333,9 @@
     "rockledge"
    ],
    "auto": {
-    "menzioni": 11,
+    "menzioni": 12,
     "conferme": {
-     "2727": 7
+     "2727": 8
     }
    },
    "v": "muscle",
@@ -2148,9 +2148,9 @@
     "biker hideout"
    ],
    "auto": {
-    "menzioni": 23,
+    "menzioni": 24,
     "conferme": {
-     "1982": 15
+     "1982": 16
     }
    },
    "uv": [
@@ -10119,7 +10119,7 @@
     ]
    ],
    "auto": {
-    "menzioni": 4,
+    "menzioni": 5,
     "conferme": {}
    }
   },
@@ -10490,6 +10490,6 @@
    }
   }
  ],
- "verificato": "2026-12-14",
+ "verificato": "2026-12-16",
  "fonti_raggiunte": 32
 }
