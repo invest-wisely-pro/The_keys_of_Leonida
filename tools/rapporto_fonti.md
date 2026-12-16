@@ -2,7 +2,7 @@
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
-Pagine raggiunte: **32 su 35**
+Pagine raggiunte: **32 su 38**
 
 | Fonte | Stato |
 |---|---|
@@ -11,7 +11,7 @@ Pagine raggiunte: **32 su 35**
 | GTA Field Guide | raggiunta |
 | Op.gg | raggiunta |
 | Gameta | raggiunta |
-| Space4Games | raggiunta |
+| Space4Games | non raggiunta (URLError) |
 | Metaforge | raggiunta |
 | Duuro | raggiunta |
 | GTA6 Activities | raggiunta |
@@ -19,7 +19,7 @@ Pagine raggiunte: **32 su 35**
 | CodexHQ | raggiunta |
 | Skycoach | raggiunta |
 | Outputlag | raggiunta |
-| PowerPyx | raggiunta |
+| PowerPyx | non raggiunta (URLError) |
 | GTA Scoop operazioni | raggiunta |
 | GTA Scoop auto | raggiunta |
 | Timesaver | raggiunta |
@@ -40,12 +40,15 @@ Pagine raggiunte: **32 su 35**
 | Metaforge codici | raggiunta |
 | AllThings (veicoli unici) | raggiunta |
 | Gameta (veicoli unici) | raggiunta |
-| GTA6Info (veicoli unici) | raggiunta |
+| GTA6Info (veicoli unici) | non raggiunta (ValueError) |
+| Dexerto (garage di La Perle) | raggiunta |
+| GTABoss (portatile) | raggiunta |
+| AlcastHQ (Growler rosa) | raggiunta |
 
 ## Esito
 
-- Luoghi citati da almeno 2 guide: **299** su 329
-- Diventati confermati oggi: nessuno
+- Luoghi citati da almeno 2 guide: **313** su 337
+- Diventati confermati oggi: Torre radio sopra il negozio, Relitto della nave spia, Barca abbandonata dei contrabbandieri, Bunker sotto il camper, Il cane sulla moto d'acqua, Il cappello del cowboy, Il gatto nero di Grayson, Magazzino di merci illegali, Tropical Manchez, Growler Girlypop, Martha's Vamos, Grady's Slamvan, Nancy's Crawler, Dr Sheehan's Airboat, Seashark Hydroblast
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
@@ -83,14 +86,15 @@ Pagine raggiunte: **32 su 35**
 
 Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo nell'app senza controllo.
 
-- "waxman island" → codici 2404 · 2 guide
+- "declasse yosemite" → codici 1500 · 2 guide
+- "stanley furrow tc" → codici 2350 · 2 guide
 - "waning sands" → codici 3718, 1282, 2407 · 2 guide
 - "dalton island" → codici 02605 · 2 guide
 - "w h" → codici 1200, 1600 · 2 guide
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 6441. Luoghi dell'app agganciati a un punto gtadb: 27.
+Luoghi gtadb letti: 6619. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
@@ -106,7 +110,8 @@ Luoghi gtadb letti: 6441. Luoghi dell'app agganciati a un punto gtadb: 27.
 
 ### Proposte per rendere precisa una "zona indicativa" (da controllare a mano)
 
-- **Ghost Cruiser** (memorial): Avery Pawn, Crossroads Park Minimall, I-404, Port Gellhorn [L1104]; Happy Nails, Crossroads Park Minimall, I-404, Port Gellhorn [L1105]; Uncle Jack's Liquor, Crossroads Park Minimall, I-404, Port Gellhorn [L313]
+- **Ghost Cruiser** (memorial): Cash Flow, Crossroads Park Minimall, I-404, Port Gellhorn [L2475]; Avery Pawn, Crossroads Park Minimall, I-404, Port Gellhorn [L1104]; Happy Nails, Crossroads Park Minimall, I-404, Port Gellhorn [L1105]
+- **Shrimp and Save Shifter** (restaurant): The Trawler Restaurant & Bar, Key Lento [L3515]; Cafe, Artist Village, Sunbelt Hwy, Key Lento [L6710]; Jakey's Cafe, Sunbelt Hwy, Key Lento [L1173]
 - **Elven Queen Youga** (raceway): Turn 32, Gellhorn International Raceway [L1547]; Turn 28, Gellhorn International Raceway [L2693]; Turn 29, Gellhorn International Raceway [L2694]
 - **Beast Chino** (resort): Tallaloko Lakeside Resort, Lummox County [L5380]
 
@@ -117,9 +122,9 @@ Gruppi con molti meno punti di prima, lasciati com'erano: native-races.json|anim
 
 Aggiornati da soli (livelli presi da GTAVIMap):
 
-### Collezionabili e attività nuovi (1)
+### Collezionabili e attività nuovi (0)
 
-- Scoperte subacquee: senza nome (Leonida Keys)
+- nessuno
 
 ### Collezionabili spostati (0)
 
