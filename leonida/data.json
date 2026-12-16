@@ -1333,9 +1333,9 @@
     "rockledge"
    ],
    "auto": {
-    "menzioni": 12,
+    "menzioni": 11,
     "conferme": {
-     "2727": 8
+     "2727": 7
     }
    },
    "v": "muscle",
@@ -2148,9 +2148,9 @@
     "biker hideout"
    ],
    "auto": {
-    "menzioni": 24,
+    "menzioni": 23,
     "conferme": {
-     "1982": 16
+     "1982": 15
     }
    },
    "uv": [
@@ -5939,10 +5939,10 @@
    ],
    "h1": "Veicolo unico: un SUV della collezione «Girlypop». È al chiuso, in un garage o un deposito.",
    "h2": "Spesso si entra da una porta laterale.",
-   "pos": "Le guide la mettono nel garage di una casa a Belville, ma nei dati del gioco (GTAVIMap) i punti sono due: lo spillo è a Waning Sands, l'altro alle Rialto Islands. Controlla prima quello più vicino a te.",
+   "pos": "Le guide più vecchie la mettono nel garage di una casa a Belville; una guida recente la mette nello stesso garage della Bubblegum Growler, alle Rialto Islands (la seconda proprietà recintata dopo Vespucci Mansion). Nei dati del gioco (GTAVIMap) i punti sono due: lo spillo è a Waning Sands, l'altro alle Rialto Islands. Controlla prima quello più vicino a te.",
    "codes": [],
    "vid": null,
-   "src": "AllThings.how, Gameta, GTAVIMap (jeanropke)",
+   "src": "AllThings.how, Gameta, Xboxplay, GTAVIMap (jeanropke)",
    "k": [
     "pink licorice astron"
    ],
@@ -10018,21 +10018,19 @@
   {
    "t": "c",
    "n": "Seashell Boomazoom",
-   "a": "Vice-Dale County",
+   "a": "Waxman Island",
    "p": [
     1247,
     1180
    ],
    "ch": null,
-   "tags": [
-    "Una sola fonte"
-   ],
+   "tags": [],
    "h1": "Veicolo unico: uno scooter.",
-   "h2": "Lo trovi in Vice-Dale County, vicino all'acqua.",
-   "pos": "Punto esatto dai dati del gioco (GTAVIMap): in Vice-Dale County, vicino all'acqua. Nessuna guida lo conferma ancora, quindi potrebbe comparire solo in certi momenti o essere chiuso a chiave.",
+   "h2": "Lo trovi a Waxman Island, vicino all'acqua.",
+   "pos": "Su Waxman Island, secondo una guida recente senza bisogno di attrezzi; è lentissimo. Punto esatto dai dati del gioco (GTAVIMap). Altre guide lo danno ancora come «non trovato», quindi potrebbe comparire solo in certi momenti.",
    "codes": [],
    "vid": null,
-   "src": "GTAVIMap (jeanropke)",
+   "src": "Xboxplay, GTAVIMap (jeanropke)",
    "k": [
     "seashellboomazoom"
    ],
@@ -10119,7 +10117,7 @@
     ]
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -10488,8 +10486,247 @@
     "menzioni": 0,
     "conferme": {}
    }
+  },
+  {
+   "t": "h",
+   "n": "Magazzino di merci illegali",
+   "a": "Southside",
+   "p": [
+    1029,
+    1419
+   ],
+   "ch": null,
+   "tags": [
+    "Gang",
+    "Solo Ultimate Edition"
+   ],
+   "h1": "Un grande magazzino di merci rubate all'estremo nord del quartiere.",
+   "h2": "Covo dei PTT Youngin$, di fronte al centro comunitario, subito a sud dell'aeroporto. Si entra volentieri dal tetto.",
+   "pos": "Illegal Goods Store dei PTT Youngin$, nel nord di Southside: dentro una cassaforte, il mitra unico Eris Fresh DSG9 e la moto Tropical Manchez. Esiste solo con l'Ultimate Edition e non conta per il 100%. Punto esatto: luogo di gtadb.org (CC BY 4.0).",
+   "codes": [],
+   "vid": null,
+   "src": "SpawningPoint, GamingDeputy, GamesHorizon, GamingProMax, Conquest Capped",
+   "k": [
+    "illegal goods store"
+   ],
+   "val": [
+    [
+     "Bottino",
+     "di solito 8.200–13.600 $"
+    ]
+   ],
+   "vsrc": "SpawningPoint, GamingDeputy",
+   "uv": [
+    "arma unica Eris Fresh DSG9",
+    "Tropical Manchez"
+   ],
+   "lm": [
+    "L1491",
+    0,
+    0
+   ]
+  },
+  {
+   "t": "c",
+   "n": "Tropical Manchez",
+   "a": "Southside",
+   "p": [
+    1029,
+    1419
+   ],
+   "ch": null,
+   "tags": [
+    "Nel covo di una gang",
+    "Solo Ultimate Edition"
+   ],
+   "h1": "Veicolo unico: una moto personalizzata, tenuta in un magazzino di gang.",
+   "h2": "È nel covo dei PTT Youngin$, nel nord di Southside.",
+   "pos": "Dentro l'Illegal Goods Store dei PTT Youngin$ (nord di Southside, a sud dell'aeroporto). Il covo c'è solo con l'Ultimate Edition: senza, la moto non si trova.",
+   "codes": [],
+   "vid": null,
+   "src": "GamingProMax, SpawningPoint, GamingDeputy, GamesHorizon, AlcastHQ",
+   "k": [
+    "tropical manchez"
+   ],
+   "v": "moto",
+   "rv": "covo",
+   "lm": [
+    "L1491",
+    0,
+    0
+   ]
+  },
+  {
+   "t": "c",
+   "n": "Growler Girlypop",
+   "a": "La Perle",
+   "p": [
+    1108,
+    1073
+   ],
+   "ch": 3,
+   "tags": [
+    "Codice garage",
+    "Enigma"
+   ],
+   "h1": "Veicolo unico: un'auto sportiva rosa della collezione «Girlypop», chiusa in un garage segreto.",
+   "h2": "Un portatile bloccato, nell'appartamento che ottieni più avanti, ti porta all'auto. Le parole d'ordine sono nascoste in casa.",
+   "pos": "Garage di Del Rio Boulevard, a La Perle, accanto a un negozietto con l'insegna rosa: sblocca il portatile dell'appartamento scegliendo le tre parole, poi nei messaggi trovi il codice della serranda. L'auto e il garage sono gratis; per tenerla registrala in un Pay 'n' Spray.",
+   "codes": [
+    [
+     "Portatile dell'appartamento",
+     "Muffins · Queen · 15",
+     "scegli le tre parole in quest'ordine"
+    ],
+    [
+     "Serranda del garage",
+     "92665",
+     ""
+    ]
+   ],
+   "vid": null,
+   "src": "Dexerto, AlcastHQ, GTABoss, Xboxplay, Insider Gaming",
+   "k": [
+    "vanessa's growler",
+    "vanessas growler",
+    "growler girlypop"
+   ],
+   "v": "sport",
+   "rv": "premio",
+   "lm": [
+    "L4787",
+    1,
+    3
+   ]
+  },
+  {
+   "t": "c",
+   "n": "Martha's Vamos",
+   "a": "Bonanza",
+   "p": [
+    790,
+    314
+   ],
+   "ch": null,
+   "tags": [
+    "Senza tracker",
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: una muscle car arrugginita della collezione «Ripped & Shredded». È in un capanno abbandonato.",
+   "h2": "In fondo a una strada sterrata, accanto a una casa in rovina, a nord di una vecchia miniera.",
+   "pos": "Capanno abbandonato in fondo a una strada sterrata che parte da Rockledge Road, a Bonanza, a nord della MacAlister Gold Mine. Niente allarme, niente tracker, nessun attrezzo: si esce guidando. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "Dexerto, Timesaver, BeatCop, RankedBoost, GTABoss",
+   "k": [
+    "martha's vamos",
+    "marthas vamos"
+   ],
+   "v": "muscle",
+   "rv": "si"
+  },
+  {
+   "t": "c",
+   "n": "Grady's Slamvan",
+   "a": "Moreau",
+   "p": [
+    842,
+    362
+   ],
+   "ch": null,
+   "tags": [
+    "Senza tracker",
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un vecchio furgone-pick-up della collezione «Retro». Era usato per le consegne di un emporio.",
+   "h2": "Cerca vicino all'emporio del paese.",
+   "pos": "Nei dintorni del Grady's General Store, a Moreau. Chiave normale, niente tracker: non serve il clonatore. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "Dexerto, GTABoss, Critical Hits",
+   "k": [
+    "grady's slamvan",
+    "gradys slamvan"
+   ],
+   "v": "pickup",
+   "rv": "si"
+  },
+  {
+   "t": "c",
+   "n": "Nancy's Crawler",
+   "a": "Moreau",
+   "p": [
+    820,
+    392
+   ],
+   "ch": null,
+   "tags": [
+    "Codice garage",
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un fuoristrada bianco della collezione «All-Terrain», chiuso in un garage sulla costa.",
+   "h2": "Il garage ha un tastierino. Il codice non è scritto sul garage: si trova altrove, in una torre telefonica dei dintorni.",
+   "pos": "Garage in riva al mare a nord-est di Grayson, verso Moreau. Serve un codice; due guide parlano di una torre telefonica (e di tornare dopo qualche giorno di gioco). Gratis, si registra in un Pay 'n' Spray. Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "Holdtoreset, MagicGameWorld, AlcastHQ, GTABoss",
+   "k": [
+    "nancy's crawler",
+    "nancys crawler"
+   ],
+   "v": "suv",
+   "rv": "premio"
+  },
+  {
+   "t": "c",
+   "n": "Dr Sheehan's Airboat",
+   "a": "Pelican Valley",
+   "p": [
+    784,
+    1672
+   ],
+   "ch": null,
+   "tags": [
+    "Zona indicativa"
+   ],
+   "h1": "Veicolo unico: un idroscivolante della collezione «Swamp Style». È ormeggiato presso un avamposto di ricerca.",
+   "h2": "Cerca un avamposto sperduto nella palude, a sud-ovest di Pelican Valley.",
+   "pos": "Ormeggiato all'avamposto di ricerca nella palude di Pelican Valley (lo stesso dove si trova la moto d'acqua Hydroblast). Il segnaposto indica il quartiere, non il punto esatto.",
+   "codes": [],
+   "vid": null,
+   "src": "Dexerto, GamingDeputy, GTABoss, GTABase",
+   "k": [
+    "dr sheehan's airboat",
+    "sheehan's airboat"
+   ],
+   "v": "barca",
+   "rv": "si"
+  },
+  {
+   "t": "c",
+   "n": "Seashark Hydroblast",
+   "a": "Pelican Valley",
+   "p": [
+    790,
+    1667
+   ],
+   "ch": null,
+   "tags": [
+    "Nel covo di una gang"
+   ],
+   "h1": "Veicolo unico: una moto d'acqua.",
+   "h2": "È in una rimessa su un pontile, dentro un avamposto di ricerca nella palude.",
+   "pos": "Nella rimessa in fondo al molo del Pelican Valley Research Outpost: per aprirla servono la cassaforte della casa principale e il codice della porta (sono già nella scheda del centro di ricerca sui granchi).",
+   "codes": [],
+   "vid": null,
+   "src": "RankedBoost, LibertyCity, GTAVIMap (jeanropke)",
+   "k": [
+    "hydroblast"
+   ],
+   "v": "barca",
+   "rv": "covo"
   }
  ],
- "verificato": "2026-12-16",
+ "verificato": "2026-12-14",
  "fonti_raggiunte": 32
 }

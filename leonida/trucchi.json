@@ -1,0 +1,167 @@
+{
+ "agg": "2026-12-15",
+ "cat": [
+  ["rapine", "Rapine"],
+  ["fuga", "Fuga e polizia"],
+  ["soldi", "Soldi"],
+  ["guida", "Guida e mappa"]
+ ],
+ "t": [
+  {
+   "id": "birra",
+   "c": "rapine",
+   "n": "Gioielleria con una cassa di birra",
+   "h": "Entra senza armi: le bottiglie non contano come armi, quindi nessuno si allarma.",
+   "s": [
+    "Entra con una cassa di birra in mano invece che con una pistola: commessi e guardie non ti considerano una minaccia.",
+    "Lancia una bottiglia a testa per stenderli, uno alla volta. Una cassa ne contiene sei.",
+    "Se sullo schermo compare l'icona della telecamera, vai nell'ufficio sul retro e distruggi la registrazione.",
+    "Anche nel retro ci sono altri dipendenti: stendi anche quelli prima di svaligiare."
+   ],
+   "ch": 3,
+   "f": 2,
+   "src": "Beebom, Kotaku, GamePro, Power Up Gaming, BeatCop"
+  },
+  {
+   "id": "letame",
+   "c": "rapine",
+   "n": "Trattore spargiletame contro i dipendenti",
+   "h": "Spruzza il negozio di letame: tutti scappano e rimani solo.",
+   "s": [
+    "Prendi un trattore Stanley Furrow TC 2350 con lo spargiletame: si trova in campagna e nei campi.",
+    "Parcheggialo davanti alla porta del negozio e spruzza dentro.",
+    "Scendi ed entra: i dipendenti, anche quelli del retro, escono di corsa e puoi svaligiare in pace."
+   ],
+   "ch": 3,
+   "f": 1,
+   "src": "Power Up Gaming (da una clip virale)",
+   "nota": "Visto in una sola clip, non provato dalle guide: potrebbe non funzionare ovunque."
+  },
+  {
+   "id": "allarme",
+   "c": "rapine",
+   "n": "Allarme e telecamere: cosa fare per primo",
+   "h": "Entra dal retro, spegni l'allarme, distruggi le registrazioni.",
+   "s": [
+    "Cerca una porta sul retro e aprila in silenzio con l'attrezzo da scasso, invece di entrare dall'ingresso.",
+    "Vai nell'ufficio o nella stanza della sicurezza e disattiva il pannello dell'allarme. Il codice cambia per ogni giocatore e a ogni colpo: leggilo sul momento.",
+    "Distruggi le registrazioni delle telecamere, così la polizia non ha il tuo volto.",
+    "Controlla che nessun dipendente scappi: un testimone può chiamare la polizia anche con l'allarme spento."
+   ],
+   "ch": 3,
+   "f": 2,
+   "src": "Dexerto, Beebom, GamesFuze"
+  },
+  {
+   "id": "caveau",
+   "c": "rapine",
+   "n": "Banca: il caveau sempre per ultimo",
+   "h": "L'allarme parte appena entri nel caveau, quindi prepara tutto prima.",
+   "s": [
+    "Trova e svuota prima la cassaforte dell'ufficio (il codice è già nel Taccuino).",
+    "Entra nel caveau solo quando tu e il tuo compagno siete pronti: l'allarme parte nel momento in cui varcate la porta.",
+    "Prepara prima l'auto di fuga e un cambio di vestiti (vedi «Fuga e polizia»)."
+   ],
+   "ch": 3,
+   "f": 2,
+   "src": "AltChar, TweakTown"
+  },
+  {
+   "id": "look",
+   "c": "fuga",
+   "n": "Maschera prima, cambio d'abito dopo",
+   "h": "La polizia ricorda come eri vestito: cambia aspetto.",
+   "s": [
+    "Mettiti la maschera o la fascia sul volto prima di entrare, non quando arrivano gli agenti.",
+    "Tieni un cambio di vestiti nel bagagliaio dell'auto e cambiati subito dopo il colpo.",
+    "Dopo il cambio la descrizione della polizia non ti corrisponde più: se sei in coppia, cambiatevi entrambi."
+   ],
+   "ch": 3,
+   "f": 2,
+   "src": "Dexerto, FandomWire, The Tab, GamerBlurb"
+  },
+  {
+   "id": "auto",
+   "c": "fuga",
+   "n": "Un'auto per il colpo, un'altra per la fuga",
+   "h": "La polizia riconosce anche l'auto: abbandonala e cambiane.",
+   "s": [
+    "Non usare la tua auto personale per il colpo: conviene una rubata.",
+    "Prima del colpo lascia un'auto di riserva a metà di un parcheggio multipiano, con una via d'uscita facile.",
+    "Dopo il colpo vai dritto al parcheggio, cambia auto e abiti ed esci con calma, senza nuovi reati."
+   ],
+   "ch": 3,
+   "f": 2,
+   "src": "GamerBlurb, GamesFuze, FandomWire, Beebom"
+  },
+  {
+   "id": "nascondigli",
+   "c": "fuga",
+   "n": "Dove nascondersi dalla polizia",
+   "h": "Rompi la linea di vista, poi resta fermo.",
+   "s": [
+    "Vicoli stretti con curve: le auto della polizia non ti seguono e prosegui a piedi. Funziona meglio con poche stelle.",
+    "Auto parcheggiata fuori dalla vista degli agenti: sali e tieni premuto il tasto per abbassarti (Cerchio su PS5, B su Xbox) finché le pattuglie passano.",
+    "Boschi fitti e parcheggi coperti bloccano la vista dell'elicottero.",
+    "Segnalato da una sola guida: furgone parcheggiato (chiudi le porte sul retro), cespugli o sott'acqua; una moto veloce per i vicoli."
+   ],
+   "ch": 3,
+   "f": 2,
+   "src": "GamesFuze, EZG, The Tab",
+   "nota": "Non azzera le stelle se la polizia ti vede ancora, e un elicottero può trovarti."
+  },
+  {
+   "id": "contanti",
+   "c": "soldi",
+   "n": "Metti al sicuro i contanti",
+   "h": "Quello che hai in tasca si perde se muori o vieni arrestato.",
+   "s": [
+    "I contanti in tasca sono quelli più a rischio quando vieni ucciso o arrestato.",
+    "Dopo aver aperto il conto BuckMe puoi versare i soldi agli sportelli.",
+    "Tieni in tasca solo il necessario e metti il resto al sicuro prima di rischiare."
+   ],
+   "ch": 1,
+   "f": 2,
+   "src": "FandomWire, EZG"
+  },
+  {
+   "id": "motore",
+   "c": "guida",
+   "n": "Scendi dall'auto con il motore acceso",
+   "h": "Utile per le fughe: l'auto resta pronta a ripartire.",
+   "s": [
+    "Mentre scendi, tocca due volte il tasto Triangolo (PS5) o Y (Xbox): il motore resta acceso.",
+    "Vale anche per le barche: restano in movimento."
+   ],
+   "ch": 1,
+   "f": 2,
+   "src": "EZG, NerdZap"
+  },
+  {
+   "id": "spingere",
+   "c": "guida",
+   "n": "Spingere veicoli e moto d'acqua",
+   "h": "Un veicolo bloccato si può spingere a mano.",
+   "s": [
+    "Vai contro un veicolo e tieni inclinato lo stick sinistro: lo spingi.",
+    "Una moto d'acqua arenata si rimette in acqua tenendo premuto L1 (PS5) o LB (Xbox) accanto a lei, purché sia vicina alla riva."
+   ],
+   "ch": 1,
+   "f": 2,
+   "src": "EZG, Player One, GGRecon"
+  },
+  {
+   "id": "blu",
+   "c": "guida",
+   "n": "Edifici blu scuro sulla mappa",
+   "h": "Di solito si possono visitare.",
+   "s": [
+    "Sulla mappa del gioco gli edifici blu scuro di solito si possono visitare, quelli azzurri di solito no.",
+    "Alcuni blu scuro non si aprono: dipende dai progressi nella storia."
+   ],
+   "ch": 1,
+   "f": 1,
+   "src": "GGRecon (segnalazione dei giocatori)"
+  }
+ ]
+}

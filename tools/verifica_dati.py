@@ -166,6 +166,24 @@ def controlla_livelli(pat):
         for g in ex.get('gruppi', []):
             if pat.search(g.get('nome', '') + ' ' + g.get('nota', '')):
                 err.append(f'extra.json: parole vietate nel gruppo {g.get("nome")}')
+    tr = leggi('trucchi.json')
+    if tr:
+        cats = {c[0] for c in tr.get('cat', []) if isinstance(c, list) and len(c) == 2}
+        ids = set()
+        for d in tr.get('t', []):
+            nome = str(d.get('n', '?'))[:40]
+            if not (isinstance(d.get('s'), list) and d['s'] and all(isinstance(x, str) and x.strip() for x in d['s'])
+                    and all(isinstance(d.get(k), str) and d[k].strip() for k in ('id', 'n', 'h', 'src'))
+                    and d.get('c') in cats and d.get('ch') in (1, 2, 3, 4, 5) and d.get('f') in (1, 2)):
+                err.append(f'trucchi.json: scheda non valida {nome}')
+                continue
+            if d['id'] in ids:
+                err.append(f'trucchi.json: id doppio {d["id"]}')
+            ids.add(d['id'])
+            testo = ' | '.join([d['n'], d['h'], d.get('nota', ''), d['src']] + d['s'])
+            trov = sorted({m.group(0) for m in pat.finditer(testo)})
+            if trov:
+                err.append(f'trucchi.json: parole vietate in «{nome}»: {", ".join(trov)}')
     gi = leggi('gioco.json')
     if gi:
         if not isinstance(gi.get('f'), dict):
