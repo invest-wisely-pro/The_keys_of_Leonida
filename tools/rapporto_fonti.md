@@ -1,8 +1,8 @@
-# Rapporto fonti – 2026-12-16
+# Rapporto fonti – 2026-12-17
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
-Pagine raggiunte: **32 su 38**
+Pagine raggiunte: **35 su 38**
 
 | Fonte | Stato |
 |---|---|
@@ -11,7 +11,7 @@ Pagine raggiunte: **32 su 38**
 | GTA Field Guide | raggiunta |
 | Op.gg | raggiunta |
 | Gameta | raggiunta |
-| Space4Games | non raggiunta (URLError) |
+| Space4Games | raggiunta |
 | Metaforge | raggiunta |
 | Duuro | raggiunta |
 | GTA6 Activities | raggiunta |
@@ -19,7 +19,7 @@ Pagine raggiunte: **32 su 38**
 | CodexHQ | raggiunta |
 | Skycoach | raggiunta |
 | Outputlag | raggiunta |
-| PowerPyx | non raggiunta (URLError) |
+| PowerPyx | raggiunta |
 | GTA Scoop operazioni | raggiunta |
 | GTA Scoop auto | raggiunta |
 | Timesaver | raggiunta |
@@ -40,15 +40,15 @@ Pagine raggiunte: **32 su 38**
 | Metaforge codici | raggiunta |
 | AllThings (veicoli unici) | raggiunta |
 | Gameta (veicoli unici) | raggiunta |
-| GTA6Info (veicoli unici) | non raggiunta (ValueError) |
+| GTA6Info (veicoli unici) | raggiunta |
 | Dexerto (garage di La Perle) | raggiunta |
 | GTABoss (portatile) | raggiunta |
 | AlcastHQ (Growler rosa) | raggiunta |
 
 ## Esito
 
-- Luoghi citati da almeno 2 guide: **313** su 337
-- Diventati confermati oggi: Torre radio sopra il negozio, Relitto della nave spia, Barca abbandonata dei contrabbandieri, Bunker sotto il camper, Il cane sulla moto d'acqua, Il cappello del cowboy, Il gatto nero di Grayson, Magazzino di merci illegali, Tropical Manchez, Growler Girlypop, Martha's Vamos, Grady's Slamvan, Nancy's Crawler, Dr Sheehan's Airboat, Seashark Hydroblast
+- Luoghi citati da almeno 2 guide: **314** su 337
+- Diventati confermati oggi: Piantagione nel nord
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
@@ -88,6 +88,7 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 - "declasse yosemite" → codici 1500 · 2 guide
 - "stanley furrow tc" → codici 2350 · 2 guide
+- "waxman island" → codici 2404 · 2 guide
 - "waning sands" → codici 3718, 1282, 2407 · 2 guide
 - "dalton island" → codici 02605 · 2 guide
 - "w h" → codici 1200, 1600 · 2 guide
@@ -117,7 +118,7 @@ Luoghi gtadb letti: 6619. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ## Dati di GTAVIMap (jeanropke)
 
-Punti letti: 16528. Collezionabili nell'app: 3836. Casseforti a tastierino: 345.
+Punti letti: 17991. Collezionabili nell'app: 3836. Casseforti a tastierino: 345.
 Gruppi con molti meno punti di prima, lasciati com'erano: native-races.json|animal_crackers, native-races.json|hit_n_run_vc, native-races.json|native_racing_venue_ambrosia_raceway, native-races.json|native_racing_venue_thrillbilly_mud_club, native-races.json|top_fun_drones, native-random-encounters.json|random_encounter_skunk_ape_traces, native-shop-regions.json|native_region_pawn_shops
 
 Aggiornati da soli (livelli presi da GTAVIMap):
@@ -160,13 +161,19 @@ Da decidere a mano (l'app non è stata toccata):
 
 - nessuno
 
-### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (0)
+### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (2)
 
-- nessuno
+- Firewatch Logbooks: firewatch_kalaga
+- Firewatch Logbooks: firewatch_switchback
 
-### Categorie nuove su GTAVIMap (0)
+### Categorie nuove su GTAVIMap (6)
 
-- nessuno
+- Firewatch Logbooks – 3 punti (native-easter-eggs.json)
+- Helipad Flyovers – 41 punti (native-exploration-challenges.json)
+- Skyscrapers – 5 punti (native-exploration-challenges.json)
+- Messages in Bottles – 6 punti (native-messages-in-bottles.json)
+- Yellow Loot Boxes – 1260 punti (native-yellow-loot-boxes.json)
+- Yellow Payphones – 149 punti (native-yellow-loot-boxes.json)
 
 ### Punti nuovi da sistemare a mano (0)
 

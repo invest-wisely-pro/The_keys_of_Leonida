@@ -1,6 +1,6 @@
 {
 "nota": "Stato del passaggio notturno tools/gtavimap.py: collega le chiavi brevi di extra.json e casseforti.json ai punti di GTAVIMap (jeanropke). \"esclusi\" = punti tolti apposta (trama, doppioni, già nelle schede): non vengono riproposti. Non modificare a mano se non serve.",
-"aggiornato": "2026-12-16",
+"aggiornato": "2026-12-17",
 "extra": {
 "pbell_gold": "card_jack_of_hearts_lexi_campbell_gold",
 "nessa_gold": "card_jack_of_hearts_vanessa_gold",
@@ -4348,6 +4348,7 @@
 "native-easter-eggs.json|easter_eggs_dexter",
 "native-easter-eggs.json|easter_eggs_ghost_ship",
 "native-easter-eggs.json|easter_eggs_misc",
+"native-easter-eggs.json|firewatch_logbooks",
 "native-easter-eggs.json|grayson_ghost_cat",
 "native-easter-eggs.json|native_arthur_morgan_hat",
 "native-easter-eggs.json|native_crab_research_station",
@@ -4368,6 +4369,8 @@
 "native-establishments.json|native_shops",
 "native-establishments.json|native_tattoos",
 "native-excavator-spawns.json|native_vehicle_model_6e132b60",
+"native-exploration-challenges.json|challenge_helipads",
+"native-exploration-challenges.json|challenge_skyscrapers",
 "native-fishing-hotspots.json|native_fishing_hotspots",
 "native-food-regions.json|native_region_fast_food",
 "native-food-regions.json|native_region_food_kiosks",
@@ -4381,6 +4384,7 @@
 "native-luxury-watches.json|native_luxury_watches",
 "native-magazine-collections.json|native_reading_collectibles",
 "native-magazine-collections.json|native_tattoo_magazines",
+"native-messages-in-bottles.json|native_messages_in_bottles",
 "native-minigolf-venues.json|native_minigolf_venues",
 "native-operation-regions.json|native_operation_final_chapter",
 "native-operation-regions.json|native_operation_kingfishers",
@@ -4898,7 +4902,9 @@
 "native-world-activities.json|native_world_arcade_machines",
 "native-world-activities.json|native_world_atms",
 "native-world-activities.json|native_world_basketball_hoops",
-"native-world-activities.json|native_world_pool_tables"
+"native-world-activities.json|native_world_pool_tables",
+"native-yellow-loot-boxes.json|native_yellow_loot_boxes",
+"native-yellow-loot-boxes.json|native_yellow_phone_boxes"
 ],
 "gid": {
 "card_jack_of_hearts_lexi_campbell_gold": "native-collectible-cards.json|native_cards_jack_of_hearts",
@@ -9117,6 +9123,8 @@
 "easter_egg_stone_hills_logbook",
 "easter_egg_vercetti_gnome",
 "easter_egg_wishing_well",
+"firewatch_kalaga",
+"firewatch_switchback",
 "grayson_ghost_cat_benson_rentals",
 "grayson_ghost_cat_ledford",
 "grayson_mystery_interior",
