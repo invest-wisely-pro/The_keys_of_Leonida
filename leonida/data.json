@@ -165,7 +165,7 @@
     "teniente mañana"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 10,
     "conferme": {}
    },
    "v": "epoca",
@@ -545,7 +545,7 @@
     "muckspreader bandito"
    ],
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    },
    "v": "buggy",
@@ -1333,9 +1333,9 @@
     "rockledge"
    ],
    "auto": {
-    "menzioni": 12,
+    "menzioni": 13,
     "conferme": {
-     "2727": 7
+     "2727": 8
     }
    },
    "v": "muscle",
@@ -1953,7 +1953,7 @@
     "nova auto junkyard"
    ],
    "auto": {
-    "menzioni": 23,
+    "menzioni": 22,
     "conferme": {
      "7777": 19
     }
@@ -2889,7 +2889,7 @@
     "vespucci mansion"
    ],
    "auto": {
-    "menzioni": 13,
+    "menzioni": 14,
     "conferme": {}
    },
    "val": [
@@ -4005,7 +4005,7 @@
    ],
    "rv": "si",
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -4376,7 +4376,7 @@
    "rv": "si",
    "jr": "native_vehicle_41c448da985efeac",
    "auto": {
-    "menzioni": 5,
+    "menzioni": 6,
     "conferme": {}
    }
   },
@@ -5295,7 +5295,7 @@
    ],
    "rv": "si",
    "auto": {
-    "menzioni": 6,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -5921,7 +5921,7 @@
    ],
    "rv": "si",
    "auto": {
-    "menzioni": 6,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -6380,7 +6380,7 @@
    "rv": "si",
    "jr": "native_vehicle_777a1ae916f21d21",
    "auto": {
-    "menzioni": 5,
+    "menzioni": 6,
     "conferme": {}
    }
   },
@@ -7347,7 +7347,7 @@
    "rv": "si",
    "jr": "native_vehicle_fb33f489f1394323",
    "auto": {
-    "menzioni": 5,
+    "menzioni": 6,
     "conferme": {}
    }
   },
@@ -7549,7 +7549,7 @@
    "rv": "si",
    "jr": "native_vehicle_66c6a5d1817d8923",
    "auto": {
-    "menzioni": 6,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -9381,7 +9381,7 @@
    "rt": "Il fucile e la carta li prendi una volta: dopo restano tuoi e non serve tornarci.",
    "jr": "native_vice_city_portal_tower",
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -10761,6 +10761,6 @@
    }
   }
  ],
- "verificato": "2026-12-17",
+ "verificato": "2026-12-18",
  "fonti_raggiunte": 35
 }

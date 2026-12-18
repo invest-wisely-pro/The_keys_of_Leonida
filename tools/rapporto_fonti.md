@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-17
+# Rapporto fonti – 2026-12-18
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -48,7 +48,7 @@ Pagine raggiunte: **35 su 38**
 ## Esito
 
 - Luoghi citati da almeno 2 guide: **314** su 337
-- Diventati confermati oggi: Piantagione nel nord
+- Diventati confermati oggi: nessuno
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
@@ -95,7 +95,7 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 6619. Luoghi dell'app agganciati a un punto gtadb: 30.
+Luoghi gtadb letti: 6835. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
@@ -114,18 +114,19 @@ Luoghi gtadb letti: 6619. Luoghi dell'app agganciati a un punto gtadb: 30.
 - **Ghost Cruiser** (memorial): Cash Flow, Crossroads Park Minimall, I-404, Port Gellhorn [L2475]; Avery Pawn, Crossroads Park Minimall, I-404, Port Gellhorn [L1104]; Happy Nails, Crossroads Park Minimall, I-404, Port Gellhorn [L1105]
 - **Shrimp and Save Shifter** (restaurant): The Trawler Restaurant & Bar, Key Lento [L3515]; Cafe, Artist Village, Sunbelt Hwy, Key Lento [L6710]; Jakey's Cafe, Sunbelt Hwy, Key Lento [L1173]
 - **Elven Queen Youga** (raceway): Turn 32, Gellhorn International Raceway [L1547]; Turn 28, Gellhorn International Raceway [L2693]; Turn 29, Gellhorn International Raceway [L2694]
+- **Glamor Caddy** (country club, club): Mount Hailes County Club, Leonard County [L1552]
 - **Beast Chino** (resort): Tallaloko Lakeside Resort, Lummox County [L5380]
 
 ## Dati di GTAVIMap (jeanropke)
 
-Punti letti: 17991. Collezionabili nell'app: 3836. Casseforti a tastierino: 345.
+Punti letti: 18131. Collezionabili nell'app: 3837. Casseforti a tastierino: 345.
 Gruppi con molti meno punti di prima, lasciati com'erano: native-races.json|animal_crackers, native-races.json|hit_n_run_vc, native-races.json|native_racing_venue_ambrosia_raceway, native-races.json|native_racing_venue_thrillbilly_mud_club, native-races.json|top_fun_drones, native-random-encounters.json|random_encounter_skunk_ape_traces, native-shop-regions.json|native_region_pawn_shops
 
 Aggiornati da soli (livelli presi da GTAVIMap):
 
-### Collezionabili e attività nuovi (0)
+### Collezionabili e attività nuovi (1)
 
-- nessuno
+- Cibo: senza nome (Leonida Keys)
 
 ### Collezionabili spostati (0)
 
@@ -161,19 +162,14 @@ Da decidere a mano (l'app non è stata toccata):
 
 - nessuno
 
-### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (2)
+### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (0)
 
-- Firewatch Logbooks: firewatch_kalaga
-- Firewatch Logbooks: firewatch_switchback
+- nessuno
 
-### Categorie nuove su GTAVIMap (6)
+### Categorie nuove su GTAVIMap (2)
 
-- Firewatch Logbooks – 3 punti (native-easter-eggs.json)
-- Helipad Flyovers – 41 punti (native-exploration-challenges.json)
-- Skyscrapers – 5 punti (native-exploration-challenges.json)
-- Messages in Bottles – 6 punti (native-messages-in-bottles.json)
-- Yellow Loot Boxes – 1260 punti (native-yellow-loot-boxes.json)
-- Yellow Payphones – 149 punti (native-yellow-loot-boxes.json)
+- Bunkers – 2 punti (native-easter-eggs.json)
+- Unique Weapons – 138 punti (native-unique-weapons.json)
 
 ### Punti nuovi da sistemare a mano (0)
 
