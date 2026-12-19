@@ -1,5 +1,5 @@
 /* Taccuino di Leonida — service worker: funziona anche senza rete dopo la prima apertura. */
-const VERSION = 'leonida-2.49';
+const VERSION = 'leonida-2.50';
 const FILES = ['./', 'index.html', 'data.json', 'manifest.webmanifest', 'img/map.jpg', 'img/art_beach.jpg', 'img/art_cal.jpg',
   'casseforti.json', 'extra.json', 'zone.json', 'img/art_dimez.jpg', 'img/art_raul.jpg', 'icons/icon-192.png', 'icons/icon-512.png', 'lib/leaflet.js', 'lib/leaflet.css', 'terra.png', 'trucchi.json'];
 self.addEventListener('install', e => {

@@ -586,7 +586,7 @@ function zSection(){if(VM())return zSectionM();if(!ZM)return '';const col=CAT[S.
   if(qs.length>1)h+=`<p class="sfstep"><b>2</b> Quartiere${S.qf?` <button class="sfall" data-qf="">Tutti i quartieri</button>`:''}</p><div class="zq">`+qs.map(n=>`<button data-qf="${esc(n)}" aria-pressed="${S.qf===n}"><b>${esc(n)}</b><small>${by[n]}</small></button>`).join('')+'</div>'}
  return h+'</div>'}
 function zFit(){if(!map)return;if(VM()){modFitArea();return}const a=mapVisible();if(!a.length||S.zf==='')return;map.flyToBounds(L.latLngBounds(a.map(d=>{const[x,y]=pt(d);return LL(x*16.5,y*22.7)})).pad(.2),{maxZoom:S.mm==='det'&&!tilesBad?3.25:2,duration:.7})}
-function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&kOk(d)&&zOk(d)&&(S.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(NM(d)+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
+function visible(){const qq=q.toLowerCase();return D.filter(d=>d.t===S.t&&open(d)&&kOk(d)&&zOk(d)&&(S.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(NM(d)+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')+' '+(AU&&AU.u[d.id]?AU.u[d.id][0]:'')).toLowerCase().includes(qq)))}
 function valHtml(d){const v=d.val||[];if(!v.length&&d.t!=='h')return '';
  return `<div class="val"><span class="lbl">Valori stimati</span>${v.length?`<ul>${v.map(([k,t])=>`<li><b>${esc(k)}</b><span>${esc(t)}</span></li>`).join('')}</ul><small>Stime arrotondate, confermate da almeno due guide (${esc(d.vsrc||'')}). Cambiano da una partita all'altra e con gli aggiornamenti del gioco.</small>`:'<small>Le guide non danno cifre concordi, quindi non ne mostro.</small>'}${d.t==='h'?'<small>In gioco, il valore stimato del covo compare sulla sua icona nella mappa.</small>':''}</div>`}
 function codesHtml(d){return `<div class="codes">${d.codes.map(([k,v,n])=>`<div><span class="lbl">${esc(k)}</span><span class="code">${esc(v)}</span>${n?`<small>${esc(n)}</small>`:''}</div>`).join('')}</div>`}
@@ -825,7 +825,7 @@ function setMode(){if(!map)return;const det=S.mm==='det'&&!tilesBad;
  else{map.removeLayer(base);map.removeLayer(lblLayer);poster.addTo(map);map.setMaxZoom(3);if(map.getZoom()>3)map.setZoom(3)}
  map.getContainer().classList.toggle('poster',!det);
  document.querySelectorAll('[data-mm]').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.mm==='det')===det))}
-function mapVisible(){const qq=q.toLowerCase();return D.filter(d=>d.p&&S.ml[d.t]&&!(d.t==='c'&&VM())&&open(d)&&kOk(d)&&zOk(d)&&(d.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(NM(d)+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')).toLowerCase().includes(qq)))}
+function mapVisible(){const qq=q.toLowerCase();return D.filter(d=>d.p&&S.ml[d.t]&&!(d.t==='c'&&VM())&&open(d)&&kOk(d)&&zOk(d)&&(d.t!=='c'||!S.vt||d.v===S.vt)&&(!S.hide||!S.done[d.id])&&(!qq||(NM(d)+' '+d.a+' '+(VT[d.v]?VT[d.v][0]:'')+' '+(AU&&AU.u[d.id]?AU.u[d.id][0]:'')).toLowerCase().includes(qq)))}
 function marks(reopen){if(!map)return;selArea=null;rebuilding=true;markLayer.clearLayers();areaLayer.clearLayers();mk={};rebuilding=false;
  const z=map.getZoom(),clu=z<(S.mm==='det'&&!tilesBad?2.75:1.25),cells={},solo=[];
  for(const d of mapVisible()){const[x,y,ex]=pt(d),ll=LL(x*16.5,y*22.7),it={d,ll,ex};

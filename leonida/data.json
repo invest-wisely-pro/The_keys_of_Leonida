@@ -465,15 +465,14 @@
    "ch": null,
    "tags": [
     "Con tracker",
-    "Posizione discussa",
     "Zona indicativa"
    ],
    "h1": "Un'hypercar in mostra dove si corre.",
    "h2": "Si può rubare subito, ma il tracker si toglie solo più avanti.",
-   "pos": "Su un rimorchio al Boone Speedway (una sola guida). Due guide più recenti indicano invece la versione personalizzata in una villa di Starfish Island.",
+   "pos": "Su un rimorchio a sud del Boone Speedway, a sud-ovest di Hamlet: sganci l'auto dal rimorchio e la fai scendere in retromarcia. Più guide concordano. Ha un tracker. La versione personalizzata è invece nel garage di una villa a Starfish Island (scheda a parte). È la hypercar del gioco ispirata alla Bugatti Divo; il profilo laterale ricorda anche la Chiron.",
    "codes": [],
    "vid": null,
-   "src": "GTA Scoop",
+   "src": "GTA Scoop, Beebom, Keengamer, VGC",
    "k": [
     "boone speedway thrax",
     "thrax at boone"
@@ -812,7 +811,7 @@
    ],
    "h1": "Garage accanto a una casa bianca.",
    "h2": "Ti servirà una chiave clonata.",
-   "pos": "Nel garage accanto a una villa bianca su Chastity Ave, nel nord di Belville. Serve l'attrezzo per clonare le chiavi, che ottieni più avanti.",
+   "pos": "Nel garage accanto a una villa bianca su Chastity Ave, nel nord di Belville. Serve l'attrezzo per clonare le chiavi, che ottieni più avanti. Si rigenera dopo un po' di tempo. La Jugular normale non ha un posto fisso.",
    "codes": [],
    "vid": null,
    "src": "TheBestMods, Timesaver, MetaForge",
@@ -3460,7 +3459,7 @@
    ],
    "h1": "Un'hypercar personalizzata custodita nel garage di una villa sull'isola delle ville.",
    "h2": "Si arriva alla villa giusta completando una piccola sfida di esplorazione che si attiva da sola: segui i messaggi che ricevi.",
-   "pos": "Garage di una villa nella parte sud di Starfish Island, vicino a Sabal Circle.",
+   "pos": "Garage di una villa nella parte sud di Starfish Island, vicino a Sabal Circle. Ispirata alla Bugatti Divo; il profilo ricorda anche la Chiron.",
    "codes": [],
    "vid": null,
    "src": "AllThings.How, IGGM, MetaForge",
