@@ -1,8 +1,8 @@
-# Rapporto fonti – 2026-12-19
+# Rapporto fonti – 2026-12-20
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
-Pagine raggiunte: **33 su 38**
+Pagine raggiunte: **35 su 38**
 
 | Fonte | Stato |
 |---|---|
@@ -19,7 +19,7 @@ Pagine raggiunte: **33 su 38**
 | CodexHQ | raggiunta |
 | Skycoach | raggiunta |
 | Outputlag | raggiunta |
-| PowerPyx | non raggiunta (URLError) |
+| PowerPyx | raggiunta |
 | GTA Scoop operazioni | raggiunta |
 | GTA Scoop auto | raggiunta |
 | Timesaver | raggiunta |
@@ -40,15 +40,15 @@ Pagine raggiunte: **33 su 38**
 | Metaforge codici | raggiunta |
 | AllThings (veicoli unici) | raggiunta |
 | Gameta (veicoli unici) | raggiunta |
-| GTA6Info (veicoli unici) | non raggiunta (ValueError) |
+| GTA6Info (veicoli unici) | raggiunta |
 | Dexerto (garage di La Perle) | raggiunta |
 | GTABoss (portatile) | raggiunta |
 | AlcastHQ (Growler rosa) | raggiunta |
 
 ## Esito
 
-- Luoghi citati da almeno 2 guide: **313** su 337
-- Diventati confermati oggi: nessuno
+- Luoghi citati da almeno 2 guide: **314** su 337
+- Diventati confermati oggi: Piantagione nel nord
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
@@ -96,7 +96,7 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 6894. Luoghi dell'app agganciati a un punto gtadb: 30.
+Luoghi gtadb letti: 7025. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
@@ -120,58 +120,19 @@ Luoghi gtadb letti: 6894. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ## Dati di GTAVIMap (jeanropke)
 
-Punti letti: 18232. Collezionabili nell'app: 3938. Casseforti a tastierino: 345.
-Gruppi con molti meno punti di prima, lasciati com'erano: native-races.json|animal_crackers, native-races.json|hit_n_run_vc, native-races.json|native_racing_venue_ambrosia_raceway, native-races.json|native_racing_venue_thrillbilly_mud_club, native-races.json|top_fun_drones, native-random-encounters.json|random_encounter_skunk_ape_traces, native-shop-regions.json|native_region_pawn_shops
+Punti letti: 18123. Collezionabili nell'app: 3938. Casseforti a tastierino: 345.
+File non scaricati (i loro gruppi non sono stati toccati): native-magazine-collections.json (HTTPError)
+Gruppi con molti meno punti di prima, lasciati com'erano: native-magazine-collections.json|native_reading_collectibles, native-magazine-collections.json|native_tattoo_magazines, native-races.json|animal_crackers, native-races.json|hit_n_run_vc, native-races.json|native_racing_venue_ambrosia_raceway, native-races.json|native_racing_venue_thrillbilly_mud_club, native-races.json|top_fun_drones, native-random-encounters.json|random_encounter_skunk_ape_traces, native-shop-regions.json|native_region_pawn_shops
 
 Aggiornati da soli (livelli presi da GTAVIMap):
 
-### Collezionabili e attività nuovi (101)
+### Collezionabili e attività nuovi (0)
 
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Mount Kalaga)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Mount Kalaga)
-- Contenitori Scoop: senza nome (Grassrivers)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Mount Kalaga)
-- Contenitori Scoop: senza nome (Grassrivers)
-- Contenitori Scoop: senza nome (Grassrivers)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Mount Kalaga)
-- Contenitori Scoop: senza nome (Mount Kalaga)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Port Gellhorn)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Mount Kalaga)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Ambrosia)
-- Contenitori Scoop: senza nome (Grassrivers)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Mount Kalaga)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Grassrivers)
-- Contenitori Scoop: senza nome (Ambrosia)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Grassrivers)
-- Contenitori Scoop: senza nome (Ambrosia)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- Contenitori Scoop: senza nome (Port Gellhorn)
-- Contenitori Scoop: senza nome (Vice City e Vice Beach)
-- … e altri 61
+- nessuno
 
-### Collezionabili spostati (1)
+### Collezionabili spostati (0)
 
-- Orologi di lusso: ndeur_blue (1114,453 → 1111,449)
+- nessuno
 
 ### Collezionabili tolti da GTAVIMap (0)
 
@@ -185,30 +146,9 @@ Aggiornati da soli (livelli presi da GTAVIMap):
 
 - nessuno
 
-### Codici delle casseforti cambiati (22)
+### Codici delle casseforti cambiati (0)
 
-- Downtown: p 6749/8256/1561/1264/2935 → u -
-- Downtown: p 2155/0541/8794/1641/3652 → u -
-- Peacock Bay: p 2155/0541/8794/1641/3652 → u -
-- Fleeca: p 2155/0541/8794/1641/3652 → u -
-- Ocean Beach: p 4265/7148/4300/0285/9640 → u -
-- Ocean Beach Pharmacy: p 6749/8256/1561/1264/2935 → u -
-- Fleeca: p 4519/9142/6267/8140/2892/7244/5228/1747 → u -
-- Lombank: p 6749/8256/1561/1264/2935 → u -
-- Venture Apts South: c 5454 → u -
-- X Hotel: p 2155/0541/8794/1641/3652 → u -
-- Fleeca Bank: p 4519/9142/6267/8140/2892/7244/5228/1747 → u -
-- Paperclips: c 1046 → u -
-- Gibson Brothers Bank: p 2526/4654/7432/0660/5287 → u -
-- Watson Bay: c 0135 → u -
-- Balsero: c 5721 → u -
-- Crescent Apartments: c 7869 → u -
-- Ocean Beach: c 1739 → u -
-- Campagna di Mariana County: c 0521 → u -
-- Freedom Tattoo: c 2008 → u -
-- Big Day Motel: c 4242 → u -
-- Ocean Beach: c 02605 → u -
-- Sundown: c 3718 → u -
+- nessuno
 
 ### Casseforti tolte da GTAVIMap (0)
 
@@ -228,9 +168,9 @@ Da decidere a mano (l'app non è stata toccata):
 
 - nessuno
 
-### Categorie nuove su GTAVIMap (1)
+### Categorie nuove su GTAVIMap (0)
 
-- Scoop Crates – 277 punti (native-scoop-containers.json)
+- nessuno
 
 ### Punti nuovi da sistemare a mano (0)
 
