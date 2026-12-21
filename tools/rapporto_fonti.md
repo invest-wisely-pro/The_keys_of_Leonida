@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-20
+# Rapporto fonti – 2026-12-21
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -48,7 +48,7 @@ Pagine raggiunte: **35 su 38**
 ## Esito
 
 - Luoghi citati da almeno 2 guide: **314** su 337
-- Diventati confermati oggi: Piantagione nel nord
+- Diventati confermati oggi: nessuno
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
@@ -96,7 +96,7 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 7025. Luoghi dell'app agganciati a un punto gtadb: 30.
+Luoghi gtadb letti: 7143. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
@@ -120,9 +120,8 @@ Luoghi gtadb letti: 7025. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ## Dati di GTAVIMap (jeanropke)
 
-Punti letti: 18123. Collezionabili nell'app: 3938. Casseforti a tastierino: 345.
-File non scaricati (i loro gruppi non sono stati toccati): native-magazine-collections.json (HTTPError)
-Gruppi con molti meno punti di prima, lasciati com'erano: native-magazine-collections.json|native_reading_collectibles, native-magazine-collections.json|native_tattoo_magazines, native-races.json|animal_crackers, native-races.json|hit_n_run_vc, native-races.json|native_racing_venue_ambrosia_raceway, native-races.json|native_racing_venue_thrillbilly_mud_club, native-races.json|top_fun_drones, native-random-encounters.json|random_encounter_skunk_ape_traces, native-shop-regions.json|native_region_pawn_shops
+Punti letti: 18232. Collezionabili nell'app: 3938. Casseforti a tastierino: 345.
+Gruppi con molti meno punti di prima, lasciati com'erano: native-races.json|animal_crackers, native-races.json|hit_n_run_vc, native-races.json|native_racing_venue_ambrosia_raceway, native-races.json|native_racing_venue_thrillbilly_mud_club, native-races.json|top_fun_drones, native-random-encounters.json|random_encounter_skunk_ape_traces, native-shop-regions.json|native_region_pawn_shops
 
 Aggiornati da soli (livelli presi da GTAVIMap):
 

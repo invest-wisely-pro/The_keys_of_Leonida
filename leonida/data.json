@@ -449,7 +449,7 @@
     "hellfire"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 9,
     "conferme": {}
    },
    "v": "muscle"
@@ -2888,7 +2888,7 @@
     "vespucci mansion"
    ],
    "auto": {
-    "menzioni": 14,
+    "menzioni": 13,
     "conferme": {}
    },
    "val": [
@@ -6184,7 +6184,7 @@
    "rv": "si",
    "jr": "native_vehicle_c40b6c881e5bdf2d",
    "auto": {
-    "menzioni": 6,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -10760,6 +10760,6 @@
    }
   }
  ],
- "verificato": "2026-12-20",
+ "verificato": "2026-12-21",
  "fonti_raggiunte": 35
 }
