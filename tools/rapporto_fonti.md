@@ -1,8 +1,8 @@
-# Rapporto fonti – 2026-12-21
+# Rapporto fonti – 2026-12-22
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
-Pagine raggiunte: **35 su 38**
+Pagine raggiunte: **33 su 38**
 
 | Fonte | Stato |
 |---|---|
@@ -19,7 +19,7 @@ Pagine raggiunte: **35 su 38**
 | CodexHQ | raggiunta |
 | Skycoach | raggiunta |
 | Outputlag | raggiunta |
-| PowerPyx | raggiunta |
+| PowerPyx | non raggiunta (URLError) |
 | GTA Scoop operazioni | raggiunta |
 | GTA Scoop auto | raggiunta |
 | Timesaver | raggiunta |
@@ -40,14 +40,14 @@ Pagine raggiunte: **35 su 38**
 | Metaforge codici | raggiunta |
 | AllThings (veicoli unici) | raggiunta |
 | Gameta (veicoli unici) | raggiunta |
-| GTA6Info (veicoli unici) | raggiunta |
+| GTA6Info (veicoli unici) | non raggiunta (HTTPError) |
 | Dexerto (garage di La Perle) | raggiunta |
 | GTABoss (portatile) | raggiunta |
 | AlcastHQ (Growler rosa) | raggiunta |
 
 ## Esito
 
-- Luoghi citati da almeno 2 guide: **314** su 337
+- Luoghi citati da almeno 2 guide: **313** su 337
 - Diventati confermati oggi: nessuno
 - Codici tornati confermati: nessuno
 
@@ -96,7 +96,7 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 7143. Luoghi dell'app agganciati a un punto gtadb: 30.
+Luoghi gtadb letti: 7165. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
@@ -108,7 +108,7 @@ Luoghi gtadb letti: 7143. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ### Non spostati: punto controllato con i dati di GTAVIMap (decidere a mano)
 
-- Firebug Dominator: resta [475, 793], gtadb indicherebbe [475, 794] (La Cascara Motel, Gellhorn Ave, Port Gellhorn)
+- Firebug Dominator: resta [475, 793], gtadb indicherebbe [474, 794] (La Cascara Motel, Gellhorn Ave, Port Gellhorn)
 
 ### Proposte per rendere precisa una "zona indicativa" (da controllare a mano)
 
