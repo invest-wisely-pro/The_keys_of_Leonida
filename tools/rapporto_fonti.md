@@ -1,8 +1,8 @@
-# Rapporto fonti – 2026-12-22
+# Rapporto fonti – 2026-12-23
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
-Pagine raggiunte: **33 su 38**
+Pagine raggiunte: **35 su 38**
 
 | Fonte | Stato |
 |---|---|
@@ -19,7 +19,7 @@ Pagine raggiunte: **33 su 38**
 | CodexHQ | raggiunta |
 | Skycoach | raggiunta |
 | Outputlag | raggiunta |
-| PowerPyx | non raggiunta (URLError) |
+| PowerPyx | raggiunta |
 | GTA Scoop operazioni | raggiunta |
 | GTA Scoop auto | raggiunta |
 | Timesaver | raggiunta |
@@ -40,15 +40,15 @@ Pagine raggiunte: **33 su 38**
 | Metaforge codici | raggiunta |
 | AllThings (veicoli unici) | raggiunta |
 | Gameta (veicoli unici) | raggiunta |
-| GTA6Info (veicoli unici) | non raggiunta (HTTPError) |
+| GTA6Info (veicoli unici) | raggiunta |
 | Dexerto (garage di La Perle) | raggiunta |
 | GTABoss (portatile) | raggiunta |
 | AlcastHQ (Growler rosa) | raggiunta |
 
 ## Esito
 
-- Luoghi citati da almeno 2 guide: **313** su 337
-- Diventati confermati oggi: nessuno
+- Luoghi citati da almeno 2 guide: **314** su 337
+- Diventati confermati oggi: Piantagione nel nord
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
@@ -96,7 +96,7 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 7165. Luoghi dell'app agganciati a un punto gtadb: 30.
+Luoghi gtadb letti: 7277. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
@@ -114,7 +114,7 @@ Luoghi gtadb letti: 7165. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 - **Ghost Cruiser** (memorial): Cash Flow, Crossroads Park Minimall, I-404, Port Gellhorn [L2475]; Avery Pawn, Crossroads Park Minimall, I-404, Port Gellhorn [L1104]; Happy Nails, Crossroads Park Minimall, I-404, Port Gellhorn [L1105]
 - **Shrimp and Save Shifter** (restaurant): The Trawler Restaurant & Bar, Key Lento [L3515]; Cafe, Artist Village, Sunbelt Hwy, Key Lento [L6710]; Jakey's Cafe, Sunbelt Hwy, Key Lento [L1173]
-- **Elven Queen Youga** (raceway): Turn 32, Gellhorn International Raceway [L1547]; Turn 28, Gellhorn International Raceway [L2693]; Turn 29, Gellhorn International Raceway [L2694]
+- **Elven Queen Youga** (raceway): Turn 32, Gellhorn International Raceway [L1547]; Turn 28, Gellhorn International Raceway [L2693]; Turn 27, Gellhorn International Raceway [L1859]
 - **Glamor Caddy** (country club, club): Mount Hailes County Club, Leonard County [L1552]
 - **Beast Chino** (resort): Tallaloko Lakeside Resort, Lummox County [L5380]
 
