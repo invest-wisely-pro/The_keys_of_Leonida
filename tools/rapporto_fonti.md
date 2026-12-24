@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-23
+# Rapporto fonti – 2026-12-24
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -48,7 +48,7 @@ Pagine raggiunte: **35 su 38**
 ## Esito
 
 - Luoghi citati da almeno 2 guide: **314** su 337
-- Diventati confermati oggi: Piantagione nel nord
+- Diventati confermati oggi: nessuno
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
@@ -96,11 +96,12 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 7277. Luoghi dell'app agganciati a un punto gtadb: 30.
+Luoghi gtadb letti: 7377. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
-- nessuno
+- Valiant Tempesta: [1406, 1063] → [1405, 1062] (Vice Museum of Art, Washington Beach, Vice Beach)
+- Base aerea militare: [465, 1914] → [466, 1913] (Mile Zero Air Station, Goose Key)
 
 ### Punti gtadb spariti (controllare a mano)
 

@@ -1557,7 +1557,7 @@
    "auto": {
     "menzioni": 21,
     "conferme": {
-     "6769": 18
+     "6769": 19
     }
    },
    "val": [
@@ -1954,7 +1954,7 @@
    "auto": {
     "menzioni": 22,
     "conferme": {
-     "7777": 19
+     "7777": 20
     }
    },
    "uv": [
@@ -2025,9 +2025,9 @@
     "palmer fishing warehouse"
    ],
    "auto": {
-    "menzioni": 19,
+    "menzioni": 20,
     "conferme": {
-     "1886": 14
+     "1886": 16
     }
    },
    "uv": [
@@ -2065,9 +2065,9 @@
     "watson bay safe house"
    ],
    "auto": {
-    "menzioni": 22,
+    "menzioni": 23,
     "conferme": {
-     "1819": 14
+     "1819": 15
     }
    },
    "uv": [
@@ -2322,7 +2322,7 @@
    "auto": {
     "menzioni": 22,
     "conferme": {
-     "4124": 16
+     "4124": 17
     }
    },
    "uv": [],
@@ -2750,7 +2750,7 @@
    "auto": {
     "menzioni": 23,
     "conferme": {
-     "9256": 15
+     "9256": 16
     }
    },
    "uv": [
@@ -2826,7 +2826,7 @@
    "auto": {
     "menzioni": 25,
     "conferme": {
-     "5800": 16
+     "5800": 17
     }
    },
    "uv": [
@@ -3029,8 +3029,8 @@
    "auto": {
     "menzioni": 14,
     "conferme": {
-     "789987": 11,
-     "031462": 11
+     "789987": 12,
+     "031462": 12
     }
    },
    "uv": [
@@ -3147,9 +3147,9 @@
     "firewatch tower"
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 5,
     "conferme": {
-     "69185": 6
+     "69185": 5
     }
    }
   },
@@ -3252,9 +3252,9 @@
     "underwater facility"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 6,
     "conferme": {
-     "80085": 5
+     "80085": 6
     }
    },
    "jr": "native_safe_76b33dcd8119e419"
@@ -3508,9 +3508,9 @@
    "v": "super",
    "rv": "premio",
    "auto": {
-    "menzioni": 10,
+    "menzioni": 11,
     "conferme": {
-     "1010": 10
+     "1010": 11
     }
    }
   },
@@ -4151,7 +4151,7 @@
    "rv": "si",
    "jr": "native_story_vehicle_c174e22c",
    "auto": {
-    "menzioni": 8,
+    "menzioni": 9,
     "conferme": {}
    }
   },
@@ -8901,8 +8901,8 @@
    "n": "Valiant Tempesta",
    "a": "Vice Beach",
    "p": [
-    1406,
-    1063
+    1405,
+    1062
    ],
    "ch": null,
    "tags": [],
@@ -9490,8 +9490,8 @@
    "n": "Base aerea militare",
    "a": "Goose Key",
    "p": [
-    465,
-    1914
+    466,
+    1913
    ],
    "ch": 1,
    "tags": [
@@ -9516,7 +9516,7 @@
    ],
    "rt": "Le guide non dicono ogni quanto il carro e il caccia ricompaiono dopo che li porti via.",
    "auto": {
-    "menzioni": 6,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -10760,6 +10760,6 @@
    }
   }
  ],
- "verificato": "2026-12-23",
+ "verificato": "2026-12-24",
  "fonti_raggiunte": 35
 }
