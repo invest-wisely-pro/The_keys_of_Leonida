@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-24
+# Rapporto fonti – 2026-12-25
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -89,6 +89,7 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 - "declasse yosemite" → codici 1500 · 2 guide
 - "stanley furrow tc" → codici 2350 · 2 guide
 - "waxman island" → codici 2404 · 2 guide
+- "roval jewelry" → codici 1134, 7256 · 2 guide
 - "waning sands" → codici 3718, 1282, 2407 · 2 guide
 - "dalton island" → codici 02605 · 2 guide
 - "frampton island bunker" → codici 3612 · 2 guide
@@ -100,8 +101,7 @@ Luoghi gtadb letti: 7377. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
-- Valiant Tempesta: [1406, 1063] → [1405, 1062] (Vice Museum of Art, Washington Beach, Vice Beach)
-- Base aerea militare: [465, 1914] → [466, 1913] (Mile Zero Air Station, Goose Key)
+- nessuno
 
 ### Punti gtadb spariti (controllare a mano)
 

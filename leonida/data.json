@@ -1288,9 +1288,9 @@
     "party house garage"
    ],
    "auto": {
-    "menzioni": 14,
+    "menzioni": 15,
     "conferme": {
-     "092319": 10
+     "092319": 11
     }
    },
    "v": "epoca",
@@ -2149,7 +2149,7 @@
    "auto": {
     "menzioni": 24,
     "conferme": {
-     "1982": 16
+     "1982": 17
     }
    },
    "uv": [
@@ -2643,7 +2643,7 @@
     "mill station radar base"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 10,
     "conferme": {}
    },
    "uv": [
@@ -2980,7 +2980,7 @@
     "pelican valley outpost"
    ],
    "auto": {
-    "menzioni": 12,
+    "menzioni": 13,
     "conferme": {
      "CLEAVES": 11,
      "0072": 12,
@@ -3252,9 +3252,9 @@
     "underwater facility"
    ],
    "auto": {
-    "menzioni": 6,
+    "menzioni": 7,
     "conferme": {
-     "80085": 6
+     "80085": 7
     }
    },
    "jr": "native_safe_76b33dcd8119e419"
@@ -3324,7 +3324,7 @@
     "hole in the roof"
    ],
    "auto": {
-    "menzioni": 9,
+    "menzioni": 8,
     "conferme": {
      "23554": 6
     }
@@ -4151,7 +4151,7 @@
    "rv": "si",
    "jr": "native_story_vehicle_c174e22c",
    "auto": {
-    "menzioni": 9,
+    "menzioni": 10,
     "conferme": {}
    }
   },
@@ -9414,7 +9414,7 @@
    ],
    "rt": "Il relitto resta lì, ma non c'è altro da prendere.",
    "auto": {
-    "menzioni": 2,
+    "menzioni": 3,
     "conferme": {}
    }
   },
@@ -9447,7 +9447,7 @@
    ],
    "rt": "La barca resta lì, ma non c'è altro da prendere.",
    "auto": {
-    "menzioni": 2,
+    "menzioni": 3,
     "conferme": {}
    }
   },
@@ -9516,7 +9516,7 @@
    ],
    "rt": "Le guide non dicono ogni quanto il carro e il caccia ricompaiono dopo che li porti via.",
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {}
    }
   },
@@ -10760,6 +10760,6 @@
    }
   }
  ],
- "verificato": "2026-12-24",
+ "verificato": "2026-12-25",
  "fonti_raggiunte": 35
 }
