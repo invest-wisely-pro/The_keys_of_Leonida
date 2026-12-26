@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-25
+# Rapporto fonti – 2026-12-26
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 

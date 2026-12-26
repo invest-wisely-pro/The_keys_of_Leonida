@@ -1288,9 +1288,9 @@
     "party house garage"
    ],
    "auto": {
-    "menzioni": 15,
+    "menzioni": 16,
     "conferme": {
-     "092319": 11
+     "092319": 12
     }
    },
    "v": "epoca",
@@ -1368,9 +1368,9 @@
     "red apple orchard"
    ],
    "auto": {
-    "menzioni": 13,
+    "menzioni": 14,
     "conferme": {
-     "360782": 7
+     "360782": 8
     }
    },
    "v": "pickup",
@@ -2147,7 +2147,7 @@
     "biker hideout"
    ],
    "auto": {
-    "menzioni": 24,
+    "menzioni": 25,
     "conferme": {
      "1982": 17
     }
@@ -2250,7 +2250,7 @@
     "sound4sound"
    ],
    "auto": {
-    "menzioni": 12,
+    "menzioni": 13,
     "conferme": {}
    },
    "uv": [
@@ -2643,7 +2643,7 @@
     "mill station radar base"
    ],
    "auto": {
-    "menzioni": 10,
+    "menzioni": 9,
     "conferme": {}
    },
    "uv": [
@@ -2888,7 +2888,7 @@
     "vespucci mansion"
    ],
    "auto": {
-    "menzioni": 13,
+    "menzioni": 14,
     "conferme": {}
    },
    "val": [
@@ -3029,7 +3029,7 @@
    "auto": {
     "menzioni": 14,
     "conferme": {
-     "789987": 12,
+     "789987": 13,
      "031462": 12
     }
    },
@@ -3068,7 +3068,7 @@
     "marbelle hotel"
    ],
    "auto": {
-    "menzioni": 14,
+    "menzioni": 15,
     "conferme": {
      "955214": 13
     }
@@ -3147,9 +3147,9 @@
     "firewatch tower"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 6,
     "conferme": {
-     "69185": 5
+     "69185": 6
     }
    }
   },
@@ -3193,11 +3193,11 @@
     "president's bunker"
    ],
    "auto": {
-    "menzioni": 10,
+    "menzioni": 11,
     "conferme": {
-     "010317": 9,
+     "010317": 10,
      "2975": 7,
-     "085355": 6
+     "085355": 7
     }
    },
    "uv": [
@@ -5683,7 +5683,7 @@
    "rv": "si",
    "jr": "native_vehicle_4100e847cefd104a",
    "auto": {
-    "menzioni": 5,
+    "menzioni": 6,
     "conferme": {}
    }
   },
@@ -9414,7 +9414,7 @@
    ],
    "rt": "Il relitto resta lì, ma non c'è altro da prendere.",
    "auto": {
-    "menzioni": 3,
+    "menzioni": 2,
     "conferme": {}
    }
   },
@@ -9447,7 +9447,7 @@
    ],
    "rt": "La barca resta lì, ma non c'è altro da prendere.",
    "auto": {
-    "menzioni": 3,
+    "menzioni": 2,
     "conferme": {}
    }
   },
@@ -10760,6 +10760,6 @@
    }
   }
  ],
- "verificato": "2026-12-25",
+ "verificato": "2026-12-26",
  "fonti_raggiunte": 35
 }
