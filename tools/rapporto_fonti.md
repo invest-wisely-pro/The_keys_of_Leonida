@@ -1,8 +1,8 @@
-# Rapporto fonti – 2026-12-27
+# Rapporto fonti – 2026-12-28
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
-Pagine raggiunte: **32 su 38**
+Pagine raggiunte: **35 su 38**
 
 | Fonte | Stato |
 |---|---|
@@ -11,7 +11,7 @@ Pagine raggiunte: **32 su 38**
 | GTA Field Guide | raggiunta |
 | Op.gg | raggiunta |
 | Gameta | raggiunta |
-| Space4Games | non raggiunta (URLError) |
+| Space4Games | raggiunta |
 | Metaforge | raggiunta |
 | Duuro | raggiunta |
 | GTA6 Activities | raggiunta |
@@ -19,7 +19,7 @@ Pagine raggiunte: **32 su 38**
 | CodexHQ | raggiunta |
 | Skycoach | raggiunta |
 | Outputlag | raggiunta |
-| PowerPyx | non raggiunta (URLError) |
+| PowerPyx | raggiunta |
 | GTA Scoop operazioni | raggiunta |
 | GTA Scoop auto | raggiunta |
 | Timesaver | raggiunta |
@@ -40,15 +40,15 @@ Pagine raggiunte: **32 su 38**
 | Metaforge codici | raggiunta |
 | AllThings (veicoli unici) | raggiunta |
 | Gameta (veicoli unici) | raggiunta |
-| GTA6Info (veicoli unici) | non raggiunta (HTTPError) |
+| GTA6Info (veicoli unici) | raggiunta |
 | Dexerto (garage di La Perle) | raggiunta |
 | GTABoss (portatile) | raggiunta |
 | AlcastHQ (Growler rosa) | raggiunta |
 
 ## Esito
 
-- Luoghi citati da almeno 2 guide: **313** su 337
-- Diventati confermati oggi: nessuno
+- Luoghi citati da almeno 2 guide: **314** su 337
+- Diventati confermati oggi: Piantagione nel nord
 - Codici tornati confermati: nessuno
 
 ## Codici da ricontrollare (nascosti nell'app)
@@ -88,6 +88,7 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 - "declasse yosemite" → codici 1500 · 2 guide
 - "stanley furrow tc" → codici 2350 · 2 guide
+- "waxman island" → codici 2404 · 2 guide
 - "lombank ocean beach" → codici 6749, 2155, 8256 · 2 guide
 - "fleeca downtown" → codici 4248, 2155, 0541 · 2 guide
 - "roval jewelry" → codici 1134, 7256 · 2 guide
@@ -96,7 +97,7 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 7377. Luoghi dell'app agganciati a un punto gtadb: 30.
+Luoghi gtadb letti: 7404. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
