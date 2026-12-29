@@ -544,7 +544,7 @@
     "muckspreader bandito"
    ],
    "auto": {
-    "menzioni": 5,
+    "menzioni": 4,
     "conferme": {}
    },
    "v": "buggy",
@@ -3508,9 +3508,9 @@
    "v": "super",
    "rv": "premio",
    "auto": {
-    "menzioni": 12,
+    "menzioni": 14,
     "conferme": {
-     "1010": 12
+     "1010": 14
     }
    }
   },
@@ -4151,7 +4151,7 @@
    "rv": "si",
    "jr": "native_story_vehicle_c174e22c",
    "auto": {
-    "menzioni": 12,
+    "menzioni": 13,
     "conferme": {}
    }
   },
@@ -7635,7 +7635,7 @@
    "rv": "si",
    "jr": "native_vehicle_a54bd32db123cf96",
    "auto": {
-    "menzioni": 6,
+    "menzioni": 5,
     "conferme": {}
    }
   },
@@ -10492,7 +10492,7 @@
    "a": "Southside",
    "p": [
     1029,
-    1419
+    1418
    ],
    "ch": null,
    "tags": [
@@ -10535,7 +10535,7 @@
    "a": "Southside",
    "p": [
     1029,
-    1419
+    1418
    ],
    "ch": null,
    "tags": [
@@ -10760,6 +10760,6 @@
    }
   }
  ],
- "verificato": "2026-12-28",
+ "verificato": "2026-12-29",
  "fonti_raggiunte": 35
 }
