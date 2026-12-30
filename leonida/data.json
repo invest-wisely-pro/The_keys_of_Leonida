@@ -3068,7 +3068,7 @@
     "marbelle hotel"
    ],
    "auto": {
-    "menzioni": 16,
+    "menzioni": 18,
     "conferme": {
      "955214": 14
     }
@@ -3907,7 +3907,7 @@
    "rv": "si",
    "jr": "native_vehicle_ca6be8d2640b7d86",
    "auto": {
-    "menzioni": 5,
+    "menzioni": 6,
     "conferme": {}
    }
   },
@@ -3937,7 +3937,7 @@
    "rv": "si",
    "jr": "native_vehicle_4b7dcba770f57d73",
    "auto": {
-    "menzioni": 6,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -7734,7 +7734,7 @@
    "a": "Bobcat Key",
    "p": [
     572,
-    1494
+    1493
    ],
    "ch": null,
    "tags": [
@@ -10760,6 +10760,6 @@
    }
   }
  ],
- "verificato": "2026-12-29",
+ "verificato": "2026-12-30",
  "fonti_raggiunte": 35
 }

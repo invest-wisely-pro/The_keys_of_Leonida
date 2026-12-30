@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-29
+# Rapporto fonti – 2026-12-30
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -97,12 +97,11 @@ Testo estratto automaticamente: può contenere errori e spoiler. Non copiarlo ne
 
 ## Posizioni da gtadb.org (CC BY 4.0)
 
-Luoghi gtadb letti: 7411. Luoghi dell'app agganciati a un punto gtadb: 30.
+Luoghi gtadb letti: 7494. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
-- Magazzino di merci illegali: [1029, 1419] → [1029, 1418] (PTT YOUNGIN$ Illegal Goods Store, Southside, Vice City)
-- Tropical Manchez: [1029, 1419] → [1029, 1418] (PTT YOUNGIN$ Illegal Goods Store, Southside, Vice City)
+- Stolen Valor 300-H: [572, 1494] → [572, 1493] (Henry J Edwards Airport, Watson Bay)
 
 ### Punti gtadb spariti (controllare a mano)
 
@@ -114,15 +113,16 @@ Luoghi gtadb letti: 7411. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ### Proposte per rendere precisa una "zona indicativa" (da controllare a mano)
 
-- **Ghost Cruiser** (memorial): Cash Flow, Crossroads Park Minimall, I-404, Port Gellhorn [L2475]; Avery Pawn, Crossroads Park Minimall, I-404, Port Gellhorn [L1104]; Happy Nails, Crossroads Park Minimall, I-404, Port Gellhorn [L1105]
+- **Ghost Cruiser** (memorial): Mouney Shift, Crossroad Park Minimall, I-404, Port Gellhorn [L2475]; Discount, Crossroad Park Minimall, I-404, Port Gellhorn [L7576]; Dentist, Crossroad Park Minimall, I-404, Port Gellhorn [L2476]
 - **Shrimp and Save Shifter** (restaurant): The Trawler Restaurant & Bar, Key Lento [L3515]; Cafe, Artist Village, Sunbelt Hwy, Key Lento [L6710]; Jakey's Cafe, Sunbelt Hwy, Key Lento [L1173]
 - **Elven Queen Youga** (raceway): Turn 32, Gellhorn International Raceway [L1547]; Turn 28, Gellhorn International Raceway [L2693]; Turn 27, Gellhorn International Raceway [L1859]
 - **Glamor Caddy** (country club, club): Mount Hailes County Club, Leonard County [L1552]
+- **Sandblasted Cliffhanger** (quarry): Goliath Global, Breakwater Quarry, Mariana County [L5719]
 - **Beast Chino** (resort): Tallaloko Lakeside Resort, Lummox County [L5380]
 
 ## Dati di GTAVIMap (jeanropke)
 
-Punti letti: 18232. Collezionabili nell'app: 3938. Casseforti a tastierino: 345.
+Punti letti: 18248. Collezionabili nell'app: 3938. Casseforti a tastierino: 345.
 Gruppi con molti meno punti di prima, lasciati com'erano: native-races.json|animal_crackers, native-races.json|hit_n_run_vc, native-races.json|native_racing_venue_ambrosia_raceway, native-races.json|native_racing_venue_thrillbilly_mud_club, native-races.json|top_fun_drones, native-random-encounters.json|random_encounter_skunk_ape_traces, native-shop-regions.json|native_region_pawn_shops
 
 Aggiornati da soli (livelli presi da GTAVIMap):
@@ -165,13 +165,28 @@ Da decidere a mano (l'app non è stata toccata):
 
 - nessuno
 
-### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (0)
+### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (13)
 
-- nessuno
+- Misc: easter_egg_bridge_jumper
+- Misc: easter_egg_mushroom_trip
+- Misc: easter_egg_old_goliath
+- Misc: easter_egg_older_doubles
+- Misc: easter_egg_vanessas_gift
+- Misc: easter_egg_vice_city_portrait
+- The Four Horsemen: horsemen_bell
+- The Four Horsemen: horsemen_blanco
+- The Four Horsemen: horsemen_burg
+- The Four Horsemen: horsemen_cabin
+- The Four Horsemen: horsemen_entrance
+- The Four Horsemen: horsemen_monument
+- The Four Horsemen: horsemen_poppers
 
-### Categorie nuove su GTAVIMap (0)
+### Categorie nuove su GTAVIMap (4)
 
-- nessuno
+- The Four Horsemen – 7 punti (native-easter-eggs.json)
+- Beach Candy Bobcat – 1 punti (native-vehicle-spawns.json)
+- GILF Windsor – 1 punti (native-vehicle-spawns.json)
+- (nome con parole vietate) – 1 punti (native-vehicle-spawns.json)
 
 ### Punti nuovi da sistemare a mano (0)
 
