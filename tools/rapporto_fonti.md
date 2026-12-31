@@ -1,4 +1,4 @@
-# Rapporto fonti – 2026-12-30
+# Rapporto fonti – 2026-12-31
 
 > Rapporto tecnico per l'aggiornamento dei dati. Le "possibili novità" in fondo sono testo estratto in automatico dalle guide: quelle vicine a nomi di personaggi o missioni vengono scartate, ma è meglio farle leggere a Claude invece di aprirle tu.
 
@@ -101,7 +101,7 @@ Luoghi gtadb letti: 7494. Luoghi dell'app agganciati a un punto gtadb: 30.
 
 ### Spostati perché gtadb.org ha corretto il punto
 
-- Stolen Valor 300-H: [572, 1494] → [572, 1493] (Henry J Edwards Airport, Watson Bay)
+- nessuno
 
 ### Punti gtadb spariti (controllare a mano)
 
@@ -165,28 +165,13 @@ Da decidere a mano (l'app non è stata toccata):
 
 - nessuno
 
-### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (13)
+### Easter egg nuovi su GTAVIMap (da scrivere per gradi) (0)
 
-- Misc: easter_egg_bridge_jumper
-- Misc: easter_egg_mushroom_trip
-- Misc: easter_egg_old_goliath
-- Misc: easter_egg_older_doubles
-- Misc: easter_egg_vanessas_gift
-- Misc: easter_egg_vice_city_portrait
-- The Four Horsemen: horsemen_bell
-- The Four Horsemen: horsemen_blanco
-- The Four Horsemen: horsemen_burg
-- The Four Horsemen: horsemen_cabin
-- The Four Horsemen: horsemen_entrance
-- The Four Horsemen: horsemen_monument
-- The Four Horsemen: horsemen_poppers
+- nessuno
 
-### Categorie nuove su GTAVIMap (4)
+### Categorie nuove su GTAVIMap (0)
 
-- The Four Horsemen – 7 punti (native-easter-eggs.json)
-- Beach Candy Bobcat – 1 punti (native-vehicle-spawns.json)
-- GILF Windsor – 1 punti (native-vehicle-spawns.json)
-- (nome con parole vietate) – 1 punti (native-vehicle-spawns.json)
+- nessuno
 
 ### Punti nuovi da sistemare a mano (0)
 

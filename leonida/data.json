@@ -198,7 +198,7 @@
     "paul walker penumbra"
    ],
    "auto": {
-    "menzioni": 8,
+    "menzioni": 9,
     "conferme": {}
    },
    "v": "sport",
@@ -228,7 +228,7 @@
     "royal ruby emerus"
    ],
    "auto": {
-    "menzioni": 14,
+    "menzioni": 15,
     "conferme": {}
    },
    "v": "super",
@@ -259,7 +259,7 @@
     "purple drank emerus"
    ],
    "auto": {
-    "menzioni": 14,
+    "menzioni": 15,
     "conferme": {}
    },
    "v": "super",
@@ -327,7 +327,7 @@
     "zorrusso"
    ],
    "auto": {
-    "menzioni": 10,
+    "menzioni": 9,
     "conferme": {}
    },
    "v": "super",
@@ -687,7 +687,7 @@
     "drifter elegy"
    ],
    "auto": {
-    "menzioni": 10,
+    "menzioni": 11,
     "conferme": {}
    },
    "v": "sport",
@@ -1135,7 +1135,7 @@
     "zombie bobber"
    ],
    "auto": {
-    "menzioni": 10,
+    "menzioni": 11,
     "conferme": {}
    },
    "v": "moto",
@@ -1288,9 +1288,9 @@
     "party house garage"
    ],
    "auto": {
-    "menzioni": 17,
+    "menzioni": 18,
     "conferme": {
-     "092319": 13
+     "092319": 14
     }
    },
    "v": "epoca",
@@ -1332,9 +1332,9 @@
     "rockledge"
    ],
    "auto": {
-    "menzioni": 12,
+    "menzioni": 13,
     "conferme": {
-     "2727": 7
+     "2727": 8
     }
    },
    "v": "muscle",
@@ -2712,7 +2712,7 @@
     "slater towing"
    ],
    "auto": {
-    "menzioni": 15,
+    "menzioni": 16,
     "conferme": {}
    },
    "uv": [
@@ -2824,7 +2824,7 @@
     "chatfield storage"
    ],
    "auto": {
-    "menzioni": 25,
+    "menzioni": 26,
     "conferme": {
      "5800": 18
     }
@@ -2888,7 +2888,7 @@
     "vespucci mansion"
    ],
    "auto": {
-    "menzioni": 13,
+    "menzioni": 14,
     "conferme": {}
    },
    "val": [
@@ -3068,7 +3068,7 @@
     "marbelle hotel"
    ],
    "auto": {
-    "menzioni": 18,
+    "menzioni": 16,
     "conferme": {
      "955214": 14
     }
@@ -3470,7 +3470,7 @@
    "v": "super",
    "rv": "si",
    "auto": {
-    "menzioni": 18,
+    "menzioni": 19,
     "conferme": {}
    }
   },
@@ -3508,9 +3508,9 @@
    "v": "super",
    "rv": "premio",
    "auto": {
-    "menzioni": 14,
+    "menzioni": 15,
     "conferme": {
-     "1010": 14
+     "1010": 15
     }
    }
   },
@@ -3907,7 +3907,7 @@
    "rv": "si",
    "jr": "native_vehicle_ca6be8d2640b7d86",
    "auto": {
-    "menzioni": 6,
+    "menzioni": 5,
     "conferme": {}
    }
   },
@@ -3937,7 +3937,7 @@
    "rv": "si",
    "jr": "native_vehicle_4b7dcba770f57d73",
    "auto": {
-    "menzioni": 7,
+    "menzioni": 6,
     "conferme": {}
    }
   },
@@ -4704,7 +4704,7 @@
    "v": "sport",
    "rv": "si",
    "auto": {
-    "menzioni": 6,
+    "menzioni": 7,
     "conferme": {}
    }
   },
@@ -6062,7 +6062,7 @@
    "v": "sport",
    "rv": "si",
    "auto": {
-    "menzioni": 3,
+    "menzioni": 4,
     "conferme": {}
    }
   },
@@ -6212,7 +6212,7 @@
    "v": "berlina",
    "rv": "si",
    "auto": {
-    "menzioni": 5,
+    "menzioni": 6,
     "conferme": {}
    }
   },
@@ -9220,7 +9220,7 @@
    "v": "super",
    "rv": "si",
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {}
    }
   },
@@ -9516,7 +9516,7 @@
    ],
    "rt": "Le guide non dicono ogni quanto il carro e il caccia ricompaiono dopo che li porti via.",
    "auto": {
-    "menzioni": 9,
+    "menzioni": 8,
     "conferme": {}
    }
   },
@@ -10606,9 +10606,9 @@
     3
    ],
    "auto": {
-    "menzioni": 13,
+    "menzioni": 14,
     "conferme": {
-     "92665": 10
+     "92665": 11
     }
    }
   },
@@ -10638,7 +10638,7 @@
    "v": "muscle",
    "rv": "si",
    "auto": {
-    "menzioni": 7,
+    "menzioni": 8,
     "conferme": {}
    }
   },
@@ -10760,6 +10760,6 @@
    }
   }
  ],
- "verificato": "2026-12-30",
+ "verificato": "2026-12-31",
  "fonti_raggiunte": 35
 }
